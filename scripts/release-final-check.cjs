@@ -34,17 +34,21 @@ const campaign = require('../config/campaign');
 const offer = require('../config/offer');
 const offerLinks = require('../config/guide-offer-links.json');
 const experience = require('../config/guide-experience.json');
-const before = require('../docs/release-final-2026-11/registry-before.json');
 const beforeGuides = require('../docs/release-final-2026-11/content-before.json');
 
 const results = [];
 const check = (name, pass, detail = '') => { results.push({ name, pass: Boolean(pass), detail }); };
-const decode = s => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
+// EJS escapes quotes as numeric entities. Count the text a browser exposes, including spaces.
+const entities = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'" };
+const unescapeHtml = s => s.replace(/&(amp|lt|gt|quot|apos|#x[0-9a-f]+|#\d+);/gi, (_, name) => {
+  if (name[0] !== '#') return entities[name.toLowerCase()];
+  return String.fromCodePoint(name[1].toLowerCase() === 'x' ? parseInt(name.slice(2), 16) : Number(name.slice(1)));
+});
+const decode = s => unescapeHtml(s.replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ').trim();
 const schemasFrom = html => [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1]));
 // 009 Compliance's own prices (config/offer.js). FCA fees and regulatory thresholds are allowed.
 const ownPrices = [...new Set([offer.startPayment, offer.monthlyPayment, offer.minimumTotal.amount, offer.reportingMonthly])].map(n => n.toLocaleString('en-GB'));
 const ownPrice = new RegExp('£\\s?(?:' + ownPrices.map(p => p.replace(',', ',')).join('|') + ')(?![\\d,])');
-const changedPages = new Set(Object.keys(pages).filter(p => !before[p] || before[p].title !== pages[p].title || before[p].description !== pages[p].description));
 const fcaGuides = Object.keys(guides).filter(p => guides[p].group === 'fca' && !offerLinks.bannerExcluded.includes(p));
 const compactGuides = experience.offerGuides.filter(p => (experience.guides[p] || {}).compactOffer !== false);
 
@@ -69,18 +73,21 @@ const compactGuides = experience.offerGuides.filter(p => (experience.guides[p] |
     check('RELEASE_DATE set to a real date (config/release.js)', release.isDate(release.RELEASE_DATE), 'value: ' + release.RELEASE_DATE);
 
     // 2. Unique metadata and H1s.
-    const field = (re, text) => decode((text.match(re) || [])[1] || '');
+    const field = (re, text) => unescapeHtml((text.match(re) || [])[1] || '');
     const meta = Object.fromEntries(Object.entries(html).map(([url, t]) => [url, {
-      title: field(/<title>([\s\S]*?)<\/title>/, t), description: field(/<meta name="description" content="([^"]*)"/, t), h1: field(/<h1\b[^>]*>([\s\S]*?)<\/h1>/, t), h1s: (t.match(/<h1\b/g) || []).length }]));
+      title: field(/<title>([\s\S]*?)<\/title>/, t), description: field(/<meta name="description" content="([^"]*)"/, t), h1: decode(t.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/)?.[1] || ''), h1s: (t.match(/<h1\b/g) || []).length }]));
     for (const key of ['title', 'description', 'h1']) {
       const seen = {}; for (const [url, m] of Object.entries(meta)) (seen[m[key]] = seen[m[key]] || []).push(url);
       const dups = Object.entries(seen).filter(([v, urls]) => !v || urls.length > 1);
       check('No duplicate or empty ' + key + 's', dups.length === 0, dups.map(([v, u]) => `"${v}": ${u.join(', ')}`).join('; '));
     }
     check('Exactly one H1 per public page', Object.values(meta).every(m => m.h1s === 1));
-    const long = Object.entries(meta).filter(([url, m]) => m.description.length > 155);
-    check('Meta descriptions ≤155 characters on pages changed in this release', long.filter(([url]) => changedPages.has(url)).length === 0, long.filter(([u]) => changedPages.has(u)).map(([u, m]) => u + ' ' + m.description.length).join('; '));
-    results.push({ name: 'Pre-existing descriptions over 155 characters (not changed in this release; informational)', pass: true, info: true, detail: long.filter(([u]) => !changedPages.has(u)).map(([u, m]) => u + ' ' + m.description.length).join('; ') || 'none' });
+    for (const [key, limit] of [['title', 60], ['description', 155]]) {
+      const lengths = Object.entries(meta).map(([url, fields]) => [url, Array.from(fields[key]).length]);
+      const failures = lengths.filter(([, length]) => length === 0 || length > limit);
+      check('Every indexable page has a ' + key + ' of 1–' + limit + ' characters', failures.length === 0,
+        failures.length ? failures.map(([url, length]) => url + ' (' + length + ')').join(', ') : lengths.length + ' pages');
+    }
 
     // 3. Internal links resolve (paths and fragments).
     const targets = new Set();

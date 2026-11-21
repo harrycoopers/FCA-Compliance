@@ -130,7 +130,7 @@
             <tbody>
               <tr><th scope="row">009 Compliance FCA authorisation assistance</th><td>009 Compliance</td><td>£<%= offer.startPayment %> to start, then £<%= offer.monthlyPayment %>/month; <%= offer.minimumTermWords %>-month minimum (£<%= offer.minimumTotal.amount %>)</td><td>Monthly by <%= offer.paymentMethod %></td></tr>
               <tr><th scope="row">FCA application fee (limited permission, Category <%= _ff.applicationCategory %>)</th><td>The FCA</td><td>£<%= _ff.application.toLocaleString('en-GB') %>, non-refundable</td><td>When you submit in Connect</td></tr>
-              <tr><th scope="row">FCA annual fee (limited permission, 2026/27 minimum)</th><td>The FCA</td><td>From £<%= _ff.minimumAnnual2026_27.toLocaleString('en-GB') %> a year, plus levies</td><td>Each FCA fee year, after authorisation</td></tr>
+              <tr><th scope="row">FCA annual fee (limited permission, <%= _ff.feeYear %> minimum)</th><td>The FCA</td><td>From £<%= _ff.minimumAnnual.toLocaleString('en-GB') %> a year, plus levies</td><td>Each FCA fee year, after authorisation</td></tr>
             </tbody>
           </table>
         </div>

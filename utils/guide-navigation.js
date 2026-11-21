@@ -66,7 +66,7 @@ const hubDetails = {
 const hubGroups = groups.map(({ id }) => ({ id, ...hubDetails[id], links: [] }));
 for (const [href, guide] of Object.entries(guides)) {
   const category = guide.navigationGroup || (guide.group === 'ccr' ? 'reporting' : guide.group === 'fca' ? preparation.has(href) ? 'preparation' : 'permissions' : 'ongoing');
-  const link = { href, title: guide.title, description: guide.description };
+  const link = { href, title: guide.title, description: guide.directorySummary || guide.description };
   if (href !== overview) (groups.find(group => group.id === category) || groups[3]).links.push(link);
   // Newly published guides join their registry category until given a reading position.
   const directoryGroup = hubGroups.find(group => group.order.includes(href))

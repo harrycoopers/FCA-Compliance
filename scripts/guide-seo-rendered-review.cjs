@@ -1,4 +1,5 @@
 'use strict';
+const { pageMetadata } = require('../utils/page-metadata');
 const fs=require('node:fs'),zlib=require('node:zlib'),assert=require('node:assert/strict'),crypto=require('node:crypto');
 const {chromium}=require(process.env.PLAYWRIGHT_MODULE || '../.qa/node_modules/playwright-core');
 const guides=require('../config/guide-content.json'),annotations=require('../config/guide-links.json');
@@ -26,10 +27,11 @@ const dir='docs/guide-seo-followup',base='http://127.0.0.1:3099';
         social:{ogTitle:document.querySelector('[property="og:title"]').content,ogDescription:document.querySelector('[property="og:description"]').content,ogType:document.querySelector('[property="og:type"]').content,twitterTitle:document.querySelector('[name="twitter:title"]').content},
         paragraphs:[...document.querySelectorAll('section[id^="guide-section-"] .services-p')].map(e=>e.textContent)
       }));
-      assert.equal(data.title,guide.seoTitle);assert.equal(data.description,guide.description);
+      const expected = pageMetadata({ title: guide.seoTitle, description: guide.description }, true);
+      assert.equal(data.title,expected.title);assert.equal(data.description,expected.description);
       assert.deepEqual(data.paragraphs,guide.sections.flatMap(s=>s.paragraphs));
       assert.equal(data.contextualLinks.length,annotations[route].length);
-      const education=JSON.stringify((({seoTitle,description,...rest})=>rest)(guide));
+      const education=JSON.stringify((({seoTitle,description,directorySummary,...rest})=>rest)(guide));
       review.push({route,status:response.status(),xRobotsTag:response.headers()['x-robots-tag']||null,...data,educationalSourceSha256:crypto.createHash('sha256').update(education).digest('hex')});
     }
     const service=await context.request.get(base+'/fca-authorisation-motor-dealers');rendered['/fca-authorisation-motor-dealers']={status:service.status(),html:await service.text()};

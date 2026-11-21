@@ -1,5 +1,5 @@
 {
-  "ran": "2026-11-21T16:10:40.899Z",
+  "ran": "2026-11-21T16:26:56.116Z",
   "results": [
     {
       "name": "No [CONFIRM, [VERIFY or {{ in public pages, sitemap or llms.txt",
@@ -32,15 +32,14 @@
       "detail": ""
     },
     {
-      "name": "Meta descriptions ≤155 characters on pages changed in this release",
+      "name": "Every indexable page has a title of 1–60 characters",
       "pass": true,
-      "detail": ""
+      "detail": "40 pages"
     },
     {
-      "name": "Pre-existing descriptions over 155 characters (not changed in this release; informational)",
+      "name": "Every indexable page has a description of 1–155 characters",
       "pass": true,
-      "info": true,
-      "detail": "/fca-authorisation-motor-dealers 157"
+      "detail": "40 pages"
     },
     {
       "name": "All internal links resolve, including new guide links and fragments",
