@@ -187,8 +187,8 @@ test('all 24 guides preserve visible FAQs and render appropriate schema and rele
       assert(html.includes(escape(guideText(item.answer))), url);
     }
     for (const source of guide.sources) assert(html.includes('href="' + source.href + '"'), url);
-    assert(html.includes('class="afc-art"'), url);
-    const offerBlock = html.match(/<section class="guide-(?:offer|original-offer)[\s\S]*?<\/section>/)?.[0] || '';
+    assert(html.includes('id="guide-end-cta"'), url);
+    const offerBlock = html.match(/<(section|aside) class="(?:guide-original-offer|gx-help)[\s\S]*?<\/\1>/)?.[0] || '';
     if (guide.group === 'fca') {
       assert(offerBlock.includes('class="offer-card__orbit"'), url);
       assert(offerBlock.includes('£600 minimum service commitment'), url);
@@ -208,7 +208,7 @@ test('all 24 guides preserve visible FAQs and render appropriate schema and rele
     assert(html.includes('id="guide-navigation"'), url);
     assert(!html.includes('id="guide-finance-title"'), 'no competing motor-finance promotion in guides: ' + url);
     assert.equal((html.match(/data-guide-offer\b/g) || []).length, 1, url);
-    assert(html.includes('class="afc-button"'), url);
+    assert(html.includes('class="gx-btn gx-btn--gold"'), url);
     assert(!html.includes('data-guide-event=') && !html.includes('data-guide-placement='), url);
     // Inert template content has its own document fragment, not live-page IDs.
     const liveHtml=html.replace(/<template\b[^>]*>[\s\S]*?<\/template>/g,'');
@@ -262,16 +262,24 @@ test('guide revisions match the source evidence and preserve all unlisted educat
   const current = require('../config/guide-content.json');
   const first = require('../docs/guide-improvements-2026-11/content-evidence.json').changes;
   const second = require('../docs/release-final-2026-11/content-evidence.json').changes;
+  const batchBefore = require('../docs/guide-batch-a-2026-11/content-before.json');
+  const third = require('../docs/guide-batch-a-2026-11/content-evidence.json').changes;
   assert.deepEqual(Object.keys(baseline), Object.keys(original), 'established guide routes preserved');
   compareStage(original, baseline, first, { checked: '2026-11-12', hosts: ['fca.org.uk'], skipDescription: true, ignoredTop: ['modified', 'updateSummary', 'published'],
     modified: (url, records, guide) => assert.equal(guide.modified, records.some(c => !['seoTitle', 'description'].includes(c.section)) ? '2026-11-12' : '2026-11-02') });
-  compareStage(baseline, current, second, { checked: '2026-11-21', hosts: ['fca.org.uk', 'legislation.gov.uk', 'gov.uk'], skipDescription: false, ignoredTop: ['modified'],
+  compareStage(baseline, batchBefore, second, { checked: '2026-11-21', hosts: ['fca.org.uk', 'legislation.gov.uk', 'gov.uk'], skipDescription: false, ignoredTop: ['modified'],
     modified: (url, records, guide) => assert.equal(guide.modified, records.some(c => !['seoTitle', 'description'].includes(c.section)) ? 'RELEASE_DATE' : baseline[url].modified, 'modified only for revised guides: ' + url) });
-  for (const url of Object.keys(current).filter(url => !(url in baseline))) {
+  // Batch A (guide audit, 21 November 2026): every changed field has a quoted primary source; the
+  // previous release's date tokens are frozen; modified moves only for visible text changes.
+  compareStage(batchBefore, current, third, { checked: '2026-11-21', hosts: ['fca.org.uk', 'legislation.gov.uk'], skipDescription: false, ignoredTop: ['modified', 'published'],
+    modified: (url, records, guide) => assert.equal(guide.modified, records.some(c => !['seoTitle', 'description'].includes(c.section)) ? 'RELEASE_DATE' : (batchBefore[url].modified === 'RELEASE_DATE' ? '2026-11-21' : batchBefore[url].modified), 'modified only for visible revisions: ' + url) });
+  for (const change of third) for (const source of change.sources) assert(source.quote && source.quote.length > 20, 'quoted source: ' + change.guide + ' ' + change.section);
+  for (const [url, guide] of Object.entries(current)) assert.equal(guide.published, batchBefore[url].published === null ? '2026-06-01' : '2026-11-21', 'published date: ' + url);
+  for (const url of Object.keys(batchBefore).filter(url => !(url in baseline))) {
     const record = second.find(c => c.guide === url && c.section === 'new-guide');
     assert(record, 'new guide has evidence: ' + url);
-    assert.deepEqual(record.after, current[url], 'new guide matches evidence: ' + url);
-    assert.equal(current[url].published, 'RELEASE_DATE'); assert.equal(current[url].modified, 'RELEASE_DATE');
+    assert.deepEqual(record.after, batchBefore[url], 'new guide matches evidence: ' + url);
+    assert.equal(batchBefore[url].published, 'RELEASE_DATE'); assert.equal(batchBefore[url].modified, 'RELEASE_DATE');
     for (const source of current[url].sources) assert(['fca.org.uk', 'legislation.gov.uk', 'gov.uk'].some(h => new URL(source.href).hostname.endsWith(h)), url + ' primary source: ' + source.href);
     assert(current[url].sections.length >= 4 && current[url].sections.length <= 6, url + ' 4–6 sections');
     assert(current[url].faqs.length >= 3 && current[url].faqs.length <= 5, url + ' 3–5 FAQs');
@@ -346,7 +354,8 @@ test('FCA guides reuse original artwork with a same-page offer target and no obs
     assert(!html.includes('guide-offer-cue'),route);
     if(guide.group==='fca'){
       assert(!html.includes('data-guide-gift') && !html.includes('data-guide-full-post'),route);
-      assert(html.indexOf('id="guide-application-offer"') > html.indexOf('id="related-guides"'),route);
+      // The full card sits at the guide's decision point: after the quick answer, before the FAQs.
+      assert(html.indexOf('id="guide-application-offer"') > html.indexOf('id="quick-answer"') && html.indexOf('id="guide-application-offer"') < html.indexOf('id="guide-faq"'),route);
       assert(html.includes('data-guide-arrival')&&html.includes('data-offer-countdown')&&html.includes('data-referral-base="100"'),route);
       const block=html.match(/<section class="guide-original-offer[\s\S]*?<\/section>/)[0];
       assert(!block.includes('FCA applications can take 6–12 months.'),route);
@@ -370,7 +379,7 @@ test('every FCA guide gates the complete offer on confirmed pricing in every cam
         const html = await (await get(url)).text();
         const block = html.match(/<section class="guide-original-offer[\s\S]*?<\/section>/)[0];
         assert.equal((block.match(/data-offer-countdown\b/g) || []).length, scenario.now < campaign.DEADLINE_ISO ? 1 : 0);
-        const faqBlock = html.match(/<section class="ccr009-section ccr009-faq[\s\S]*?<\/section>/)[0];
+        const faqBlock = html.match(/<section class="gx-section gx-faq[\s\S]*?<\/section>/)[0];
         // No 009 Compliance price in any FCA guide FAQ or FAQPage schema, in any campaign state.
         // The cost guide may state the FCA's own fees (approved), never 009 Compliance's.
         const faq = schemasFrom(html).find(s => s['@type'] === 'FAQPage');

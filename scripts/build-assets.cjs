@@ -27,12 +27,14 @@ async function build() {
       if (!file.endsWith('.' + kind)) continue;
       let source = fs.readFileSync(path.join(root, 'public', kind, file), 'utf8');
       if(kind==='css' && file==='guide-content.css')source+='\n'+fs.readFileSync(path.join(root,'public/css/guide-design.css'),'utf8');
-      if(kind==='js' && file==='guide-enhancements.js')source+='\n;\n'+fs.readFileSync(path.join(root,'public/js/guide-reading.js'),'utf8');
+      if(kind==='js' && file==='guide-enhancements.js')source+='\n;\n'+fs.readFileSync(path.join(root,'public/js/guide-premium.js'),'utf8');
       // Reuse the authored offer styles in one guide-only request. Homepage
       // assets retain their own original files and ordering.
       if (kind === 'css' && file === 'guide-original-offers.css') {
-        source = ['guide-content.css','auth-final-cta.css','home-offer.css','home-christmas-van.css','auth-christmas-card.css','auth-referral-animation.css']
-          .map(name => fs.readFileSync(path.join(root,'public/css',name),'utf8')).join('\n') + '\n' + source + '\n' + fs.readFileSync(path.join(root,'public/css/guide-design.css'),'utf8');
+        // 2026-11 guide redesign: this bundle carries only the offer card's own styles; the guide
+        // layout itself lives in guide-premium.css.
+        source = ['home-offer.css','auth-christmas-card.css','auth-referral-animation.css']
+          .map(name => fs.readFileSync(path.join(root,'public/css',name),'utf8')).join('\n') + '\n' + source;
       }
       let body;
       if (kind === 'css') {

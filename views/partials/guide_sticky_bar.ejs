@@ -1,0 +1,5 @@
+<%# Mobile-only booking bar. Hidden without JavaScript; shown after the quick answer scrolls away; dismissible; hides near forms and the end CTA so it never covers them. %>
+<div class="gx-sticky" data-gx-sticky hidden data-nosnippet>
+  <a class="gx-sticky__cta" href="<%= guideBookingHref %>">Book a 15-minute call <span aria-hidden="true">→</span></a>
+  <button type="button" class="gx-sticky__close" data-gx-sticky-close aria-label="Dismiss booking bar"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+</div>

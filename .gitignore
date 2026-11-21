@@ -46,3 +46,7 @@ Desktop.ini
 
 # SEO/GEO audit evidence (screenshots and raw crawl data exceed the 5 MB versioning limit; regenerate with the audit tools)
 audits/2026-11-21-seo-geo/data/
+
+# Guide redesign screenshots: full-page captures exceed the versioning limit (regenerate with docs/guide-redesign-2026-11/shoot.cjs)
+docs/guide-redesign-2026-11/proposal/*-full.png
+docs/guide-redesign-2026-11/final/*-full.png

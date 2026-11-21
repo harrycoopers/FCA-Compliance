@@ -46,7 +46,7 @@
 
 
       <% if (_c.active) { %>
-      <div class="offer-card__countdown" data-offer-countdown data-deadline="<%= _c.deadlineIso %>" role="timer" aria-label="Time remaining until the Christmas offer ends" aria-live="off">
+      <div class="offer-card__countdown" data-offer-countdown data-deadline="<%= _c.deadlineIso %>" <% if (_guide) { %>aria-hidden="true" data-nosnippet<% } else { %>role="timer" aria-label="Time remaining until the Christmas offer ends" aria-live="off"<% } %>>
         <span class="offer-card__countdown-label">Christmas offer ends in</span>
         <div class="offer-card__clock" data-clock><% ['Days', 'Hours', 'Minutes', 'Seconds'].forEach(function(unit) { %><span><b data-unit="<%= unit.toLowerCase() %>">--</b><small><%= unit %></small></span><% }) %></div>
       </div>
@@ -58,6 +58,7 @@
         <p class="offer-card__amount"><span class="gradient-text">£<%= _o.startPayment %></span></p>
         <p class="offer-card__then">Then <strong>£<%= _o.monthlyPayment %> per month</strong></p>
         <% if(_guide && _o.startIsFirstMonth) { %><p class="offer-card__then">Your first payment counts as month one.</p><% } %>
+        <% if(_guide) { %><p class="offer-card__not-fca" data-not-fca-fee>009 Compliance’s assistance fee, not an FCA fee.</p><% } %>
       </div>
 
       <% if (_referral) { %><%- include('referral_animation', {guideReferral:_guide}) %></div><% } %>

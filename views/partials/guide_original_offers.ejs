@@ -1,3 +1,5 @@
-<section class="guide-original-offer" id="guide-application-offer" data-guide-offer data-guide-full-slot <% if (campaign.active) { %>data-guide-active-ms="<%= campaign.remainingMs %>"<% } %> aria-label="FCA application assistance and payment terms">
+<%# Full FCA offer card at the guide's decision point (FCA authorisation guides only). Promotional: excluded from snippets, no headings. %>
+<section class="guide-original-offer gx-offer" id="guide-application-offer" data-guide-offer data-guide-full-slot data-nosnippet <% if (campaign.active) { %>data-guide-active-ms="<%= campaign.remainingMs %>"<% } %> aria-label="How 009 Compliance can help with your FCA application">
+  <p class="gx-offer__intro"><span>How 009 Compliance can help</span> Administrative help preparing your application, organising your documents and responding to FCA questions.</p>
   <%- include('offer_card',{cardId:'auth-offer',headingTag:'div',showTerms:true,santa:true,referralAnimation:true,guideOffer:true}) %>
 </section>

@@ -1,0 +1,18 @@
+<%
+  const _endCopy = {
+    fca: ['Planning an FCA application?', 'Talk through your dealership, the documents you’ll need and the administrative assistance available. We’ll explain the scope and payment terms before you decide.'],
+    ccr: ['Preparing your CCR009 return?', 'Talk through the records you need to organise and the administrative support available for your return. Scope and fees are agreed before engagement.'],
+    ongoing: ['Organising ongoing compliance?', 'Discuss your dealership’s documentation, record keeping and ongoing administrative support needs. Scope and fees are agreed before work begins.']
+  }[guide.group];
+%>
+<div class="gx-end" id="guide-end-cta" data-nosnippet data-gx-reveal>
+  <span class="gx-end__glow" aria-hidden="true"></span>
+  <p class="gx-end__kicker"><em>Talk it through</em></p>
+  <p class="gx-end__title"><%= _endCopy[0] %></p>
+  <p class="gx-end__text"><%= _endCopy[1] %></p>
+  <div class="gx-end__actions">
+    <a class="gx-btn gx-btn--gold" href="<%= guideBookingHref %>">Book a 15-minute call <span aria-hidden="true">→</span></a>
+    <a class="gx-btn gx-btn--ghost" href="/contact#send-message">Send a message</a>
+  </div>
+  <p class="gx-end__note">An introductory conversation, not legal or regulatory advice.</p>
+</div>

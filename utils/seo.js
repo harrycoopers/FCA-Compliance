@@ -12,6 +12,9 @@ const campaign = require('../config/campaign');
 const assets = require('../config/asset-manifest.json');
 const release = require('../config/release');
 const offerLinks = require('../config/guide-offer-links.json');
+const experience = require('../config/guide-experience.json');
+const testimonials = require('../data/testimonials');
+const downloads = require('../config/downloads.json');
 const origin = new URL(process.env.CANONICAL_BASE_URL || 'https://009compliance.com').origin;
 const indexable = new Set(Object.keys(pages));
 const serialize = value => JSON.stringify(value).replace(/</g, '\\u003c');
@@ -94,9 +97,26 @@ function templateSeo(req, res, next) {
         // Offer links use a descriptive anchor rotated by the guide's position in the registry.
         data.guideOfferAnchor = offerLinks.anchors[Object.keys(guides).indexOf(req.path) % offerLinks.anchors.length];
         data.guideOfferBanner = guide.group === 'fca' && !offerLinks.bannerExcluded.includes(req.path);
+        // Template placements (config/guide-experience.json). The £100 offer card appears only on the
+        // listed FCA authorisation guides; every other guide gets its own relevant help box.
+        const placement = experience.guides[req.path] || {};
+        const showOffer = experience.offerGuides.includes(req.path);
+        data.guideExperience = {
+          showOffer,
+          offerAfter: showOffer ? placement.offerAfter || guide.sections.at(-1).id : null,
+          compactOffer: showOffer && placement.compactOffer !== false,
+          helpAfter: showOffer ? null : placement.helpAfter || guide.sections.at(-1).id,
+          help: experience.help[guide.group] || experience.help.ongoing,
+          testimonial: Number.isInteger(placement.testimonial) ? testimonials.reviews[placement.testimonial] : null,
+          testimonialAfter: placement.testimonialAfter || null,
+          timeline: placement.timeline || [],
+          timelineBullets: placement.timelineBullets || [],
+          figures: placement.figures || {},
+          downloads: Object.fromEntries(Object.entries(placement.downloads || {}).map(([sectionId, name]) => [sectionId, { name, ...downloads.files[name] }]))
+        };
         const authorAnchor = Object.hasOwn(identity.guideAuthors, req.path) ? identity.guideAuthors[req.path] : identity.defaultGuideAuthor;
         data.author = people(origin).find(person => person.url === origin + '/about#' + authorAnchor);
-        data.guideFaqs = guide.faqs.map(faq => ({ question: guideText(faq.question), answer: guideText(faq.answer), feeNote: Boolean(faq.feeNote) }));
+        data.guideFaqs = guide.faqs.map(faq => ({ question: guideText(faq.question), answer: guideText(faq.answer), feeNote: faq.feeNote ? (typeof faq.feeNote === 'object' ? faq.feeNote : guide.feeNote || null) : null }));
         data.pageSchema = [
           { '@context': 'https://schema.org', '@type': 'Article', '@id': origin + req.path + '#article',
             headline: guide.title, description: guide.description,
