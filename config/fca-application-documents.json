@@ -1,0 +1,61 @@
+{
+  "_comment": "The FCA's supporting-material list for motor-dealer applications, used for the documents guide table and the downloadable tracker (one source, two outputs). Item names follow the FCA list; the FCA's duplicated word in 'corporate corporate controller forms' is not reproduced. Re-check against the source whenever its 'Last updated' date changes.",
+  "checked": "2026-11-21",
+  "sourceLastUpdated": "2026-06-04",
+  "source": { "label": "FCA: supporting material for credit and consumer finance applications", "href": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance" },
+  "motorDealerSource": { "label": "FCA: permissions and applications for motor dealers", "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers" },
+  "items": [
+    { "ref": "F01", "item": "Consumer credit authorisation form", "where": "Connect form", "note": "Completed on Connect along with your main application form." },
+    { "ref": "F02", "item": "Form A", "where": "Connect form", "note": "Completed on Connect." },
+    { "ref": "F03", "item": "Core details", "where": "Connect form", "note": "Completed on Connect." },
+    { "ref": "F04", "item": "Individual forms", "where": "Connect form", "note": "One form for each person that will hold a senior management function." },
+    { "ref": "F05", "item": "IT self-assessment questionnaire", "where": "Connect form", "note": "Completed on Connect." },
+    { "ref": "F06", "item": "Corporate controller forms", "where": "Connect form", "note": "Completed on Connect." },
+    { "ref": "F07", "item": "Trust controller forms", "where": "Connect form", "note": "Completed on Connect." },
+    { "ref": "F08", "item": "Disclosure of significant events appendix", "where": "Connect form", "note": "Completed on Connect." },
+    { "ref": "F09", "item": "Sole traders appendix", "where": "Connect form", "note": "Completed on Connect." },
+    { "ref": "F10", "item": "Owners and influencers appendix", "where": "Connect form", "note": "Completed on Connect." },
+    { "ref": "S01", "item": "Regulatory business plan (RBP)", "where": "Supporting material", "note": "Why you need to be authorised, what you plan to do and how you’ll identify and manage the risks. It can’t be generic." },
+    { "ref": "S02", "item": "Financial forecasts", "where": "Supporting material", "note": "Required with every application. The FCA explains how to prepare your financial information." },
+    { "ref": "S03", "item": "Consumer Duty requirements", "where": "Supporting material", "note": "Target market analysis, product and service governance, fair value, customer understanding, customer support monitoring, outcome monitoring and root cause identification." },
+    { "ref": "S04", "item": "Consumers in vulnerable circumstances policy", "where": "Supporting material", "note": "How you’ll identify and respond to vulnerable customers’ needs, equip staff, monitor outcomes and put things right." },
+    { "ref": "S05", "item": "Complaints policy", "where": "Supporting material", "note": "How you’ll identify and deal with complaints within the FCA’s timeframes, and how staff will be trained to recognise, respond to and record them." },
+    { "ref": "S06", "item": "Compliance monitoring plan (CMP)", "where": "Supporting material", "note": "The FCA rules that apply to you, the checks you’ll run, who carries them out, how often and what record you keep." },
+    { "ref": "S07", "item": "Financial promotions policy", "where": "Supporting material", "note": "For credit brokers: how customers will know who they’re dealing with, that you’re a broker and not a lender, and whether you work with one or more lenders or independently." },
+    { "ref": "S08", "item": "Financial crime policy", "where": "Supporting material", "note": "How you’ll comply with your financial crime requirements. It should be accessible, effective and understood by relevant staff." },
+    { "ref": "S09", "item": "Outsourcing policy", "where": "Supporting material", "note": "If you outsource: which activities, how you’ll select third parties and how you’ll oversee them." },
+    { "ref": "S10", "item": "Senior managers’ CVs and DBS checks", "where": "Supporting material", "note": "A detailed CV and a criminal records check for each person you’re applying for to perform a senior management function." },
+    { "ref": "S11", "item": "Appointed representative onboarding and monitoring procedures", "where": "Supporting material", "note": "Principal firms only: how you’ll onboard and monitor your appointed representatives." },
+    { "ref": "O01", "item": "Conduct risk framework", "where": "If you’ll offer your own finance", "note": "The conduct risks specific to your business, how you’ll mitigate them and the management information you’ll use." },
+    { "ref": "O02", "item": "Technology, cyber and resilience policy", "where": "If you’ll offer your own finance", "note": "Proportionate resilience, and how you’ll gather, process, store and use data safely." },
+    { "ref": "O03", "item": "Credit risk, affordability, arrears and forbearance policies and procedures", "where": "If you’ll offer your own finance", "note": "How you’ll manage credit risk, assess affordability and support customers in financial difficulty." },
+    { "ref": "O04", "item": "Credit and hire agreements", "where": "If you’ll offer your own finance", "note": "Copies of the agreements you plan to use with consumers." }
+  ],
+  "alsoRequired": [
+    { "ref": "X01", "item": "Criminal background checks for individual controllers", "where": "Before you apply", "note": "Carried out no earlier than 6 months before you apply.", "source": { "label": "FCA: how to apply for authorisation", "href": "https://www.fca.org.uk/firms/authorisation/apply" } }
+  ],
+  "businessPlan": [
+    "Set out your end-to-end customer journey.",
+    "Show that you understand your business, the risks it faces, the risks it poses to consumers and how you’ll control them.",
+    "Show how you’ll deliver consistently good outcomes for consumers.",
+    "Show how you’ll meet the FCA’s Consumer Duty requirements.",
+    "Identify the lenders or brokers you intend to work with and the types of credit or hire agreements you’ll broker.",
+    "Explain how you’ll make sure your credit products aren’t unsuitable for customers.",
+    "State any fees you charge and any commission you’ll earn.",
+    "Give full details of any unregulated activities you’ll carry on alongside your regulated activities."
+  ],
+  "otherSupporting": [
+    "Show in your financial promotions policy how consumers will know you’re a broker, not a lender.",
+    "Show how your communications will make clear that customers are dealing with your dealership, not the lender.",
+    "Show how you’ll deal with refunds if you charge fees for finding credit or hire agreements."
+  ],
+  "consumerDuty": [
+    "Target market analysis and identification",
+    "Product and service governance framework",
+    "Fair value assessment framework",
+    "Customer understanding assessment and testing framework",
+    "Customer support monitoring policies and supporting management information (MI)",
+    "Customer outcome monitoring framework",
+    "Root cause identification process"
+  ]
+}

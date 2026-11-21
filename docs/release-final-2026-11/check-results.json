@@ -1,5 +1,5 @@
 {
-  "ran": "2026-11-21T12:14:20.075Z",
+  "ran": "2026-11-21T16:10:40.899Z",
   "results": [
     {
       "name": "No [CONFIRM, [VERIFY or {{ in public pages, sitemap or llms.txt",
@@ -45,7 +45,7 @@
     {
       "name": "All internal links resolve, including new guide links and fragments",
       "pass": true,
-      "detail": "48 unique targets; none broken"
+      "detail": "49 unique targets; none broken"
     },
     {
       "name": "New guides return 200 and are in /guides, sitemap (with lastmod) and llms.txt",
@@ -68,9 +68,29 @@
       "detail": "cost guide, CCR007 guide"
     },
     {
-      "name": "FCA authorisation guides: one compact banner after the first section plus the full panel after the article; none elsewhere",
+      "name": "FCA authorisation guides: full card at the decision point (after the quick answer), optional compact card before the FAQs, max 2; none on other guides",
       "pass": true,
       "detail": "11 FCA guides"
+    },
+    {
+      "name": "Every guide offer card carries \"009 Compliance’s assistance fee, not an FCA fee.\"",
+      "pass": true,
+      "detail": "all offer cards"
+    },
+    {
+      "name": "Promotional blocks carry data-nosnippet, sit below the quick answer and leave the article snippet-eligible",
+      "pass": true,
+      "detail": "all guides"
+    },
+    {
+      "name": "Every indexable title is 60 characters or fewer",
+      "pass": true,
+      "detail": "40 pages"
+    },
+    {
+      "name": "Guide `modified` dates move only when visible guide text changes (config/guide-visible-hashes.json)",
+      "pass": true,
+      "detail": "24 guides"
     },
     {
       "name": "CCR009 guides keep the CCR009 CTA primary with one small text link to the FCA offer page",
@@ -105,7 +125,7 @@
     {
       "name": "Offer fallback renders when the date is mocked to 26 Dec 2026 (continue, unconfirmed, custom)",
       "pass": true,
-      "detail": "33 renders"
+      "detail": "24 renders"
     },
     {
       "name": "Offer banner: animation runs normally and stops under prefers-reduced-motion; no headings inside",

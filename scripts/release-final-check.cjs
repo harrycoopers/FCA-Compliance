@@ -33,6 +33,7 @@ const release = require('../config/release');
 const campaign = require('../config/campaign');
 const offer = require('../config/offer');
 const offerLinks = require('../config/guide-offer-links.json');
+const experience = require('../config/guide-experience.json');
 const before = require('../docs/release-final-2026-11/registry-before.json');
 const beforeGuides = require('../docs/release-final-2026-11/content-before.json');
 
@@ -45,6 +46,7 @@ const ownPrices = [...new Set([offer.startPayment, offer.monthlyPayment, offer.m
 const ownPrice = new RegExp('£\\s?(?:' + ownPrices.map(p => p.replace(',', ',')).join('|') + ')(?![\\d,])');
 const changedPages = new Set(Object.keys(pages).filter(p => !before[p] || before[p].title !== pages[p].title || before[p].description !== pages[p].description));
 const fcaGuides = Object.keys(guides).filter(p => guides[p].group === 'fca' && !offerLinks.bannerExcluded.includes(p));
+const compactGuides = experience.offerGuides.filter(p => (experience.guides[p] || {}).compactOffer !== false);
 
 (async () => {
   const server = app.listen(0, '127.0.0.1');
@@ -98,11 +100,11 @@ const fcaGuides = Object.keys(guides).filter(p => guides[p].group === 'fca' && !
     const faqIssues = [], priceIssues = [];
     for (const url of Object.keys(guides)) {
       const t = html[url];
-      const visible = [...t.matchAll(/<details class="ccr009-faq__item"><summary>([\s\S]*?)<\/summary><p class="services-p">([\s\S]*?)<\/p>/g)].map(m => [decode(m[1]), decode(m[2])]);
+      const visible = [...t.matchAll(/<details class="gx-faq__item"><summary>([\s\S]*?)<\/summary><p>([\s\S]*?)<\/p>/g)].map(m => [decode(m[1]), decode(m[2])]);
       const schema = schemasFrom(t).filter(s => s['@type'] === 'FAQPage');
       const marked = schema[0] ? schema[0].mainEntity.map(q => [q.name, q.acceptedAnswer.text]) : [];
       if (schema.length !== 1 || JSON.stringify(visible) !== JSON.stringify(marked)) faqIssues.push(url);
-      const opening = decode((t.match(/<p class="ccr009-hero__lead guide-answer">([\s\S]*?)<\/p>/) || [])[1] || '');
+      const opening = decode((t.match(/<p class="gx-answer__text guide-answer">([\s\S]*?)<\/p>/) || [])[1] || '');
       for (const [where, text] of [['opening', opening], ['FAQs', JSON.stringify(visible)], ['FAQ schema', JSON.stringify(marked)]]) if (ownPrice.test(text)) priceIssues.push(url + ' ' + where);
     }
     check('FAQPage JSON-LD matches the visible FAQs on every guide', faqIssues.length === 0, faqIssues.join(', ') || Object.keys(guides).length + ' guides');
@@ -117,17 +119,25 @@ const fcaGuides = Object.keys(guides).filter(p => guides[p].group === 'fca' && !
     for (const url of Object.keys(guides)) {
       const t = html[url], g = guides[url];
       // Guide content area: main column (including offer panels) and the guide sidebar; excludes site header/footer menus.
-      const content = t.slice(t.indexOf('<div class="ccr009-content">'), t.indexOf('</aside>', t.indexOf('<aside class="ccr009-aside"')));
-      const banners = (t.match(/data-compact-offer\b/g) || []).length, panels = (t.match(/<section class="guide-original-offer"/g) || []).length;
-      if (fcaGuides.includes(url)) {
-        const s1 = t.indexOf('id="guide-section-1"'), s2 = t.indexOf('id="guide-section-2"'), b = t.indexOf('data-compact-offer');
-        if (banners !== 1 || panels !== 1 || !(b > s1 && b < s2) || t.indexOf('<section class="guide-original-offer"') < t.indexOf('id="guide-sources"')) placement.push(url + ` banner=${banners} panel=${panels}`);
+      // Guide content area: the article and its contents sidebar (site header/footer menus excluded).
+      const content = t.slice(t.indexOf('<div class="gx-layout">'), t.indexOf('<div class="gx-trust"'));
+      const banners = (t.match(/data-compact-offer\b/g) || []).length, panels = (t.match(/<section class="guide-original-offer/g) || []).length;
+      if (experience.offerGuides.includes(url)) {
+        // 2026-11 template: full card at the guide's decision point; optional compact card before the FAQs.
+        const place = experience.guides[url] || {};
+        const wantBanner = place.compactOffer !== false ? 1 : 0;
+        const panelAt = t.indexOf('<section class="guide-original-offer'), b = t.indexOf('data-compact-offer');
+        const after = t.indexOf('id="' + (place.offerAfter || g.sections.at(-1).id) + '"');
+        const nextIndex = g.sections.findIndex(s => s.id === (place.offerAfter || g.sections.at(-1).id)) + 1;
+        const next = nextIndex < g.sections.length ? t.indexOf('id="' + g.sections[nextIndex].id + '"') : t.indexOf('id="guide-faq"');
+        if (panels !== 1 || banners !== wantBanner || panels + banners > 2 || !(panelAt > after && panelAt < next) || panelAt < t.indexOf('id="quick-answer"')
+          || (wantBanner && !(b > panelAt && b < t.indexOf('id="guide-faq"')))) placement.push(url + ` banner=${banners} panel=${panels}`);
         const aside = (t.match(/<aside class="guide-offer-banner[\s\S]*?<\/aside>/) || [''])[0];
-        if (/<h[1-6]\b/.test(aside) || !/<p class="guide-offer-banner__text">/.test(aside)) placement.push(url + ' banner heading/text');
+        if (wantBanner && (/<h[1-6]\b/.test(aside) || !/<p class="guide-offer-banner__text">/.test(aside))) placement.push(url + ' banner heading/text');
       } else {
         if (banners || panels) placement.push(url + ' unexpected FCA offer');
         if (g.group === 'ccr') {
-          const block = (t.match(/<section class="guide-offer offer-wrap"[\s\S]*?<\/section>/) || [''])[0];
+          const block = (t.match(/<aside class="gx-help guide-offer"[\s\S]*?<\/aside>/) || [''])[0];
           if (!block.includes('Help preparing your CCR009 return') || (block.match(/href="\/fca-authorisation-motor-dealers"/g) || []).length !== 1 || /£/.test(block)) placement.push(url + ' CCR009 CTA/text link');
         }
       }
@@ -137,7 +147,30 @@ const fcaGuides = Object.keys(guides).filter(p => guides[p].group === 'fca' && !
         if (!anchor) anchorIssues.push(url + ': "' + text + '"'); else used.add(anchor);
       }
     }
-    check('FCA authorisation guides: one compact banner after the first section plus the full panel after the article; none elsewhere', placement.length === 0, placement.join('; ') || fcaGuides.length + ' FCA guides');
+    check('FCA authorisation guides: full card at the decision point (after the quick answer), optional compact card before the FAQs, max 2; none on other guides', placement.length === 0, placement.join('; ') || experience.offerGuides.length + ' FCA guides');
+    // Every offer card states that 009's fee is not an FCA fee (the terms line already covers the FCA application fee).
+    const notFca = Object.keys(guides).filter(url => {
+      const t = html[url];
+      const full = (t.match(/<section class="guide-original-offer[\s\S]*?<\/section>/) || [''])[0];
+      const compact = (t.match(/<aside class="guide-offer-banner[\s\S]*?<\/aside>/) || [''])[0];
+      return [full, compact].some(block => block && /£/.test(block) && !block.includes('009 Compliance’s assistance fee, not an FCA fee.'));
+    });
+    check('Every guide offer card carries "009 Compliance’s assistance fee, not an FCA fee."', notFca.length === 0, notFca.join(', ') || 'all offer cards');
+    // Promotional blocks are excluded from snippets and contain no headings; the quick answer and article sections are not excluded.
+    const promo = [];
+    for (const url of Object.keys(guides)) {
+      const t = html[url];
+      for (const m of t.matchAll(/<(section|aside|div|figure) class="(?:guide-original-offer|gx-help|guide-offer-banner|gx-quote|gx-trust|gx-end|gx-sticky)(?:[ "])[^>]*>/g)) if (!/data-nosnippet/.test(m[0])) promo.push(url + ' ' + m[0].slice(0, 60));
+      const answer = t.slice(t.indexOf('id="quick-answer"') - 200, t.indexOf('id="quick-answer"'));
+      if (/data-nosnippet/.test(answer)) promo.push(url + ' quick answer excluded');
+      const firstPromo = Math.min(...['data-guide-offer', 'data-compact-offer', 'class="gx-quote"'].map(s => t.indexOf(s)).filter(i => i >= 0));
+      if (firstPromo < t.indexOf('id="quick-answer"')) promo.push(url + ' promotion above the quick answer');
+    }
+    check('Promotional blocks carry data-nosnippet, sit below the quick answer and leave the article snippet-eligible', promo.length === 0, promo.join('; ') || 'all guides');
+    const titles = Object.entries(pages).map(([url, p]) => [url, decode(html[url].match(/<title>([\s\S]*?)<\/title>/)[1])]).filter(([, t]) => t.length > 60);
+    check('Every indexable title is 60 characters or fewer', titles.length === 0, titles.map(([u, t]) => u + ' (' + t.length + ')').join(', ') || Object.keys(pages).length + ' pages');
+    const visibleIssues = require('./guide-visible-hashes.cjs').compare();
+    check('Guide `modified` dates move only when visible guide text changes (config/guide-visible-hashes.json)', visibleIssues.length === 0, visibleIssues.join('; ') || Object.keys(guides).length + ' guides');
     check('CCR009 guides keep the CCR009 CTA primary with one small text link to the FCA offer page', !placement.some(p => p.includes('CCR009')));
     check('Every guide link to /fca-authorisation-motor-dealers uses a rotated descriptive anchor', anchorIssues.length === 0 && used.size === offerLinks.anchors.length, anchorIssues.join('; ') || 'anchors used: ' + [...used].join(' | '));
     check('No "click here" anchors on public pages', !Object.values(html).some(t => /click here/i.test(t)));
@@ -162,7 +195,7 @@ const fcaGuides = Object.keys(guides).filter(p => guides[p].group === 'fca' && !
     for (const mode of ['continue', 'unconfirmed', 'custom']) {
       const previous = campaign.postCampaign.mode; campaign.postCampaign.mode = mode; process.env.CAMPAIGN_NOW = '2026-12-26T00:00:01Z';
       try {
-        for (const url of fcaGuides) {
+        for (const url of compactGuides) {
           const t = (await get(url)).text, aside = (t.match(/<aside class="guide-offer-banner[\s\S]*?<\/aside>/) || [''])[0];
           if (!aside || /Christmas|closes|is-festive/i.test(aside)) fallback.push(mode + ' ' + url + ' festive copy');
           if (mode === 'continue' && !(aside.includes('Monthly subscription') && aside.includes(offer.qualifier))) fallback.push(mode + ' ' + url + ' price');
@@ -171,7 +204,7 @@ const fcaGuides = Object.keys(guides).filter(p => guides[p].group === 'fca' && !
       } finally { campaign.postCampaign.mode = previous; }
     }
     process.env.CAMPAIGN_NOW = '2026-11-21T12:00:00Z';
-    check('Offer fallback renders when the date is mocked to 26 Dec 2026 (continue, unconfirmed, custom)', fallback.length === 0, fallback.join('; ') || fcaGuides.length * 3 + ' renders');
+    check('Offer fallback renders when the date is mocked to 26 Dec 2026 (continue, unconfirmed, custom)', fallback.length === 0, fallback.join('; ') || compactGuides.length * 3 + ' renders');
 
     // 7. Browser: reduced motion and no layout shift from the banner.
     let chromium;
@@ -181,7 +214,7 @@ const fcaGuides = Object.keys(guides).filter(p => guides[p].group === 'fca' && !
       const browser = await chromium.launch({ headless: true });
       const motion = [], shifts = [];
       try {
-        for (const url of [fcaGuides[0], '/fca-authorisation-cost-car-dealers', '/van-commercial-vehicle-dealers-fca-permissions']) for (const width of [1280, 390]) for (const reduced of [false, true]) {
+        for (const url of [compactGuides[0], '/limited-permission-fca-authorisation-motor-dealers', '/van-commercial-vehicle-dealers-fca-permissions']) for (const width of [1280, 390]) for (const reduced of [false, true]) {
           const context = await browser.newContext({ viewport: { width, height: 900 }, reducedMotion: reduced ? 'reduce' : 'no-preference' });
           await context.route('**/*', r => r.request().url().startsWith(base) ? r.continue() : r.abort());
           const page = await context.newPage();

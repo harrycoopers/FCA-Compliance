@@ -1,0 +1,23 @@
+<%
+  /* "How 009 Compliance can help" - CCR009/CCR007 and ongoing guides (FCA guides use the offer card).
+     Keeps the approved scope/pricing wording. Non-heading markup; excluded from snippets. */
+  const _help = guideExperience.help;
+%>
+<aside class="gx-help guide-offer" data-guide-offer data-nosnippet aria-label="<%= _help.label %>">
+  <p class="gx-help__label"><%= _help.label %></p>
+  <p class="gx-help__title" id="guide-offer-title"><%= _help.title %></p>
+  <ul class="gx-help__points"><% _help.points.forEach(point => { %><li><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="m5 10.5 3.2 3.2L15 6.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><%= point %></li><% }); %></ul>
+  <% if (guide.group === 'ccr') { %>
+  <p class="gx-help__price">Priced to scope</p>
+  <p class="gx-help__text">Standalone CCR009 assistance is priced for the work agreed. If you already have a continuing authorisation assistance subscription after FCA approval, routine FCA reporting assistance, including CCR007 and CCR009, is included without an additional subscription. Check your existing engagement before arranging separate work.</p>
+  <p class="gx-help__terms">Scope and pricing confirmed before engagement. Your firm remains responsible for its submission. Administrative assistance, not legal or regulatory advice.</p>
+  <% } else { %>
+  <p class="gx-help__price">Ongoing compliance support · scope and monthly fee agreed before work begins</p>
+  <p class="gx-help__terms">Support is provided on a fair use basis. Scope, frequency and fees depend on the work required; additional work is agreed in advance. Administrative assistance, not legal or regulatory advice. Your firm remains responsible for its obligations.</p>
+  <% } %>
+  <div class="gx-help__actions">
+    <a class="gx-btn gx-btn--gold" href="<%= guideBookingHref %>">Book a 15-minute call <span aria-hidden="true">→</span></a>
+    <a class="gx-btn gx-btn--ghost" href="<%= _help.service.href %>"><%= _help.service.text %></a>
+  </div>
+  <% if (guide.group === 'ccr') { %><p class="gx-help__terms">Not authorised yet? Read about <a href="/fca-authorisation-motor-dealers"><%= guideOfferAnchor %></a>.</p><% } %>
+</aside>

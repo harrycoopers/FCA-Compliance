@@ -1,0 +1,13 @@
+{
+  "_comment": "Files served by /downloads/<file> (utils/downloads.js). Files live in downloads/ (outside public/, so every request goes through the logged route). Downloads set no cookies and are logged as file + referring guide path only.",
+  "files": {
+    "fca-application-document-tracker.xlsx": {
+      "title": "FCA application document tracker",
+      "description": "Pre-filled with the FCA’s list for motor-dealer applications. Add an owner, status and evidence location for each item.",
+      "format": "Excel workbook (.xlsx)",
+      "button": "Download the FCA application document tracker (Excel, free)",
+      "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "checked": "2026-11-21"
+    }
+  }
+}

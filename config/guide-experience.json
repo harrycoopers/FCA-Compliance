@@ -1,0 +1,224 @@
+{
+  "_comment": "Guide template placements. offerAfter: FCA guides only - the full £100 offer card follows this section (the guide's decision point). compactOffer: compact offer card before the FAQs (max 2 offer blocks per guide). helpAfter: CCR009/CCR007 and ongoing guides - the 'How 009 Compliance can help' box follows this section. testimonial: index into data/testimonials.js reviews (quoted verbatim). testimonialAfter: section the testimonial follows. timeline: section ids rendered as a numbered step timeline. figures: key figures shown as highlighted stats at the top of a section (real text; every figure is stated in that section and sourced there). downloads: section id -> file in config/downloads.json; a download card follows that section's content.",
+  "offerGuides": [
+    "/do-motor-dealers-need-fca-authorisation",
+    "/fca-licence-car-dealers",
+    "/limited-permission-fca-authorisation-motor-dealers",
+    "/credit-broking-permission-motor-dealers",
+    "/how-to-apply-fca-limited-permission-car-dealers",
+    "/fca-application-documents-motor-dealers",
+    "/why-fca-applications-get-delayed",
+    "/fca-application-refused-motor-dealers",
+    "/how-to-offer-car-finance-dealers",
+    "/van-commercial-vehicle-dealers-fca-permissions",
+    "/fca-authorisation-cost-car-dealers"
+  ],
+  "guides": {
+    "/do-motor-dealers-need-fca-authorisation": {
+      "offerAfter": "guide-section-2",
+      "compactOffer": true,
+      "testimonial": 1,
+      "testimonialAfter": "guide-section-3"
+    },
+    "/fca-licence-car-dealers": {
+      "offerAfter": "guide-section-1",
+      "compactOffer": true,
+      "testimonial": 4,
+      "testimonialAfter": "guide-section-3"
+    },
+    "/limited-permission-fca-authorisation-motor-dealers": {
+      "offerAfter": "guide-section-1",
+      "compactOffer": true,
+      "testimonial": 2,
+      "testimonialAfter": "guide-section-3"
+    },
+    "/credit-broking-permission-motor-dealers": {
+      "offerAfter": "guide-section-3",
+      "compactOffer": true,
+      "testimonial": 11,
+      "testimonialAfter": "guide-section-2"
+    },
+    "/fca-application-documents-motor-dealers": {
+      "offerAfter": "guide-section-1",
+      "compactOffer": true,
+      "testimonial": 2,
+      "testimonialAfter": "guide-section-3",
+      "downloads": {
+        "guide-section-4": "fca-application-document-tracker.xlsx"
+      }
+    },
+    "/why-fca-applications-get-delayed": {
+      "offerAfter": "guide-section-2",
+      "compactOffer": true,
+      "testimonial": 1,
+      "testimonialAfter": "guide-section-3"
+    },
+    "/fca-authorisation-cost-car-dealers": {
+      "offerAfter": "guide-section-5",
+      "compactOffer": false,
+      "testimonial": 15,
+      "testimonialAfter": "guide-section-4",
+      "figures": {
+        "guide-section-2": [
+          {
+            "value": "£560",
+            "label": "FCA application fee for limited permission (Category 2), paid in Connect when you submit"
+          }
+        ],
+        "guide-section-3": [
+          {
+            "value": "£1,100",
+            "label": "Minimum annual FCA fee for limited permission firms in 2026/27"
+          }
+        ]
+      }
+    },
+    "/how-to-apply-fca-limited-permission-car-dealers": {
+      "offerAfter": "guide-section-5",
+      "compactOffer": false,
+      "testimonial": 8,
+      "testimonialAfter": "guide-section-2",
+      "timeline": [
+        "guide-section-1",
+        "guide-section-2",
+        "guide-section-3",
+        "guide-section-4",
+        "guide-section-5"
+      ],
+      "downloads": {
+        "guide-section-4": "fca-application-document-tracker.xlsx"
+      }
+    },
+    "/fca-application-refused-motor-dealers": {
+      "offerAfter": "guide-section-4",
+      "compactOffer": false,
+      "testimonial": 16,
+      "testimonialAfter": "guide-section-2",
+      "timelineBullets": [
+        "guide-section-3"
+      ]
+    },
+    "/how-to-offer-car-finance-dealers": {
+      "offerAfter": "guide-section-2",
+      "compactOffer": true,
+      "testimonial": 4,
+      "testimonialAfter": "guide-section-4",
+      "timeline": [
+        "guide-section-2",
+        "guide-section-3",
+        "guide-section-4"
+      ]
+    },
+    "/van-commercial-vehicle-dealers-fca-permissions": {
+      "offerAfter": "guide-section-1",
+      "compactOffer": true,
+      "testimonial": 3,
+      "testimonialAfter": "guide-section-3"
+    },
+    "/what-is-ccr009": {
+      "helpAfter": "guide-section-3",
+      "testimonial": 9,
+      "testimonialAfter": "guide-section-2",
+      "figures": {
+        "guide-section-2": [
+          {
+            "value": "7 May 2025",
+            "label": "CCR009 took effect, replacing CCR004 and CCR005"
+          },
+          {
+            "value": "40",
+            "label": "business days to submit once the reporting window opens"
+          }
+        ]
+      }
+    },
+    "/who-needs-to-submit-ccr009": {
+      "helpAfter": "guide-section-1",
+      "testimonial": 13,
+      "testimonialAfter": "guide-section-3"
+    },
+    "/what-information-is-needed-for-ccr009": {
+      "helpAfter": "guide-section-1",
+      "testimonial": 14,
+      "testimonialAfter": "guide-section-3"
+    },
+    "/ccr009-reporting-checklist-motor-dealers": {
+      "helpAfter": "guide-section-1",
+      "testimonial": 9,
+      "testimonialAfter": "guide-section-3"
+    },
+    "/ccr009-vs-ccr007": {
+      "helpAfter": "guide-section-1",
+      "testimonial": 17,
+      "testimonialAfter": "guide-section-3"
+    },
+    "/common-ccr009-reporting-mistakes": {
+      "helpAfter": "guide-section-1",
+      "testimonial": 13,
+      "testimonialAfter": "guide-section-3"
+    },
+    "/how-to-prepare-for-ccr009-return": {
+      "helpAfter": "guide-section-1",
+      "testimonial": 14,
+      "testimonialAfter": "guide-section-3"
+    },
+    "/when-is-ccr009-due": {
+      "helpAfter": "guide-section-2",
+      "testimonial": 9,
+      "testimonialAfter": "guide-section-4"
+    },
+    "/what-is-ccr007": {
+      "helpAfter": "guide-section-3",
+      "testimonial": 17,
+      "testimonialAfter": "guide-section-4"
+    },
+    "/after-fca-approval-motor-dealers": {
+      "helpAfter": "guide-section-2",
+      "testimonial": 5,
+      "testimonialAfter": "guide-section-3"
+    },
+    "/consumer-duty-motor-dealers": {
+      "helpAfter": "guide-section-3",
+      "testimonial": 6,
+      "testimonialAfter": "guide-section-2"
+    },
+    "/website-compliance-motor-dealers": {
+      "helpAfter": "guide-section-1",
+      "testimonial": 6,
+      "testimonialAfter": "guide-section-3"
+    },
+    "/fca-compliance-motor-dealers-guide": {
+      "helpAfter": "guide-section-4",
+      "testimonial": 5,
+      "testimonialAfter": "guide-section-2"
+    }
+  },
+  "help": {
+    "ccr": {
+      "label": "How 009 Compliance can help",
+      "title": "Help preparing your CCR009 return",
+      "points": [
+        "Make sense of the information the return asks for",
+        "Organise your records against the questions",
+        "Keep track of what is outstanding before you submit"
+      ],
+      "service": {
+        "href": "/ccr009-return-assistance-motor-dealers",
+        "text": "Explore CCR009 return assistance"
+      }
+    },
+    "ongoing": {
+      "label": "How 009 Compliance can help",
+      "title": "Turn your review into a practical action list",
+      "points": [
+        "Documentation and record keeping",
+        "Periodic reviews within an agreed scope",
+        "Plain-English support from people who know the motor trade"
+      ],
+      "service": {
+        "href": "/motor-dealer-compliance",
+        "text": "Explore ongoing compliance support"
+      }
+    }
+  }
+}

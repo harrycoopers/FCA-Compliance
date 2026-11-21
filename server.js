@@ -160,6 +160,11 @@ const databaseReady = schemaReady.then(() => security.initialize(db));
 databaseReady.catch(error => console.error(`[009 Database] Startup failed (${error.code || 'migration'}) at ${dbPath}: ${error.message}. Requests are blocked.`));
 app.use(wrap(async (req,res,next) => { await databaseReady; next(); }));
 
+// Guide downloads: logged (file + referring guide path only) and served before sessions, so no cookie is set.
+const downloads = require('./utils/downloads').createDownloads({ db, root: __dirname, ready: databaseReady });
+app.locals.downloads = downloads;
+app.get('/downloads/:file', wrap(downloads.handler));
+
 // Session & flash
 const sessionStore = new security.SQLiteSessionStore(db, databaseReady);
 app.use(

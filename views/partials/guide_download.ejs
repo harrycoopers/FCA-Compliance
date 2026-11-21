@@ -1,0 +1,9 @@
+<%# Practical resource (not promotional): the file mirrors the HTML table, so nothing is lost without it. %>
+<div class="gx-download" data-gx-download>
+  <span class="gx-download__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" focusable="false"><path d="M6 2h9l5 5v15H6zm8 1.5V8h4.5M9 12h7M9 15h7M9 18h4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+  <div class="gx-download__body">
+    <p class="gx-download__title"><%= download.title %></p>
+    <p class="gx-download__text"><%= download.description %> <span class="gx-download__meta"><%= download.format %> · works in Excel, Google Sheets and LibreOffice · FCA list checked <time datetime="<%= download.checked %>"><%= guideDateLabel(download.checked) %></time></span></p>
+    <a class="gx-btn gx-btn--wine" href="/downloads/<%= download.name %>" download><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M10 3v10m0 0 4-4m-4 4-4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><%= download.button %></a>
+  </div>
+</div>
