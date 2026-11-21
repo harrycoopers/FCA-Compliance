@@ -1,0 +1,34 @@
+<svg viewBox="0 0 480 290" width="480" height="290" fill="none" focusable="false" aria-hidden="true">
+  <defs>
+    <filter id="ar-paper-shadow" x="-35%" y="-25%" width="175%" height="170%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#274974" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <g filter="url(#ar-paper-shadow)">
+    <g transform="rotate(-12 229 153)">
+      <rect class="ar-back-sheet" x="135" y="50" width="166" height="194" rx="10" fill="#97b9e2" stroke="#799dc8"/>
+    </g>
+    <g transform="rotate(-6 229 153)">
+      <rect class="ar-middle-sheet" x="148" y="43" width="166" height="194" rx="10" fill="#d9e8f9" stroke="#a7c0df"/>
+    </g>
+    <g class="ar-front-sheet">
+      <path d="M171 34h124l30 30v157a10 10 0 0 1-10 10H171a10 10 0 0 1-10-10V44a10 10 0 0 1 10-10Z" fill="white" stroke="#aec5de"/>
+      <path d="M295 34v22a8 8 0 0 0 8 8h22" fill="#eaf2fb" stroke="#aec5de"/>
+      <path d="M183 62h65" stroke="#182f50" stroke-width="6" stroke-linecap="round"/>
+      <path d="M183 77h44" stroke="#afc1d7" stroke-width="4" stroke-linecap="round"/>
+      <path d="M182 91h119" stroke="#d8e4f1"/>
+      <% [0, 1, 2].forEach((row) => { %>
+        <g transform="translate(182 <%= 108 + row * 36 %>)">
+          <rect width="17" height="17" rx="4" fill="#eff5fe" stroke="#91b4e5"/>
+          <path class="ar-pen" pathLength="1" d="m3.5 8.5 3.4 3.4 7-7.5" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M29 5h<%= [60, 72, 47][row] %>" stroke="#526d8d" stroke-width="4" stroke-linecap="round"/>
+          <path d="M29 13h<%= [42, 54, 32][row] %>" stroke="#d4e1ef" stroke-width="3" stroke-linecap="round"/>
+        </g>
+      <% }); %>
+    </g>
+  </g>
+  <g class="ar-call-bubble">
+    <path d="M322 149h51a14 14 0 0 1 14 14v27a14 14 0 0 1-14 14h-27l-21 12 2-12h-5a14 14 0 0 1-14-14v-27a14 14 0 0 1 14-14Z" fill="#2563eb"/>
+    <path d="m339 161 5 8-4 4c2 4 5 7 9 9l4-4 8 5c-1 5-4 8-8 7-12-3-22-13-25-25-1-4 3-7 7-8z" transform="translate(5 2) scale(.98)" fill="white"/>
+  </g>
+</svg>

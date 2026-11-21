@@ -452,13 +452,18 @@ test('guide directory, llms listings and private file boundaries', async () => {
   assert.equal(response.status, 200);
   const html = await response.text();
   const listing = schemasFrom(html).find(node => node['@type'] === 'ItemList');
-  const links = navigation.groups.flatMap(group => group.links);
-  assert.equal(links.length, 23);
-  assert.deepEqual(listing.itemListElement.map(item => new URL(item.url).pathname), links.map(link => link.href));
   const content = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)[1];
+  const routes = [...content.matchAll(/<a class="hub-row[^"]*" href="([^"]+)"/g)].map(match => match[1]);
+  assert.deepEqual(routes.toSorted(), Object.keys(require('../config/guide-content.json')).sort());
+  assert.deepEqual(listing.itemListElement.map(item => new URL(item.url).pathname), routes);
+  assert.equal(listing.numberOfItems, routes.length);
+  for (const group of navigation.hubGroups) {
+    const shortcut = content.split('href="#group-' + group.id + '"')[1].split('</a>')[0];
+    assert(shortcut.includes(group.links.length + ' guides'));
+  }
   const llms = await (await get('/llms.txt')).text();
-  for (const route of [...links.map(link => link.href), navigation.overview]) {
-    assert(content.includes('href="' + route + '"') && llms.includes('https://009compliance.com' + route + ')'));
+  for (const route of routes) {
+    assert(llms.includes('https://009compliance.com' + route + ')'));
   }
   for (const url of ['/docs/previous-iterations/V8-VERIFICATION.md','/.qa/release-files.txt','/config/site-identity.json','/views/layout.ejs','/server.js','/dashboard/runtime/server.ts']) {
     assert.equal((await get(url)).status, 404, url);

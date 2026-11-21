@@ -75,7 +75,7 @@ function templateSeo(req, res, next) {
         data.pageSchema = data.team.map(person => ({ '@context': 'https://schema.org', ...person }));
       }
       if (req.path === navigation.hub) {
-        const items = navigation.groups.flatMap(group => group.links);
+        const items = navigation.hubGroups.flatMap(group => group.links);
         data.pageSchema = [{ '@context': 'https://schema.org', '@type': 'ItemList',
           '@id': origin + navigation.hub + '#list', numberOfItems: items.length,
           itemListElement: items.map((item, index) => ({ '@type': 'ListItem', position: index + 1, name: item.title, url: origin + item.href })) }];

@@ -1,13 +1,47 @@
-<section class="sec"><div class="wrap">
-  <h1 class="display-l">Motor dealer compliance guides</h1>
-  <p>Browse guides by topic or start with the <a class="text-link" href="<%= guideNavigation.overview %>">motor dealer compliance overview</a>.</p>
-  <% guideNavigation.groups.forEach(group => { %>
-  <section class="sec" aria-labelledby="group-<%= group.id %>">
-    <h2 class="display-m" id="group-<%= group.id %>"><%= group.title %></h2>
-    <ul class="guide-directory">
-      <% group.links.forEach(link => { %>
-      <li><a class="text-link" href="<%= link.href %>"><%= link.title %></a><p><%= link.description %></p></li>
-      <% }); %>
-    </ul>
-  </section><% }); %>
-</div></section>
+<%
+const categories = guideNavigation.hubGroups;
+const icons = {
+  permissions: 'M16 2.5 26 6v8c0 6-4 10-10 14-6-4-10-8-10-14V6z M11 15l3.5 3.5L21 12',
+  preparation: 'M11 6H6v23h20V6h-5 M12 3h8v6h-8z M11 15h10 M11 21h7',
+  reporting: 'M5 4h22v24H5z M5 11h22 M11 15h3 M18 15h3 M11 20h3 M18 20h3',
+  ongoing: 'M5 7v7h7 M5.5 13a11 11 0 1 1 1 10 M16 9v7l5 3'
+};
+%>
+<link rel="stylesheet" href="<%= assetPath('/css/guides-hub.css') %>">
+<div class="guides-hub">
+  <header class="hub-intro">
+    <div class="wrap">
+      <h1 class="display-xl">Motor dealer <span class="serif">guides</span></h1>
+      <p class="lede">Find the right guide for your FCA application, reporting return or ongoing compliance.</p>
+      <nav class="hub-shortcuts" aria-label="Guide categories">
+        <% categories.forEach(group => { %>
+          <a href="#group-<%= group.id %>">
+            <span class="hub-shortcut-name"><%= group.title %></span>
+            <span class="hub-count"><%= group.links.length %> <%= group.links.length === 1 ? 'guide' : 'guides' %></span>
+            <span class="hub-down" aria-hidden="true">↓</span>
+          </a>
+        <% }); %>
+      </nav>
+    </div>
+  </header>
+  <% categories.forEach(group => { %>
+    <section class="hub-category" id="group-<%= group.id %>" aria-labelledby="title-<%= group.id %>" tabindex="-1" data-reveal-detail>
+      <div class="wrap hub-columns">
+        <div class="hub-category-intro">
+          <svg class="hub-symbol" viewBox="0 0 32 32" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="<%= icons[group.id] %>"/></svg>
+          <h2 id="title-<%= group.id %>"><%= group.title %></h2>
+          <p><%= group.description %></p>
+        </div>
+        <ul class="hub-rows">
+          <% group.links.forEach((link, index) => { %>
+            <li><a class="hub-row<%= index === 0 ? ' hub-row--first' : '' %>" href="<%= link.href %>">
+              <span class="hub-row-title"><%= link.title %></span>
+              <% if (index === 0) { %><span class="hub-summary"><%= link.href === group.order[0] ? group.startingSummary : link.description %></span><% } %>
+              <span class="hub-arrow" aria-hidden="true">→</span>
+            </a></li>
+          <% }); %>
+        </ul>
+      </div>
+    </section>
+  <% }); %>
+</div>

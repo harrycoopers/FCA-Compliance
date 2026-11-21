@@ -111,7 +111,7 @@
           observer.unobserve(entry.target);
         });
       }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
-      document.querySelectorAll('[data-reveal]').forEach((el) => revealObserver.observe(el));
+      document.querySelectorAll('[data-reveal], [data-reveal-detail]').forEach((el) => revealObserver.observe(el));
 
       const motionObserver = new IntersectionObserver((entries) => {
         entries.forEach((entry) => entry.target.classList.toggle('is-offscreen', !entry.isIntersecting));

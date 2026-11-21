@@ -152,7 +152,7 @@
     </div>
   <% } %>
 
-  <% if (isSales) { %>
+  <% if (isSales || path === guideNavigation.hub) { %>
     <%- body %>
   <% } else { %>
     <div class="site-container">
