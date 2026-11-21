@@ -7,8 +7,7 @@ const guides = require('../config/guide-content.json');
 const { paragraphParts } = require('./guide-links');
 const { guideText } = require('./guide-editorial');
 const guideTitles = Object.fromEntries(Object.entries(guides).map(([url, guide]) => [url, guide.title]));
-const offer = require('../config/offer');
-const campaign = require('../config/campaign');
+const { pageMetadata } = require('./page-metadata');
 const assets = require('../config/asset-manifest.json');
 const release = require('../config/release');
 const offerLinks = require('../config/guide-offer-links.json');
@@ -56,17 +55,9 @@ function templateSeo(req, res, next) {
     const valid = Boolean(page) && res.statusCode === 200;
     const guide = valid ? guides[req.path] : null;
     if (valid) {
-      data.pageTitle = page.title;
-      data.pageDescription = page.description;
-      if (req.path === '/fca-authorisation-motor-dealers') {
-        const { showPrice } = campaign.state();
-        data.pageTitle = showPrice
-          ? `FCA Authorisation for Motor Dealers | Get Started for £${offer.startPayment}`
-          : 'FCA Authorisation for Motor Dealers | 009 Compliance';
-        data.pageDescription = showPrice
-          ? `Get help with your motor dealership’s FCA authorisation application. Start for £${offer.startPayment}, then £${offer.monthlyPayment}/month. ${offer.minimumTermTitle}-month minimum. FCA application fee paid separately.`
-          : 'FCA authorisation assistance for car, motorcycle, van and commercial vehicle dealers. Help with applications, documents and FCA information requests.';
-      }
+      const metadata = pageMetadata(page, data.campaign.showPrice);
+      data.pageTitle = metadata.title;
+      data.pageDescription = metadata.description;
       if (req.path === '/about') {
         data.team = people(origin);
         data.pageSchema = data.team.map(person => ({ '@context': 'https://schema.org', ...person }));
@@ -83,8 +74,6 @@ function templateSeo(req, res, next) {
         data.guidePath = req.path;
         data.guideParagraphParts = (sectionId, index, text) => paragraphParts(req.path, sectionId, index, text);
         data.guideTitles = guideTitles;
-        data.pageTitle = guide.seoTitle;
-        data.pageDescription = guide.description;
         const dateLabel = value => release.isDate(value) ? new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(value + 'T12:00:00Z')) : value;
         const published = release.resolve(guide.published), modified = release.resolve(guide.modified);
         data.guideModified = modified;
@@ -99,7 +88,7 @@ function templateSeo(req, res, next) {
         data.guideFaqs = guide.faqs.map(faq => ({ question: guideText(faq.question), answer: guideText(faq.answer), feeNote: Boolean(faq.feeNote) }));
         data.pageSchema = [
           { '@context': 'https://schema.org', '@type': 'Article', '@id': origin + req.path + '#article',
-            headline: guide.title, description: guide.description,
+            headline: guide.title, description: data.pageDescription,
             author: data.author || { '@type': 'Organization', '@id': origin + '/#organization', name: data.organization.name },
             image: data.organization.logo, ...(release.isDate(published) ? { datePublished: published } : {}),
             ...(release.isDate(modified) ? { dateModified: modified } : {}),
@@ -134,7 +123,7 @@ function templateSeo(req, res, next) {
       if (req.path !== '/' && !schemas.some(s => s['@type'] === 'BreadcrumbList')) {
         schemas.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', '@id': data.canonicalUrl + '#breadcrumb', itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: origin + '/' },
-          { '@type': 'ListItem', position: 2, name: page.title.split(' | ')[0], item: data.canonicalUrl }
+          { '@type': 'ListItem', position: 2, name: data.pageTitle.split(' | ')[0], item: data.canonicalUrl }
         ] });
       }
       if (page.service && !schemas.some(s => s['@type'] === 'Service')) schemas.push({ '@context': 'https://schema.org', '@type': 'Service', '@id': data.canonicalUrl + '#service', name: page.service, url: data.canonicalUrl,
@@ -152,10 +141,6 @@ function templateSeo(req, res, next) {
     }
     data.ogTitle = data.pageTitle;
     data.ogDescription = data.pageDescription;
-    // HTML description only: retain this page's existing schema and social copy.
-    if (valid && req.path === '/ccr009-return-assistance-motor-dealers') {
-      data.pageDescription = 'Get help preparing your dealership’s CCR009 return. Organise records and understand the information needed for FCA reporting. Book a 15-minute call.';
-    }
     if (!data.ogType || page?.service) data.ogType = 'website';
     return render.call(this, guide ? 'seo_guide' : view, data, callback);
   };

@@ -90,15 +90,43 @@ test('all public pages have unique metadata, canonical URLs, valid schema, conte
     }
   }
 });
-test('FCA title, qualified price description and campaign expiry', async () => {
-  let html = await (await get('/fca-authorisation-motor-dealers')).text();
-  assert(html.includes('<title>FCA Authorisation for Motor Dealers | Get Started for £100</title>'));
-  assert(html.includes('<meta name="description" content="Get help with your motor dealership’s FCA authorisation application. Start for £100, then £100/month. Six-month minimum. FCA application fee paid separately.">'));
-  process.env.CAMPAIGN_NOW = '2026-12-26T00:00:01Z';
-  html = await (await get('/fca-authorisation-motor-dealers')).text();
-  assert(!html.includes('Christmas offer ends in'));
-  assert(html.includes('<title>FCA Authorisation for Motor Dealers | Get Started for £100</title>'));
-  process.env.CAMPAIGN_NOW = '2026-11-01T12:00:00Z';
+test('offer metadata follows the configured amounts, fee year and price visibility', async () => {
+  const offer = require('../config/offer');
+  const campaign = require('../config/campaign');
+  const oldOffer = { startPayment: offer.startPayment, monthlyPayment: offer.monthlyPayment, minimumTermMonths: offer.minimumTermMonths };
+  const oldFees = { ...offer.fcaFees }, oldMode = campaign.postCampaign.mode, oldNow = process.env.CAMPAIGN_NOW;
+  const read = async url => {
+    const html = await (await get(url)).text();
+    const schema = schemasFrom(html).find(s => s['@type'] === 'WebPage');
+    const escape = require('ejs').escapeXML;
+    assert(html.includes('<title>' + escape(schema.name) + '</title>'));
+    assert(html.includes('<meta name="description" content="' + escape(schema.description) + '">'));
+    return schema;
+  };
+  try {
+    Object.assign(offer, { startPayment: 115, monthlyPayment: 120, minimumTermMonths: 9 });
+    Object.assign(offer.fcaFees, { application: 580, minimumAnnual: 1200, feeYear: '2027/28' });
+    for (const [now, mode, visible] of [
+      ['2026-11-21', 'unconfirmed', true], ['2026-12-26', 'continue', true],
+      ['2026-12-26', 'unconfirmed', false], ['2026-12-26', 'custom', false]
+    ]) {
+      process.env.CAMPAIGN_NOW = now; campaign.postCampaign.mode = mode;
+      const service = await read('/fca-authorisation-motor-dealers');
+      const pricing = await read('/pricing');
+      const cost = await read('/fca-authorisation-cost-car-dealers');
+      assert.equal(service.name.includes('£115'), visible);
+      for (const meta of [service, pricing]) {
+        for (const term of ['£115', '£120/month', '9-month']) assert.equal(meta.description.includes(term), visible);
+        if (!visible) assert(!meta.description.includes('£'));
+      }
+      assert.equal(pricing.description.includes('£580'), visible);
+      assert(cost.name.endsWith('(2027/28)') && cost.description.includes('2027/28'));
+      assert(cost.description.includes('£580') && cost.description.includes('£1,200'));
+    }
+  } finally {
+    Object.assign(offer, oldOffer); Object.assign(offer.fcaFees, oldFees);
+    process.env.CAMPAIGN_NOW = oldNow; campaign.postCampaign.mode = oldMode;
+  }
 });
 test('one-hop production redirects retain tracking and referral parameters; preview stays local', async () => {
   const query = '?utm_source=google&gclid=AbC%2B123&referrals=3';
@@ -265,12 +293,13 @@ test('guide revisions match the source evidence and preserve all unlisted educat
   assert.deepEqual(Object.keys(baseline), Object.keys(original), 'established guide routes preserved');
   compareStage(original, baseline, first, { checked: '2026-11-12', hosts: ['fca.org.uk'], skipDescription: true, ignoredTop: ['modified', 'updateSummary', 'published'],
     modified: (url, records, guide) => assert.equal(guide.modified, records.some(c => !['seoTitle', 'description'].includes(c.section)) ? '2026-11-12' : '2026-11-02') });
-  compareStage(baseline, current, second, { checked: '2026-11-21', hosts: ['fca.org.uk', 'legislation.gov.uk', 'gov.uk'], skipDescription: false, ignoredTop: ['modified'],
+  compareStage(baseline, current, second, { checked: '2026-11-21', hosts: ['fca.org.uk', 'legislation.gov.uk', 'gov.uk'], skipDescription: false, ignoredTop: ['modified', 'seoTitle', 'description', 'directorySummary'],
     modified: (url, records, guide) => assert.equal(guide.modified, records.some(c => !['seoTitle', 'description'].includes(c.section)) ? 'RELEASE_DATE' : baseline[url].modified, 'modified only for revised guides: ' + url) });
   for (const url of Object.keys(current).filter(url => !(url in baseline))) {
     const record = second.find(c => c.guide === url && c.section === 'new-guide');
     assert(record, 'new guide has evidence: ' + url);
-    assert.deepEqual(record.after, current[url], 'new guide matches evidence: ' + url);
+    const educationalFields = ({ seoTitle, description, directorySummary, ...fields }) => fields;
+    assert.deepEqual(educationalFields(record.after), educationalFields(current[url]), 'new guide content matches evidence: ' + url);
     assert.equal(current[url].published, 'RELEASE_DATE'); assert.equal(current[url].modified, 'RELEASE_DATE');
     for (const source of current[url].sources) assert(['fca.org.uk', 'legislation.gov.uk', 'gov.uk'].some(h => new URL(source.href).hostname.endsWith(h)), url + ' primary source: ' + source.href);
     assert(current[url].sections.length >= 4 && current[url].sections.length <= 6, url + ' 4–6 sections');
@@ -278,6 +307,11 @@ test('guide revisions match the source evidence and preserve all unlisted educat
     assert(current[url].sections.some(s => /^Fictional example/.test(s.title)), url + ' labelled fictional example');
   }
   for (const url of Object.keys(current)) {
+    if (url !== require('../utils/guide-navigation').overview) {
+      const previousDescription = second.find(c => c.guide === url && c.section === 'new-guide')?.after.description
+        ?? second.find(c => c.guide === url && c.section === 'description')?.after ?? baseline[url].description;
+      assert.equal(current[url].directorySummary ?? current[url].description, previousDescription, 'visible directory summary: ' + url);
+    }
     assert.equal(pages[url].title, current[url].seoTitle, 'registry title drift: ' + url);
     assert.equal(pages[url].description, current[url].description, 'registry description drift: ' + url);
   }

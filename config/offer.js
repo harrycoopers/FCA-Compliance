@@ -39,7 +39,7 @@ const offer = {
 
   // ---- FCA's own fees (not 009 Compliance charges), verified against the FCA sources below. ----
   // Shown beside our terms on the offer page and /pricing; every figure carries the checked date.
-  fcaFees: { application: 560, applicationCategory: 2, minimumAnnual2026_27: 1100, checked: '2026-11-21', source: 'https://www.fca.org.uk/firms/authorisation/apply/fees', annualSource: 'https://www.fca.org.uk/firms/fees-and-levies/fee-movements' }
+  fcaFees: { application: 560, applicationCategory: 2, feeYear: '2026/27', minimumAnnual: 1100, checked: '2026-11-21', source: 'https://www.fca.org.uk/firms/authorisation/apply/fees', annualSource: 'https://www.fca.org.uk/firms/fees-and-levies/fee-movements' }
 };
 
 const words = { 3: 'three', 6: 'six', 12: 'twelve' };

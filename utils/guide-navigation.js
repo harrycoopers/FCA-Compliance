@@ -12,6 +12,6 @@ const groups = [
 for (const [href, guide] of Object.entries(guides)) {
   if (href === overview) continue;
   const category = guide.navigationGroup || (guide.group === 'ccr' ? 'reporting' : guide.group === 'fca' ? preparation.has(href) ? 'preparation' : 'permissions' : 'ongoing');
-  (groups.find(group => group.id === category) || groups[3]).links.push({ href, title: guide.title, description: guide.description });
+  (groups.find(group => group.id === category) || groups[3]).links.push({ href, title: guide.title, description: guide.directorySummary || guide.description });
 }
 module.exports = { hub, overview, groups };

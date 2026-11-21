@@ -1,4 +1,5 @@
 'use strict';
+const { pageMetadata } = require('../utils/page-metadata');
 // Local QA only. Install playwright-core in ignored .qa/ (see verification report).
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE || '../.qa/node_modules/playwright-core');
 const fs = require('node:fs');
@@ -85,8 +86,9 @@ async function main() {
         for (let i = 1; i < state.headings.length; i++) assert(state.headings[i].level <= state.headings[i - 1].level + 1, 'heading jump: ' + route + ': ' + state.headings[i].text);
         if (guides[route]) {
           const guide = guides[route];
-          assert.equal(state.title, guide.seoTitle);
-          assert.equal(state.description, guide.description);
+          const expected = pageMetadata({ title: guide.seoTitle, description: guide.description }, true);
+          assert.equal(state.title, expected.title);
+          assert.equal(state.description, expected.description);
           assert.equal(state.ogType, 'article');
           assert.equal(state.currentBreadcrumb, 1);
           const breadcrumb = state.schemas.find(s => s['@type'] === 'BreadcrumbList');
