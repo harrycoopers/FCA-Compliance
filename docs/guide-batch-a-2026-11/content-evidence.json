@@ -472,7 +472,7 @@
       "guide": "/limited-permission-fca-authorisation-motor-dealers",
       "section": "answer",
       "before": "A motor dealer selling its own vehicles and introducing buyers to third-party finance may qualify for limited-permission secondary credit broking. That is a starting point, not a rule for every dealer. The Financial Conduct Authority (FCA) route depends on stock ownership, agreement types, sourcing, part-exchanges and other regulated activities—not simply the size of the business.",
-      "after": "If you own the vehicles you sell and introduce buyers to third-party finance, the FCA says you’re likely to need limited permission for secondary credit broking, plus limited debt adjusting and debt counselling if you offer part exchange on vehicles with outstanding finance. You’ll need full permission if you introduce customers to finance for anything other than buying or leasing the vehicles you sell, or if you don’t own the stock and either introduce customers to lenders offering credit other than hire purchase or consumer hire, or offer part exchange on vehicles with outstanding finance.",
+      "after": "If you own the vehicles you sell and introduce buyers to third-party finance, the FCA says you’re likely to need limited permission for secondary credit broking, plus limited debt adjusting and debt counselling if you help customers settle outstanding finance on vehicles they part exchange. You’ll need full permission if you introduce customers to finance for anything other than buying or leasing the vehicles you sell, or if you don’t own the stock and either introduce customers to lenders offering credit other than hire purchase or consumer hire, or help customers settle outstanding finance on part-exchanged vehicles.",
       "sources": [
         {
           "url": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
@@ -483,6 +483,11 @@
           "url": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
           "label": "FCA: permissions and applications for motor dealers",
           "quote": "If you introduce customers to finance or leasing companies for purposes other than buying or leasing the vehicles you sell, you'll need to apply for Full Permission … If you don’t own the motor vehicles … Introduce customers to lenders that only ever provide consumer hire and/or hire purchase agreements AND you offer part exchange on vehicles with outstanding finance → Need to apply for Full Permission … Introduce customers to lenders that offer any other form of credit … → Need to apply for Full Permission."
+        },
+        {
+          "url": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+          "label": "FCA: permissions and applications for motor dealers",
+          "quote": "If you own the motor vehicles you'll be selling … Offer part exchange on vehicles with outstanding finance → Limited Permission Debt Adjusting and Debt Counselling, limited to relevant credit activities. … If you don’t own the motor vehicles … Need to apply for Full Permission: Credit Broking; Debt Adjusting (limited to the settlement of vehicle finance); Debt Counselling (limited to the settlement of vehicle finance). … you help customers part exchange vehicles with existing finance."
         }
       ],
       "checked": "2026-11-21",
@@ -1021,12 +1026,17 @@
       "guide": "/do-motor-dealers-need-fca-authorisation",
       "section": "faqs.0.answer",
       "before": "No. The position depends on regulated activities, not simply being a car dealer. Finance introductions, hire and settlement assistance need separate consideration.",
-      "after": "Not every dealer. A dealer that only sells vehicles for cash does not need it. A dealer that introduces customers to finance, offers part exchange on vehicles with outstanding finance, hires out its own vehicles for more than 3 months or provides its own finance that is not exempt needs the relevant FCA permissions, or must act as an appointed representative of an authorised firm.",
+      "after": "Not every dealer. A dealer that only sells vehicles for cash does not need it. A dealer that introduces customers to finance, helps customers settle outstanding finance on vehicles they part exchange, hires out its own vehicles for more than 3 months or provides its own finance that is not exempt needs the relevant FCA permissions, or must act as an appointed representative of an authorised firm.",
       "sources": [
         {
           "url": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
           "label": "FCA: permissions and applications for motor dealers",
           "quote": "If you own the motor vehicles you'll be selling: You meet our definition of a supplier and can apply for Limited Permission. … Introduce customers to third party finance providers → Limited Permission Secondary Credit Broking. Offer part exchange on vehicles with outstanding finance → Limited Permission Debt Adjusting and Debt Counselling, limited to relevant credit activities. Lease/hire the vehicles you own for periods longer than 3 months → Limited Permission Consumer Hire."
+        },
+        {
+          "url": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+          "label": "FCA: permissions and applications for motor dealers",
+          "quote": "If you own the motor vehicles you'll be selling … Offer part exchange on vehicles with outstanding finance → Limited Permission Debt Adjusting and Debt Counselling, limited to relevant credit activities. … If you don’t own the motor vehicles … Need to apply for Full Permission: Credit Broking; Debt Adjusting (limited to the settlement of vehicle finance); Debt Counselling (limited to the settlement of vehicle finance). … you help customers part exchange vehicles with existing finance."
         },
         {
           "url": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
@@ -1080,6 +1090,16 @@
           "quote": "Your firm must not start performing regulated activities while your authorisation application is under review unless an exemption or temporary permission applies. Carrying on regulated activities without being authorised is a criminal offence and we can take enforcement action."
         },
         {
+          "url": "https://www.legislation.gov.uk/ukpga/2000/8/section/19",
+          "label": "legislation.gov.uk: FSMA 2000 s.19 — the general prohibition",
+          "quote": "(1) No person may carry on a regulated activity in the United Kingdom, or purport to do so, unless he is— (a) an authorised person; or (b) an exempt person. (2) The prohibition is referred to in this Act as the general prohibition."
+        },
+        {
+          "url": "https://www.legislation.gov.uk/ukpga/2000/8/section/23",
+          "label": "legislation.gov.uk: FSMA 2000 s.23 — contravention of the general prohibition",
+          "quote": "(1) A person who contravenes the general prohibition is guilty of an offence …"
+        },
+        {
           "url": "https://www.legislation.gov.uk/ukpga/2000/8/section/39",
           "label": "legislation.gov.uk: FSMA 2000 s.39 — exemption of appointed representatives",
           "quote": "… he is exempt from the general prohibition in relation to any regulated activity comprised in the carrying on of that business for which his principal has accepted responsibility."
@@ -1098,6 +1118,16 @@
           "url": "https://www.fca.org.uk/firms/authorisation/apply",
           "label": "FCA: how to apply for authorisation",
           "quote": "Your firm must not start performing regulated activities while your authorisation application is under review unless an exemption or temporary permission applies. Carrying on regulated activities without being authorised is a criminal offence and we can take enforcement action."
+        },
+        {
+          "url": "https://www.legislation.gov.uk/ukpga/2000/8/section/19",
+          "label": "legislation.gov.uk: FSMA 2000 s.19 — the general prohibition",
+          "quote": "(1) No person may carry on a regulated activity in the United Kingdom, or purport to do so, unless he is— (a) an authorised person; or (b) an exempt person. (2) The prohibition is referred to in this Act as the general prohibition."
+        },
+        {
+          "url": "https://www.legislation.gov.uk/ukpga/2000/8/section/23",
+          "label": "legislation.gov.uk: FSMA 2000 s.23 — contravention of the general prohibition",
+          "quote": "(1) A person who contravenes the general prohibition is guilty of an offence …"
         },
         {
           "url": "https://www.legislation.gov.uk/ukpga/2000/8/section/39",
@@ -1187,12 +1217,37 @@
           "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/55V"
         },
         {
+          "id": "s19",
+          "label": "legislation.gov.uk: FSMA 2000 s.19 — the general prohibition",
+          "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/19"
+        },
+        {
+          "id": "s23",
+          "label": "legislation.gov.uk: FSMA 2000 s.23 — contravention of the general prohibition",
+          "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/23"
+        },
+        {
           "id": "s39",
           "label": "legislation.gov.uk: FSMA 2000 s.39 — exemption of appointed representatives",
           "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/39"
         }
       ],
       "sources": [
+        {
+          "url": "https://www.fca.org.uk/firms/authorisation/apply",
+          "label": "FCA: how to apply for authorisation",
+          "quote": "Your firm must not start performing regulated activities while your authorisation application is under review unless an exemption or temporary permission applies. Carrying on regulated activities without being authorised is a criminal offence and we can take enforcement action."
+        },
+        {
+          "url": "https://www.legislation.gov.uk/ukpga/2000/8/section/19",
+          "label": "legislation.gov.uk: FSMA 2000 s.19 — the general prohibition",
+          "quote": "(1) No person may carry on a regulated activity in the United Kingdom, or purport to do so, unless he is— (a) an authorised person; or (b) an exempt person. (2) The prohibition is referred to in this Act as the general prohibition."
+        },
+        {
+          "url": "https://www.legislation.gov.uk/ukpga/2000/8/section/23",
+          "label": "legislation.gov.uk: FSMA 2000 s.23 — contravention of the general prohibition",
+          "quote": "(1) A person who contravenes the general prohibition is guilty of an offence …"
+        },
         {
           "url": "https://www.legislation.gov.uk/ukpga/2000/8/section/39",
           "label": "legislation.gov.uk: FSMA 2000 s.39 — exemption of appointed representatives",
@@ -1299,6 +1354,16 @@
           "href": "https://www.fca.org.uk/firms/authorisation/apply/preparing-financial-information"
         },
         {
+          "id": "s19",
+          "label": "legislation.gov.uk: FSMA 2000 s.19 — the general prohibition",
+          "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/19"
+        },
+        {
+          "id": "s23",
+          "label": "legislation.gov.uk: FSMA 2000 s.23 — contravention of the general prohibition",
+          "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/23"
+        },
+        {
           "id": "s39",
           "label": "legislation.gov.uk: FSMA 2000 s.39 — exemption of appointed representatives",
           "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/39"
@@ -1314,6 +1379,16 @@
           "url": "https://www.fca.org.uk/firms/authorisation/apply/preparing-financial-information",
           "label": "FCA: preparing your firm’s financial information",
           "quote": "Financial Data Template: Use our sector-specific templates below to make sure your firm sends us the right data."
+        },
+        {
+          "url": "https://www.legislation.gov.uk/ukpga/2000/8/section/19",
+          "label": "legislation.gov.uk: FSMA 2000 s.19 — the general prohibition",
+          "quote": "(1) No person may carry on a regulated activity in the United Kingdom, or purport to do so, unless he is— (a) an authorised person; or (b) an exempt person. (2) The prohibition is referred to in this Act as the general prohibition."
+        },
+        {
+          "url": "https://www.legislation.gov.uk/ukpga/2000/8/section/23",
+          "label": "legislation.gov.uk: FSMA 2000 s.23 — contravention of the general prohibition",
+          "quote": "(1) A person who contravenes the general prohibition is guilty of an offence …"
         },
         {
           "url": "https://www.legislation.gov.uk/ukpga/2000/8/section/39",

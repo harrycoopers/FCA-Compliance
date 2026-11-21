@@ -165,7 +165,7 @@
     "faqs": [
       {
         "question": "Does every car dealer need FCA authorisation?",
-        "answer": "Not every dealer. A dealer that only sells vehicles for cash does not need it. A dealer that introduces customers to finance, offers part exchange on vehicles with outstanding finance, hires out its own vehicles for more than 3 months or provides its own finance that is not exempt needs the relevant FCA permissions, or must act as an appointed representative of an authorised firm."
+        "answer": "Not every dealer. A dealer that only sells vehicles for cash does not need it. A dealer that introduces customers to finance, helps customers settle outstanding finance on vehicles they part exchange, hires out its own vehicles for more than 3 months or provides its own finance that is not exempt needs the relevant FCA permissions, or must act as an appointed representative of an authorised firm."
       },
       {
         "question": "Does using a finance broker remove the need to check permissions?",
@@ -473,7 +473,7 @@
   },
   "/limited-permission-fca-authorisation-motor-dealers": {
     "title": "Limited Permission FCA Authorisation for Motor Dealers",
-    "answer": "If you own the vehicles you sell and introduce buyers to third-party finance, the FCA says you’re likely to need limited permission for secondary credit broking, plus limited debt adjusting and debt counselling if you offer part exchange on vehicles with outstanding finance. You’ll need full permission if you introduce customers to finance for anything other than buying or leasing the vehicles you sell, or if you don’t own the stock and either introduce customers to lenders offering credit other than hire purchase or consumer hire, or offer part exchange on vehicles with outstanding finance.",
+    "answer": "If you own the vehicles you sell and introduce buyers to third-party finance, the FCA says you’re likely to need limited permission for secondary credit broking, plus limited debt adjusting and debt counselling if you help customers settle outstanding finance on vehicles they part exchange. You’ll need full permission if you introduce customers to finance for anything other than buying or leasing the vehicles you sell, or if you don’t own the stock and either introduce customers to lenders offering credit other than hire purchase or consumer hire, or help customers settle outstanding finance on part-exchanged vehicles.",
     "sections": [
       {
         "title": "Compare the business model before choosing permissions",
@@ -4305,6 +4305,16 @@
             "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/55V"
           },
           {
+            "id": "s19",
+            "label": "legislation.gov.uk: FSMA 2000 s.19 — the general prohibition",
+            "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/19"
+          },
+          {
+            "id": "s23",
+            "label": "legislation.gov.uk: FSMA 2000 s.23 — contravention of the general prohibition",
+            "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/23"
+          },
+          {
             "id": "s39",
             "label": "legislation.gov.uk: FSMA 2000 s.39 — exemption of appointed representatives",
             "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/39"
@@ -4419,6 +4429,16 @@
         "id": "finInfo",
         "label": "FCA: preparing your firm’s financial information",
         "href": "https://www.fca.org.uk/firms/authorisation/apply/preparing-financial-information"
+      },
+      {
+        "id": "s19",
+        "label": "legislation.gov.uk: FSMA 2000 s.19 — the general prohibition",
+        "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/19"
+      },
+      {
+        "id": "s23",
+        "label": "legislation.gov.uk: FSMA 2000 s.23 — contravention of the general prohibition",
+        "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/23"
       },
       {
         "id": "s39",

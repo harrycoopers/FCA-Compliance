@@ -26,6 +26,8 @@ const S = {
   finInfo: ['https://www.fca.org.uk/firms/authorisation/apply/preparing-financial-information', 'FCA: preparing your firm’s financial information'],
   apply: ['https://www.fca.org.uk/firms/authorisation/apply', 'FCA: how to apply for authorisation'],
   s39: ['https://www.legislation.gov.uk/ukpga/2000/8/section/39', 'legislation.gov.uk: FSMA 2000 s.39 — exemption of appointed representatives'],
+  s19: ['https://www.legislation.gov.uk/ukpga/2000/8/section/19', 'legislation.gov.uk: FSMA 2000 s.19 — the general prohibition'],
+  s23: ['https://www.legislation.gov.uk/ukpga/2000/8/section/23', 'legislation.gov.uk: FSMA 2000 s.23 — contravention of the general prohibition'],
   s55V: ['https://www.legislation.gov.uk/ukpga/2000/8/section/55V', 'legislation.gov.uk: FSMA 2000 s.55V — determination of applications'],
   metrics: ['https://www.fca.org.uk/publication/data/authorisations-operating-service-metrics-2026-27-q1.pdf', 'FCA: 2026/27 Q1 authorisation operating targets'],
   ccr009: ['https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009', 'FCA: CCR009 reporting, scope and submission'],
@@ -50,6 +52,9 @@ const Q = {
   finInfo: 'Financial Data Template: Use our sector-specific templates below to make sure your firm sends us the right data.',
   applyOffence: 'Your firm must not start performing regulated activities while your authorisation application is under review unless an exemption or temporary permission applies. Carrying on regulated activities without being authorised is a criminal offence and we can take enforcement action.',
   applyBackground: 'We require individual controllers to have carried out a criminal background check no earlier than 6 months prior to when you apply to us for authorisation or registration.',
+  s19: '(1) No person may carry on a regulated activity in the United Kingdom, or purport to do so, unless he is— (a) an authorised person; or (b) an exempt person. (2) The prohibition is referred to in this Act as the general prohibition.',
+  s23: '(1) A person who contravenes the general prohibition is guilty of an offence …',
+  motorSettle: 'If you own the motor vehicles you\'ll be selling … Offer part exchange on vehicles with outstanding finance → Limited Permission Debt Adjusting and Debt Counselling, limited to relevant credit activities. … If you don’t own the motor vehicles … Need to apply for Full Permission: Credit Broking; Debt Adjusting (limited to the settlement of vehicle finance); Debt Counselling (limited to the settlement of vehicle finance). … you help customers part exchange vehicles with existing finance.',
   s39: '… he is exempt from the general prohibition in relation to any regulated activity comprised in the carrying on of that business for which his principal has accepted responsibility.',
   s55V: '(1) An application under this Part must be determined … before the end of the period of 6 months beginning with the date on which it received the completed application. (2) … it must in any event determine such an application within 12 months beginning with the date on which it received the application.',
   metrics: 'A1.1 New Firm Authorisation — To process a complete application for Part 4A Permission — 95% within 4/10 months for complete/incomplete applications — Median determination time Q1 (days): 131.',
@@ -112,8 +117,8 @@ setTitle(DOCS, 'FCA Application Documents for Car Dealers: Full Checklist', 'Tit
 
 // ---------------------------------------------------------------- F06: limited vs full permission
 const LIM = '/limited-permission-fca-authorisation-motor-dealers';
-change(LIM, 'answer', 'If you own the vehicles you sell and introduce buyers to third-party finance, the FCA says you’re likely to need limited permission for secondary credit broking, plus limited debt adjusting and debt counselling if you offer part exchange on vehicles with outstanding finance. You’ll need full permission if you introduce customers to finance for anything other than buying or leasing the vehicles you sell, or if you don’t own the stock and either introduce customers to lenders offering credit other than hire purchase or consumer hire, or offer part exchange on vehicles with outstanding finance.',
-  [src('motor', 'motorOwned'), src('motor', 'motorFull')], 'F06: answer-first opening without the hedge');
+change(LIM, 'answer', 'If you own the vehicles you sell and introduce buyers to third-party finance, the FCA says you’re likely to need limited permission for secondary credit broking, plus limited debt adjusting and debt counselling if you help customers settle outstanding finance on vehicles they part exchange. You’ll need full permission if you introduce customers to finance for anything other than buying or leasing the vehicles you sell, or if you don’t own the stock and either introduce customers to lenders offering credit other than hire purchase or consumer hire, or help customers settle outstanding finance on part-exchanged vehicles.',
+  [src('motor', 'motorOwned'), src('motor', 'motorFull'), src('motor', 'motorSettle')], 'F06: answer-first opening without the hedge');
 setTitle(LIM, 'Limited vs Full FCA Permission for Motor Dealers', 'Title within 60 characters');
 
 // ---------------------------------------------------------------- F17: delays
@@ -145,8 +150,8 @@ addSources(MIS, 'sections.0.sources', ['ccr007'], { ccr007: 'ccr007Transactions'
 addSources(MIS, 'sources', ['ccr007'], { ccr007: 'ccr007Transactions' }, 'C07: source in the source list');
 
 // ---------------------------------------------------------------- S10: FAQ answers that reversed the opening
-change('/do-motor-dealers-need-fca-authorisation', 'faqs.0.answer', 'Not every dealer. A dealer that only sells vehicles for cash does not need it. A dealer that introduces customers to finance, offers part exchange on vehicles with outstanding finance, hires out its own vehicles for more than 3 months or provides its own finance that is not exempt needs the relevant FCA permissions, or must act as an appointed representative of an authorised firm.',
-  [src('motor', 'motorOwned'), src('motor', 'motorOwnFinance'), src('s39')], 'S10: FAQ no longer reverses the opening when quoted alone');
+change('/do-motor-dealers-need-fca-authorisation', 'faqs.0.answer', 'Not every dealer. A dealer that only sells vehicles for cash does not need it. A dealer that introduces customers to finance, helps customers settle outstanding finance on vehicles they part exchange, hires out its own vehicles for more than 3 months or provides its own finance that is not exempt needs the relevant FCA permissions, or must act as an appointed representative of an authorised firm.',
+  [src('motor', 'motorOwned'), src('motor', 'motorSettle'), src('motor', 'motorOwnFinance'), src('s39')], 'S10: FAQ no longer reverses the opening when quoted alone');
 change('/fca-licence-car-dealers', 'faqs.0.answer', 'No. “FCA licence” is an informal name for FCA authorisation, which means the firm has the FCA’s permission for specific activities. An FRN is the reference number for the firm; it does not show which activities the firm may carry out, so check its status and permissions on the Financial Services Register.',
   [src('checkFirm')], 'S10: FAQ answers the question directly when quoted alone');
 
@@ -155,12 +160,12 @@ const HOW = '/how-to-apply-fca-limited-permission-car-dealers';
 change(HOW, 'sections.4.paragraphs', [
   guides[HOW].sections[4].paragraphs[0],
   'By law the FCA must decide a complete application within 6 months and an incomplete one within 12 months. Until the FCA grants permission, your firm must not introduce customers to finance: carrying on regulated activities without authorisation is a criminal offence. One lawful route before then is to act as an appointed representative of an authorised firm that has accepted responsibility for that activity.'
-], [src('s55V'), src('apply', 'applyOffence'), src('s39')], 'F15: replace the “temporary permission” wording with what applies to a dealer');
+], [src('s55V'), src('apply', 'applyOffence'), src('s19'), src('s23'), src('s39')], 'F15: replace the “temporary permission” wording with what applies to a dealer');
 change(HOW, 'faqs.3.answer', 'No. Carrying on regulated activities without authorisation is a criminal offence, so wait until the FCA grants permission. Before then, one lawful route is to act as an appointed representative of an authorised firm that has accepted responsibility for the activity.',
-  [src('apply', 'applyOffence'), src('s39')], 'F15: FAQ matches the corrected step');
+  [src('apply', 'applyOffence'), src('s19'), src('s23'), src('s39')], 'F15: FAQ matches the corrected step');
 addSources(HOW, 'sections.3.sources', ['sampleRbp', 'finInfo'], null, 'S11: FCA sample business plan and financial-information guidance');
-addSources(HOW, 'sections.4.sources', ['s39'], null, 'F15: statutory source for the appointed-representative exemption');
-addSources(HOW, 'sources', ['sampleRbp', 'finInfo', 's39'], null, 'S11/F15: sources in the source list');
+addSources(HOW, 'sections.4.sources', ['apply', 's19', 's23', 's39'], { apply: 'applyOffence' }, 'F15: statutory source for the appointed-representative exemption');
+addSources(HOW, 'sources', ['sampleRbp', 'finInfo', 's19', 's23', 's39'], null, 'S11/F15: sources in the source list');
 
 // ---------------------------------------------------------------- F19 / F20: FCA authorisation cost
 const COST = '/fca-authorisation-cost-car-dealers';

@@ -14,9 +14,9 @@ Generated from `content-evidence.json` (checked 2026-11-21). Text shown as rende
 
 **Before:** A motor dealer selling its own vehicles and introducing buyers to third party finance may qualify for limited permission secondary credit broking. That is a starting point, not a rule for every dealer. The Financial Conduct Authority (FCA) route depends on stock ownership, agreement types, sourcing, part exchanges and other regulated activities, not simply the size of the business.
 
-**After:** If you own the vehicles you sell and introduce buyers to third party finance, the FCA says you’re likely to need limited permission for secondary credit broking, plus limited debt adjusting and debt counselling if you offer part exchange on vehicles with outstanding finance. You’ll need full permission if you introduce customers to finance for anything other than buying or leasing the vehicles you sell, or if you don’t own the stock and either introduce customers to lenders offering credit other than hire purchase or consumer hire, or offer part exchange on vehicles with outstanding finance.
+**After:** If you own the vehicles you sell and introduce buyers to third party finance, the FCA says you’re likely to need limited permission for secondary credit broking, plus limited debt adjusting and debt counselling if you help customers settle outstanding finance on vehicles they part exchange. You’ll need full permission if you introduce customers to finance for anything other than buying or leasing the vehicles you sell, or if you don’t own the stock and either introduce customers to lenders offering credit other than hire purchase or consumer hire, or help customers settle outstanding finance on part-exchanged vehicles.
 
-**Sources:** [FCA: permissions and applications for motor dealers](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) · [FCA: permissions and applications for motor dealers](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers)
+**Sources:** [FCA: permissions and applications for motor dealers](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) · [FCA: permissions and applications for motor dealers](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) · [FCA: permissions and applications for motor dealers](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers)
 
 ## /why-fca-applications-get-delayed — Opening
 
@@ -54,9 +54,9 @@ Generated from `content-evidence.json` (checked 2026-11-21). Text shown as rende
 
 **Before:** No. The position depends on regulated activities, not simply being a car dealer. Finance introductions, hire and settlement assistance need separate consideration.
 
-**After:** Not every dealer. A dealer that only sells vehicles for cash does not need it. A dealer that introduces customers to finance, offers part exchange on vehicles with outstanding finance, hires out its own vehicles for more than 3 months or provides its own finance that is not exempt needs the relevant FCA permissions, or must act as an appointed representative of an authorised firm.
+**After:** Not every dealer. A dealer that only sells vehicles for cash does not need it. A dealer that introduces customers to finance, helps customers settle outstanding finance on vehicles they part exchange, hires out its own vehicles for more than 3 months or provides its own finance that is not exempt needs the relevant FCA permissions, or must act as an appointed representative of an authorised firm.
 
-**Sources:** [FCA: permissions and applications for motor dealers](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) · [FCA: permissions and applications for motor dealers](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) · [legislation.gov.uk: FSMA 2000 s.39 — exemption of appointed representatives](https://www.legislation.gov.uk/ukpga/2000/8/section/39)
+**Sources:** [FCA: permissions and applications for motor dealers](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) · [FCA: permissions and applications for motor dealers](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) · [FCA: permissions and applications for motor dealers](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) · [legislation.gov.uk: FSMA 2000 s.39 — exemption of appointed representatives](https://www.legislation.gov.uk/ukpga/2000/8/section/39)
 
 ## /fca-licence-car-dealers — FAQ: Is an FCA licence the same as an FRN?
 
@@ -66,13 +66,21 @@ Generated from `content-evidence.json` (checked 2026-11-21). Text shown as rende
 
 **Sources:** [FCA: checking a firm’s authorisation](https://www.fca.org.uk/consumers/how-check-firm-individual-authorised)
 
+## /how-to-apply-fca-limited-permission-car-dealers — Step 5 paragraphs
+
+**Before:** A case officer is assigned and you can track progress in Connect. The FCA usually has questions, so respond by the dates it gives. Substantive changes after submission may lead the FCA to ask you to withdraw and reapply. ¶ By law the FCA must decide a complete application within 6 months and an incomplete one within 12 months. Your firm must not carry on regulated activities while the application is under review unless an exemption or temporary permission applies.
+
+**After:** A case officer is assigned and you can track progress in Connect. The FCA usually has questions, so respond by the dates it gives. Substantive changes after submission may lead the FCA to ask you to withdraw and reapply. ¶ By law the FCA must decide a complete application within 6 months and an incomplete one within 12 months. Until the FCA grants permission, your firm must not introduce customers to finance: carrying on regulated activities without authorisation is a criminal offence. One lawful route before then is to act as an appointed representative of an authorised firm that has accepted responsibility for that activity.
+
+**Sources:** [legislation.gov.uk: FSMA 2000 s.55V — determination of applications](https://www.legislation.gov.uk/ukpga/2000/8/section/55V) · [FCA: how to apply for authorisation](https://www.fca.org.uk/firms/authorisation/apply) · [legislation.gov.uk: FSMA 2000 s.19 — the general prohibition](https://www.legislation.gov.uk/ukpga/2000/8/section/19) · [legislation.gov.uk: FSMA 2000 s.23 — contravention of the general prohibition](https://www.legislation.gov.uk/ukpga/2000/8/section/23) · [legislation.gov.uk: FSMA 2000 s.39 — exemption of appointed representatives](https://www.legislation.gov.uk/ukpga/2000/8/section/39)
+
 ## /how-to-apply-fca-limited-permission-car-dealers — FAQ: Can we start offering finance once we have applied?
 
 **Before:** No. Do not carry on regulated activities while the application is under review unless an exemption or temporary permission applies.
 
 **After:** No. Carrying on regulated activities without authorisation is a criminal offence, so wait until the FCA grants permission. Before then, one lawful route is to act as an appointed representative of an authorised firm that has accepted responsibility for the activity.
 
-**Sources:** [FCA: how to apply for authorisation](https://www.fca.org.uk/firms/authorisation/apply) · [legislation.gov.uk: FSMA 2000 s.39 — exemption of appointed representatives](https://www.legislation.gov.uk/ukpga/2000/8/section/39)
+**Sources:** [FCA: how to apply for authorisation](https://www.fca.org.uk/firms/authorisation/apply) · [legislation.gov.uk: FSMA 2000 s.19 — the general prohibition](https://www.legislation.gov.uk/ukpga/2000/8/section/19) · [legislation.gov.uk: FSMA 2000 s.23 — contravention of the general prohibition](https://www.legislation.gov.uk/ukpga/2000/8/section/23) · [legislation.gov.uk: FSMA 2000 s.39 — exemption of appointed representatives](https://www.legislation.gov.uk/ukpga/2000/8/section/39)
 
 ## /fca-authorisation-cost-car-dealers — Opening
 
