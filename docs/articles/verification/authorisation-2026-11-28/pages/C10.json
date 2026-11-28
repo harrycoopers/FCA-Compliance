@@ -1,0 +1,547 @@
+{
+  "stableID": "C10",
+  "programmeID": "C10",
+  "route": "/credit-broking-permission-motor-dealers",
+  "sourceSha256": "50cbe979552fa32d8b3023fc6b60595f653ac3d4aac1f5242e44c64c42708022",
+  "renderedSha256": "8e083f878c5e87f7df9e4d6d385e317a1be29d4ed6acbdc408df6bd005925fe3",
+  "technicalSha256": "2b7813775b38a1ef83e021e1c2e757ddd56ad9b0ce272ff7931c652dfc5df759",
+  "independentEvidence": "../../authorisation-2026-11-28/final-independent-report.json",
+  "captured": "2026-11-28T22:19:09.206910+00:00",
+  "checks": {
+    "metrics": {
+      "words": 1197,
+      "bodyLinks": 21,
+      "uniqueDestinations": 13,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 7,
+      "external": 13,
+      "relatedGuidesArticles": 7,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "009compliance.com": 8,
+        "www.legislation.gov.uk": 4,
+        "handbook.fca.org.uk": 2,
+        "www.fca.org.uk": 7
+      },
+      "faqs": 5,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "credit broking",
+      "primary": 14,
+      "brand": 1
+    },
+    "links": [
+      {
+        "href": "https://009compliance.com/do-motor-dealers-need-fca-authorisation",
+        "anchor": "Do Car Dealers Need FCA Authorisation to Offer Finance?",
+        "context": "opening",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers",
+        "anchor": "How to Apply for FCA Limited Permission as a Car Dealer",
+        "context": "opening",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "FCA application help for car dealers",
+        "context": "referrals-without-commission",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://www.legislation.gov.uk/uksi/2001/544/article/36A",
+        "anchor": "Credit broking activities under article 36A",
+        "context": "referrals-without-commission",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/uksi/2001/544/article/36C",
+        "anchor": "Article 36C and the no-fee exclusion for specific activities",
+        "context": "referrals-without-commission",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+        "anchor": "FCA Handbook: SUP 16 Annex 38D: completion notes",
+        "context": "guide-section-1",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "relevant communications",
+        "context": "guide-section-2",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "Review finance wording on your website",
+        "context": "guide-section-2",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/credit-broking-rules",
+        "anchor": "FCA: key rules for credit brokers",
+        "context": "guide-section-2",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "anchor": "limited/full permission assessment",
+        "context": "guide-section-3",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "anchor": "Compare motor dealer permission scenarios",
+        "context": "guide-section-3",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA: permissions and applications for motor dealers",
+        "context": "guide-section-3",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers",
+        "anchor": "FCA: regulatory guide for credit brokers",
+        "context": "guide-section-3",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "Include the customer journey in your business plan",
+        "context": "guide-section-4",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+        "anchor": "FCA Handbook: SUP 16 Annex 38D: completion notes",
+        "context": "guide-sources",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA: permissions and applications for motor dealers",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers",
+        "anchor": "FCA: regulatory guide for credit brokers",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/credit-broking-rules",
+        "anchor": "FCA: key rules for credit brokers",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/uksi/2001/544/article/36A",
+        "anchor": "legislation.gov.uk: Regulated Activities Order art. 36A: credit broking",
+        "context": "guide-sources",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA: how to apply for authorisation",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/uksi/2001/544/article/36C",
+        "anchor": "Article 36C and the no-fee exclusion for specific activities",
+        "context": "guide-sources",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      }
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 15
+        },
+        "total": 15,
+        "per1000": 12.53
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 1,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 1,
+        "per1000": 0.84
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 2,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 2,
+        "per1000": 1.67
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 1
+        },
+        "total": 1,
+        "per1000": 0.84
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 1
+        },
+        "total": 1,
+        "per1000": 0.84
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 2,
+          "motor-finance": 0
+        },
+        "total": 2,
+        "per1000": 1.67
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 2,
+          "finance brokers": 0
+        },
+        "total": 2,
+        "per1000": 1.67
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Our broker pays no commission. Does referring customers for free change whether we need FCA permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "credit broking": {
+        "matches": {
+          "credit broking": 14
+        },
+        "total": 14,
+        "per1000": 11.7
+      }
+    },
+    "h1": [
+      "Credit Broking Permission for Car and Motor Dealers"
+    ]
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/do-motor-dealers-need-fca-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/do-motor-dealers-need-fca-authorisation",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/website-compliance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/website-compliance-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/apply",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/apply",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/credit-broking-rules",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/credit-broking-rules",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/uksi/2001/544/article/36A",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/uksi/2001/544/article/36A",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/uksi/2001/544/article/36C",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/uksi/2001/544/article/36C",
+      "fragmentFound": true
+    }
+  ],
+  "contentEvidence": "authorisation-2026-11-28/pages/C10.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Credit broking means introducing a customer who wants credit or hire to a lender, hire provider or another broker, or presenting or offering a credit agreement on a lender’s behalf.",
+      "technicalSha256": "2b7813775b38a1ef83e021e1c2e757ddd56ad9b0ce272ff7931c652dfc5df759",
+      "top": 450,
+      "bottom": 535,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#referrals-without-commission",
+          "targets": 1
+        },
+        {
+          "href": "#guide-section-1",
+          "targets": 1
+        },
+        {
+          "href": "#guide-section-2",
+          "targets": 1
+        },
+        {
+          "href": "#guide-section-3",
+          "targets": 1
+        },
+        {
+          "href": "#guide-section-4",
+          "targets": 1
+        },
+        {
+          "href": "#guide-faq",
+          "targets": 1
+        },
+        {
+          "href": "#guide-sources",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 0,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        },
+        {
+          "rows": 6,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Credit broking means introducing a customer who wants credit or hire to a lender, hire provider or another broker, or presenting or offering a credit agreement on a lender’s behalf.",
+      "technicalSha256": "2b7813775b38a1ef83e021e1c2e757ddd56ad9b0ce272ff7931c652dfc5df759",
+      "top": 411,
+      "bottom": 569,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#referrals-without-commission",
+          "targets": 1
+        },
+        {
+          "href": "#guide-section-1",
+          "targets": 1
+        },
+        {
+          "href": "#guide-section-2",
+          "targets": 1
+        },
+        {
+          "href": "#guide-section-3",
+          "targets": 1
+        },
+        {
+          "href": "#guide-section-4",
+          "targets": 1
+        },
+        {
+          "href": "#guide-faq",
+          "targets": 1
+        },
+        {
+          "href": "#guide-sources",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 0,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        },
+        {
+          "rows": 6,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ],
+  "additionalViewport": {
+    "width": 320,
+    "rootOverflow": 0,
+    "firstSentence": "Credit broking means introducing a customer who wants credit or hire to a lender, hire provider or another broker, or presenting or offering a credit agreement on a lender’s behalf.",
+    "technicalSha256": "2b7813775b38a1ef83e021e1c2e757ddd56ad9b0ce272ff7931c652dfc5df759",
+    "top": 496,
+    "bottom": 708,
+    "duplicateIDs": [],
+    "toc": [
+      {
+        "href": "#referrals-without-commission",
+        "targets": 1
+      },
+      {
+        "href": "#guide-section-1",
+        "targets": 1
+      },
+      {
+        "href": "#guide-section-2",
+        "targets": 1
+      },
+      {
+        "href": "#guide-section-3",
+        "targets": 1
+      },
+      {
+        "href": "#guide-section-4",
+        "targets": 1
+      },
+      {
+        "href": "#guide-faq",
+        "targets": 1
+      },
+      {
+        "href": "#guide-sources",
+        "targets": 1
+      }
+    ],
+    "linksIntoArticles": 0,
+    "visibleTables": [
+      {
+        "rows": 5,
+        "scrollArea": 284,
+        "container": 284
+      },
+      {
+        "rows": 6,
+        "scrollArea": 284,
+        "container": 284
+      }
+    ]
+  }
+}

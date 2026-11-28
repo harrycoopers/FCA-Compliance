@@ -675,6 +675,56 @@
     "answer": "Credit broking means introducing a customer who wants credit or hire to a lender, hire provider or another broker, or presenting or offering a credit agreement on a lender’s behalf. For a car dealer this needs FCA credit broking permission: usually limited permission where finance is secondary to selling vehicles you own, or full permission in other cases. Receiving no commission does not, by itself, mean an introduction falls outside credit broking.",
     "sections": [
       {
+        "id": "referrals-without-commission",
+        "title": "Our broker pays nothing. Does an unpaid introduction still count?",
+        "paragraphs": [
+          "Yes, introducing a buyer to a lender or another broker can be credit broking when done by way of business, even if the dealer receives no commission. Article 36A(1)(a) to (c) identifies the introduction activities. Article 36C supplies a narrower exclusion for the different activities in article 36A(1)(d) to (f) where no fee or commission is received, including any financial consideration. It does not exclude introductions under (a) to (c). Check all the facts, including indirect benefits and any other applicable exclusions.",
+          "Illustrative forecourt example. A salesperson sends a buyer’s name and telephone number to a finance broker so the broker can arrange funding for the vehicle. The broker pays the dealership nothing. The dealer has still made an introduction in the course of selling its stock. If a second buyer instead arranges their own borrowing and the dealer simply supplies an invoice and receives the price, check the earlier communications for any separate introduction or preparatory work. A nil on the commission statement cannot distinguish these two journeys.",
+          "Before offering a referral route, identify the firm, agreement, handover and permission or principal arrangement. If the decision is to apply, compare the documents you can prepare internally with the FCA application help for car dealers available from 009, and agree who in the dealership will verify the facts."
+        ],
+        "bullets": [],
+        "columns": [
+          "Question",
+          "Paid broker referral",
+          "Unpaid broker referral"
+        ],
+        "rows": [
+          [
+            "Who is introduced?",
+            "Record the buyer and the broker or lender receiving the introduction.",
+            "Identify the same parties and what the salesperson actually did."
+          ],
+          [
+            "What payment is relevant?",
+            "Record the commission, payer, recipient and other consideration.",
+            "Check for indirect consideration too. Absence of payment does not remove an introduction."
+          ],
+          [
+            "What customer need is served?",
+            "Identify whether the referral is appropriate and explain the dealer’s role and applicable remuneration disclosures.",
+            "A customer might ask for help contacting finance. Explain the role even when no referral fee arises."
+          ],
+          [
+            "When might this arrangement fit?",
+            "A commercial partnership may pay for completed introductions where the firm can explain and manage the arrangement.",
+            "A dealer might make a referral without a fee to help finance a sale. Check the lawful basis before either route."
+          ]
+        ],
+        "links": [],
+        "sources": [
+          {
+            "id": "broking-36a",
+            "label": "Credit broking activities under article 36A",
+            "href": "https://www.legislation.gov.uk/uksi/2001/544/article/36A"
+          },
+          {
+            "id": "no-fee-36c",
+            "label": "Article 36C and the no-fee exclusion for specific activities",
+            "href": "https://www.legislation.gov.uk/uksi/2001/544/article/36C"
+          }
+        ]
+      },
+      {
         "title": "Follow the introduction, not just the payment",
         "paragraphs": [
           "Identify where the customer goes after asking about finance. A dealer that passes an enquiry to another broker still needs to consider its own regulated role. The CCR009 completion notes give examples of dealer introductions to finance providers and to intermediaries, whether or not a fee is earned."
@@ -804,6 +854,10 @@
       {
         "question": "How do we make a credit broking application?",
         "answer": "Apply to the FCA through its Connect system: choose limited or full permission, complete the application form and the forms for the people involved, attach the business plan, forecasts and supporting material, pay the application fee and submit."
+      },
+      {
+        "question": "Does the no-fee exclusion apply to every kind of credit broking?",
+        "answer": "No. Article 36C concerns the activities in article 36A(1)(d) to (f) where the relevant financial consideration is absent. Do not extend it to introductions to lenders or brokers in article 36A(1)(a) to (c)."
       }
     ],
     "related": [
@@ -841,6 +895,11 @@
         "id": "apply",
         "label": "FCA: how to apply for authorisation",
         "href": "https://www.fca.org.uk/firms/authorisation/apply"
+      },
+      {
+        "id": "no-fee-36c",
+        "label": "Article 36C and the no-fee exclusion for specific activities",
+        "href": "https://www.legislation.gov.uk/uksi/2001/544/article/36C"
       }
     ],
     "group": "fca",
@@ -848,7 +907,7 @@
     "reviewed": "2026-11-01",
     "description": "Introducing a customer to a lender for finance is credit broking, even without commission. See which FCA permission fits your dealership’s activities.",
     "seoTitle": "Credit Broking Permission for Car Dealers Explained",
-    "modified": "2026-11-21",
+    "modified": "2026-11-28",
     "published": "2026-06-01",
     "siblings": [
       {
@@ -860,7 +919,8 @@
         "href": "/how-to-apply-fca-limited-permission-car-dealers"
       }
     ],
-    "directorySummary": "What credit broking is, which FCA credit broking permission car dealers usually need, and how a credit broking application works. Clear, sourced steps."
+    "directorySummary": "What credit broking is, which FCA credit broking permission car dealers usually need, and how a credit broking application works. Clear, sourced steps.",
+    "organisationByline": true
   },
   "/fca-application-documents-motor-dealers": {
     "title": "FCA Application Documents for Motor Dealers: Preparation Checklist",
@@ -3484,6 +3544,57 @@
           ]
         ],
         "id": "guide-section-4"
+      },
+      {
+        "id": "forecourt-extra-support",
+        "title": "What should a small forecourt do when a finance customer needs extra support?",
+        "paragraphs": [
+          "Start by asking what would help the person understand the information or complete the next step. Offer a practical adjustment within the dealership’s role, allow time and check whether it worked. Do not ask for a diagnosis as the price of a different channel. The FCA’s vulnerability guidance covers understanding needs, staff capability, flexible service and monitoring. Conditions affecting a person can be temporary or change during a transaction.",
+          "Illustrative showroom conversation. A buyer says the finance form is hard to read and looks to their adult daughter for help. Speak to the buyer first, offer a larger format, time or a different communication channel, and ask whether they want their daughter involved and on what basis. Check any authority needed before disclosing personal information or accepting instructions. If the person wants to leave and return later, give a clear way to resume. Never let a sales target turn extra time into pressure to sign.",
+          "If a broker runs the next step, tell the customer who will help and agree what information may be passed on. Share only what is necessary on an appropriate lawful basis. The dealer cannot promise a particular adjustment by another firm without checking it. A handwritten note might say “customer chooses a telephone follow-up; broker confirmed the number and time” instead of recording sensitive medical detail the dealership does not need.",
+          "A second staff member can look at the outcome. Did the customer reach the promised contact? Did they understand the next step? Is the alternative available when the principal is away? If several customers abandon the same screen, examine its design and the dealer’s script. A first-time applicant drawing up its support procedure can check the scope of 009’s FCA application help for car dealers and rehearse the finished procedure with the staff who will use it."
+        ],
+        "bullets": [],
+        "columns": [
+          "Customer signal",
+          "Possible adjustment",
+          "What to check before handover"
+        ],
+        "rows": [
+          [
+            "Customer cannot read the screen comfortably",
+            "Offer accessible information or an agreed alternative channel.",
+            "Confirm the customer can use the alternative and has time to consider it."
+          ],
+          [
+            "Customer seems distressed or asks to stop",
+            "Pause, agree whether and how to resume, and avoid pressure.",
+            "Record the chosen follow-up rather than guessing a medical condition."
+          ],
+          [
+            "A companion answers every question",
+            "Ask the customer privately where appropriate how they want support.",
+            "Check authority and confidentiality; seek appropriate internal help if there are concerns."
+          ],
+          [
+            "Customer says the promised adjustment failed",
+            "Take the feedback seriously and identify any complaint.",
+            "Put a named person in charge of follow-up and check the outcome."
+          ]
+        ],
+        "links": [],
+        "sources": [
+          {
+            "id": "fg21-1",
+            "label": "FCA guidance on fair treatment of vulnerable customers",
+            "href": "https://www.fca.org.uk/publications/finalised-guidance/guidance-firms-fair-treatment-vulnerable-customers"
+          },
+          {
+            "id": "credit-broker-duty",
+            "label": "FCA Consumer Duty expectations for credit brokers",
+            "href": "https://www.fca.org.uk/publication/correspondence/consumer-duty-letter-credit-brokers.pdf"
+          }
+        ]
       }
     ],
     "faqs": [
@@ -3498,6 +3609,10 @@
       {
         "question": "Is a written policy enough?",
         "answer": "A policy should be supported by how the business operates, monitors outcomes and addresses problems. A document alone does not show that customers receive good outcomes."
+      },
+      {
+        "question": "Must a customer prove a medical condition before the forecourt offers extra time?",
+        "answer": "Start with what the customer needs and offer appropriate support. Extra time, an alternative format or a quieter conversation need not depend on the customer supplying a medical diagnosis."
       }
     ],
     "related": [
@@ -3520,6 +3635,16 @@
         "id": "small",
         "label": "FCA: regulatory guide for credit brokers",
         "href": "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers"
+      },
+      {
+        "id": "fg21-1",
+        "label": "FCA guidance on fair treatment of vulnerable customers",
+        "href": "https://www.fca.org.uk/publications/finalised-guidance/guidance-firms-fair-treatment-vulnerable-customers"
+      },
+      {
+        "id": "credit-broker-duty",
+        "label": "FCA Consumer Duty expectations for credit brokers",
+        "href": "https://www.fca.org.uk/publication/correspondence/consumer-duty-letter-credit-brokers.pdf"
       }
     ],
     "group": "ongoing",
@@ -3527,9 +3652,10 @@
     "reviewed": "2026-11-01",
     "description": "Consumer Duty covers four outcomes: products and services, price and value, consumer understanding and consumer support. See dealer examples and evidence.",
     "seoTitle": "Consumer Duty for Car Dealers: Practical Checks",
-    "modified": "2026-11-02",
+    "modified": "2026-11-28",
     "published": "2026-06-01",
-    "directorySummary": "Explore four Consumer Duty outcomes for motor dealers, duties by role, monitoring evidence, support for vulnerable customers and follow-up actions."
+    "directorySummary": "Explore four Consumer Duty outcomes for motor dealers, duties by role, monitoring evidence, support for vulnerable customers and follow-up actions.",
+    "organisationByline": true
   },
   "/website-compliance-motor-dealers": {
     "title": "Website Compliance for Motor Dealers: A Practical Checklist",

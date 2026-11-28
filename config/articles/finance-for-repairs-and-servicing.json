@@ -3,14 +3,53 @@
   "title": "Offering finance on servicing, repairs or tyres: does it change our dealership's FCA permission?",
   "metaTitle": "Finance for Repairs and Tyres: Dealer Permission Checks",
   "description": "Separate workshop credit introductions from vehicle-sale finance and your own instalments before adding a “spread the cost” option to a repair invoice.",
-  "opening": "It can change the permission your dealership needs. An introduction used only to finance repairs your business supplies may be secondary credit broking, but a permission limited to vehicle-sale finance should not be assumed to cover workshop work. If customers repay the dealership itself, assess the agreement as possible lending rather than a third-party introduction.",
+  "opening": "For a repair bill, identify the lender and the legal terms before enabling pay in three or longer-term finance. Broking a qualifying third-party deferred payment credit agreement may be excluded, while introducing a conventional instalment loan needs a separate permission check. If the workshop lends its own money, assess the supplier-credit exemption and the agreement itself.",
   "sections": [
+    {
+      "id": "pay-in-three-or-longer",
+      "title": "Pay in three or longer-term finance for the same repair?",
+      "paragraphs": [
+        "The [FCA’s deferred payment credit guidance](https://www.fca.org.uk/firms/regulating-buy-now-pay-later) explains the regulated third-party lender regime that began on 15 July 2026. [Article 36FB of the Regulated Activities Order](https://www.legislation.gov.uk/uksi/2001/544/article/36FB) excludes qualifying broking of regulated deferred payment credit agreements except by domestic premises suppliers. The repair desk must establish whether the actual agreement meets the DPC definition. The number three or a zero-interest label does not settle it.",
+        "Illustrative comparison: a customer needs replacement brakes at the garage. Provider A offers a fixed-sum, interest-free three-payment product. Provider B offers a two-year interest-bearing loan. Obtain the legal agreements and confirm the supplier, lender, repayment schedule, interest and any charges. In the first case test the third-party lender and DPC conditions, including any arrangement under which the lender becomes the legal supplier. For the second, check whether the firm can broker that conventional loan for services supplied by this legal entity. If a mechanic agrees the job during a home visit, assess [domestic premises supplier status](/articles/home-delivery-or-selling-in-the-customers-home) as a separate fact."
+      ],
+      "table": {
+        "caption": "Workshop launch decision",
+        "columns": [
+          "Test",
+          "Third-party pay in three",
+          "Longer-term repair finance"
+        ],
+        "rows": [
+          [
+            "Which agreement?",
+            "Check the parties, fixed sum, charges, number of repayments and final repayment date against the DPC conditions.",
+            "Establish the creditor, interest, charges, purpose and what the garage will do to introduce or arrange it."
+          ],
+          [
+            "What may require authorisation?",
+            "Qualifying DPC lenders are regulated. Check the distinct broking exclusion and its domestic-premises exception.",
+            "Conventional regulated borrowing generally calls for a broker permission or other lawful basis for the introduction."
+          ],
+          [
+            "When might it suit?",
+            "A buyer wants a short split and can meet the instalments on the actual terms.",
+            "A buyer needs longer to pay and understands the cost and agreement."
+          ],
+          [
+            "Which evidence before launch?",
+            "Ask for the provider’s written product classification, verify it independently and keep the current customer terms.",
+            "Check the dealership’s permission limitations, workshop entity, broker agreement and customer communications."
+          ]
+        ]
+      }
+    },
     {
       "id": "who-supplies",
       "title": "Who is doing the repair and who provides the credit?",
       "paragraphs": [
         "Take a job card and write down the names on the workshop invoice, the credit agreement and the bank receipt. The company selling the cars might be different from the [company operating the workshop](/articles/fca-authorisation-for-dealer-groups). A shared receptionist, brand or building does not turn those companies into one supplier. Ask who pays the workshop when the customer agrees to finance and who the customer repays.",
-        "Compare three ordinary conversations. An owner wants to pay for replacement tyres fitted by your workshop. Another asks for a loan for work at a different garage. A third asks you to take a deposit now and the balance in several payments directly. They may all use the words “pay monthly”, but the purpose, supplier and creditor differ. Keep the proposed handling of each as a separate application or permission-check question."
+        "Compare three ordinary conversations. An owner wants to pay for replacement tyres fitted by your workshop. Another asks for a loan for work at a different garage. A third asks you to take a deposit now and the balance in several payments directly. They may all use the words “pay monthly”, but the purpose, supplier and creditor differ. Keep the proposed handling of each as a separate application or permission-check question.",
+        "For a workshop supplying its own service on interest-free instalments, check the FCA’s [supplier-credit exemption criteria](https://www.fca.org.uk/firms/authorisation/apply/exemptions-exclusions), including the fixed-sum borrower-lender-supplier agreement, no more than 12 repayments in no more than 12 months, and the applicable interest and charges conditions."
       ]
     },
     {
@@ -53,6 +92,10 @@
     {
       "question": "What if the customer wants extra cash over the repair bill?",
       "answer": "Treat it as a separate purpose and check the permissions before proceeding. The link to financing a service your business supplied may no longer cover the whole introduction."
+    },
+    {
+      "question": "Is our own instalment plan the same as a provider’s pay-in-three button?",
+      "answer": "No. The workshop would be the creditor in its own plan. Check the conditions for the supplier’s own credit agreement separately from the status of a third-party lender and the dealer’s broking role."
     }
   ],
   "readMore": [

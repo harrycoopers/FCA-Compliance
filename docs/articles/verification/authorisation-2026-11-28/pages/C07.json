@@ -1,0 +1,568 @@
+{
+  "stableID": "C07",
+  "programmeID": "C07",
+  "route": "/articles/customer-arranged-finance-or-dealer-introduction",
+  "sourceSha256": "32d8594451117def916cfaa40d31cd9266665410d29fa7f61fee394650a9406f",
+  "renderedSha256": "84e40dd37df5bfb471e0b66d916358c727657a4e53cdeb5dcd65c03788021577",
+  "technicalSha256": "998053ab8afc2fbedf8b1e9204c1da23b57a959b192489dbd2375e7da0c78495",
+  "independentEvidence": "../../authorisation-2026-11-28/final-independent-report.json",
+  "captured": "2026-11-28T22:19:08.557973+00:00",
+  "checks": {
+    "metrics": {
+      "words": 1398,
+      "bodyLinks": 20,
+      "uniqueDestinations": 20,
+      "ownedPracticalHelp": 2,
+      "otherOwned": 16,
+      "external": 2,
+      "relatedGuidesArticles": 17,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.legislation.gov.uk": 1,
+        "www.fca.org.uk": 1,
+        "009compliance.com": 18
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "introduction",
+      "primary": 9,
+      "brand": 0
+    },
+    "links": [
+      {
+        "href": "https://www.legislation.gov.uk/uksi/2001/544/article/36A",
+        "anchor": "article 36A of the Regulated Activities Order",
+        "context": "boundary",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA’s motor dealer examples",
+        "context": "boundary",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-or-broker-finance-conversations",
+        "anchor": "where the broker’s conversation begins",
+        "context": "boundary",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/website-introductions-staff-completing-finance-forms",
+        "anchor": "what staff may enter on the finance form",
+        "context": "boundary",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/credit-broking-permission-motor-dealers",
+        "anchor": "credit broking permission guide",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+        "anchor": "dealer agreement",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-lender-commission-disclosure",
+        "anchor": "commission explanation",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/broker-hosted-form-web-agency-outsourcing-policy",
+        "anchor": "broker-hosted platform responsibility map",
+        "context": "payment-enquiry",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/broker-platform-dealer-it-questionnaire",
+        "anchor": "what evidence the dealer can give about staff access",
+        "context": "payment-enquiry",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/backup-dealer-lender-panel",
+        "anchor": "second lender route",
+        "context": "payment-enquiry",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+        "anchor": "first-transaction checklist",
+        "context": "payment-enquiry",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/what-information-is-needed-for-ccr009",
+        "anchor": "business records needed for CCR009",
+        "context": "payment-enquiry",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+        "anchor": "introductions through a broker",
+        "context": "payment-enquiry",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers#guide-section-3",
+        "anchor": "dealer’s application evidence",
+        "context": "payment-enquiry",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/consumer-duty-motor-dealers",
+        "anchor": "support a customer can request",
+        "context": "record",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/show-fca-customer-journey-before-first-finance-deal",
+        "anchor": "map the proposed journey",
+        "context": "record",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "anchor": "the available authorisation routes",
+        "context": "record",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009’s application preparation service for dealers adding finance",
+        "context": "record",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://009compliance.com/articles/forecourt-stock-finance-or-customer-finance",
+        "anchor": "forecourt funder",
+        "context": "record",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-finance-payout-timing",
+        "anchor": "dealer finance payout checklist",
+        "context": "record",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      }
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 1
+        },
+        "total": 1,
+        "per1000": 0.72
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 1
+        },
+        "total": 1,
+        "per1000": 0.72
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "The customer found their own finance. How does taking payment differ from introducing them to our broker": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "introduction": {
+        "matches": {
+          "introduction": 5,
+          "introductions": 4
+        },
+        "total": 9,
+        "per1000": 6.44
+      },
+      "motor dealer": {
+        "matches": {
+          "motor dealer": 1,
+          "motor dealers": 0
+        },
+        "total": 1,
+        "per1000": 0.72
+      },
+      "application assistance": {
+        "matches": {
+          "application assistance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      }
+    },
+    "h1": [
+      "The buyer found their own finance. When does taking payment become a dealer introduction?"
+    ]
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/backup-dealer-lender-panel",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/backup-dealer-lender-panel",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/broker-hosted-form-web-agency-outsourcing-policy",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/broker-hosted-form-web-agency-outsourcing-policy",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/broker-platform-dealer-it-questionnaire",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/broker-platform-dealer-it-questionnaire",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-finance-payout-timing",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-finance-payout-timing",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-lender-commission-disclosure",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-lender-commission-disclosure",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-or-broker-finance-conversations",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-or-broker-finance-conversations",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/forecourt-stock-finance-or-customer-finance",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/forecourt-stock-finance-or-customer-finance",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/show-fca-customer-journey-before-first-finance-deal",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/show-fca-customer-journey-before-first-finance-deal",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/website-introductions-staff-completing-finance-forms",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/website-introductions-staff-completing-finance-forms",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/consumer-duty-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/consumer-duty-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers#guide-section-3",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/what-information-is-needed-for-ccr009",
+      "status": 200,
+      "finalURL": "https://009compliance.com/what-information-is-needed-for-ccr009",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/uksi/2001/544/article/36A",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/uksi/2001/544/article/36A",
+      "fragmentFound": true
+    }
+  ],
+  "contentEvidence": "authorisation-2026-11-28/pages/C07.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Receiving money for a vehicle after the buyer arranged funding independently is different from introducing that buyer to a broker.",
+      "technicalSha256": "998053ab8afc2fbedf8b1e9204c1da23b57a959b192489dbd2375e7da0c78495",
+      "top": 500,
+      "bottom": 554,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#compare",
+          "targets": 1
+        },
+        {
+          "href": "#boundary",
+          "targets": 1
+        },
+        {
+          "href": "#example",
+          "targets": 1
+        },
+        {
+          "href": "#payment-enquiry",
+          "targets": 1
+        },
+        {
+          "href": "#record",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 23,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Receiving money for a vehicle after the buyer arranged funding independently is different from introducing that buyer to a broker.",
+      "technicalSha256": "998053ab8afc2fbedf8b1e9204c1da23b57a959b192489dbd2375e7da0c78495",
+      "top": 429,
+      "bottom": 532,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#compare",
+          "targets": 1
+        },
+        {
+          "href": "#boundary",
+          "targets": 1
+        },
+        {
+          "href": "#example",
+          "targets": 1
+        },
+        {
+          "href": "#payment-enquiry",
+          "targets": 1
+        },
+        {
+          "href": "#record",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 23,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ],
+  "additionalViewport": {
+    "width": 320,
+    "rootOverflow": 0,
+    "firstSentence": "Receiving money for a vehicle after the buyer arranged funding independently is different from introducing that buyer to a broker.",
+    "technicalSha256": "998053ab8afc2fbedf8b1e9204c1da23b57a959b192489dbd2375e7da0c78495",
+    "top": 497,
+    "bottom": 655,
+    "duplicateIDs": [],
+    "toc": [
+      {
+        "href": "#compare",
+        "targets": 1
+      },
+      {
+        "href": "#boundary",
+        "targets": 1
+      },
+      {
+        "href": "#example",
+        "targets": 1
+      },
+      {
+        "href": "#payment-enquiry",
+        "targets": 1
+      },
+      {
+        "href": "#record",
+        "targets": 1
+      },
+      {
+        "href": "#questions",
+        "targets": 1
+      }
+    ],
+    "linksIntoArticles": 23,
+    "visibleTables": [
+      {
+        "rows": 5,
+        "scrollArea": 284,
+        "container": 284
+      }
+    ]
+  }
+}

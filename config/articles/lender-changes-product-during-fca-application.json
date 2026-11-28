@@ -1,0 +1,113 @@
+{
+  "group": "authorisation",
+  "title": "Our lender changed the proposed finance agreement during FCA assessment. What should we update?",
+  "metaTitle": "A lender changes product during an FCA dealer application",
+  "description": "Compare the submitted and proposed agreements, identify which application answers change and give the case officer a versioned account before launch.",
+  "opening": "Tell the case officer promptly about a material change to the product or agreement on which your pending application relies. Identify what changed, which activities or documents it affects and what remains the same. Ask how the FCA wants the update submitted and keep the proposed route on hold until the dealership has the necessary lawful basis.",
+  "sections": [
+    {
+      "id": "decision",
+      "title": "Compare the agreements line by line",
+      "paragraphs": [
+        "Start with the exact version relied on in the submission and the new proposal from the lender. Record their legal form, parties, date, customer type, purpose, work expected from staff, remuneration and any new settlement or servicing activity. “Same lender” and “same monthly payment” are poor tests of whether the proposed regulatory activity changed."
+      ],
+      "table": {
+        "caption": "Illustrative change schedule",
+        "columns": [
+          "Feature",
+          "What to compare",
+          "What might need updating"
+        ],
+        "rows": [
+          [
+            "Product/legal agreement",
+            "Compare proposed creditor, owner, purchase option, type of credit or hire and who signs.",
+            "Permission analysis, regulatory business plan and description of the customer journey."
+          ],
+          [
+            "Distribution",
+            "Did the dealer originally supply a link and now need to complete information or explain a product?",
+            "Staff instructions, competence evidence, disclosures, IT and oversight."
+          ],
+          [
+            "Money flows",
+            "Has commission, settlement timing, cost or who receives funds changed?",
+            "Forecast, commission explanation and operational controls."
+          ],
+          [
+            "Customer outcome",
+            "Can customers still obtain help or complain through the described route?",
+            "Support procedure, complaint ownership, monitoring and website wording."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "notify",
+      "title": "Give the case officer an accurate account",
+      "paragraphs": [
+        "The [FCA’s application guidance](https://www.fca.org.uk/firms/authorisation/apply) says the firm can correct gaps or mistakes during assessment. Significant changes that call readiness into question can lead the FCA to ask the applicant to withdraw and reapply. That is a regulatory decision in the context of the file. Do not assume a fresh application is automatically required, or that the new arrangement is covered because no one has objected.",
+        "Use the recognised case contact or the route the FCA specifies. Provide the reference, the old and new facts, the date the lender told you, the pages or attachments affected and any issues still being checked. Ask whether an updated form, replacement attachment or further evidence is required. Keep the [Connect correspondence record](/articles/dealer-fca-connect-access-and-submission) and the date of the reply. Do not silently overwrite the copy you can see in a local folder.",
+        "Assess the activity using the [FCA’s motor dealer guidance](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) and [credit broking permission guide](/credit-broking-permission-motor-dealers). For example, a move from an introduction for vehicle purchase funding to an unsecured loan with additional cash can change the facts relevant to a secondary broker. Equally a revised reference number on an otherwise unchanged agreement may only need an administrative cross-reference. Describe the effect rather than assigning significance from a product label."
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "Illustrative move from a simple handover to assisted applications",
+      "paragraphs": [
+        "The dealer submitted a plan stating that the broker collects all application details directly. The lender now wants sales staff to enter customer information and show a proposed agreement before handover. The applicant sends a short factual summary to the case officer and pauses plans to start the changed journey. It seeks advice on whether the activities sit within its proposed permission.",
+        "The team updates [what assisted form completion involves](/articles/website-introductions-staff-completing-finance-forms) and [the proposed customer journey](/articles/show-fca-customer-journey-before-first-finance-deal). The outgoing handover script assumes the buyer deals with the broker alone. The website now needs to explain who asks for information and why. Staff training and [the dealer’s IT answers](/articles/broker-platform-dealer-it-questionnaire) must address the different access. If broker-hosted software still does the processing, [the outsourcing allocation](/articles/broker-hosted-form-web-agency-outsourcing-policy) can describe the changed boundary.",
+        "Now test the money. The lender proposes a lower payment per funded case and a longer settlement delay. The [worked established-dealer forecast](/articles/first-finance-forecast-established-dealership) separates commission income from cash timing. Update those assumptions and show the effect on [available resources](/articles/adequate-resources-small-dealer). Use the actual proposed terms. A marketing email saying that income will rise does not supply a figure for the model."
+      ]
+    },
+    {
+      "id": "write-the-update",
+      "title": "Draft an update that lets the FCA compare the two versions",
+      "paragraphs": [
+        "Start the change note with the proposition the FCA is already assessing. For example: “The submitted plan says the dealer introduces customers interested in a vehicle it owns to a broker using a link. Sales staff do not complete the broker’s form.” Quote or reference the actual submission version and date. Do not start with a general assurance that the firm is unchanged, because the case officer first needs to understand which fact has moved.",
+        "Then describe the proposed change in ordinary language. The provider now expects staff to enter the buyer’s contact information and show a finance proposition using a new screen. List the extra actions and identify who takes each. The contract might still use the term “introducer” for commercial purposes. The application needs a practical account of who does what. Read the [article about dealer and broker conversations](/articles/dealer-or-broker-finance-conversations) and [the specific broking activity distinction](/credit-broking-permission-motor-dealers#guide-section-2) when checking a change in how the product is explained.",
+        "Add the legal product type rather than relying on a brand name. A new monthly payment can be associated with a different credit agreement, consumer hire, an interest-free arrangement or a different supplier. If the business used the separate limited route for hire purchase or consumer hire, check [the personal contract hire implications](/articles/adding-personal-contract-hire) before describing the proposed change as a pricing exercise. If the product relates to repairs or servicing, check [the workshop product comparison](/articles/finance-for-repairs-and-servicing) and confirm who actually supplies the service.",
+        "The next paragraph can be a change register. For each affected attachment give the original figure or activity, replacement, reason, evidence and version date. One revised sentence about the sales process might affect the [public website wording](/website-compliance-motor-dealers), the customer's [complaint route](/articles/dealer-complaints-procedure-when-lender-handles-finance) and the responsibilities described in the [dealer and lender pack](/articles/lender-compliance-pack-or-dealer-policies). If the new model introduces a different commission basis, show which projected amounts changed and what information the customer will receive.",
+        "Finally identify the limits of the update. For example, the intended creditor and supplier may be confirmed, the contract may still be unsigned and the dealer may still lack the permission it will need. Describe those points with different language. Ask the case officer for the submission route and any further evidence required. Avoid claiming that an acknowledgement of receipt approves the revised model. Only the relevant decision and scope establish what the applicant is authorised to do.",
+        "Put a copy of the outgoing message and the FCA’s reply into the [application document tracker](/downloads/fca-application-document-tracker.xlsx), alongside the revised [post-submission steps](/how-to-apply-fca-limited-permission-car-dealers#guide-section-5). If the regulator asks why the firm did not anticipate the change, give the actual dates and circumstances. A precise explanation of the uncertainty and how the firm is controlling it is more credible than a confident claim that the product change affects nothing."
+      ]
+    },
+    {
+      "id": "attachments",
+      "title": "Preserve a usable before-and-after trail",
+      "paragraphs": [
+        "List the files affected and give each a date and short change explanation. For each unchanged file, record why it is still accurate where that matters. The [application checklist](/fca-application-documents-motor-dealers) can help identify the regulated business plan, forecast, staff responsibilities, promotions, monitoring, customer support, complaints and supplier arrangements. Update [the staff member who signs off finance adverts](/articles/who-signs-off-dealer-finance-adverts) if the new product changes customer-facing wording.",
+        "Give the dealer principal a one-page decision summary alongside the attachments. Include matters still under discussion and when confirmation is expected. If the lender has not committed to an arrangement, do not label it “signed”. Distinguish what the dealership proposes, what the counterparty has agreed and what the FCA decides.",
+        "For clerical work on a changed pack, [009 describes its application preparation and case-officer support](/fca-authorisation-motor-dealers). Confirm what it can take on under the agreed engagement and who will provide the revised lender agreement. If you are transferring an ongoing file to a different provider, use the [mid-application handover checklist](/articles/change-fca-application-consultant-after-submission) before changing the response owner."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should we send a completely rewritten pack for a small amendment?",
+      "answer": "Ask the case officer how they want it supplied. Identify the affected answers and include a versioned explanation, so the reader can compare the two positions."
+    },
+    {
+      "question": "Does a change to commission matter if the type of agreement stays the same?",
+      "answer": "It can affect financial projections, disclosures or controls. Check those effects and explain any material change even when the legal product description is unchanged."
+    },
+    {
+      "question": "Can staff start offering the revised agreement while we await the FCA’s answer?",
+      "answer": "A pending application does not give permission to conduct regulated activity. Check the dealership’s actual lawful basis before any launch."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/change-fca-application-consultant-after-submission"
+    },
+    {
+      "href": "/articles/website-introductions-staff-completing-finance-forms"
+    },
+    {
+      "href": "/articles/dealer-variation-of-permission"
+    }
+  ],
+  "published": "2026-11-28",
+  "modified": "2026-11-28",
+  "status": "published"
+}

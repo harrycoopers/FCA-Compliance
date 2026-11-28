@@ -64,6 +64,36 @@
           },
           "technicalSha256": "cdc0dace9d03585665e9a56b606703f093fb5c1ea7efb90080bb233c946a0444",
           "layoutEvidence": "layout/A003/b102ffd8e27af592-db082266833b-cdc0dace9d03.json"
+        },
+        {
+          "sourceSha256": "bb352b66457e44610a780315d2bcfa0bac46f905e04ec79d8dbff1738451d469",
+          "renderedSha256": "2b044fe0f834a9bf36900ac840dba95c0ad00775575efc9d30a8a3753ea06e25",
+          "technicalSha256": "7dfa19072e7581467cc0e6b711aede2d8cd301c7293ddd9d73575e3aa111e53c",
+          "timestamp": "2026-11-28T22:19:11.958545+00:00",
+          "words": 1551,
+          "route": "/articles/fca-application-diy-or-paid-help",
+          "verdict": "accepted",
+          "dealerRead": "The early decision remains whether staff have time, evidence and knowledge to do the job in-house. The new sentence addresses the later decision once a draft exists and lands on C01's comparison section; it leaves earlier service terms and third-party links intact.",
+          "sources": "The early decision remains whether staff have time, evidence and knowledge to do the job in-house. The new sentence addresses the later decision once a draft exists and lands on C01's comparison section; it leaves earlier service terms and third-party links intact.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:10:11.877103+00:00",
+              "renderedVersion": "feec95917a8ee920f61164c326c0eb76bd43098271b4c1177ad1ec79225cc80d"
+            },
+            {
+              "atUTC": "2026-11-28T22:10:53.281613+00:00",
+              "renderedVersion": "2b044fe0f834a9bf36900ac840dba95c0ad00775575efc9d30a8a3753ea06e25"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:26.281397+00:00",
+              "renderedVersion": "2b044fe0f834a9bf36900ac840dba95c0ad00775575efc9d30a8a3753ea06e25",
+              "sourceVersion": "bb352b66457e44610a780315d2bcfa0bac46f905e04ec79d8dbff1738451d469"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/A003.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/A003.json"
         }
       ]
     },
@@ -503,6 +533,36 @@
           },
           "technicalSha256": "e84cbc8dd69b5286e0dfec62bf9e42836586ab1951f14c122bab70bc5f190c76",
           "layoutEvidence": "layout/A034/6f8c2662ed8a384a-87fc682c6f66-e84cbc8dd69b.json"
+        },
+        {
+          "sourceSha256": "d88e04736f44da079bbb5d0f6a23d883684ba771777b53059885203ece96fd0f",
+          "renderedSha256": "89e707f1b35100c52523c91a22960972b836bcf9182a966f63010e40ab2f46af",
+          "technicalSha256": "ea62b4c90cf037bbdb16a8b39e5f89572f5963148b4fe4487de597fc921fb7df",
+          "timestamp": "2026-11-28T22:19:08.945881+00:00",
+          "words": 1354,
+          "route": "/articles/finance-for-repairs-and-servicing",
+          "verdict": "accepted",
+          "dealerRead": "Verified the 15 July 2026 DPC change, article 36FB domestic-premises exception, third-party lender and deemed-supplier arrangement, and separate supplier-credit criteria including 12 repayments within 12 months. Conventional lending and broking have distinct checks.",
+          "sources": "RAO article 36FB and SI 2025/859 as made; FCA DPC regulation from 15 July 2026.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T21:54:51.776075+00:00",
+              "renderedVersion": "1ba7311643e82776e40cdb7fb4cda2d256587e36326fefaa6395ed97e569fb22"
+            },
+            {
+              "atUTC": "2026-11-28T22:10:12.056226+00:00",
+              "renderedVersion": "89e707f1b35100c52523c91a22960972b836bcf9182a966f63010e40ab2f46af"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:14.769562+00:00",
+              "renderedVersion": "89e707f1b35100c52523c91a22960972b836bcf9182a966f63010e40ab2f46af",
+              "sourceVersion": "d88e04736f44da079bbb5d0f6a23d883684ba771777b53059885203ece96fd0f"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/A034.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/A034.json"
         }
       ]
     },
@@ -1035,6 +1095,36 @@
           },
           "technicalSha256": "3ad3f021d8c6370efc19c5e5fada4207c76b79fa9fbfb3031f76adf450e1f105",
           "layoutEvidence": "layout/A005/d984246dee96c295-babc38b99970-3ad3f021d8c6.json"
+        },
+        {
+          "sourceSha256": "3cccbad42872b775015ce32ba5d49082161b5f79fbc66efb4d8b61d5e665e83f",
+          "renderedSha256": "de2925a39211dec95a85cad047878f58b7c55fb95c346f0c05ba8ab21e018057",
+          "technicalSha256": "299b9383b4006db55300a4a1457c3db9f6c7baa397abb9e6057883c9a88558da",
+          "timestamp": "2026-11-28T22:19:07.489758+00:00",
+          "words": 1388,
+          "route": "/articles/scope-of-dealer-application-help",
+          "verdict": "accepted",
+          "dealerRead": "The draft already exists. The first comparison identifies the condition for review, preparation or delaying until the firm supplies its decisions. One priority link sits in the example and the review-only scope is subject to agreement. Reopened retained scope, quote, fee, delivery and handover sections; no named competitor introduced.",
+          "sources": "The draft already exists. The first comparison identifies the condition for review, preparation or delaying until the firm supplies its decisions. One priority link sits in the example and the review-only scope is subject to agreement. Reopened retained scope, quote, fee, delivery and handover sections; no named competitor introduced.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T21:54:51.614620+00:00",
+              "renderedVersion": "4a474fa28d6f35f4109ab34a8e8af41c752725f6b8682a3c3030d55693d2a104"
+            },
+            {
+              "atUTC": "2026-11-28T22:10:11.877103+00:00",
+              "renderedVersion": "de2925a39211dec95a85cad047878f58b7c55fb95c346f0c05ba8ab21e018057"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:12.935767+00:00",
+              "renderedVersion": "de2925a39211dec95a85cad047878f58b7c55fb95c346f0c05ba8ab21e018057",
+              "sourceVersion": "3cccbad42872b775015ce32ba5d49082161b5f79fbc66efb4d8b61d5e665e83f"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/A005.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/A005.json"
         }
       ]
     },
@@ -3951,6 +4041,36 @@
           },
           "technicalSha256": "f44dc091f1dfd684200f9fdb69839516ed1229868fe31ae28e9b79484437a027",
           "layoutEvidence": "layout/A069/e9a32aab7d99b56d-f2b2fb260962-f44dc091f1df.json"
+        },
+        {
+          "sourceSha256": "813ad72a223f9550f490f6594104d30fc15d770c68c9412cf83d38b9cc73cf3b",
+          "renderedSha256": "868219e2f86138081a9a89a4488bda52ea861d707b3ed800c2d4e135c9e1060f",
+          "technicalSha256": "0cd8c4459d50cd36755f7523dd43f928b31840e2ac0978a3161ce4d550899963",
+          "timestamp": "2026-11-28T22:19:12.288433+00:00",
+          "words": 1358,
+          "route": "/articles/documents-to-join-a-lender-panel",
+          "verdict": "accepted",
+          "dealerRead": "Checked the two existing lender sources directly: AutoMoney at least two years, Marsh over 12 months and its separate policy/website review. The new sentence distinguishes SAF evidence and authorisation without modifying the earlier named examples or presenting onboarding criteria as FCA rules.",
+          "sources": "Checked the two existing lender sources directly: AutoMoney at least two years, Marsh over 12 months and its separate policy/website review. The new sentence distinguishes SAF evidence and authorisation without modifying the earlier named examples or presenting onboarding criteria as FCA rules.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:10:12.227124+00:00",
+              "renderedVersion": "4dac22d74a3be03330c8229e6d82bc6334581061865ed476de57fa93478dfc3f"
+            },
+            {
+              "atUTC": "2026-11-28T22:10:53.586834+00:00",
+              "renderedVersion": "868219e2f86138081a9a89a4488bda52ea861d707b3ed800c2d4e135c9e1060f"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:26.786052+00:00",
+              "renderedVersion": "868219e2f86138081a9a89a4488bda52ea861d707b3ed800c2d4e135c9e1060f",
+              "sourceVersion": "813ad72a223f9550f490f6594104d30fc15d770c68c9412cf83d38b9cc73cf3b"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/A069.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/A069.json"
         }
       ]
     },
@@ -4780,6 +4900,36 @@
           },
           "technicalSha256": "35e2acf35af81bb32680634ad9e96eb0f2fbe058feb27077d5700a1b191e7aeb",
           "layoutEvidence": "layout/A018/ed666d43a9b55b92-a4cf938d65f4-35e2acf35af8.json"
+        },
+        {
+          "sourceSha256": "2f9071e504d9956fc4700eb3dc71d10c16336ef18d0b131b4956506b47a3c4d7",
+          "renderedSha256": "70b6099562ff145a7a4912e51b0259336ea3fe98fba4153cb37974b42f8b9604",
+          "technicalSha256": "ff36f90b1ea7c412861fd1727d9fdd9a393d9eccf11c6161d4e215d97cc96bc4",
+          "timestamp": "2026-11-28T22:19:12.798039+00:00",
+          "words": 1245,
+          "route": "/articles/replace-smf29-at-a-dealership",
+          "verdict": "accepted",
+          "dealerRead": "Verified SUP 10C.3A cover, its extension conditions and 24 April 2026 change, 10C.14 cessation and Form C. New sentence directs a first-time applicant to counting required functions. Existing planned retirement and exceptional temporary-cover decisions stay distinct.",
+          "sources": "Verified SUP 10C.3A cover, its extension conditions and 24 April 2026 change, 10C.14 cessation and Form C. New sentence directs a first-time applicant to counting required functions. Existing planned retirement and exceptional temporary-cover decisions stay distinct.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:10:12.741707+00:00",
+              "renderedVersion": "c420ae4b2f766c562c7cb555b45e8de054459707f344e72a53cb3b240005cefe"
+            },
+            {
+              "atUTC": "2026-11-28T22:10:54.056947+00:00",
+              "renderedVersion": "70b6099562ff145a7a4912e51b0259336ea3fe98fba4153cb37974b42f8b9604"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:27.458271+00:00",
+              "renderedVersion": "70b6099562ff145a7a4912e51b0259336ea3fe98fba4153cb37974b42f8b9604",
+              "sourceVersion": "2f9071e504d9956fc4700eb3dc71d10c16336ef18d0b131b4956506b47a3c4d7"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/A018.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/A018.json"
         }
       ]
     },
@@ -5519,6 +5669,36 @@
           },
           "technicalSha256": "108c9abca36dba4db0744366d10901b217bad4b6824b34d0bac9b407b5e67585",
           "layoutEvidence": "layout/A041/848581da1f96b347-5af2621db0bf-108c9abca36d.json"
+        },
+        {
+          "sourceSha256": "973a62d6ca991ddee9f528741cd9e119c6db40cbfe95dc71d63aa3f7a6e03184",
+          "renderedSha256": "eea562775e6637bf52e064a248119d3ca46122bc1cd4a11de1564e620eab25fc",
+          "technicalSha256": "a1b06bfbfb3afc09817076b5175d2d7cb3ca86f6665c5a20a73b2ccb81fd5298",
+          "timestamp": "2026-11-28T22:19:12.958012+00:00",
+          "words": 1250,
+          "route": "/articles/online-only-dealer-fca-application",
+          "verdict": "accepted",
+          "dealerRead": "Verified the FCA online-journey, motor-dealer application and credit-broker sources. Read the screen-to-broker tests and the new staff-completion sentence in its original online-journey context. The link goes to the additional actions considered on A15.",
+          "sources": "Verified the FCA online-journey, motor-dealer application and credit-broker sources. Read the screen-to-broker tests and the new staff-completion sentence in its original online-journey context. The link goes to the additional actions considered on A15.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:10:12.889780+00:00",
+              "renderedVersion": "28da152161d20dc52320306960db893778a614670ca4fca398eb4162c043a852"
+            },
+            {
+              "atUTC": "2026-11-28T22:10:54.194315+00:00",
+              "renderedVersion": "eea562775e6637bf52e064a248119d3ca46122bc1cd4a11de1564e620eab25fc"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:27.704020+00:00",
+              "renderedVersion": "eea562775e6637bf52e064a248119d3ca46122bc1cd4a11de1564e620eab25fc",
+              "sourceVersion": "973a62d6ca991ddee9f528741cd9e119c6db40cbfe95dc71d63aa3f7a6e03184"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/A041.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/A041.json"
         }
       ]
     },
@@ -5852,6 +6032,36 @@
           },
           "technicalSha256": "fa33eb65234b43520aa42689160046d2c734487558edc74024cc368f307ade79",
           "layoutEvidence": "layout/A048/6c23257740d6730f-429ec74ddac9-fa33eb65234b.json"
+        },
+        {
+          "sourceSha256": "45234715f771575f9e56a13a62a4d7dcd2385cfc2b218917b8b14b17b1f989d9",
+          "renderedSha256": "3b2ef66d62f16b83cb2f87a26fb1b430596cbb17a6ca859cc8574704b74b4861",
+          "technicalSha256": "a01605f5e4f24cea8975d82a46a1c73e8e2e6e3725ace7d03b23f59682dee284",
+          "timestamp": "2026-11-28T22:19:12.129504+00:00",
+          "words": 1185,
+          "route": "/articles/dealer-fca-case-officer-interview",
+          "verdict": "accepted",
+          "dealerRead": "Reviewed applicant and senior-manager guidance on questions, meetings and preparation. The new link is placed where a rehearsal exposes contradictory paperwork and points to the related purchasing decision. Existing interview-preparation service scope is supported by 009's service.",
+          "sources": "Reviewed applicant and senior-manager guidance on questions, meetings and preparation. The new link is placed where a rehearsal exposes contradictory paperwork and points to the related purchasing decision. Existing interview-preparation service scope is supported by 009's service.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:10:12.058232+00:00",
+              "renderedVersion": "10858045a9c2730e84b1492a042f2706e12172f1e21ab92f359eed311cdc1016"
+            },
+            {
+              "atUTC": "2026-11-28T22:10:53.441915+00:00",
+              "renderedVersion": "3b2ef66d62f16b83cb2f87a26fb1b430596cbb17a6ca859cc8574704b74b4861"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:26.504087+00:00",
+              "renderedVersion": "3b2ef66d62f16b83cb2f87a26fb1b430596cbb17a6ca859cc8574704b74b4861",
+              "sourceVersion": "45234715f771575f9e56a13a62a4d7dcd2385cfc2b218917b8b14b17b1f989d9"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/A048.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/A048.json"
         }
       ]
     },
@@ -5899,6 +6109,36 @@
           },
           "technicalSha256": "0eb96b5e6937ec9f82da69cdcdbfd11d70fad3dffeb1af01d51833d985b450c6",
           "layoutEvidence": "layout/A049/ee783dfb97252dac-5eb290ed1da2-0eb96b5e6937.json"
+        },
+        {
+          "sourceSha256": "fbff0d5c90c9f7dfc0a73d2561530e4280342b3503e8cfa9e8e5b2a85a3bb900",
+          "renderedSha256": "e2807df456b5ce8fe33d5c6f18fec256a84940a317381a58841366abe2a1b4ef",
+          "technicalSha256": "16d7828c3c1af2f45a0b2552bdb30a92039bf27576c3b6f432c6855bb39a55b3",
+          "timestamp": "2026-11-28T22:19:12.454730+00:00",
+          "words": 1171,
+          "route": "/articles/adequate-resources-small-dealer",
+          "verdict": "accepted",
+          "dealerRead": "Recalculated the cash stress illustration, checked COND 2.4 and FSMA Sch 6 and reopened the new paragraph pointing an established dealership to the first-finance forecast. The example's figures do not purport to be a minimum capital requirement.",
+          "sources": "Recalculated the cash stress illustration, checked COND 2.4 and FSMA Sch 6 and reopened the new paragraph pointing an established dealership to the first-finance forecast. The example's figures do not purport to be a minimum capital requirement.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:10:12.416163+00:00",
+              "renderedVersion": "6438d21e9f27a516de43a43640106e68f633f3b49c01c731c9f28e87dfda7dd1"
+            },
+            {
+              "atUTC": "2026-11-28T22:10:53.735127+00:00",
+              "renderedVersion": "e2807df456b5ce8fe33d5c6f18fec256a84940a317381a58841366abe2a1b4ef"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:27.001760+00:00",
+              "renderedVersion": "e2807df456b5ce8fe33d5c6f18fec256a84940a317381a58841366abe2a1b4ef",
+              "sourceVersion": "fbff0d5c90c9f7dfc0a73d2561530e4280342b3503e8cfa9e8e5b2a85a3bb900"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/A049.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/A049.json"
         }
       ]
     },
@@ -7108,6 +7348,36 @@
           },
           "technicalSha256": "2d12aed0317c3c2bf5ebf164eed95d09ff68601f6396e2f178b1532dd8ea8ecb",
           "layoutEvidence": "layout/A081/db42b261294f20fd-1ce97d7eab6f-2d12aed0317c.json"
+        },
+        {
+          "sourceSha256": "e7ec6fb9c0e6171d6f6fffc877cd17f82b01dcf94dd5a2e36c3087d1636a9f94",
+          "renderedSha256": "1eb9922999c17b896782307f8db2062ea90902bbf780ec55faa6b550a1bd5d4f",
+          "technicalSha256": "32306d8728d4c536cfebe84a4e8d57bd1e6711b675ce3cb46ef9b0eb2ae96ed6",
+          "timestamp": "2026-11-28T22:19:12.635679+00:00",
+          "words": 1519,
+          "route": "/articles/remote-dealer-finance-applications",
+          "verdict": "accepted",
+          "dealerRead": "Checked CONC 2.7/4.2 scope, the consumer-hire/DPC exclusions, CCA s66A and CCR regulations 29 and 38. The new delivery-versus-selling link qualifies the facts of a formerly remote enquiry and does not confuse distance and doorstep rules.",
+          "sources": "Checked CONC 2.7/4.2 scope, the consumer-hire/DPC exclusions, CCA s66A and CCR regulations 29 and 38. The new delivery-versus-selling link qualifies the facts of a formerly remote enquiry and does not confuse distance and doorstep rules.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:10:12.584098+00:00",
+              "renderedVersion": "5b76aceb003dae47bdd17e74488da9e4ec1de1a96ee2239db55eac3a5812ae62"
+            },
+            {
+              "atUTC": "2026-11-28T22:10:53.905004+00:00",
+              "renderedVersion": "1eb9922999c17b896782307f8db2062ea90902bbf780ec55faa6b550a1bd5d4f"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:27.228395+00:00",
+              "renderedVersion": "1eb9922999c17b896782307f8db2062ea90902bbf780ec55faa6b550a1bd5d4f",
+              "sourceVersion": "e7ec6fb9c0e6171d6f6fffc877cd17f82b01dcf94dd5a2e36c3087d1636a9f94"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/A081.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/A081.json"
         }
       ]
     },
@@ -8805,6 +9075,1355 @@
           "layoutEvidence": "layout/A119/6a4789f0d84f6b5e-6eb317a23adc-86d0d0f79770.json"
         }
       ]
+    },
+    "A01": {
+      "title": "How many approved persons does a limited-permission motor dealer need for its first FCA application?",
+      "route": "/articles/first-dealer-application-how-many-approved-persons",
+      "history": [
+        {
+          "sourceSha256": "0743a67ac10d7e0ea897e9e96704f5662be62f5e65717834631967e20ec8e4c5",
+          "renderedSha256": "341af41ae273f618c9e0248ac8d89a1f650bdfa7ce640f93ee918a251b8b77c9",
+          "technicalSha256": "cfcf9db8742d9ffd60140c6a3d8af7a137b098e56fcf56242cf5a2cf5f6051de",
+          "timestamp": "2026-11-28T22:19:09.425288+00:00",
+          "words": 1432,
+          "route": "/articles/first-dealer-application-how-many-approved-persons",
+          "verdict": "accepted",
+          "dealerRead": "Checked SUP 10C.6, the SYSC 4.4 allocation table and sole-regulated-firm categorisation. Ordinary standalone firm, joint chief executives and the sole-trader employee/certification exceptions are separated. The first appointment is distinguished from replacing an incumbent.",
+          "sources": "SUP 10C.6; SYSC 4.4.5R table; FCA solo-firm categorisation.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:09:01.392475+00:00",
+              "renderedVersion": "5cf64a174ff89284466581744624d539ab518e302e5e81a60ef235b0089dfd28"
+            },
+            {
+              "atUTC": "2026-11-28T22:14:20.688236+00:00",
+              "renderedVersion": "341af41ae273f618c9e0248ac8d89a1f650bdfa7ce640f93ee918a251b8b77c9"
+            },
+            {
+              "atUTC": "2026-11-28T22:15:41.390043+00:00",
+              "renderedVersion": "341af41ae273f618c9e0248ac8d89a1f650bdfa7ce640f93ee918a251b8b77c9",
+              "sourceVersion": "0743a67ac10d7e0ea897e9e96704f5662be62f5e65717834631967e20ec8e4c5"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:15.313230+00:00",
+              "renderedVersion": "341af41ae273f618c9e0248ac8d89a1f650bdfa7ce640f93ee918a251b8b77c9",
+              "sourceVersion": "0743a67ac10d7e0ea897e9e96704f5662be62f5e65717834631967e20ec8e4c5"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/A01.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/A01.json"
+        },
+        {
+          "sourceSha256": "d0ffe2df91ea6d772752ad23d3228adecc77b4d35402f9262c6fe66142156d2c",
+          "renderedSha256": "40757bb16a7755e09b18b7caf43bb37905f9014073b64977d7eae0d78906e18c",
+          "technicalSha256": "b111248e76466de839ce28d6a864f73b8c898496a3fd4526efe9f5b435a542d4",
+          "timestamp": "2026-11-28T22:58:25.631571+00:00",
+          "words": 1432,
+          "route": "/articles/first-dealer-application-how-many-approved-persons",
+          "verdict": "accepted",
+          "dealerRead": "Independent date-only release recheck of the rendered article. The accepted editorial reading is recorded in the preceding version.",
+          "sources": "SUP 10C.6; SYSC 4.4.5R table; FCA solo-firm categorisation.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:19:09.425288+00:00",
+              "sourceVersion": "0743a67ac10d7e0ea897e9e96704f5662be62f5e65717834631967e20ec8e4c5",
+              "renderedVersion": "341af41ae273f618c9e0248ac8d89a1f650bdfa7ce640f93ee918a251b8b77c9"
+            }
+          ],
+          "recheck": "Visible update date, Article datePublished/dateModified and both sitemap lastmod values agree. Source and rendered comparisons preserve the previously reviewed editorial body and links.",
+          "evidence": "authorisation-2026-11-28/release-stamp/pages/A01.json",
+          "independentReview": "authorisation-2026-11-28/release-stamp/independent-date-review.json",
+          "layoutEvidence": "authorisation-2026-11-28/release-stamp/pages/A01.json"
+        }
+      ]
+    },
+    "A02": {
+      "title": "Should the dealer principal or sales manager be named on our first FCA application?",
+      "route": "/articles/dealer-principal-or-sales-manager-fca-application",
+      "history": [
+        {
+          "sourceSha256": "28b12f18085af087d019f880088f303be4c4e278588d3ab32f9fc2a8b9a40bfd",
+          "renderedSha256": "8a2a11eeacde86c5a74a43d6945b549019becb714c225a7a7bc3c21f42c1d62d",
+          "technicalSha256": "8c4da9100830930ad734baa4773f82da686bf48ee97a593bcd918556adde2298",
+          "timestamp": "2026-11-28T22:19:09.591495+00:00",
+          "words": 1423,
+          "route": "/articles/dealer-principal-or-sales-manager-fca-application",
+          "verdict": "accepted",
+          "dealerRead": "Checked the chief-executive starting allocation and separate administrative contact, day-to-day operator and approved manager. The case identifies actual decision and stop powers and avoids treating a title as sufficient for SMF29. Group exceptions acknowledged.",
+          "sources": "SYSC 4.4.5R table; SUP 10C limited scope function.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:02:28.184799+00:00",
+              "renderedVersion": "2f1a3d998e403e2b14c7df09498f0cc6ce4d93239f573c09336576df2b6787a7"
+            },
+            {
+              "atUTC": "2026-11-28T22:09:01.532451+00:00",
+              "renderedVersion": "2f1a3d998e403e2b14c7df09498f0cc6ce4d93239f573c09336576df2b6787a7"
+            },
+            {
+              "atUTC": "2026-11-28T22:14:20.833046+00:00",
+              "renderedVersion": "8a2a11eeacde86c5a74a43d6945b549019becb714c225a7a7bc3c21f42c1d62d"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:15.522562+00:00",
+              "renderedVersion": "8a2a11eeacde86c5a74a43d6945b549019becb714c225a7a7bc3c21f42c1d62d",
+              "sourceVersion": "28b12f18085af087d019f880088f303be4c4e278588d3ab32f9fc2a8b9a40bfd"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/A02.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/A02.json"
+        },
+        {
+          "sourceSha256": "13e17974ffffbcda476927b4a48e805ad8c7f3840c15c947ae64c65c2a07438c",
+          "renderedSha256": "fb8b1627f261602e823bb8bc89d9999ee297a3146c72e66de99d69e5f85acb19",
+          "technicalSha256": "c271a412a855844abef9a3ec45ff39ff89a1c7114a598fa2ffcb07ae1f50c458",
+          "timestamp": "2026-11-28T22:58:25.814187+00:00",
+          "words": 1423,
+          "route": "/articles/dealer-principal-or-sales-manager-fca-application",
+          "verdict": "accepted",
+          "dealerRead": "Independent date-only release recheck of the rendered article. The accepted editorial reading is recorded in the preceding version.",
+          "sources": "SYSC 4.4.5R table; SUP 10C limited scope function.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:19:09.591495+00:00",
+              "sourceVersion": "28b12f18085af087d019f880088f303be4c4e278588d3ab32f9fc2a8b9a40bfd",
+              "renderedVersion": "8a2a11eeacde86c5a74a43d6945b549019becb714c225a7a7bc3c21f42c1d62d"
+            }
+          ],
+          "recheck": "Visible update date, Article datePublished/dateModified and both sitemap lastmod values agree. Source and rendered comparisons preserve the previously reviewed editorial body and links.",
+          "evidence": "authorisation-2026-11-28/release-stamp/pages/A02.json",
+          "independentReview": "authorisation-2026-11-28/release-stamp/independent-date-review.json",
+          "layoutEvidence": "authorisation-2026-11-28/release-stamp/pages/A02.json"
+        }
+      ]
+    },
+    "A03": {
+      "title": "We’ve sold cars for five years. What figures belong in our first FCA finance forecast?",
+      "route": "/articles/first-finance-forecast-established-dealership",
+      "history": [
+        {
+          "sourceSha256": "91e43b7e4ae1980c9ecb906cdf2e467fafac8c658339cb2b83b07a1059cf4cb2",
+          "renderedSha256": "aff3327517ff1898726801773d5e4b3dec5e0414cd5d0d97054cba58d24558c1",
+          "technicalSha256": "c34b11ea73320f946fc8077fbd2743e1569ef9e7949a4803ca0e4d0822a241d6",
+          "timestamp": "2026-11-28T22:19:09.753870+00:00",
+          "words": 1465,
+          "route": "/articles/first-finance-forecast-established-dealership",
+          "verdict": "accepted",
+          "dealerRead": "Recalculated the worked forecast and checked the source-led cash timings against the FCA financial information and motor-dealer supporting material. Historic whole-firm sales and untested conversion and commission assumptions are identified. Confirmed launch condition in the revised FAQ.",
+          "sources": "Recalculated the worked forecast and checked the source-led cash timings against the FCA financial information and motor-dealer supporting material. Historic whole-firm sales and untested conversion and commission assumptions are identified. Confirmed launch condition in the revised FAQ.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:02:28.318258+00:00",
+              "renderedVersion": "976260702a7d54d39fb5f328a6cf2a271b00bd49ea796a3d4388b624040fa499"
+            },
+            {
+              "atUTC": "2026-11-28T22:09:01.661382+00:00",
+              "renderedVersion": "fe8a9de2a864a990eb4504b385d9b281124fbefc2f2b958bd6a1c3a0bde7b24c"
+            },
+            {
+              "atUTC": "2026-11-28T22:16:05.180829+00:00",
+              "renderedVersion": "aff3327517ff1898726801773d5e4b3dec5e0414cd5d0d97054cba58d24558c1",
+              "sourceVersion": "91e43b7e4ae1980c9ecb906cdf2e467fafac8c658339cb2b83b07a1059cf4cb2"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:15.719932+00:00",
+              "renderedVersion": "aff3327517ff1898726801773d5e4b3dec5e0414cd5d0d97054cba58d24558c1",
+              "sourceVersion": "91e43b7e4ae1980c9ecb906cdf2e467fafac8c658339cb2b83b07a1059cf4cb2"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/A03.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/A03.json"
+        },
+        {
+          "sourceSha256": "9ef140c735b52e5f29978b903845deead9677b8ccb1316aca3de6d6f2440e68f",
+          "renderedSha256": "ee830a4a35cad549cd5f8af16a220bf042ce1bb4e0405c0efb340975e85a06c2",
+          "technicalSha256": "71b650c7e9564691fa02aa56bd4d9ac3e0c0bbbf175b8ce8430e84712ce109ad",
+          "timestamp": "2026-11-28T22:58:25.982065+00:00",
+          "words": 1465,
+          "route": "/articles/first-finance-forecast-established-dealership",
+          "verdict": "accepted",
+          "dealerRead": "Independent date-only release recheck of the rendered article. The accepted editorial reading is recorded in the preceding version.",
+          "sources": "Recalculated the worked forecast and checked the source-led cash timings against the FCA financial information and motor-dealer supporting material. Historic whole-firm sales and untested conversion and commission assumptions are identified. Confirmed launch condition in the revised FAQ.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:19:09.753870+00:00",
+              "sourceVersion": "91e43b7e4ae1980c9ecb906cdf2e467fafac8c658339cb2b83b07a1059cf4cb2",
+              "renderedVersion": "aff3327517ff1898726801773d5e4b3dec5e0414cd5d0d97054cba58d24558c1"
+            }
+          ],
+          "recheck": "Visible update date, Article datePublished/dateModified and both sitemap lastmod values agree. Source and rendered comparisons preserve the previously reviewed editorial body and links.",
+          "evidence": "authorisation-2026-11-28/release-stamp/pages/A03.json",
+          "independentReview": "authorisation-2026-11-28/release-stamp/independent-date-review.json",
+          "layoutEvidence": "authorisation-2026-11-28/release-stamp/pages/A03.json"
+        }
+      ]
+    },
+    "A04": {
+      "title": "Our dealership is funded by a director’s loan. How do we evidence the money for our FCA application?",
+      "route": "/articles/directors-loan-fca-application-source-of-funds",
+      "history": [
+        {
+          "sourceSha256": "f8450322436d8532995fdb9f3dfc994a18418df1761c75534f8303ac1f8a586f",
+          "renderedSha256": "0c47898a00c28be857c0a89b112c3fe101abe4b2ecaf5eca3bf685d6a0205443",
+          "technicalSha256": "d679c529072a309e2130ad4772814b1f8896b38e35b29da629c891302e4e35c1",
+          "timestamp": "2026-11-28T22:19:09.927661+00:00",
+          "words": 1487,
+          "route": "/articles/directors-loan-fca-application-source-of-funds",
+          "verdict": "accepted",
+          "dealerRead": "Traced lender/source to transfer, ledger, genuine loan terms and resources. The examples avoid a universal personal-bank-record requirement or treating a director's loan as share capital. Checked FCA financial guidance and GOV.UK director-loan records.",
+          "sources": "Traced lender/source to transfer, ledger, genuine loan terms and resources. The examples avoid a universal personal-bank-record requirement or treating a director's loan as share capital. Checked FCA financial guidance and GOV.UK director-loan records.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:02:28.457658+00:00",
+              "renderedVersion": "0858943549309cb6534bbe8ce021cb276ae2c6982cd0c03c4c6ca4a9effcfb10"
+            },
+            {
+              "atUTC": "2026-11-28T22:09:01.801256+00:00",
+              "renderedVersion": "0858943549309cb6534bbe8ce021cb276ae2c6982cd0c03c4c6ca4a9effcfb10"
+            },
+            {
+              "atUTC": "2026-11-28T22:16:05.370712+00:00",
+              "renderedVersion": "0c47898a00c28be857c0a89b112c3fe101abe4b2ecaf5eca3bf685d6a0205443",
+              "sourceVersion": "f8450322436d8532995fdb9f3dfc994a18418df1761c75534f8303ac1f8a586f"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:15.913181+00:00",
+              "renderedVersion": "0c47898a00c28be857c0a89b112c3fe101abe4b2ecaf5eca3bf685d6a0205443",
+              "sourceVersion": "f8450322436d8532995fdb9f3dfc994a18418df1761c75534f8303ac1f8a586f"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/A04.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/A04.json"
+        },
+        {
+          "sourceSha256": "c74364ac2a3aded4f04408b565ec53ae4c03407bdcfac15697445c4698edc534",
+          "renderedSha256": "3728e6d2fb8624d259190991dc21415699898241055f4897d310cd5235970b1a",
+          "technicalSha256": "b04e69791245e150fd9a86d91306b13331ff88a2538a0f28dd325c1abf9f7063",
+          "timestamp": "2026-11-28T22:58:26.159241+00:00",
+          "words": 1487,
+          "route": "/articles/directors-loan-fca-application-source-of-funds",
+          "verdict": "accepted",
+          "dealerRead": "Independent date-only release recheck of the rendered article. The accepted editorial reading is recorded in the preceding version.",
+          "sources": "Traced lender/source to transfer, ledger, genuine loan terms and resources. The examples avoid a universal personal-bank-record requirement or treating a director's loan as share capital. Checked FCA financial guidance and GOV.UK director-loan records.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:19:09.927661+00:00",
+              "sourceVersion": "f8450322436d8532995fdb9f3dfc994a18418df1761c75534f8303ac1f8a586f",
+              "renderedVersion": "0c47898a00c28be857c0a89b112c3fe101abe4b2ecaf5eca3bf685d6a0205443"
+            }
+          ],
+          "recheck": "Visible update date, Article datePublished/dateModified and both sitemap lastmod values agree. Source and rendered comparisons preserve the previously reviewed editorial body and links.",
+          "evidence": "authorisation-2026-11-28/release-stamp/pages/A04.json",
+          "independentReview": "authorisation-2026-11-28/release-stamp/independent-date-review.json",
+          "layoutEvidence": "authorisation-2026-11-28/release-stamp/pages/A04.json"
+        }
+      ]
+    },
+    "A05": {
+      "title": "What should a two-person motor dealership put in its FCA compliance monitoring plan?",
+      "route": "/articles/two-person-dealer-compliance-monitoring-plan",
+      "history": [
+        {
+          "sourceSha256": "7a961b31db14fa255ca045550970d6b639254fd755c515ff378317662bf40128",
+          "renderedSha256": "56399b2b78925b8ecdcb43e7a188aabec5dc6394f38734be4f6cefe701dce36b",
+          "technicalSha256": "e2bef53431b97c087577865d1d30d4f7df417e7f34bf151688a7da02a09effc7",
+          "timestamp": "2026-11-28T22:19:10.103539+00:00",
+          "words": 1542,
+          "route": "/articles/two-person-dealer-compliance-monitoring-plan",
+          "verdict": "accepted",
+          "dealerRead": "Reviewed the two-person roster, risk-based samples, evidence, closure and repeat checks against FCA supporting-material expectations and the credit-broker Duty letter. The suggested intervals and examples are proportionate guidance; they are not presented as compulsory frequencies.",
+          "sources": "Reviewed the two-person roster, risk-based samples, evidence, closure and repeat checks against FCA supporting-material expectations and the credit-broker Duty letter. The suggested intervals and examples are proportionate guidance; they are not presented as compulsory frequencies.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:04:25.924999+00:00",
+              "renderedVersion": "74b80747dd8455e14211751da2a3df10aaab565f366c39261341b9368d766bc8"
+            },
+            {
+              "atUTC": "2026-11-28T22:09:01.925102+00:00",
+              "renderedVersion": "08797faf1f84a3f2cb286b28a4be2b844f68148c6cc95f3b955ad5cf7f9f95e0"
+            },
+            {
+              "atUTC": "2026-11-28T22:16:05.536610+00:00",
+              "renderedVersion": "56399b2b78925b8ecdcb43e7a188aabec5dc6394f38734be4f6cefe701dce36b",
+              "sourceVersion": "7a961b31db14fa255ca045550970d6b639254fd755c515ff378317662bf40128"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:16.121360+00:00",
+              "renderedVersion": "56399b2b78925b8ecdcb43e7a188aabec5dc6394f38734be4f6cefe701dce36b",
+              "sourceVersion": "7a961b31db14fa255ca045550970d6b639254fd755c515ff378317662bf40128"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/A05.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/A05.json"
+        },
+        {
+          "sourceSha256": "50725eca7223810ce3460d1901f37a6c5485b4a8eb0d13fb5f8b850a04bf19d0",
+          "renderedSha256": "6a6beb89b740d4086c676bf3fc17b2156c4545cefac9329dca7a5c90dac06bd5",
+          "technicalSha256": "c1b545eb808196c3849c8728491cdaf6f3e5baa573533b306206fcea8a6d2586",
+          "timestamp": "2026-11-28T22:58:26.345478+00:00",
+          "words": 1542,
+          "route": "/articles/two-person-dealer-compliance-monitoring-plan",
+          "verdict": "accepted",
+          "dealerRead": "Independent date-only release recheck of the rendered article. The accepted editorial reading is recorded in the preceding version.",
+          "sources": "Reviewed the two-person roster, risk-based samples, evidence, closure and repeat checks against FCA supporting-material expectations and the credit-broker Duty letter. The suggested intervals and examples are proportionate guidance; they are not presented as compulsory frequencies.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:19:10.103539+00:00",
+              "sourceVersion": "7a961b31db14fa255ca045550970d6b639254fd755c515ff378317662bf40128",
+              "renderedVersion": "56399b2b78925b8ecdcb43e7a188aabec5dc6394f38734be4f6cefe701dce36b"
+            }
+          ],
+          "recheck": "Visible update date, Article datePublished/dateModified and both sitemap lastmod values agree. Source and rendered comparisons preserve the previously reviewed editorial body and links.",
+          "evidence": "authorisation-2026-11-28/release-stamp/pages/A05.json",
+          "independentReview": "authorisation-2026-11-28/release-stamp/independent-date-review.json",
+          "layoutEvidence": "authorisation-2026-11-28/release-stamp/pages/A05.json"
+        }
+      ]
+    },
+    "A06": {
+      "title": "Consumer Duty for Motor Dealers: Outcomes and Practical Checks",
+      "route": "/consumer-duty-motor-dealers",
+      "history": [
+        {
+          "sourceSha256": "2a564af2f855b51aed2d2a4e551f3b27cbc1fb40ef33dabae6e1701a6770212a",
+          "renderedSha256": "57bb609a1bc2ae48e587a3c49f104ec23ade42eb390e43e8ff1b1a6f5f866dfb",
+          "technicalSha256": "16d811fcc9b9eaa381b70a28046016e801b5e33199f33e195c38d05d1cd2fca8",
+          "timestamp": "2026-11-28T22:19:10.279013+00:00",
+          "words": 1218,
+          "route": "/consumer-duty-motor-dealers",
+          "verdict": "accepted",
+          "dealerRead": "Read the complete Consumer Duty guide and new forecourt exercise. FG21/1 and the broker Duty letter support flexible channels, staff capability and monitoring. The illustrative companion is not presumed authorised; the firm checks privacy, practical support and whether the chosen adjustment worked.",
+          "sources": "Read the complete Consumer Duty guide and new forecourt exercise. FG21/1 and the broker Duty letter support flexible channels, staff capability and monitoring. The illustrative companion is not presumed authorised; the firm checks privacy, practical support and whether the chosen adjustment worked.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T21:54:52.172220+00:00",
+              "renderedVersion": "7759c9e7d1521d80d8088e3b621fd01ecd9222632c581582b99c5f6d294e96e2"
+            },
+            {
+              "atUTC": "2026-11-28T22:10:12.527973+00:00",
+              "renderedVersion": "62c117b99157b0593d8180c42007c1719aef77d727295d02248966a458febcdb"
+            },
+            {
+              "atUTC": "2026-11-28T22:14:21.193475+00:00",
+              "renderedVersion": "7f0a778ecdaa4cf16ae35314e8ca59382a69c38af06cb96610854337138db7dc"
+            },
+            {
+              "atUTC": "2026-11-28T22:15:41.875774+00:00",
+              "renderedVersion": "7f0a778ecdaa4cf16ae35314e8ca59382a69c38af06cb96610854337138db7dc",
+              "sourceVersion": "49bc8b6486b183dfee1600b8e9cc6f22894f6b6e42d90c783bc95b37040904c0"
+            },
+            {
+              "atUTC": "2026-11-28T22:16:06.280038+00:00",
+              "renderedVersion": "57bb609a1bc2ae48e587a3c49f104ec23ade42eb390e43e8ff1b1a6f5f866dfb",
+              "sourceVersion": "2a564af2f855b51aed2d2a4e551f3b27cbc1fb40ef33dabae6e1701a6770212a"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:16.330879+00:00",
+              "renderedVersion": "57bb609a1bc2ae48e587a3c49f104ec23ade42eb390e43e8ff1b1a6f5f866dfb",
+              "sourceVersion": "2a564af2f855b51aed2d2a4e551f3b27cbc1fb40ef33dabae6e1701a6770212a"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/A06.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/A06.json"
+        }
+      ]
+    },
+    "A07": {
+      "title": "Our broker hosts the finance form and our agency runs the website. What goes in the outsourcing policy?",
+      "route": "/articles/broker-hosted-form-web-agency-outsourcing-policy",
+      "history": [
+        {
+          "sourceSha256": "a76d676e2a4e1976548a7048a74eb0415e37c2fe3a7a1d800e94cc495427c737",
+          "renderedSha256": "74ec8f43ded1a04fab7130554e30f1cb4eeb0334c06e557570b96eeed55dcfc3",
+          "technicalSha256": "ea5c8ceb09e2b64bc7b2565af3e5f84597a256c96174ca3c08f452b321476d60",
+          "timestamp": "2026-11-28T22:19:10.453889+00:00",
+          "words": 1476,
+          "route": "/articles/broker-hosted-form-web-agency-outsourcing-policy",
+          "verdict": "accepted",
+          "dealerRead": "Checked broker-form versus agency access, the real provider relationship and the dealership's controls against FCA outsourcing guidance and its consumer-credit application evidence. No assertion that every supplier is material outsourcing or subject to the same notification rules.",
+          "sources": "Checked broker-form versus agency access, the real provider relationship and the dealership's controls against FCA outsourcing guidance and its consumer-credit application evidence. No assertion that every supplier is material outsourcing or subject to the same notification rules.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:09:02.056823+00:00",
+              "renderedVersion": "1e11c06e2a4279c68a2bbd03e7b7a6f47fd0ecec007c85bbc84eed28e599527e"
+            },
+            {
+              "atUTC": "2026-11-28T22:16:05.701524+00:00",
+              "renderedVersion": "74ec8f43ded1a04fab7130554e30f1cb4eeb0334c06e557570b96eeed55dcfc3",
+              "sourceVersion": "a76d676e2a4e1976548a7048a74eb0415e37c2fe3a7a1d800e94cc495427c737"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:16.566046+00:00",
+              "renderedVersion": "74ec8f43ded1a04fab7130554e30f1cb4eeb0334c06e557570b96eeed55dcfc3",
+              "sourceVersion": "a76d676e2a4e1976548a7048a74eb0415e37c2fe3a7a1d800e94cc495427c737"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/A07.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/A07.json"
+        },
+        {
+          "sourceSha256": "313a29ef630f75b6ed71cd2a600958f23fd63ec8c223dd58cf1f4dd2010052d4",
+          "renderedSha256": "a612343adf01ac3918030e8cd113e25f109b3479dc34baa1030675cc75e1c110",
+          "technicalSha256": "ef5c9266af7739e3ec916ed64aacb64ccf96b6646578e64fca5fe78a047ee3cb",
+          "timestamp": "2026-11-28T22:58:26.725368+00:00",
+          "words": 1476,
+          "route": "/articles/broker-hosted-form-web-agency-outsourcing-policy",
+          "verdict": "accepted",
+          "dealerRead": "Independent date-only release recheck of the rendered article. The accepted editorial reading is recorded in the preceding version.",
+          "sources": "Checked broker-form versus agency access, the real provider relationship and the dealership's controls against FCA outsourcing guidance and its consumer-credit application evidence. No assertion that every supplier is material outsourcing or subject to the same notification rules.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:19:10.453889+00:00",
+              "sourceVersion": "a76d676e2a4e1976548a7048a74eb0415e37c2fe3a7a1d800e94cc495427c737",
+              "renderedVersion": "74ec8f43ded1a04fab7130554e30f1cb4eeb0334c06e557570b96eeed55dcfc3"
+            }
+          ],
+          "recheck": "Visible update date, Article datePublished/dateModified and both sitemap lastmod values agree. Source and rendered comparisons preserve the previously reviewed editorial body and links.",
+          "evidence": "authorisation-2026-11-28/release-stamp/pages/A07.json",
+          "independentReview": "authorisation-2026-11-28/release-stamp/independent-date-review.json",
+          "layoutEvidence": "authorisation-2026-11-28/release-stamp/pages/A07.json"
+        }
+      ]
+    },
+    "A08": {
+      "title": "Who signs off finance adverts when the web agency and dealership staff can both publish?",
+      "route": "/articles/who-signs-off-dealer-finance-adverts",
+      "history": [
+        {
+          "sourceSha256": "ed8f5d866213f7c60841361593abbd6d4605963707616d018c65f5ae94c1b7b4",
+          "renderedSha256": "b48ab6e9eb62e90778efee48af38aeba524f0b9e5be3d5095025d1b4a3911c86",
+          "technicalSha256": "fe616072224fea43952b0f94d7afc2cebb126950c6aefc5fcc72a805452b3d5b",
+          "timestamp": "2026-11-28T22:19:10.628841+00:00",
+          "words": 1430,
+          "route": "/articles/who-signs-off-dealer-finance-adverts",
+          "verdict": "accepted",
+          "dealerRead": "The sign-off exercise separates publishing access, an internal check and statutory section 21 approval. Checked FSMA s21, FCA promotions and CONC 3. The agency and staff cannot rely on permission to edit a website as an approval. The firm retains ownership of takedown and the evidence trail.",
+          "sources": "FSMA s21, CONC 3, FCA approval gateway guidance.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:04:26.084481+00:00",
+              "renderedVersion": "6541446fb61c392b23a4edda4578431b026840d5d1f6805dcf61006c6d48ba81"
+            },
+            {
+              "atUTC": "2026-11-28T22:09:02.177280+00:00",
+              "renderedVersion": "f44c1682d26c0fe7e726ce38a2a2c7f1b81d17714833b420f2c9dda456e0f3bd"
+            },
+            {
+              "atUTC": "2026-11-28T22:16:05.876044+00:00",
+              "renderedVersion": "b48ab6e9eb62e90778efee48af38aeba524f0b9e5be3d5095025d1b4a3911c86",
+              "sourceVersion": "ed8f5d866213f7c60841361593abbd6d4605963707616d018c65f5ae94c1b7b4"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:24.779942+00:00",
+              "renderedVersion": "b48ab6e9eb62e90778efee48af38aeba524f0b9e5be3d5095025d1b4a3911c86",
+              "sourceVersion": "ed8f5d866213f7c60841361593abbd6d4605963707616d018c65f5ae94c1b7b4"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/A08.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/A08.json"
+        },
+        {
+          "sourceSha256": "8ef0f26ccc44543cfc1a12dce00b4ae15b66d5b27453866f85e81e42637241c4",
+          "renderedSha256": "76f3d08f6f18472722728d73c7b0cba65cef9b2c7031e8e547b24737e9db018a",
+          "technicalSha256": "6bfbf23dcc599a7bf1dc886af2333532ca52cc62082d16c38c751dd5c42ded86",
+          "timestamp": "2026-11-28T22:58:26.915212+00:00",
+          "words": 1430,
+          "route": "/articles/who-signs-off-dealer-finance-adverts",
+          "verdict": "accepted",
+          "dealerRead": "Independent date-only release recheck of the rendered article. The accepted editorial reading is recorded in the preceding version.",
+          "sources": "FSMA s21, CONC 3, FCA approval gateway guidance.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:19:10.628841+00:00",
+              "sourceVersion": "ed8f5d866213f7c60841361593abbd6d4605963707616d018c65f5ae94c1b7b4",
+              "renderedVersion": "b48ab6e9eb62e90778efee48af38aeba524f0b9e5be3d5095025d1b4a3911c86"
+            }
+          ],
+          "recheck": "Visible update date, Article datePublished/dateModified and both sitemap lastmod values agree. Source and rendered comparisons preserve the previously reviewed editorial body and links.",
+          "evidence": "authorisation-2026-11-28/release-stamp/pages/A08.json",
+          "independentReview": "authorisation-2026-11-28/release-stamp/independent-date-review.json",
+          "layoutEvidence": "authorisation-2026-11-28/release-stamp/pages/A08.json"
+        }
+      ]
+    },
+    "A09": {
+      "title": "The lender handles finance complaints. What complaints procedure does our dealership still need?",
+      "route": "/articles/dealer-complaints-procedure-when-lender-handles-finance",
+      "history": [
+        {
+          "sourceSha256": "1abf900e7e2a4d3f3a5c88b39f2af5b3c0723649a2fd6d54f1483dcb2f5fb88f",
+          "renderedSha256": "ced7a93c95d01c566c858175e0183e9d2fadd148f88e623439467856156fb1f6",
+          "technicalSha256": "7bba714d55c415860be0c3dce9fce7b3c56569c3e2e642c8baf3c3ded5c2f2eb",
+          "timestamp": "2026-11-28T22:19:10.797687+00:00",
+          "words": 1476,
+          "route": "/articles/dealer-complaints-procedure-when-lender-handles-finance",
+          "verdict": "accepted",
+          "dealerRead": "Checked DISP 1.6 and 1.7. Forwarding requires reasonable grounds and written notice, and a joint dealer issue remains its own responsibility. Eight weeks is the general response timetable with the specific motor-finance exception flagged. Reopened corrected text and the triage table.",
+          "sources": "DISP 1.6 and 1.7; FCA current specific motor-finance complaint arrangements.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:04:26.227836+00:00",
+              "renderedVersion": "6d17e62d89045d327440e49d403684f11fb215bfe916dd0284618024a9bad2bd"
+            },
+            {
+              "atUTC": "2026-11-28T22:09:02.305066+00:00",
+              "renderedVersion": "3eaa33475e3a1997a72cc9e619db031d8c6c07de7c4cfe6973fe4cc511c17884"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:24.940241+00:00",
+              "renderedVersion": "ced7a93c95d01c566c858175e0183e9d2fadd148f88e623439467856156fb1f6",
+              "sourceVersion": "1abf900e7e2a4d3f3a5c88b39f2af5b3c0723649a2fd6d54f1483dcb2f5fb88f"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/A09.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/A09.json"
+        },
+        {
+          "sourceSha256": "353721a6ae76d63949976eab8c69b9ac769d05fc269462bc382144723f012fab",
+          "renderedSha256": "85c4b627785bb31b658f3b047480e79da5ca9a5c0296772dcd65ec7fad116aa7",
+          "technicalSha256": "33012bc1523342d66c3591382fd668d8d7bba5c73ac794dd917388d02ad58e2d",
+          "timestamp": "2026-11-28T22:58:27.099514+00:00",
+          "words": 1476,
+          "route": "/articles/dealer-complaints-procedure-when-lender-handles-finance",
+          "verdict": "accepted",
+          "dealerRead": "Independent date-only release recheck of the rendered article. The accepted editorial reading is recorded in the preceding version.",
+          "sources": "DISP 1.6 and 1.7; FCA current specific motor-finance complaint arrangements.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:19:10.797687+00:00",
+              "sourceVersion": "1abf900e7e2a4d3f3a5c88b39f2af5b3c0723649a2fd6d54f1483dcb2f5fb88f",
+              "renderedVersion": "ced7a93c95d01c566c858175e0183e9d2fadd148f88e623439467856156fb1f6"
+            }
+          ],
+          "recheck": "Visible update date, Article datePublished/dateModified and both sitemap lastmod values agree. Source and rendered comparisons preserve the previously reviewed editorial body and links.",
+          "evidence": "authorisation-2026-11-28/release-stamp/pages/A09.json",
+          "independentReview": "authorisation-2026-11-28/release-stamp/independent-date-review.json",
+          "layoutEvidence": "authorisation-2026-11-28/release-stamp/pages/A09.json"
+        }
+      ]
+    },
+    "A10": {
+      "title": "We’ve never completed a finance deal. How can we show the FCA our proposed customer journey?",
+      "route": "/articles/show-fca-customer-journey-before-first-finance-deal",
+      "history": [
+        {
+          "sourceSha256": "ed4f5098975149a6f71c303fa1faa61affcc6af095b07e99acfbc9a1172523bc",
+          "renderedSha256": "38500c9e57dbe61f28ba8ac3905f605371264679c7dbb9b8a262c5f93b13419a",
+          "technicalSha256": "7a8101735cd40d32f3d7d41df2af836306cd3d34fba574d45217c10f1f5926d6",
+          "timestamp": "2026-11-28T22:19:10.961066+00:00",
+          "words": 1487,
+          "route": "/articles/show-fca-customer-journey-before-first-finance-deal",
+          "verdict": "accepted",
+          "dealerRead": "Read the mock, offline or provider-approved walkthrough; the test deliberately avoids a live credit search and identifies unverified partner actions. FCA applicant material calls for the proposed end-to-end journey. The support and missing acknowledgement tests are practical.",
+          "sources": "Read the mock, offline or provider-approved walkthrough; the test deliberately avoids a live credit search and identifies unverified partner actions. FCA applicant material calls for the proposed end-to-end journey. The support and missing acknowledgement tests are practical.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:09:02.440869+00:00",
+              "renderedVersion": "4fea29148b19a39292d35ecfce3eda6b5b854c8bc82ec77dd1aa7544a17d5bbf"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:25.088565+00:00",
+              "renderedVersion": "38500c9e57dbe61f28ba8ac3905f605371264679c7dbb9b8a262c5f93b13419a",
+              "sourceVersion": "ed4f5098975149a6f71c303fa1faa61affcc6af095b07e99acfbc9a1172523bc"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/A10.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/A10.json"
+        },
+        {
+          "sourceSha256": "5bcc56b0aca744473b2028c57543ffbf496f2c17e246ec1074bf74c767e5c96d",
+          "renderedSha256": "35cf23800425efbea8704b3577851635996320ff351847d2ae65e810390e0e24",
+          "technicalSha256": "a9279314e32ef01d0628ae5a793a5e154e07f925b19d0ae7a190e94baabe3f34",
+          "timestamp": "2026-11-28T22:58:27.293468+00:00",
+          "words": 1487,
+          "route": "/articles/show-fca-customer-journey-before-first-finance-deal",
+          "verdict": "accepted",
+          "dealerRead": "Independent date-only release recheck of the rendered article. The accepted editorial reading is recorded in the preceding version.",
+          "sources": "Read the mock, offline or provider-approved walkthrough; the test deliberately avoids a live credit search and identifies unverified partner actions. FCA applicant material calls for the proposed end-to-end journey. The support and missing acknowledgement tests are practical.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:19:10.961066+00:00",
+              "sourceVersion": "ed4f5098975149a6f71c303fa1faa61affcc6af095b07e99acfbc9a1172523bc",
+              "renderedVersion": "38500c9e57dbe61f28ba8ac3905f605371264679c7dbb9b8a262c5f93b13419a"
+            }
+          ],
+          "recheck": "Visible update date, Article datePublished/dateModified and both sitemap lastmod values agree. Source and rendered comparisons preserve the previously reviewed editorial body and links.",
+          "evidence": "authorisation-2026-11-28/release-stamp/pages/A10.json",
+          "independentReview": "authorisation-2026-11-28/release-stamp/independent-date-review.json",
+          "layoutEvidence": "authorisation-2026-11-28/release-stamp/pages/A10.json"
+        }
+      ]
+    },
+    "A11": {
+      "title": "Can a motor dealer use the broker’s answers to the FCA IT questionnaire?",
+      "route": "/articles/broker-platform-dealer-it-questionnaire",
+      "history": [
+        {
+          "sourceSha256": "5c1967e126f7937d4b2066c4e5cdf45d61c913e593edbaf35592e440c99c8ca1",
+          "renderedSha256": "d95209f8ef226cfac6c88ab023bbf365bc606852b26552132bd199616c4569ea",
+          "technicalSha256": "8265afbc75d6344346a57627327226f88e060615b2b20aa7bd93e3f6c9704cd7",
+          "timestamp": "2026-11-28T22:19:11.124467+00:00",
+          "words": 1453,
+          "route": "/articles/broker-platform-dealer-it-questionnaire",
+          "verdict": "accepted",
+          "dealerRead": "Reconciled FCA applicant IT self-assessment and outsourcing expectations with named platform, dealer logins, website access, devices and continuity. Broker confirmation only supports the stated provider control. The leaver and broken routing tests have separate accountable owners.",
+          "sources": "Reconciled FCA applicant IT self-assessment and outsourcing expectations with named platform, dealer logins, website access, devices and continuity. Broker confirmation only supports the stated provider control. The leaver and broken routing tests have separate accountable owners.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:09:02.586834+00:00",
+              "renderedVersion": "21853900bdce4e3d059be918c98998007844e49258213b1b18f920a9668c0236"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:25.231938+00:00",
+              "renderedVersion": "d95209f8ef226cfac6c88ab023bbf365bc606852b26552132bd199616c4569ea",
+              "sourceVersion": "5c1967e126f7937d4b2066c4e5cdf45d61c913e593edbaf35592e440c99c8ca1"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/A11.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/A11.json"
+        },
+        {
+          "sourceSha256": "4a529937aad8e59c759de864185909045977ccf508817264e5c30cd84f70ba22",
+          "renderedSha256": "edead2d7bb26b3e8434d98f9dd63bc46b194caffb0a2a484cae951c7b9a34111",
+          "technicalSha256": "fd6a89a987d119f1f3bd51cc40da0ca82dd74f75906530a02a1b5a488561ba47",
+          "timestamp": "2026-11-28T22:58:27.505006+00:00",
+          "words": 1453,
+          "route": "/articles/broker-platform-dealer-it-questionnaire",
+          "verdict": "accepted",
+          "dealerRead": "Independent date-only release recheck of the rendered article. The accepted editorial reading is recorded in the preceding version.",
+          "sources": "Reconciled FCA applicant IT self-assessment and outsourcing expectations with named platform, dealer logins, website access, devices and continuity. Broker confirmation only supports the stated provider control. The leaver and broken routing tests have separate accountable owners.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:19:11.124467+00:00",
+              "sourceVersion": "5c1967e126f7937d4b2066c4e5cdf45d61c913e593edbaf35592e440c99c8ca1",
+              "renderedVersion": "d95209f8ef226cfac6c88ab023bbf365bc606852b26552132bd199616c4569ea"
+            }
+          ],
+          "recheck": "Visible update date, Article datePublished/dateModified and both sitemap lastmod values agree. Source and rendered comparisons preserve the previously reviewed editorial body and links.",
+          "evidence": "authorisation-2026-11-28/release-stamp/pages/A11.json",
+          "independentReview": "authorisation-2026-11-28/release-stamp/independent-date-review.json",
+          "layoutEvidence": "authorisation-2026-11-28/release-stamp/pages/A11.json"
+        }
+      ]
+    },
+    "A12": {
+      "title": "My previous employer closed. How do I prepare employment history and references for an FCA application?",
+      "route": "/articles/closed-employer-fca-employment-history-references",
+      "history": [
+        {
+          "sourceSha256": "d55641b57e8d4f750320c8860f52c34f8d2376bacb30e483e22df5a5b0d15386",
+          "renderedSha256": "163e84299bc3ea9dc2cff09d113fea57c16a5def77b34d86ee81d6b17ec28da8",
+          "technicalSha256": "be2dea044254a9a5ad5aef5a80e031e3b6002989aff231937c738dea7d52d063",
+          "timestamp": "2026-11-28T22:19:11.285820+00:00",
+          "words": 1452,
+          "route": "/articles/closed-employer-fca-employment-history-references",
+          "verdict": "accepted",
+          "dealerRead": "Checked official Form A and senior-management guidance on ten years of employment and SYSC 22 on references including applicable six-year window and reasonable steps. Personal corroboration does not masquerade as a reference from the closed employer.",
+          "sources": "Current Form A employment-history fields and SYSC 22.2 and 22.7.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:09:02.716585+00:00",
+              "renderedVersion": "11f6f2dff2d85fcfbddfb49c9e011ce91ca1950a320f29191aeb988551c2fe64"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:25.432485+00:00",
+              "renderedVersion": "163e84299bc3ea9dc2cff09d113fea57c16a5def77b34d86ee81d6b17ec28da8",
+              "sourceVersion": "d55641b57e8d4f750320c8860f52c34f8d2376bacb30e483e22df5a5b0d15386"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/A12.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/A12.json"
+        },
+        {
+          "sourceSha256": "cd81a75a4c043f3675a7b3385806059c4c883d05f79a1d9a865a39664c7cd631",
+          "renderedSha256": "53d69e45403776d1f2746b7aa710c37a32fd9ee84c1a6127c69e9fd61bd66ae6",
+          "technicalSha256": "a797df15b0b65cf2439ec271ca459109682032a6d77cd868f745974313de7817",
+          "timestamp": "2026-11-28T22:58:27.693972+00:00",
+          "words": 1452,
+          "route": "/articles/closed-employer-fca-employment-history-references",
+          "verdict": "accepted",
+          "dealerRead": "Independent date-only release recheck of the rendered article. The accepted editorial reading is recorded in the preceding version.",
+          "sources": "Current Form A employment-history fields and SYSC 22.2 and 22.7.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:19:11.285820+00:00",
+              "sourceVersion": "d55641b57e8d4f750320c8860f52c34f8d2376bacb30e483e22df5a5b0d15386",
+              "renderedVersion": "163e84299bc3ea9dc2cff09d113fea57c16a5def77b34d86ee81d6b17ec28da8"
+            }
+          ],
+          "recheck": "Visible update date, Article datePublished/dateModified and both sitemap lastmod values agree. Source and rendered comparisons preserve the previously reviewed editorial body and links.",
+          "evidence": "authorisation-2026-11-28/release-stamp/pages/A12.json",
+          "independentReview": "authorisation-2026-11-28/release-stamp/independent-date-review.json",
+          "layoutEvidence": "authorisation-2026-11-28/release-stamp/pages/A12.json"
+        }
+      ]
+    },
+    "A13": {
+      "title": "Can our dealership change compliance consultants after submitting its FCA application?",
+      "route": "/articles/change-fca-application-consultant-after-submission",
+      "history": [
+        {
+          "sourceSha256": "04fd714f03e6b8afc20eb6ff9f07313dc88070ca5aba02dddd294e7ca098d1d1",
+          "renderedSha256": "8bcbfe65fcd3ec8966f3acf3e50300566f8f77b30702b457fbc11587a61773d1",
+          "technicalSha256": "e6b0e0b7e20022ccd1a32ca2ddbf7bf25c6ea97c44e8ab46dcafb9c86de49833",
+          "timestamp": "2026-11-28T22:19:11.458666+00:00",
+          "words": 1508,
+          "route": "/articles/change-fca-application-consultant-after-submission",
+          "verdict": "accepted",
+          "dealerRead": "The firm keeps ownership of Connect, deadlines and evidence. The 009 service and published engagement terms support administrative work subject to acceptance, with no general offer to take over a partly submitted case. The service link invites written confirmation of this actual instruction.",
+          "sources": "009 Terms section 2, service scope and FCA applicant/Connect instructions.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:09:02.839875+00:00",
+              "renderedVersion": "2ec5885a91d8708f6efae3a61ee6d097ebb10597f9cf8db228ef94e04a31397d"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:25.636552+00:00",
+              "renderedVersion": "8bcbfe65fcd3ec8966f3acf3e50300566f8f77b30702b457fbc11587a61773d1",
+              "sourceVersion": "04fd714f03e6b8afc20eb6ff9f07313dc88070ca5aba02dddd294e7ca098d1d1"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/A13.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/A13.json"
+        },
+        {
+          "sourceSha256": "c617e0ec5068e2f73bc8d7d7afd27421b4fb8dc2608db4603a677b8629791b84",
+          "renderedSha256": "c207ffda746eec785ca7f279801d7938aa5ccfa17b6848f0a639cb0f4ea8283e",
+          "technicalSha256": "0751c656ac6c123aa2432b6405d224a9bcaa5fae6432d781e7bcd804bc4a1512",
+          "timestamp": "2026-11-28T22:58:27.881982+00:00",
+          "words": 1508,
+          "route": "/articles/change-fca-application-consultant-after-submission",
+          "verdict": "accepted",
+          "dealerRead": "Independent date-only release recheck of the rendered article. The accepted editorial reading is recorded in the preceding version.",
+          "sources": "009 Terms section 2, service scope and FCA applicant/Connect instructions.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:19:11.458666+00:00",
+              "sourceVersion": "04fd714f03e6b8afc20eb6ff9f07313dc88070ca5aba02dddd294e7ca098d1d1",
+              "renderedVersion": "8bcbfe65fcd3ec8966f3acf3e50300566f8f77b30702b457fbc11587a61773d1"
+            }
+          ],
+          "recheck": "Visible update date, Article datePublished/dateModified and both sitemap lastmod values agree. Source and rendered comparisons preserve the previously reviewed editorial body and links.",
+          "evidence": "authorisation-2026-11-28/release-stamp/pages/A13.json",
+          "independentReview": "authorisation-2026-11-28/release-stamp/independent-date-review.json",
+          "layoutEvidence": "authorisation-2026-11-28/release-stamp/pages/A13.json"
+        }
+      ]
+    },
+    "A14": {
+      "title": "Our lender changed the proposed finance agreement during FCA assessment. What should we update?",
+      "route": "/articles/lender-changes-product-during-fca-application",
+      "history": [
+        {
+          "sourceSha256": "bc1403392c116c57f2e0eb4d0227428844840ee8219395aa84437de3fa3843e0",
+          "renderedSha256": "0f05995e6620877df29387c4aa7ac4576b4f37df2c61fa3389d347cbae83b5b6",
+          "technicalSha256": "648c200090e5b8c320e1eaf76116716b16fd083effe13dd3c672f1c928aef81c",
+          "timestamp": "2026-11-28T22:19:11.627791+00:00",
+          "words": 1389,
+          "route": "/articles/lender-changes-product-during-fca-application",
+          "verdict": "accepted",
+          "dealerRead": "Checked the FCA assessment process and grounds for withdrawal against the version-controlled change example. A new product, staff workflow or remuneration can change several files; no premise that every change requires resubmission. Reopened corrected three-column table.",
+          "sources": "Checked the FCA assessment process and grounds for withdrawal against the version-controlled change example. A new product, staff workflow or remuneration can change several files; no premise that every change requires resubmission. Reopened corrected three-column table.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:09:02.971098+00:00",
+              "renderedVersion": "228abf571802bfd173818f52b6e9ae3e78f847a408fd365f656a8871bca02360"
+            },
+            {
+              "atUTC": "2026-11-28T22:10:12.688952+00:00",
+              "renderedVersion": "aa68461e7ac230c352a4cfb337c370697040b8b16ec18993d3a3baee5fe2a6b1"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:25.831638+00:00",
+              "renderedVersion": "0f05995e6620877df29387c4aa7ac4576b4f37df2c61fa3389d347cbae83b5b6",
+              "sourceVersion": "bc1403392c116c57f2e0eb4d0227428844840ee8219395aa84437de3fa3843e0"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/A14.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/A14.json"
+        },
+        {
+          "sourceSha256": "cd9fbaad163a127fb59894806ac1c9a12b41960290e9b295ef582c9f369048f3",
+          "renderedSha256": "b078fe4e84036a178e4a971a2a8a57101062fdf84b6493d7e3a0e799cb80a84d",
+          "technicalSha256": "4a7b38811fa7abdcafe884f4d2379b31fa92cf7af5e1b41a1d54fca26212d5e1",
+          "timestamp": "2026-11-28T22:58:28.080708+00:00",
+          "words": 1389,
+          "route": "/articles/lender-changes-product-during-fca-application",
+          "verdict": "accepted",
+          "dealerRead": "Independent date-only release recheck of the rendered article. The accepted editorial reading is recorded in the preceding version.",
+          "sources": "Checked the FCA assessment process and grounds for withdrawal against the version-controlled change example. A new product, staff workflow or remuneration can change several files; no premise that every change requires resubmission. Reopened corrected three-column table.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:19:11.627791+00:00",
+              "sourceVersion": "bc1403392c116c57f2e0eb4d0227428844840ee8219395aa84437de3fa3843e0",
+              "renderedVersion": "0f05995e6620877df29387c4aa7ac4576b4f37df2c61fa3389d347cbae83b5b6"
+            }
+          ],
+          "recheck": "Visible update date, Article datePublished/dateModified and both sitemap lastmod values agree. Source and rendered comparisons preserve the previously reviewed editorial body and links.",
+          "evidence": "authorisation-2026-11-28/release-stamp/pages/A14.json",
+          "independentReview": "authorisation-2026-11-28/release-stamp/independent-date-review.json",
+          "layoutEvidence": "authorisation-2026-11-28/release-stamp/pages/A14.json"
+        }
+      ]
+    },
+    "A15": {
+      "title": "We only introduce buyers online. What changes if sales staff complete the finance form?",
+      "route": "/articles/website-introductions-staff-completing-finance-forms",
+      "history": [
+        {
+          "sourceSha256": "ef1ecb980b9baa85635ec61bf2c6338f112353183e2207e0f8f09634c9ab8c22",
+          "renderedSha256": "f20ea8e3ba166eb5a53492624d833cd3906d3f2293947f735999bd6447e57191",
+          "technicalSha256": "0877e83a40002e3a9b213181701384aeca995e764370d3f2aa1022d6ea3faa9f",
+          "timestamp": "2026-11-28T22:19:11.799701+00:00",
+          "words": 1462,
+          "route": "/articles/website-introductions-staff-completing-finance-forms",
+          "verdict": "accepted",
+          "dealerRead": "Checked RAO 36A and 36C. The website link may already make an introduction. Completing fields, presenting or undertaking preparatory work depends on the facts and may involve separate tasks. The no-fee exclusion is confined to (d)–(f); the broker contract is checked separately.",
+          "sources": "RAO articles 36A(1)(a)–(f) and 36C.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:09:03.101335+00:00",
+              "renderedVersion": "98c88017ee6ebe36cee9ed08b9f5c1f0ffffed1312801890674f495ecd0c6f6f"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:26.035113+00:00",
+              "renderedVersion": "f20ea8e3ba166eb5a53492624d833cd3906d3f2293947f735999bd6447e57191",
+              "sourceVersion": "ef1ecb980b9baa85635ec61bf2c6338f112353183e2207e0f8f09634c9ab8c22"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/A15.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/A15.json"
+        },
+        {
+          "sourceSha256": "47b2005f6a7ac671bcc334ef8cffa47a51b48623b2b4edac5f0d45e7777176a2",
+          "renderedSha256": "91c49d1d1eabb3158837f83f41c896a2325e651bc2e9f453520c6b8154673a70",
+          "technicalSha256": "252b9d11d69f027296a64760058c4b83df05ac9593a75fcbb7452877a8a624ba",
+          "timestamp": "2026-11-28T22:58:28.269563+00:00",
+          "words": 1462,
+          "route": "/articles/website-introductions-staff-completing-finance-forms",
+          "verdict": "accepted",
+          "dealerRead": "Independent date-only release recheck of the rendered article. The accepted editorial reading is recorded in the preceding version.",
+          "sources": "RAO articles 36A(1)(a)–(f) and 36C.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:19:11.799701+00:00",
+              "sourceVersion": "ef1ecb980b9baa85635ec61bf2c6338f112353183e2207e0f8f09634c9ab8c22",
+              "renderedVersion": "f20ea8e3ba166eb5a53492624d833cd3906d3f2293947f735999bd6447e57191"
+            }
+          ],
+          "recheck": "Visible update date, Article datePublished/dateModified and both sitemap lastmod values agree. Source and rendered comparisons preserve the previously reviewed editorial body and links.",
+          "evidence": "authorisation-2026-11-28/release-stamp/pages/A15.json",
+          "independentReview": "authorisation-2026-11-28/release-stamp/independent-date-review.json",
+          "layoutEvidence": "authorisation-2026-11-28/release-stamp/pages/A15.json"
+        }
+      ]
+    },
+    "C02": {
+      "title": "Should a motor dealer pay for a mock FCA interview or a document review first?",
+      "route": "/articles/mock-fca-interview-or-document-review",
+      "history": [
+        {
+          "sourceSha256": "227add9cb241925a4ac78cd1c65abb9cf56bbfbc696e13b2f7a65025727d27de",
+          "renderedSha256": "2e7d80716e601db7221f7b635afbd2a2010a582cc2350fb6d3c5214f993dbd26",
+          "technicalSha256": "d45ad25f985812f8793fc869259b6833ae065e777a8e1abbdac14f0a0139e4f4",
+          "timestamp": "2026-11-28T22:19:07.673596+00:00",
+          "words": 1490,
+          "route": "/articles/mock-fca-interview-or-document-review",
+          "verdict": "accepted",
+          "dealerRead": "Compared the same handover in a flawed pack and a sound but poorly explained pack. FCA assessment guidance supports a possible interview and applicant responsibility; the service advertises interview preparation. A standalone paid mock or review needs agreement.",
+          "sources": "Compared the same handover in a flawed pack and a sound but poorly explained pack. FCA assessment guidance supports a possible interview and applicant responsibility; the service advertises interview preparation. A standalone paid mock or review needs agreement.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:09:00.369175+00:00",
+              "renderedVersion": "a560ae6ec734ec91a9f190d38f35a0985afc4619591e829f9f957af243f40d44"
+            },
+            {
+              "atUTC": "2026-11-28T22:14:19.629972+00:00",
+              "renderedVersion": "2e7d80716e601db7221f7b635afbd2a2010a582cc2350fb6d3c5214f993dbd26"
+            },
+            {
+              "atUTC": "2026-11-28T22:15:41.223155+00:00",
+              "renderedVersion": "2e7d80716e601db7221f7b635afbd2a2010a582cc2350fb6d3c5214f993dbd26",
+              "sourceVersion": "227add9cb241925a4ac78cd1c65abb9cf56bbfbc696e13b2f7a65025727d27de"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:13.186015+00:00",
+              "renderedVersion": "2e7d80716e601db7221f7b635afbd2a2010a582cc2350fb6d3c5214f993dbd26",
+              "sourceVersion": "227add9cb241925a4ac78cd1c65abb9cf56bbfbc696e13b2f7a65025727d27de"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/C02.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/C02.json"
+        },
+        {
+          "sourceSha256": "7aa6cd14722805e7d33a41965932270429842c228bc3fdea4f1613fbb26426a1",
+          "renderedSha256": "7e826df701c91eca2b9ff5f8a2c4f5cd6dcd2bbbd7db6683ab6cde2bcd6f51b9",
+          "technicalSha256": "c765c1365fab32dac0480013eb8abd7eb3b1489a537ad132676519cc46cb2f4e",
+          "timestamp": "2026-11-28T22:58:23.778466+00:00",
+          "words": 1490,
+          "route": "/articles/mock-fca-interview-or-document-review",
+          "verdict": "accepted",
+          "dealerRead": "Independent date-only release recheck of the rendered article. The accepted editorial reading is recorded in the preceding version.",
+          "sources": "Compared the same handover in a flawed pack and a sound but poorly explained pack. FCA assessment guidance supports a possible interview and applicant responsibility; the service advertises interview preparation. A standalone paid mock or review needs agreement.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:19:07.673596+00:00",
+              "sourceVersion": "227add9cb241925a4ac78cd1c65abb9cf56bbfbc696e13b2f7a65025727d27de",
+              "renderedVersion": "2e7d80716e601db7221f7b635afbd2a2010a582cc2350fb6d3c5214f993dbd26"
+            }
+          ],
+          "recheck": "Visible update date, Article datePublished/dateModified and both sitemap lastmod values agree. Source and rendered comparisons preserve the previously reviewed editorial body and links.",
+          "evidence": "authorisation-2026-11-28/release-stamp/pages/C02.json",
+          "independentReview": "authorisation-2026-11-28/release-stamp/independent-date-review.json",
+          "layoutEvidence": "authorisation-2026-11-28/release-stamp/pages/C02.json"
+        }
+      ]
+    },
+    "C03": {
+      "title": "Which parts of a bank business plan can a motor dealer reuse for FCA authorisation?",
+      "route": "/articles/bank-plan-or-fca-regulatory-business-plan",
+      "history": [
+        {
+          "sourceSha256": "9a3a82de2e56e4d19f9044ee046a4588ce565cc67aaa1d31aac6e39428ad09c5",
+          "renderedSha256": "89653fac388071708013ce90fa77d5e995488e2f284370eea7c14053882794e4",
+          "technicalSha256": "15e3a3092dca30df820ce27a627c8cf24b86a222e25888117b402e0fb557a99b",
+          "timestamp": "2026-11-28T22:19:07.843998+00:00",
+          "words": 1518,
+          "route": "/articles/bank-plan-or-fca-regulatory-business-plan",
+          "verdict": "accepted",
+          "dealerRead": "The 54 historic sales over three months are labelled illustrative. Verified the evidence chain from applicant identity, cash and funder to forecast and customer journey. Assessed the FCA consumer-finance supporting material and regulated business-plan expectations.",
+          "sources": "The 54 historic sales over three months are labelled illustrative. Verified the evidence chain from applicant identity, cash and funder to forecast and customer journey. Assessed the FCA consumer-finance supporting material and regulated business-plan expectations.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:09:00.513427+00:00",
+              "renderedVersion": "c1aaad75719b4050e66d6eea69c58eb1395a26fc0a510912c959abefa4968f1b"
+            },
+            {
+              "atUTC": "2026-11-28T22:14:19.788866+00:00",
+              "renderedVersion": "89653fac388071708013ce90fa77d5e995488e2f284370eea7c14053882794e4"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:13.525967+00:00",
+              "renderedVersion": "89653fac388071708013ce90fa77d5e995488e2f284370eea7c14053882794e4",
+              "sourceVersion": "9a3a82de2e56e4d19f9044ee046a4588ce565cc67aaa1d31aac6e39428ad09c5"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/C03.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/C03.json"
+        },
+        {
+          "sourceSha256": "075d935844e4b25571ce80047f63bc7263de7c1473632e0e473988748db6c9cc",
+          "renderedSha256": "80741eb534d029ed748250e63887a38394ad125626733cd2aac71aa69a982196",
+          "technicalSha256": "a5d447020f08e6e07f3a5b19237bffbf42d27e628b6fc9dfa84cd2ca9ae782d6",
+          "timestamp": "2026-11-28T22:58:23.997308+00:00",
+          "words": 1518,
+          "route": "/articles/bank-plan-or-fca-regulatory-business-plan",
+          "verdict": "accepted",
+          "dealerRead": "Independent date-only release recheck of the rendered article. The accepted editorial reading is recorded in the preceding version.",
+          "sources": "The 54 historic sales over three months are labelled illustrative. Verified the evidence chain from applicant identity, cash and funder to forecast and customer journey. Assessed the FCA consumer-finance supporting material and regulated business-plan expectations.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:19:07.843998+00:00",
+              "sourceVersion": "9a3a82de2e56e4d19f9044ee046a4588ce565cc67aaa1d31aac6e39428ad09c5",
+              "renderedVersion": "89653fac388071708013ce90fa77d5e995488e2f284370eea7c14053882794e4"
+            }
+          ],
+          "recheck": "Visible update date, Article datePublished/dateModified and both sitemap lastmod values agree. Source and rendered comparisons preserve the previously reviewed editorial body and links.",
+          "evidence": "authorisation-2026-11-28/release-stamp/pages/C03.json",
+          "independentReview": "authorisation-2026-11-28/release-stamp/independent-date-review.json",
+          "layoutEvidence": "authorisation-2026-11-28/release-stamp/pages/C03.json"
+        }
+      ]
+    },
+    "C04": {
+      "title": "Our lender sent a compliance pack. What must the dealership write itself?",
+      "route": "/articles/lender-compliance-pack-or-dealer-policies",
+      "history": [
+        {
+          "sourceSha256": "024848fe7ef9d58e18db87dce5003da78981a8922bbd8260fb8bb223223f0943",
+          "renderedSha256": "ec1cf436a18b8916a012e61834d046386044539e7e888fe881ccec902a6eb698",
+          "technicalSha256": "85399c2a84c4b58cf4bb08d9538a6319d5f50886a8060bc473ffd92decce4b74",
+          "timestamp": "2026-11-28T22:19:08.010281+00:00",
+          "words": 1353,
+          "route": "/articles/lender-compliance-pack-or-dealer-policies",
+          "verdict": "accepted",
+          "dealerRead": "A partner's platform and onboarding pack can evidence its own work. The dealership supplies its roles and controls for promotions, support, complaints and oversight. The example tests the handover; commercial copy promises administrative help only.",
+          "sources": "A partner's platform and onboarding pack can evidence its own work. The dealership supplies its roles and controls for promotions, support, complaints and oversight. The example tests the handover; commercial copy promises administrative help only.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:04:25.616764+00:00",
+              "renderedVersion": "eaea48bbe5698b893a8ca2aaa002f0be03945613c657cc7e79d088683058a8b4"
+            },
+            {
+              "atUTC": "2026-11-28T22:09:00.664326+00:00",
+              "renderedVersion": "b4a1e86e2e105671f1c5451fd776047f85cc8a5c408273329c482b7e66843f1f"
+            },
+            {
+              "atUTC": "2026-11-28T22:14:19.931597+00:00",
+              "renderedVersion": "ec1cf436a18b8916a012e61834d046386044539e7e888fe881ccec902a6eb698"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:13.740536+00:00",
+              "renderedVersion": "ec1cf436a18b8916a012e61834d046386044539e7e888fe881ccec902a6eb698",
+              "sourceVersion": "024848fe7ef9d58e18db87dce5003da78981a8922bbd8260fb8bb223223f0943"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/C04.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/C04.json"
+        },
+        {
+          "sourceSha256": "a2d495ba10044d841f7219cc8347adb1634027b97584df188d25f0c451356f23",
+          "renderedSha256": "d00978dbf9a5ced17434a44004d04fcbae2559a1993341a5175ec037ecea53ad",
+          "technicalSha256": "7e1ef78677f9f5cc89bf6d2b3ba1994211b4b22aa4391926bb145e621ae08089",
+          "timestamp": "2026-11-28T22:58:24.198632+00:00",
+          "words": 1353,
+          "route": "/articles/lender-compliance-pack-or-dealer-policies",
+          "verdict": "accepted",
+          "dealerRead": "Independent date-only release recheck of the rendered article. The accepted editorial reading is recorded in the preceding version.",
+          "sources": "A partner's platform and onboarding pack can evidence its own work. The dealership supplies its roles and controls for promotions, support, complaints and oversight. The example tests the handover; commercial copy promises administrative help only.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:19:08.010281+00:00",
+              "sourceVersion": "024848fe7ef9d58e18db87dce5003da78981a8922bbd8260fb8bb223223f0943",
+              "renderedVersion": "ec1cf436a18b8916a012e61834d046386044539e7e888fe881ccec902a6eb698"
+            }
+          ],
+          "recheck": "Visible update date, Article datePublished/dateModified and both sitemap lastmod values agree. Source and rendered comparisons preserve the previously reviewed editorial body and links.",
+          "evidence": "authorisation-2026-11-28/release-stamp/pages/C04.json",
+          "independentReview": "authorisation-2026-11-28/release-stamp/independent-date-review.json",
+          "layoutEvidence": "authorisation-2026-11-28/release-stamp/pages/C04.json"
+        }
+      ]
+    },
+    "C05": {
+      "title": "SAF training or FCA authorisation: what does a dealership need before offering finance?",
+      "route": "/articles/saf-training-or-fca-authorisation",
+      "history": [
+        {
+          "sourceSha256": "596a317c9ad3869308fa1044aa20de3cd34a5d488adac1f52272d91c943c34e8",
+          "renderedSha256": "e0240160cb9c63e9234e9f0f5c336cb9cde0d8a779f00d090383dc164d76c418",
+          "technicalSha256": "afa5475dbf80b13367f5ecb5b1fdcde704b6779ee265806f5acceaf44b740cdb",
+          "timestamp": "2026-11-28T22:19:08.203357+00:00",
+          "words": 1435,
+          "route": "/articles/saf-training-or-fca-authorisation",
+          "verdict": "accepted",
+          "dealerRead": "The FLA-operated SAF sites confirm the annual individual assessment, dealership accreditation and equivalent lender-member standard. FCA permission or a valid representative arrangement is a separate issue. Followed both replacement primary URLs after initial direct-link errors.",
+          "sources": "The FLA-operated SAF sites confirm the annual individual assessment, dealership accreditation and equivalent lender-member standard. FCA permission or a valid representative arrangement is a separate issue. Followed both replacement primary URLs after initial direct-link errors.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:09:00.806220+00:00",
+              "renderedVersion": "d449d9e0323e84d9b40c253bda738a7382e09a273fdf63b266ff6b9cbe795cbd"
+            },
+            {
+              "atUTC": "2026-11-28T22:14:20.091521+00:00",
+              "renderedVersion": "e0240160cb9c63e9234e9f0f5c336cb9cde0d8a779f00d090383dc164d76c418"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:13.961266+00:00",
+              "renderedVersion": "e0240160cb9c63e9234e9f0f5c336cb9cde0d8a779f00d090383dc164d76c418",
+              "sourceVersion": "596a317c9ad3869308fa1044aa20de3cd34a5d488adac1f52272d91c943c34e8"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/C05.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/C05.json"
+        },
+        {
+          "sourceSha256": "68abeee5a217d5261165bb6fb17e6da8092ab02e8f53822d4412eb27d1794f9b",
+          "renderedSha256": "1e6b891534a15b24e21810c86feacd9cf2c2c4960b677ee5de8c42f469f1c355",
+          "technicalSha256": "877326593baed12d32efeb677a05e39c69fe66b294a100613e81245d0624b292",
+          "timestamp": "2026-11-28T22:58:24.417876+00:00",
+          "words": 1435,
+          "route": "/articles/saf-training-or-fca-authorisation",
+          "verdict": "accepted",
+          "dealerRead": "Independent date-only release recheck of the rendered article. The accepted editorial reading is recorded in the preceding version.",
+          "sources": "The FLA-operated SAF sites confirm the annual individual assessment, dealership accreditation and equivalent lender-member standard. FCA permission or a valid representative arrangement is a separate issue. Followed both replacement primary URLs after initial direct-link errors.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:19:08.203357+00:00",
+              "sourceVersion": "596a317c9ad3869308fa1044aa20de3cd34a5d488adac1f52272d91c943c34e8",
+              "renderedVersion": "e0240160cb9c63e9234e9f0f5c336cb9cde0d8a779f00d090383dc164d76c418"
+            }
+          ],
+          "recheck": "Visible update date, Article datePublished/dateModified and both sitemap lastmod values agree. Source and rendered comparisons preserve the previously reviewed editorial body and links.",
+          "evidence": "authorisation-2026-11-28/release-stamp/pages/C05.json",
+          "independentReview": "authorisation-2026-11-28/release-stamp/independent-date-review.json",
+          "layoutEvidence": "authorisation-2026-11-28/release-stamp/pages/C05.json"
+        }
+      ]
+    },
+    "C06": {
+      "title": "Stock finance or customer finance: does borrowing to fill the forecourt need FCA authorisation?",
+      "route": "/articles/forecourt-stock-finance-or-customer-finance",
+      "history": [
+        {
+          "sourceSha256": "21b7ce00095127982a0d7622eb46102d088ffc276bf23275c1e037212639611f",
+          "renderedSha256": "4fce299a651e5d938bccc5f6d5abfc1e6bba3c205ae83bb8a03a4ec98a5ee175",
+          "technicalSha256": "e7c82f2b74fd7656219d7ca16cbc303eb3f4c48433309bafe38ea039fcf549af",
+          "timestamp": "2026-11-28T22:19:08.385351+00:00",
+          "words": 1428,
+          "route": "/articles/forecourt-stock-finance-or-customer-finance",
+          "verdict": "accepted",
+          "dealerRead": "Borrowing as the dealership for its own stock is separated from regulated introductions and other possible activities. Stock owner, applicant, borrower, invoice and title are tested. No blanket exemption for every business loan. Checked the FCA dealer matrix.",
+          "sources": "Borrowing as the dealership for its own stock is separated from regulated introductions and other possible activities. Stock owner, applicant, borrower, invoice and title are tested. No blanket exemption for every business loan. Checked the FCA dealer matrix.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:02:28.048932+00:00",
+              "renderedVersion": "306d748538cc591baefcccd564d1285f0fccbae53d66d3865d0010ac9b307476"
+            },
+            {
+              "atUTC": "2026-11-28T22:09:00.970489+00:00",
+              "renderedVersion": "306d748538cc591baefcccd564d1285f0fccbae53d66d3865d0010ac9b307476"
+            },
+            {
+              "atUTC": "2026-11-28T22:14:20.254469+00:00",
+              "renderedVersion": "4fce299a651e5d938bccc5f6d5abfc1e6bba3c205ae83bb8a03a4ec98a5ee175"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:14.168506+00:00",
+              "renderedVersion": "4fce299a651e5d938bccc5f6d5abfc1e6bba3c205ae83bb8a03a4ec98a5ee175",
+              "sourceVersion": "21b7ce00095127982a0d7622eb46102d088ffc276bf23275c1e037212639611f"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/C06.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/C06.json"
+        },
+        {
+          "sourceSha256": "6bd96c2070277fb492b54bb389a7d1f0489466d5ef24dc2b3411fd2e5e03c767",
+          "renderedSha256": "659275551211bf183c82314ac34d6c70408a2823113f04ccdc825790fbb7ab8d",
+          "technicalSha256": "8f8dddaca28c37119c6737bf847b6d0daa70bb36bcac8b3c8aebe751a8121f4c",
+          "timestamp": "2026-11-28T22:58:24.610588+00:00",
+          "words": 1428,
+          "route": "/articles/forecourt-stock-finance-or-customer-finance",
+          "verdict": "accepted",
+          "dealerRead": "Independent date-only release recheck of the rendered article. The accepted editorial reading is recorded in the preceding version.",
+          "sources": "Borrowing as the dealership for its own stock is separated from regulated introductions and other possible activities. Stock owner, applicant, borrower, invoice and title are tested. No blanket exemption for every business loan. Checked the FCA dealer matrix.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:19:08.385351+00:00",
+              "sourceVersion": "21b7ce00095127982a0d7622eb46102d088ffc276bf23275c1e037212639611f",
+              "renderedVersion": "4fce299a651e5d938bccc5f6d5abfc1e6bba3c205ae83bb8a03a4ec98a5ee175"
+            }
+          ],
+          "recheck": "Visible update date, Article datePublished/dateModified and both sitemap lastmod values agree. Source and rendered comparisons preserve the previously reviewed editorial body and links.",
+          "evidence": "authorisation-2026-11-28/release-stamp/pages/C06.json",
+          "independentReview": "authorisation-2026-11-28/release-stamp/independent-date-review.json",
+          "layoutEvidence": "authorisation-2026-11-28/release-stamp/pages/C06.json"
+        }
+      ]
+    },
+    "C07": {
+      "title": "The buyer found their own finance. When does taking payment become a dealer introduction?",
+      "route": "/articles/customer-arranged-finance-or-dealer-introduction",
+      "history": [
+        {
+          "sourceSha256": "32d8594451117def916cfaa40d31cd9266665410d29fa7f61fee394650a9406f",
+          "renderedSha256": "84e40dd37df5bfb471e0b66d916358c727657a4e53cdeb5dcd65c03788021577",
+          "technicalSha256": "998053ab8afc2fbedf8b1e9204c1da23b57a959b192489dbd2375e7da0c78495",
+          "timestamp": "2026-11-28T22:19:08.557973+00:00",
+          "words": 1398,
+          "route": "/articles/customer-arranged-finance-or-dealer-introduction",
+          "verdict": "accepted",
+          "dealerRead": "The walkthrough distinguishes receiving an invoice payment from a buyer-selected lender from substantive introductions or preparatory work for the buyer. Checked article 36A, actual staff communications and party identities. No inference from the bank transfer alone.",
+          "sources": "The walkthrough distinguishes receiving an invoice payment from a buyer-selected lender from substantive introductions or preparatory work for the buyer. Checked article 36A, actual staff communications and party identities. No inference from the bank transfer alone.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:09:01.126915+00:00",
+              "renderedVersion": "73d50f957f3ddf7b0ba86aae3246e4af41a83ad0dea45939396d6650c5e6bd59"
+            },
+            {
+              "atUTC": "2026-11-28T22:14:20.406860+00:00",
+              "renderedVersion": "84e40dd37df5bfb471e0b66d916358c727657a4e53cdeb5dcd65c03788021577"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:14.359507+00:00",
+              "renderedVersion": "84e40dd37df5bfb471e0b66d916358c727657a4e53cdeb5dcd65c03788021577",
+              "sourceVersion": "32d8594451117def916cfaa40d31cd9266665410d29fa7f61fee394650a9406f"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/C07.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/C07.json"
+        },
+        {
+          "sourceSha256": "93e28826b6d5f327c67500b2475c984d2bfc232d58e17a9202313596db95d0aa",
+          "renderedSha256": "11f1f4f8f02dd130292eaa4b91174d5cd2c3802e8cec43cf7b8e2bc9c7e2857d",
+          "technicalSha256": "4545967a3844056c534a2de73b1636dde372b4185aee45e26ad4bf67663c86dc",
+          "timestamp": "2026-11-28T22:58:24.803808+00:00",
+          "words": 1398,
+          "route": "/articles/customer-arranged-finance-or-dealer-introduction",
+          "verdict": "accepted",
+          "dealerRead": "Independent date-only release recheck of the rendered article. The accepted editorial reading is recorded in the preceding version.",
+          "sources": "The walkthrough distinguishes receiving an invoice payment from a buyer-selected lender from substantive introductions or preparatory work for the buyer. Checked article 36A, actual staff communications and party identities. No inference from the bank transfer alone.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:19:08.557973+00:00",
+              "sourceVersion": "32d8594451117def916cfaa40d31cd9266665410d29fa7f61fee394650a9406f",
+              "renderedVersion": "84e40dd37df5bfb471e0b66d916358c727657a4e53cdeb5dcd65c03788021577"
+            }
+          ],
+          "recheck": "Visible update date, Article datePublished/dateModified and both sitemap lastmod values agree. Source and rendered comparisons preserve the previously reviewed editorial body and links.",
+          "evidence": "authorisation-2026-11-28/release-stamp/pages/C07.json",
+          "independentReview": "authorisation-2026-11-28/release-stamp/independent-date-review.json",
+          "layoutEvidence": "authorisation-2026-11-28/release-stamp/pages/C07.json"
+        }
+      ]
+    },
+    "C08": {
+      "title": "Home delivery or selling in the customer’s home: can the same FCA permission cover both?",
+      "route": "/articles/home-delivery-or-selling-in-the-customers-home",
+      "history": [
+        {
+          "sourceSha256": "b63836feb0e2070c890b997bdb695906db960a6179516bb75b60f77ba4e637ab",
+          "renderedSha256": "0f212acb3e68586cdf993ca6160e8a67963b346afc560f8d1d4cc909385b5020",
+          "technicalSha256": "0219bc57fbf5774108e177edbcad5429f385ad213fc57dde95c57b0b93f837e5",
+          "timestamp": "2026-11-28T22:19:08.755991+00:00",
+          "words": 1406,
+          "route": "/articles/home-delivery-or-selling-in-the-customers-home",
+          "verdict": "accepted",
+          "dealerRead": "Verified the home-selling and binding-quotation wording, occasional exception and narrower HP/consumer-hire pathway against FSMA Sch 6 para 2G, FCA broker applications and COND. A delivery to the home is assessed separately from an offer made there.",
+          "sources": "FSMA Sch 6, para 2G(3A)–(3C), (5); FCA standalone HP or consumer-hire route.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:00:16.848503+00:00",
+              "renderedVersion": "961612a4d7a3568609a5d15153f5a9b8b0d5200312a3db47ee1e652ab163cf40"
+            },
+            {
+              "atUTC": "2026-11-28T22:04:25.778694+00:00",
+              "renderedVersion": "961612a4d7a3568609a5d15153f5a9b8b0d5200312a3db47ee1e652ab163cf40"
+            },
+            {
+              "atUTC": "2026-11-28T22:09:01.258222+00:00",
+              "renderedVersion": "961612a4d7a3568609a5d15153f5a9b8b0d5200312a3db47ee1e652ab163cf40"
+            },
+            {
+              "atUTC": "2026-11-28T22:14:20.549150+00:00",
+              "renderedVersion": "0f212acb3e68586cdf993ca6160e8a67963b346afc560f8d1d4cc909385b5020"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:14.573064+00:00",
+              "renderedVersion": "0f212acb3e68586cdf993ca6160e8a67963b346afc560f8d1d4cc909385b5020",
+              "sourceVersion": "b63836feb0e2070c890b997bdb695906db960a6179516bb75b60f77ba4e637ab"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/C08.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/C08.json"
+        },
+        {
+          "sourceSha256": "b471b1a4bfc722478e676b5463abab5305b2b236220e00d5b0bd44c90f426565",
+          "renderedSha256": "2d2c54ecc4460c2a891166b3e36b4a3c9160e00b4b028f43f180ac81560c521f",
+          "technicalSha256": "10540979a666855a93a8537686708f38a3abcf5f683fe4c52104907fed6c34da",
+          "timestamp": "2026-11-28T22:58:24.986507+00:00",
+          "words": 1406,
+          "route": "/articles/home-delivery-or-selling-in-the-customers-home",
+          "verdict": "accepted",
+          "dealerRead": "Independent date-only release recheck of the rendered article. The accepted editorial reading is recorded in the preceding version.",
+          "sources": "FSMA Sch 6, para 2G(3A)–(3C), (5); FCA standalone HP or consumer-hire route.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T22:19:08.755991+00:00",
+              "sourceVersion": "b63836feb0e2070c890b997bdb695906db960a6179516bb75b60f77ba4e637ab",
+              "renderedVersion": "0f212acb3e68586cdf993ca6160e8a67963b346afc560f8d1d4cc909385b5020"
+            }
+          ],
+          "recheck": "Visible update date, Article datePublished/dateModified and both sitemap lastmod values agree. Source and rendered comparisons preserve the previously reviewed editorial body and links.",
+          "evidence": "authorisation-2026-11-28/release-stamp/pages/C08.json",
+          "independentReview": "authorisation-2026-11-28/release-stamp/independent-date-review.json",
+          "layoutEvidence": "authorisation-2026-11-28/release-stamp/pages/C08.json"
+        }
+      ]
+    },
+    "C10": {
+      "title": "Credit Broking Permission for Car and Motor Dealers",
+      "route": "/credit-broking-permission-motor-dealers",
+      "history": [
+        {
+          "sourceSha256": "50cbe979552fa32d8b3023fc6b60595f653ac3d4aac1f5242e44c64c42708022",
+          "renderedSha256": "8e083f878c5e87f7df9e4d6d385e317a1be29d4ed6acbdc408df6bd005925fe3",
+          "technicalSha256": "2b7813775b38a1ef83e021e1c2e757ddd56ad9b0ce272ff7931c652dfc5df759",
+          "timestamp": "2026-11-28T22:19:09.206910+00:00",
+          "words": 1197,
+          "route": "/credit-broking-permission-motor-dealers",
+          "verdict": "accepted",
+          "dealerRead": "Read article 36A(1)(a)–(c) and the separate financial-consideration exclusion in 36C for (d)–(f). The paid/unpaid tables test identical actions. The dealer may still make an introduction by way of business. Checked the retained credit-broking guide, FAQs and service context.",
+          "sources": "RAO 36A and 36C.",
+          "priorIndependentReads": [
+            {
+              "atUTC": "2026-11-28T21:54:51.985585+00:00",
+              "renderedVersion": "a02ba328793a250424a4b1586f440f4e48518045174012ccd5350b6a3618ac1c"
+            },
+            {
+              "atUTC": "2026-11-28T22:10:12.298788+00:00",
+              "renderedVersion": "381ced86a831376101dc1496e7eb70a4a0be5cc0233b6941402e585a4de9e26a"
+            },
+            {
+              "atUTC": "2026-11-28T22:14:21.026041+00:00",
+              "renderedVersion": "8a4d7abf6fed9b5429af0b34adb57e810253f93db497536e29c13ce65d797d18"
+            },
+            {
+              "atUTC": "2026-11-28T22:15:41.645652+00:00",
+              "renderedVersion": "8a4d7abf6fed9b5429af0b34adb57e810253f93db497536e29c13ce65d797d18",
+              "sourceVersion": "53267d31b55f05b288b213807e93272ee2c8bcf68a6c518b52c46bd180f6b4b5"
+            },
+            {
+              "atUTC": "2026-11-28T22:16:06.087032+00:00",
+              "renderedVersion": "8e083f878c5e87f7df9e4d6d385e317a1be29d4ed6acbdc408df6bd005925fe3",
+              "sourceVersion": "50cbe979552fa32d8b3023fc6b60595f653ac3d4aac1f5242e44c64c42708022"
+            },
+            {
+              "atUTC": "2026-11-28T22:18:15.052877+00:00",
+              "renderedVersion": "8e083f878c5e87f7df9e4d6d385e317a1be29d4ed6acbdc408df6bd005925fe3",
+              "sourceVersion": "50cbe979552fa32d8b3023fc6b60595f653ac3d4aac1f5242e44c64c42708022"
+            }
+          ],
+          "recheck": "Post-build reading on desktop and at 390 and 320 CSS pixels. The dated report identifies the corrections and links each route to its sources and technical inspections.",
+          "evidence": "authorisation-2026-11-28/pages/C10.json",
+          "independentReview": "authorisation-2026-11-28/final-independent-report.json",
+          "layoutEvidence": "authorisation-2026-11-28/pages/C10.json"
+        }
+      ]
     }
   },
   "mappedRows": {
@@ -8829,12 +10448,19 @@
       "status": "answered",
       "decision": "Proposed A005 host initially returned 404. Provide ten concrete questions before contracting for help.",
       "reviewHost": "A005",
-      "sourceSha256": "d984246dee96c295746fe9948cb6b8e4e3f81845b5b526978c8945fcb76d8ad8",
-      "renderedSha256": "babc38b999705f3046df5a872cc8e09a959618a43877d5a1ac57eda9c4c0db6c",
-      "evidence": "evidence/A005/d984246dee96c295-babc38b99970.json",
+      "sourceSha256": "3cccbad42872b775015ce32ba5d49082161b5f79fbc66efb4d8b61d5e665e83f",
+      "renderedSha256": "de2925a39211dec95a85cad047878f58b7c55fb95c346f0c05ba8ab21e018057",
+      "evidence": "authorisation-2026-11-28/pages/A005.json",
       "finalDecision": "The ten provider questions remain alongside deliverable-level scoping recommendations.",
-      "technicalSha256": "3ad3f021d8c6370efc19c5e5fada4207c76b79fa9fbfb3031f76adf450e1f105",
-      "layoutEvidence": "layout/A005/d984246dee96c295-babc38b99970-3ad3f021d8c6.json"
+      "technicalSha256": "299b9383b4006db55300a4a1457c3db9f6c7baa397abb9e6057883c9a88558da",
+      "layoutEvidence": "authorisation-2026-11-28/pages/A005.json",
+      "previousAcceptedEvidence": {
+        "sourceSha256": "d984246dee96c295746fe9948cb6b8e4e3f81845b5b526978c8945fcb76d8ad8",
+        "renderedSha256": "babc38b999705f3046df5a872cc8e09a959618a43877d5a1ac57eda9c4c0db6c",
+        "technicalSha256": "3ad3f021d8c6370efc19c5e5fada4207c76b79fa9fbfb3031f76adf450e1f105",
+        "evidence": "evidence/A005/d984246dee96c295-babc38b99970.json",
+        "layoutEvidence": "layout/A005/d984246dee96c295-babc38b99970-3ad3f021d8c6.json"
+      }
     },
     "A011": {
       "originalTitle": "Our lender's account manager offered to help with our FCA application: is that enough?",
@@ -9003,6 +10629,58 @@
       "technicalSha256": "890fbd319b1085ca43be80a413dd0a9bc0330c6c027bd01a48ba173f031d6133",
       "layoutEvidence": "layout/A133/450400ad0fb58769-d82862723517-890fbd319b10.json",
       "finalDecision": "Names source systems, columns/dates, entity and event/person identifiers, with a clear warning that bank deposits cannot prove introduction counts."
+    },
+    "A06": {
+      "originalTitle": "What should a small forecourt actually do when a finance customer needs extra support?",
+      "host": "/consumer-duty-motor-dealers",
+      "status": "answered",
+      "decision": "The existing Consumer Duty guide covers vulnerable customers. Add proportionate steps and a realistic worked decision for a forecourt faced with a customer needing extra support.",
+      "finalDecision": "The existing Consumer Duty guide covers vulnerable customers. Add proportionate steps and a realistic worked decision for a forecourt faced with a customer needing extra support.",
+      "answerSection": "forecourt-extra-support",
+      "sourceSha256": "2a564af2f855b51aed2d2a4e551f3b27cbc1fb40ef33dabae6e1701a6770212a",
+      "renderedSha256": "57bb609a1bc2ae48e587a3c49f104ec23ade42eb390e43e8ff1b1a6f5f866dfb",
+      "technicalSha256": "16d811fcc9b9eaa381b70a28046016e801b5e33199f33e195c38d05d1cd2fca8",
+      "evidence": "authorisation-2026-11-28/pages/A06.json",
+      "layoutEvidence": "authorisation-2026-11-28/pages/A06.json"
+    },
+    "C01": {
+      "originalTitle": "I’ve already drafted my dealership’s FCA application. Should I pay for a review or full preparation?",
+      "host": "/articles/scope-of-dealer-application-help",
+      "status": "answered",
+      "decision": "The existing scope article already helps dealers choose what a supplier will do. Add review versus full preparation for a dealer holding a first draft. The separate DIY article starts before there is a draft.",
+      "finalDecision": "The existing scope article already helps dealers choose what a supplier will do. Add review versus full preparation for a dealer holding a first draft. The separate DIY article starts before there is a draft.",
+      "answerSection": "review-your-draft",
+      "sourceSha256": "3cccbad42872b775015ce32ba5d49082161b5f79fbc66efb4d8b61d5e665e83f",
+      "renderedSha256": "de2925a39211dec95a85cad047878f58b7c55fb95c346f0c05ba8ab21e018057",
+      "technicalSha256": "299b9383b4006db55300a4a1457c3db9f6c7baa397abb9e6057883c9a88558da",
+      "evidence": "authorisation-2026-11-28/pages/A005.json",
+      "layoutEvidence": "authorisation-2026-11-28/pages/A005.json"
+    },
+    "C09": {
+      "originalTitle": "Pay in three or longer-term finance for repair bills: what should a garage check before switching either on?",
+      "host": "/articles/finance-for-repairs-and-servicing",
+      "status": "answered",
+      "decision": "The existing repair-finance article already covers the product decision. Add a near-top comparison and a garage switching exercise on third-party deferred payment and longer interest-bearing credit.",
+      "finalDecision": "The existing repair-finance article already covers the product decision. Add a near-top comparison and a garage switching exercise on third-party deferred payment and longer interest-bearing credit.",
+      "answerSection": "pay-in-three-or-longer",
+      "sourceSha256": "d88e04736f44da079bbb5d0f6a23d883684ba771777b53059885203ece96fd0f",
+      "renderedSha256": "89e707f1b35100c52523c91a22960972b836bcf9182a966f63010e40ab2f46af",
+      "technicalSha256": "ea62b4c90cf037bbdb16a8b39e5f89572f5963148b4fe4487de597fc921fb7df",
+      "evidence": "authorisation-2026-11-28/pages/A034.json",
+      "layoutEvidence": "authorisation-2026-11-28/pages/A034.json"
+    },
+    "C10": {
+      "originalTitle": "Our broker pays no commission. Does referring customers for free change whether we need FCA permission?",
+      "host": "/credit-broking-permission-motor-dealers",
+      "status": "answered",
+      "decision": "The credit-broking guide already addresses introductions. Extend it to distinguish an unpaid introduction from the specified unpaid activities in article 36C.",
+      "finalDecision": "The credit-broking guide already addresses introductions. Extend it to distinguish an unpaid introduction from the specified unpaid activities in article 36C.",
+      "answerSection": "referrals-without-commission",
+      "sourceSha256": "50cbe979552fa32d8b3023fc6b60595f653ac3d4aac1f5242e44c64c42708022",
+      "renderedSha256": "8e083f878c5e87f7df9e4d6d385e317a1be29d4ed6acbdc408df6bd005925fe3",
+      "technicalSha256": "2b7813775b38a1ef83e021e1c2e757ddd56ad9b0ce272ff7931c652dfc5df759",
+      "evidence": "authorisation-2026-11-28/pages/C10.json",
+      "layoutEvidence": "authorisation-2026-11-28/pages/C10.json"
     }
   },
   "evidenceHolds": {
@@ -9026,6 +10704,44 @@
       ],
       "needed": "A dated, attributable dataset of completed dealer-arranged finance agreements divided by comparable UK independent dealers’ in-scope retail vehicle sales, with dealership sample, population, period and concentration/weighting stated. A general used-sale rate cannot establish whether an individual independent dealer is typical.",
       "additionalSearch": "2026-11-25T20:04:29.641671+00:00"
+    },
+    "R01": {
+      "reviewed": "2026-11-28T22:19:31.115343+00:00",
+      "title": "Which documents are motor dealers most often missing when they start an FCA application? Findings from 009 Compliance’s application files.",
+      "status": "No authorised anonymised study input identified",
+      "needed": "Authorised anonymised intake-document inventory for a stated period. Supply one anonymous application key per eligible motor dealer, an intake definition, required document categories and present, missing, not applicable and unknown status at first intake. Record exclusions, duplicate files and absent intake checklists. Report each category’s applicable denominator and missing count alongside the eligible sample.",
+      "evidence": "authorisation-2026-11-28/final-independent-report.json"
+    },
+    "R02": {
+      "reviewed": "2026-11-28T22:19:31.115343+00:00",
+      "title": "How long do motor dealers spend getting application-ready before they submit to the FCA? Findings from 009 Compliance’s records.",
+      "status": "No authorised anonymised study input identified",
+      "needed": "Authorised anonymised milestone pairs for a defined eligible cohort and period. Define first preparation work and the first date ready to submit, record submission separately and identify pauses, abandoned/open cases and missing dates. Supply the number eligible, number with both dates and inclusion rules. Exclude FCA assessment time from the preparation measure.",
+      "evidence": "authorisation-2026-11-28/final-independent-report.json"
+    },
+    "R03": {
+      "reviewed": "2026-11-28T22:19:31.115343+00:00",
+      "title": "What do FCA case officers ask motor dealers to clarify after submission? A review of 009 Compliance’s application files.",
+      "status": "No authorised anonymised study input identified",
+      "needed": "Authorised anonymised post-submission clarification log for a defined cohort, date range and observation cutoff. Supply one application key, submission date, anonymised question categories and dates, with explicit zero-request and unknown records. Set rules for repeated questions, incomplete follow-up and excluded cases. Report total eligible applications, applications affected and total distinct questions.",
+      "evidence": "authorisation-2026-11-28/final-independent-report.json"
+    }
+  },
+  "programmeReviews": {
+    "authorisation-2026-11-28": {
+      "evidence": "authorisation-2026-11-28/release-stamp/current-reviewed-versions.json",
+      "measurements": "authorisation-2026-11-28/programme-totals.json",
+      "method": "The separate reviewer read the pages on the local preview, checked primary material, reviewed anchors in their surrounding text, inspected mobile tables and revisited corrected versions. Raw browser responses and traces were captured outside the repository. Body versions and technical fields are SHA-256 over UTF-8 sorted-key JSON from the final rendered page; article source versions additionally bind the exact checked-in-or-new JSON bytes. Guide source fingerprint uses the route-specific registries in review_versions.py. Technical SHA-256 uses capture_layout.py with identical desktop and mobile HTML.",
+      "scope": {
+        "new": 21,
+        "amendedTopicPages": 4,
+        "amendedExistingArticlesForDiscovery": 7,
+        "evidenceHolds": 3
+      },
+      "reviewedUTC": "2026-11-28T22:19:31.115343+00:00",
+      "originalEditorialReview": "authorisation-2026-11-28/final-independent-report.json",
+      "releaseDateReview": "authorisation-2026-11-28/release-stamp/independent-date-review.json",
+      "stampReviewedUTC": "2026-11-28T22:58:28.269563+00:00"
     }
   }
 }

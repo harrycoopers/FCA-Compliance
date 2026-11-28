@@ -1,0 +1,681 @@
+{
+  "stableID": "A041",
+  "programmeID": "online-only-dealer-fca-application",
+  "route": "/articles/online-only-dealer-fca-application",
+  "sourceSha256": "973a62d6ca991ddee9f528741cd9e119c6db40cbfe95dc71d63aa3f7a6e03184",
+  "renderedSha256": "eea562775e6637bf52e064a248119d3ca46122bc1cd4a11de1564e620eab25fc",
+  "technicalSha256": "a1b06bfbfb3afc09817076b5175d2d7cb3ca86f6665c5a20a73b2ccb81fd5298",
+  "independentEvidence": "../../authorisation-2026-11-28/final-independent-report.json",
+  "captured": "2026-11-28T22:19:12.958012+00:00",
+  "checks": {
+    "metrics": {
+      "words": 1250,
+      "bodyLinks": 28,
+      "uniqueDestinations": 28,
+      "ownedPracticalHelp": 2,
+      "otherOwned": 20,
+      "external": 6,
+      "relatedGuidesArticles": 19,
+      "serviceOrContactPricing": 2,
+      "hosts": {
+        "www.fca.org.uk": 6,
+        "009compliance.com": 22
+      },
+      "faqs": 4,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "online dealer",
+      "primary": 3,
+      "brand": 0
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA’s motor dealer guidance",
+        "context": "business",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/vehicle-sourcing-credit-permission#activity",
+        "anchor": "vehicle sourcing",
+        "context": "business",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+        "anchor": "sale-or-return decision",
+        "context": "business",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+        "anchor": "part-exchange settlement work",
+        "context": "business",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/overseas-director-uk-dealer-fca-application",
+        "anchor": "head office guide",
+        "context": "business",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/website-introductions-staff-completing-finance-forms",
+        "anchor": "compare the proposed staff-assisted journey with an online-only introduction",
+        "context": "business",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+        "anchor": "FCA credit broker application page",
+        "context": "walkthrough",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+        "anchor": "dealer supporting evidence",
+        "context": "walkthrough",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "dealer website checks",
+        "context": "walkthrough",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/remote-dealer-finance-applications",
+        "anchor": "check how a remote finance application moves to the provider",
+        "context": "walkthrough",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/motor-dealer-compliance#included",
+        "anchor": "ongoing website regulatory review",
+        "context": "walkthrough",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://www.fca.org.uk/publications/good-and-poor-practice/digital-design-customers-online-journeys",
+        "anchor": "FCA’s work on digital design",
+        "context": "walkthrough",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+        "anchor": "agreement checklist",
+        "context": "handoff",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-through-a-finance-broker#records",
+        "anchor": "proposal references that tie the dealer’s log to each broker’s records",
+        "context": "handoff",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/broking-personal-loans-alongside-hp-pcp#product",
+        "anchor": "personal loan",
+        "context": "handoff",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-credit-information-services",
+        "anchor": "credit information services example",
+        "context": "handoff",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers",
+        "anchor": "FCA’s guide for smaller credit brokers",
+        "context": "handoff",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/consumer-duty-motor-dealers",
+        "anchor": "dealer Consumer Duty guide",
+        "context": "handoff",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/advertising-finance-before-fca-authorisation#approve",
+        "anchor": "current advert, legal entity and promotion approval",
+        "context": "handoff",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-lender-compliance-responsibilities#complaints",
+        "anchor": "named complaint owner",
+        "context": "handoff",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/documents-to-join-a-lender-panel#providers",
+        "anchor": "partner onboarding",
+        "context": "ready",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-fca-connect-access-and-submission#receipt",
+        "anchor": "application reference",
+        "context": "ready",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA application readiness guide",
+        "context": "ready",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "documents checklist",
+        "context": "ready",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+        "anchor": "evidence tracker",
+        "context": "ready",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/backup-dealer-lender-panel#worked",
+        "anchor": "provider taking its calculator offline",
+        "context": "ready",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+        "anchor": "first live transaction steps",
+        "context": "ready",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009 can help assemble dealer documents and information",
+        "context": "ready",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 9
+        },
+        "total": 9,
+        "per1000": 7.2
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Online-only car dealers: what the FCA expects to see when there's no forecourt": 1
+        },
+        "total": 1,
+        "per1000": 0.8
+      },
+      "online dealer": {
+        "matches": {
+          "online dealer": 3,
+          "online dealers": 0
+        },
+        "total": 3,
+        "per1000": 2.4
+      },
+      "customer journey": {
+        "matches": {
+          "customer journey": 1
+        },
+        "total": 1,
+        "per1000": 0.8
+      },
+      "website": {
+        "matches": {
+          "website": 5
+        },
+        "total": 5,
+        "per1000": 4.0
+      },
+      "credit broking": {
+        "matches": {
+          "credit broking": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      }
+    },
+    "h1": [
+      "Online-only car dealers: what the FCA expects to see when there's no forecourt"
+    ]
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/advertising-finance-before-fca-authorisation#approve",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/advertising-finance-before-fca-authorisation",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/backup-dealer-lender-panel#worked",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/backup-dealer-lender-panel",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/broking-personal-loans-alongside-hp-pcp#product",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/broking-personal-loans-alongside-hp-pcp",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-through-a-finance-broker#records",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-credit-information-services",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-credit-information-services",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-fca-connect-access-and-submission#receipt",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-fca-connect-access-and-submission",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-lender-compliance-responsibilities#complaints",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-lender-compliance-responsibilities",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/documents-to-join-a-lender-panel#providers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/documents-to-join-a-lender-panel",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/overseas-director-uk-dealer-fca-application",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/overseas-director-uk-dealer-fca-application",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/remote-dealer-finance-applications",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/remote-dealer-finance-applications",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/vehicle-sourcing-credit-permission#activity",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/vehicle-sourcing-credit-permission",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/website-introductions-staff-completing-finance-forms",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/website-introductions-staff-completing-finance-forms",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/consumer-duty-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/consumer-duty-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "status": 200,
+      "finalURL": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/motor-dealer-compliance#included",
+      "status": 200,
+      "finalURL": "https://009compliance.com/motor-dealer-compliance",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/website-compliance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/website-compliance-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/apply",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/apply",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publications/good-and-poor-practice/digital-design-customers-online-journeys",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publications/good-and-poor-practice/digital-design-customers-online-journeys",
+      "fragmentFound": true
+    }
+  ],
+  "contentEvidence": "authorisation-2026-11-28/pages/A041.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "An online-only dealership should show the FCA who owns the vehicles, who introduces customers to finance and how the digital journey works from advert to aftercare.",
+      "technicalSha256": "a1b06bfbfb3afc09817076b5175d2d7cb3ca86f6665c5a20a73b2ccb81fd5298",
+      "top": 441,
+      "bottom": 494,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#business",
+          "targets": 1
+        },
+        {
+          "href": "#walkthrough",
+          "targets": 1
+        },
+        {
+          "href": "#handoff",
+          "targets": 1
+        },
+        {
+          "href": "#ready",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 25,
+      "visibleTables": [
+        {
+          "rows": 6,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "An online-only dealership should show the FCA who owns the vehicles, who introduces customers to finance and how the digital journey works from advert to aftercare.",
+      "technicalSha256": "a1b06bfbfb3afc09817076b5175d2d7cb3ca86f6665c5a20a73b2ccb81fd5298",
+      "top": 429,
+      "bottom": 587,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#business",
+          "targets": 1
+        },
+        {
+          "href": "#walkthrough",
+          "targets": 1
+        },
+        {
+          "href": "#handoff",
+          "targets": 1
+        },
+        {
+          "href": "#ready",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 25,
+      "visibleTables": [
+        {
+          "rows": 6,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ],
+  "additionalViewport": {
+    "width": 320,
+    "rootOverflow": 0,
+    "firstSentence": "An online-only dealership should show the FCA who owns the vehicles, who introduces customers to finance and how the digital journey works from advert to aftercare.",
+    "technicalSha256": "a1b06bfbfb3afc09817076b5175d2d7cb3ca86f6665c5a20a73b2ccb81fd5298",
+    "top": 463,
+    "bottom": 648,
+    "duplicateIDs": [],
+    "toc": [
+      {
+        "href": "#business",
+        "targets": 1
+      },
+      {
+        "href": "#walkthrough",
+        "targets": 1
+      },
+      {
+        "href": "#handoff",
+        "targets": 1
+      },
+      {
+        "href": "#ready",
+        "targets": 1
+      },
+      {
+        "href": "#questions",
+        "targets": 1
+      }
+    ],
+    "linksIntoArticles": 25,
+    "visibleTables": [
+      {
+        "rows": 6,
+        "scrollArea": 284,
+        "container": 284
+      }
+    ]
+  }
+}

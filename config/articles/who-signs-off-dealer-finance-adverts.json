@@ -1,0 +1,108 @@
+{
+  "group": "authorisation",
+  "title": "Who signs off finance adverts when the web agency and dealership staff can both publish?",
+  "metaTitle": "Who signs off a motor dealer’s finance adverts?",
+  "description": "Allocate drafting, approval, publication and withdrawal across the dealership and agency. See which changes to a vehicle advert need fresh clearance.",
+  "opening": "Give one accountable dealer role control of the agreed sign-off process and restrict who can publish or change finance material. The agency and sales team can prepare copy within that process. Before anything goes live, establish who is legally communicating the promotion, whose material it is and whether an authorised approval or exemption is needed.",
+  "sections": [
+    {
+      "id": "responsibility",
+      "title": "Separate drafting, clearing, publishing and withdrawal",
+      "paragraphs": [
+        "A dealer should be able to tell a reviewer who made each decision even if one person performs several jobs. Distinguish a manager’s internal clearance from regulatory approval of a promotion for communication by another person. [Section 21 of FSMA](https://www.legislation.gov.uk/ukpga/2000/8/section/21) and the [FCA’s financial promotion guidance](https://www.fca.org.uk/firms/financial-promotions-adverts) explain the restriction and the need to establish the correct basis for communicating a promotion. Having an FCA number does not generally entitle a firm to approve promotions for others."
+      ],
+      "table": {
+        "caption": "Illustrative promotion record",
+        "columns": [
+          "Stage",
+          "Person and evidence"
+        ],
+        "rows": [
+          [
+            "Draft",
+            "Salesperson or agency prepares a specific version for a named channel. Retain the source product details and expiry or review trigger."
+          ],
+          [
+            "Regulatory route",
+            "The firm identifies the communicator, its status and the applicable promotion rules. Refer uncertain cases to an appropriate specialist."
+          ],
+          [
+            "Internal clearance",
+            "The designated dealer reviewer checks complete copy, visual prominence, terms and customer understanding against the source material."
+          ],
+          [
+            "Publication and removal",
+            "An authorised user posts the cleared version, captures the live result and can withdraw it from every channel where it appeared."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "channel",
+      "title": "Set the rule for the person with the publish button",
+      "paragraphs": [
+        "A web designer can be instructed to upload an approved vehicle page. A salesperson can also be a publisher when they edit a social caption or forward a finance offer. Determine who is communicating in the particular arrangement and what oversight is in place. The [consumer credit financial promotion rules](https://handbook.fca.org.uk/handbook/conc3) apply according to the activity and content. A presentation composed of headline, photograph, monthly amount and smaller accompanying terms must be reviewed as the customer will see it.",
+        "Keep a short list of channels and credentials. Which are held by the dealership and which by the agency? Can a salesperson edit a finance field after the principal clears the rest of a listing? Does a feed replicate the edit on other sites? Compare the [outsourcing policy for the web agency](/articles/broker-hosted-form-web-agency-outsourcing-policy) with [the website compliance checks](/website-compliance-motor-dealers). A carefully controlled homepage is of limited help if a stock feed puts an old example on a vehicle listing.",
+        "Ask the lender what it has supplied and exactly what the dealer may use. An unchanged lender-branded promotion, a dealer-written post that quotes it and an instalment figure calculated from a different deposit are different materials. See [what a lender’s compliance pack covers](/articles/lender-compliance-pack-or-dealer-policies). Record the permission to use the supplied version and the conditions on changes. An email saying “use our rates” is not evidence that the lender cleared every future advert."
+      ]
+    },
+    {
+      "id": "live-example",
+      "title": "Illustrative change to a used-car post",
+      "paragraphs": [
+        "The principal clears a proposed vehicle listing in a desktop preview. A salesperson crops the image for a social story and shortens the caption. The finance figure remains prominent, while the information explaining the offer is now off screen. The underlying car and price have not changed. The actual communication has. Require a new review of the complete cropped version before it is used and check the live appearance on a phone.",
+        "Separately, the website agency changes an enquiry button from “ask about finance” to “guaranteed approval”. The change introduces a claim the dealer cannot substantiate. The reviewer removes the material, determines where it spread, saves a record of the affected version and arranges an appropriate response. Do not leave inaccurate material visible simply because the agency account manager is unavailable. Name a dealer contact with withdrawal authority.",
+        "If the business is [still applying for authorisation](/articles/advertising-finance-before-fca-authorisation), establish the lawful route before any public finance promotion. The draft examples in [a proposed first customer journey](/articles/show-fca-customer-journey-before-first-finance-deal) can be reviewed privately without putting them in front of customers. [Monthly price examples on listings](/articles/monthly-finance-prices-on-autotrader) deserve a separate check of the precise information shown."
+      ]
+    },
+    {
+      "id": "withdrawal-test",
+      "title": "Rehearse withdrawing a vehicle offer that has already been copied",
+      "paragraphs": [
+        "Choose one vehicle rather than the whole dealer website. In this example the car appears on the dealer’s stock page, a third-party listing and an image posted by a salesperson. The owner approved a finance example for a particular vehicle, deposit and customer channel. A revised agreement then reaches the business, changing an assumption in that illustration. The inventory system has the new figure but the old image remains on the salesperson’s business account.",
+        "First trace where each version came from. Was it manually typed, supplied by the lender, generated by a dealer calculator or distributed by a vehicle feed? The answer determines who can remove it and what else may be affected. Read the [dealer and lender quoting comparison](/articles/dealer-funded-or-lender-funded-quoting). If one provider controls the calculation and another controls the published page, identify both people before promising an immediate fix.",
+        "Then identify exactly which version someone authorised. A spreadsheet showing a monthly amount is not the complete promotion if a salesperson later crops out qualifying information or adds “everyone accepted”. Ask for the saved image or copy, intended channel, date of review and reviewer. Compare it with the [product or agreement change record](/articles/lender-changes-product-during-fca-application), the [relevant dealer policy](/fca-application-documents-motor-dealers#guide-section-3) and any conditions the provider attached to its supplied material. A telephone instruction to “put finance on the car” is insufficient to establish those facts.",
+        "Once the live item is corrected, review whether affected customers need a clarification. The answer depends on what they saw and the harm that could arise, not simply how quickly the agency fixed the page. The [Consumer Duty guide](/consumer-duty-motor-dealers) can help frame an appropriate customer-understanding check. Retain enough evidence to distinguish someone who saw the original advert from someone whose concern relates to a later broker or lender conversation. The [dealer complaints procedure](/articles/dealer-complaints-procedure-when-lender-handles-finance) should provide a route for either person to be heard.",
+        "Run the same exercise for an employee leaving on Friday afternoon. Can the dealer revoke access, remove an old profile link and contact the platform without the employee’s personal device? Can the agency disable a scheduled post? If no one knows, the dealership’s approval process has a gap after the initial sign-off. Add a practical check to [the two-person monitoring plan](/articles/two-person-dealer-compliance-monitoring-plan) and work it into the [application evidence tracker](/downloads/fca-application-document-tracker.xlsx).",
+        "Finally explain why this process belongs in the regulatory business plan. The advert is often the first point at which the dealership influences a buyer’s finance decision. A clearance process that covers only a brochure kept at the counter misses much of the sales journey. The [dealer’s proposed online and telephone journey](/articles/show-fca-customer-journey-before-first-finance-deal) should identify who the buyer encounters next. Clear wording at that point makes it easier for a customer to tell whether they are asking a dealer, a broker or a lender to act."
+      ]
+    },
+    {
+      "id": "controls",
+      "title": "Keep a usable sign-off record",
+      "paragraphs": [
+        "Record the person who supplied the product information, prepared the copy, reviewed it, published it and checked the live result. Include date, URL, version and any limitations on channel or duration. Set a correction or removal trigger if the vehicle is sold, finance terms change, a feed crops disclosure or a customer reports confusion. Staff should know when an edit needs clearance again.",
+        "Test the process under [the dealership’s compliance monitoring plan](/articles/two-person-dealer-compliance-monitoring-plan). Choose one item from the agency, one from a salesperson and one that has been withdrawn. Can someone find the relevant evidence from the live result? If the firm uses a [broker-hosted calculator](/articles/dealer-funded-or-lender-funded-quoting), check who can change the displayed information and how the dealer finds out.",
+        "If the applicant needs to set out its controls in writing, [009’s help preparing dealer application policies](/fca-authorisation-motor-dealers) describes its administrative role. The applicant needs to agree the actual publishing authority and obtain appropriate advice about the regulatory route. Put the agreed policy with the [FCA application evidence](/fca-application-documents-motor-dealers), where staff can find the operating version after launch."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a salesperson change the deposit in an approved vehicle post?",
+      "answer": "Treat a change that alters the finance illustration or context as a new version. Check the full communication, recalculate from reliable terms and clear it before publication."
+    },
+    {
+      "question": "Does an agency contract transfer the dealer’s responsibilities?",
+      "answer": "Define each party’s role and applicable obligations. Outsourcing publication does not by itself remove the dealer’s responsibility for its own communications."
+    },
+    {
+      "question": "What happens if we find an old advert after the car sells?",
+      "answer": "Check everywhere the advert appeared, remove or correct the material as appropriate, retain the version and investigate why the withdrawal process missed it."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/broker-hosted-form-web-agency-outsourcing-policy"
+    },
+    {
+      "href": "/articles/two-person-dealer-compliance-monitoring-plan"
+    },
+    {
+      "href": "/articles/monthly-finance-prices-on-autotrader"
+    }
+  ],
+  "published": "2026-11-28",
+  "modified": "2026-11-28",
+  "status": "published"
+}

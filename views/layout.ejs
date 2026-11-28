@@ -42,7 +42,8 @@
   <meta name="csrf-token" content="<%= csrfToken %>">
   <script src="<%= assetPath('/js/analytics-disabled.js') %>"></script>
 
-  <!-- FAVICONS: light & dark mode -->
+  <!-- A default for clients without colour-scheme support, followed by themed alternatives. -->
+   <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="/favicon.ico">
    <link rel="icon" type="image/png" href="/logo-dark.png" media="(prefers-color-scheme: light)">
    <link rel="icon" type="image/png" href="/logo-light.png" media="(prefers-color-scheme: dark)">
    <link rel="apple-touch-icon" href="/logo-dark.png">

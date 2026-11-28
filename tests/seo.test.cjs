@@ -173,6 +173,9 @@ test('robots, sitemap, private pages, 404 and removed diagnostics', async () => 
   for (const url of Object.keys(pages)) assert(sitemap.includes('<loc>https://009compliance.com' + url + '</loc>'));
   const llms = await (await get('/llms.txt')).text();
   assert.equal((llms.match(/\(https:\/\/009compliance\.com\/ai-info\)/g) || []).length, 1);
+  assert.match(llms, /^> 009 Compliance is the trading name of 009 Compliance Ltd\./m);
+  assert.equal((llms.match(/\(https:\/\/009compliance\.com\/articles\)/g) || []).length, 1);
+  assert.doesNotMatch(llms, /https:\/\/009compliance\.com\/articles\//);
   for (const url of ['/login', '/register', '/forgot-password']) {
     const r = await get(url), html = await r.text(); assert.equal(r.status, 200); assert.match(r.headers.get('x-robots-tag'), /noindex/); assert(html.includes('content="noindex,follow"')); assert(!html.includes('rel="canonical"'));
   }
@@ -183,6 +186,29 @@ test('robots, sitemap, private pages, 404 and removed diagnostics', async () => 
   for (const url of ['/dashboard', '/reports', '/reports/new']) { const r = await get(url); assert.equal(r.status, 302); assert.equal(r.headers.get('location'), '/login'); }
   const internal = await get('/internal/bookings'); assert.equal(internal.status, 401);
   const booking = await get('/api/bookings/availability?date=2026-11-03'); assert.equal(booking.status, 503); assert.match(booking.headers.get('x-robots-tag'), /noindex/);
+});
+test('shared pages expose a crawlable multiresolution icon and both theme icons', async () => {
+  for (const route of ['/', '/articles/mock-fca-interview-or-document-review']) {
+    const html = await (await get(route)).text();
+    const icons = [...html.matchAll(/<link\b[^>]*rel="icon"[^>]*>/g)].map(match => match[0]);
+    assert.equal(icons.length, 3, route);
+    const defaultIcons = icons.filter(tag => !tag.includes('media='));
+    assert.equal(defaultIcons.length, 1, route);
+    assert.match(defaultIcons[0], /href="\/favicon\.ico"/);
+    for (const [mode, logo] of [['light', '/logo-dark.png'], ['dark', '/logo-light.png']]) {
+      assert(icons.some(tag => tag.includes('href="' + logo + '"') && tag.includes('media="(prefers-color-scheme: ' + mode + ')"')), route);
+    }
+  }
+  const response = await get('/favicon.ico');
+  assert.equal(response.status, 200);
+  assert.match(response.headers.get('content-type'), /^image\/(?:x-icon|vnd\.microsoft\.icon)\b/i);
+  assert.equal(response.headers.get('x-robots-tag'), null);
+  const file = Buffer.from(await response.arrayBuffer());
+  assert.equal(file.readUInt16LE(0), 0);
+  assert.equal(file.readUInt16LE(2), 1);
+  assert.equal(file.readUInt16LE(4), 3);
+  const frames = [6, 22, 38].map(offset => [file[offset], file[offset + 1]]);
+  assert.deepEqual(frames, [[16, 16], [32, 32], [48, 48]]);
 });
 test('no shadowed GET routes and repaired payments anchor', async () => {
   const seen = new Set();

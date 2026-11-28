@@ -15,7 +15,11 @@
       "ending-an-appointed-representative-agreement",
       "appointed-representative-during-fca-application",
       "gap-insurance-appointment-and-credit-authorisation",
-      "credit-permission-after-insurance-authorisation"
+      "credit-permission-after-insurance-authorisation",
+      "mock-fca-interview-or-document-review",
+      "bank-plan-or-fca-regulatory-business-plan",
+      "lender-compliance-pack-or-dealer-policies",
+      "saf-training-or-fca-authorisation"
     ],
     "Business structure and ownership": [
       "replace-smf29-at-a-dealership",
@@ -44,7 +48,11 @@
       "motorcycle-dealer-fca-authorisation-routes",
       "caravan-motorhome-finance-authorisation",
       "online-only-dealer-fca-application",
-      "dealer-variation-of-permission"
+      "dealer-variation-of-permission",
+      "forecourt-stock-finance-or-customer-finance",
+      "customer-arranged-finance-or-dealer-introduction",
+      "home-delivery-or-selling-in-the-customers-home",
+      "website-introductions-staff-completing-finance-forms"
     ],
     "Problems during the application": [
       "incomplete-fca-dealer-application",
@@ -56,7 +64,10 @@
       "criminal-record-checks-dealer-application",
       "previous-lender-panel-removal",
       "disclosing-dealer-finance-complaints",
-      "previously-arranged-finance-without-permission"
+      "previously-arranged-finance-without-permission",
+      "closed-employer-fca-employment-history-references",
+      "change-fca-application-consultant-after-submission",
+      "lender-changes-product-during-fca-application"
     ],
     "After authorisation": [
       "advertising-finance-before-fca-authorisation",
@@ -64,6 +75,18 @@
       "cancel-or-retain-unused-fca-permission",
       "reviewing-dealer-compliance-documents",
       "report-new-dealer-site-or-trading-name"
+    ],
+    "Preparing a first application": [
+      "first-dealer-application-how-many-approved-persons",
+      "dealer-principal-or-sales-manager-fca-application",
+      "first-finance-forecast-established-dealership",
+      "directors-loan-fca-application-source-of-funds",
+      "two-person-dealer-compliance-monitoring-plan",
+      "broker-hosted-form-web-agency-outsourcing-policy",
+      "who-signs-off-dealer-finance-adverts",
+      "dealer-complaints-procedure-when-lender-handles-finance",
+      "show-fca-customer-journey-before-first-finance-deal",
+      "broker-platform-dealer-it-questionnaire"
     ]
   },
   "finance": {

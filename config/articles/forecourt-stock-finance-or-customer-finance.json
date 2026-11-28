@@ -1,0 +1,117 @@
+{
+  "group": "authorisation",
+  "title": "Stock finance or customer finance: does borrowing to fill the forecourt need FCA authorisation?",
+  "metaTitle": "Stock finance versus customer finance for motor dealers",
+  "description": "Follow the borrower, seller and creditor in two separate transactions. Check where buying stock ends and introducing a customer for finance starts.",
+  "opening": "Borrowing to buy the dealership’s stock does not by itself make the dealership a credit broker for a retail buyer. The permission question changes if the firm introduces a customer to credit, helps arrange their agreement or offers credit itself. Trace the wholesale borrowing and the retail sale on separate sheets, even when the same finance group is involved.",
+  "sections": [
+    {
+      "id": "compare",
+      "title": "Draw two sets of money movements",
+      "paragraphs": [],
+      "table": {
+        "caption": "One forecourt, two different transactions",
+        "columns": [
+          "Question",
+          "Funding vehicles for stock",
+          "Helping a buyer finance a purchase"
+        ],
+        "rows": [
+          [
+            "Who wants the money?",
+            "The dealership needs working capital or a stocking facility.",
+            "The individual wants to buy or hire a vehicle."
+          ],
+          [
+            "What is the dealer doing?",
+            "Borrowing for its own business, subject to the facility terms.",
+            "Possibly introducing, presenting an agreement, undertaking preparatory work or lending."
+          ],
+          [
+            "Which document explains it?",
+            "Stocking agreement, invoice, title terms, stock audit and release arrangements.",
+            "Customer invoice, proposed credit agreement, introduction steps and broker or lender terms."
+          ],
+          [
+            "What decides whether to proceed?",
+            "Whether the dealership can satisfy its facility and release the vehicle for sale.",
+            "Whether the proposed customer activity has a lawful regulatory basis and the partner will accept the business."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "stock",
+      "title": "Start with the facility rather than the word finance",
+      "paragraphs": [
+        "Take one vehicle and identify the buyer on the acquisition invoice, the borrower on the facility, who owns the vehicle at each stage and what happens when it sells. A facility may require the dealer to pay the funder before releasing title. The contract governs those arrangements. A rule about remitting sale proceeds to the stock funder says little about whether the dealer introduced the retail buyer to a lender.",
+        "Keep the dealer’s legal structure in view. Borrowing arrangements can have different consequences for companies, individuals and partnerships. The fact that a transaction finances a business purchase does not establish that every credit agreement is unregulated. The narrower question here is whether the dealership is arranging someone else’s borrowing by taking its own facility. Where ownership is unclear, compare [sale-or-return stock arrangements](/articles/sale-or-return-dealer-credit-permission) and ask the funder what authority the dealer has to sell.",
+        "Track the facility alongside other funding such as a [director’s loan](/articles/directors-loan-fca-application-source-of-funds). Keep interest, curtailments, stock repayments and vehicle margin in the part of the forecast they actually affect. Do not project customer finance commission merely because acquiring more cars is possible. The [first-finance forecast example](/articles/first-finance-forecast-established-dealership) shows how to move from stock and sales history to separately evidenced assumptions."
+      ]
+    },
+    {
+      "id": "retail",
+      "title": "Identify the first action for the customer",
+      "paragraphs": [
+        "The [statutory definition of credit broking](https://www.legislation.gov.uk/uksi/2001/544/article/36A) includes introductions to lenders and to other credit brokers and covers certain other steps involving proposed credit agreements. For the retailer it is useful to write down the first staff action after a buyer asks about monthly payments. Does the salesperson accept an independently arranged payment, pass the buyer’s details to a broker, or prepare part of an application? See [customer-arranged payment versus an introduction](/articles/customer-arranged-finance-or-dealer-introduction).",
+        "The [FCA’s motor dealer guidance](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) sets out different activities and typical permission routes. The common case of introducing a buyer to finance for the dealer’s own vehicle is different from a business that primarily finds finance or lends its own money. Use the [credit broking guide](/credit-broking-permission-motor-dealers) to establish the activity and assess any other services, including [settling outstanding part-exchange finance](/articles/part-exchange-settlement-permissions). Don't infer permission from the identity of the bank funding the stock."
+      ]
+    },
+    {
+      "id": "example",
+      "title": "Illustrative sale of a stocked hatchback",
+      "paragraphs": [
+        "A company uses a stock facility to acquire a vehicle. Buyer one pays the invoice with money from their existing bank account. The dealer contacts its stock funder to obtain the release and records the payment against the vehicle. That is evidence of the wholesale relationship and the sale. Look for any independent retail finance action before adding credit broking to this account.",
+        "Buyer two wants the same model but asks for monthly payments. The salesperson takes a name and number and sends them to the same banking group’s retail team. The first deal has not become a regulated introduction retrospectively. The second now contains a different activity involving a different borrower. Identify the actual retail creditor or broker, what staff disclosed and who owns the [finance conversation after handover](/articles/dealer-or-broker-finance-conversations).",
+        "A third buyer offers to pay the dealer in instalments. That creates another question. See the [dealer-funded instalment conditions](/articles/dealer-interest-free-instalments) and [lending the dealership’s own money](/articles/dealer-lending-own-money). Funding the original stock purchase does not decide whether a later instalment agreement is exempt or regulated."
+      ]
+    },
+    {
+      "id": "vehicle-file",
+      "title": "Read a vehicle file in the order the transactions occurred",
+      "paragraphs": [
+        "A fictional dealer buys a hatchback at auction using its stocking line. The transporter delivers the car, the bookkeeper records the wholesale advance and the car appears on the website. At this stage no retail buyer has asked for credit. Keep the auction invoice, title terms and stock release instruction together. If stock is financed for a different company from the one trading with buyers, the [dealer group entity check](/articles/fca-authorisation-for-dealer-groups) can uncover the mismatch before it is copied into an application.",
+        "Move ahead two weeks. A customer has chosen the hatchback and pays a deposit while deciding between their own savings and a bank loan. On the vehicle file note the deposit, customer’s instructions and what the salesperson actually did. No one should enter “referred to finance” merely to reserve the car in the sales system. Likewise, do not enter “cash” simply to release the stock line if a dealer introduction really occurred. The sales book and wholesale funding ledger can both be correct while needing a separate field about the retail handover.",
+        "Move ahead another day. The customer asks the salesperson to send their number to a broker that sometimes pays the dealer. The finance company later sends a payout that clears the outstanding invoice. The stock funder also receives its repayment that day. These two payments can land on one bank statement without being one agreement. Use the [dealer commission disclosure example](/articles/dealer-lender-commission-disclosure) to identify how the financial arrangement is explained, and the [broker agreement review](/articles/dealer-broker-and-lender-agreement-checklist) to confirm who acts for whom.",
+        "Next month one of those arrangements ends. The dealership obtains a new stock facility, while the retail provider stays in place. Which customer-facing finance wording needs to change? It may be none. Check the title, inventory and settlement terms before editing a credit-broking script. Reverse the example: the stock facility stays exactly as it was, but a new retail lender asks for additional information and revised commission terms. Review the [customer-facing permissions and application evidence](/fca-application-documents-motor-dealers#guide-section-2) and [how changes to the proposed lender agreement are handled](/articles/lender-changes-product-during-fca-application). It is the customer activity that changed.",
+        "Ask the accountant and dealer principal to compare their answers. The accountant should be able to explain the outstanding stock liability and cash released by a sale. The principal should be able to explain the lender introduction, customer disclosures and who has authority to stop it. If either one needs to rely on the other’s records, put the connection in the [application evidence index](/downloads/fca-application-document-tracker.xlsx). There is no need to attach a customer’s full private finance application merely to demonstrate the difference between a stock liability and a referral. Choose records that show the fact in question and keep unnecessary personal information out of the example."
+      ]
+    },
+    {
+      "id": "record",
+      "title": "Prepare evidence for the next decision",
+      "paragraphs": [
+        "Record the relevant legal names, funds flow, customer touchpoints and what still needs written confirmation. Ask the bookkeeper to show where repayments on stock end and customer-related commission begins. Ask the sales manager to show the first exchange of information with the finance provider. Those two accounts should agree without forcing the same label on both.",
+        "If the business is moving from stocking cars to arranging buyers’ finance, decide [whether direct authorisation or a principal arrangement fits](/articles/appointed-representative-or-direct-authorisation) before switching on the customer route. For the agreed activities, [009 can help assemble the dealer’s application documents](/fca-authorisation-motor-dealers). Put uncertain ownership or legal interpretation to a suitably qualified adviser with the actual agreements. The [supporting-document checklist](/fca-application-documents-motor-dealers) is the place to record the agreed position and its evidence."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What if the same bank supplies the stocking line and customer agreements?",
+      "answer": "Record two roles and two contracts. Common ownership does not make the dealership’s wholesale borrowing the same activity as arranging the buyer’s finance."
+    },
+    {
+      "question": "Do stock interest charges count as customer commission?",
+      "answer": "They are different cash flows. Show the facility charge under its actual terms and identify any separate payment for a customer introduction."
+    },
+    {
+      "question": "What if we introduce another trader to our stock funder?",
+      "answer": "That is a new scenario involving another borrower. Check its legal status, the agreement and the dealership’s involvement separately."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/customer-arranged-finance-or-dealer-introduction"
+    },
+    {
+      "href": "/articles/first-finance-forecast-established-dealership"
+    },
+    {
+      "href": "/articles/sale-or-return-dealer-credit-permission"
+    }
+  ],
+  "published": "2026-11-28",
+  "modified": "2026-11-28",
+  "status": "published"
+}

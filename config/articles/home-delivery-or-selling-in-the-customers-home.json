@@ -1,0 +1,110 @@
+{
+  "group": "authorisation",
+  "title": "Home delivery or selling in the customer’s home: can the same FCA permission cover both?",
+  "metaTitle": "Home delivery and selling car finance in a customer’s home",
+  "description": "Find the point where delivery becomes an offer or sale at home. Compare the domestic-premises test, product type and proposed finance permissions.",
+  "opening": "Delivering a car already sold is different from offering or agreeing the sale while physically present in the buyer’s home. A home-sales model can take the dealer outside the ordinary secondary-broking route. Check the statutory domestic-premises test, the exact agreement and any separate limited-permission route before authorising staff to negotiate on a delivery visit.",
+  "sections": [
+    {
+      "id": "compare",
+      "title": "Compare what the visitor may actually do",
+      "paragraphs": [],
+      "table": {
+        "caption": "Two visits to the same address",
+        "columns": [
+          "Fact",
+          "Delivery of a completed sale",
+          "Sale or offer at home"
+        ],
+        "rows": [
+          [
+            "Contract",
+            "Keep evidence of what was agreed before the visit.",
+            "Establish whether the representative makes an offer, agrees terms or sells during the visit."
+          ],
+          [
+            "What staff say",
+            "Identity, condition, handover and vehicle-use information.",
+            "A price or sufficiently detailed quotation may be an offer even if the customer accepts later."
+          ],
+          [
+            "Public offer",
+            "Check what the website, booking form and sales script promise.",
+            "Advertising willingness to make sales visits matters even where visits are occasional."
+          ],
+          [
+            "Decision",
+            "Check the ordinary permissions for any finance activity carried on elsewhere.",
+            "Check domestic supplier status and whether another product-specific route covers the actual activities."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "legal-test",
+      "title": "Why the place of the offer matters",
+      "paragraphs": [
+        "[Schedule 6 paragraph 2G of the Financial Services and Markets Act](https://www.legislation.gov.uk/ukpga/2000/8/schedule/6/paragraph/2G) defines a domestic premises supplier for the relevant limited-permission test. It concerns a supplier or its representative physically present in the individual customer’s dwelling when selling, offering or agreeing to sell goods, or offering or contracting to supply services. The FCA’s [COND guidance on the dwelling test](https://handbook.fca.org.uk/handbook/cond1/cond1s6) explains how the level of detail in a quotation can matter. A signature on a later date does not necessarily undo what happened at the home.",
+        "An occasional visit is treated differently unless the supplier indicates to the public, or a section of it, a willingness to attend people’s homes for those selling activities. A delivery promise and an invitation to arrange a home sales appointment are different promises. Check the words salespeople use on social media as well as the website. The [dealer website guide](/website-compliance-motor-dealers) and [advert sign-off example](/articles/who-signs-off-dealer-finance-adverts) can help keep these consistent. There is no simple visit-count rule in this example.",
+        "Do not stop at the words “full permission”. The [FCA’s credit broker application guidance](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers) explains separate routes, including the model limited strictly to introductions to consumer hire or hire purchase providers under the relevant conditions. Conditional sale is different. Work on settling existing agreements and other activities can affect which route applies. A reference to PCP in an advert is insufficient evidence of the legal form of the product. Obtain the proposed agreement and a written description of ancillary work, including [part-exchange settlement](/articles/part-exchange-settlement-permissions)."
+      ]
+    },
+    {
+      "id": "two-visits",
+      "title": "Illustrative instructions for a delivery driver",
+      "paragraphs": [
+        "In one example, the buyer has accepted a fixed price and arranged payment before delivery. The job card tells the driver to verify identity, record vehicle condition and demonstrate the controls. At the door the buyer asks if another vehicle might suit them better. The driver does not quote a replacement sale or finance plan. They contact the sales desk so it can arrange a suitable next step. The record shows what was agreed beforehand and what the driver actually did.",
+        "Change the instruction. A salesperson takes a car and two options to the customer’s home, discusses the trade-in, states a price they are authorised to accept and leaves a detailed proposal for signing online. The firm cannot describe all such visits as deliveries simply because it uses electronic signatures. Record the point of offer, person present, proposed agreement and how often the firm offers this service. Compare [remote applications](/articles/remote-dealer-finance-applications) with [the dealer’s proposed customer journey](/articles/show-fca-customer-journey-before-first-finance-deal).",
+        "Now add a part exchange with finance outstanding. If the representative discusses debts, obtains or negotiates settlements or promises to deal with the old finance, examine the distinct activities. The fact the new agreement is hire purchase does not settle the old finance question. Use the [dealer permission comparison](/limited-permission-fca-authorisation-motor-dealers) alongside the [worked settlement example](/articles/negative-equity-part-exchange-finance). Keep decisions about credit permission distinct from separate consumer sales and cancellation rights."
+      ]
+    },
+    {
+      "id": "booking-script",
+      "title": "Test the home-visit booking script against the driver’s authority",
+      "paragraphs": [
+        "Start with the actual booking screen. One dealer offers “delivery of a purchased vehicle”. Another advertises “we will bring the vehicle, value your trade-in and agree the deal in your living room”. These offers invite different activities. A third business has a delivery-only webpage, but its salesperson routinely invites customers over the phone to decide on the car when it arrives. Consider what is communicated to any section of the public as well as the formal policy. Keep the script and actual practice together.",
+        "Ask the driver what would happen if the buyer rejects the car after the inspection. Can they offer a discount? Substitute a different vehicle? Negotiate the finance instalment? Accept a trade-in and agree a new changeover price? Write down which of these is a permitted delivery action and which requires a new sales conversation through an approved channel. If the dealer’s answer changes according to who is driving that day, the authority has not been communicated clearly enough.",
+        "Take the product-specific alternative seriously. Suppose the dealer refers solely to a provider of consumer hire. The application should identify that agreement rather than copying a general credit broking description. Read the [consumer hire guide](/articles/long-term-dealer-consumer-hire) and the [example of adding personal contract hire](/articles/adding-personal-contract-hire). A proposed customer who wants a loan or conditional sale should be referred for a fresh scope check. Do not assume that changing the marketing phrase from “buy” to “hire” alters the contractual arrangement.",
+        "A different dealership places a detailed proposal in front of the customer at home, then leaves without obtaining a signature. The customer accepts later. Save the quotation and establish whether the terms were sufficiently settled to constitute an offer from the supplier during the visit. The person assessing the case needs the actual document, a description of who was in the dwelling and the authority of the representative. A calendar entry marked “demonstration” is much less useful. Put those facts with the [business model evidence for the application](/fca-application-documents-motor-dealers#guide-section-2).",
+        "Test what happens if the visit includes private information. In a family setting another person may answer for the buyer. The visitor should know how to offer [customer support in a different channel](/consumer-duty-motor-dealers) and how to avoid leaving personal information behind. If they start completing a finance form at home, record the separate [assisted application workflow](/articles/website-introductions-staff-completing-finance-forms) and who controls the device. These customer and data controls do not settle the domestic-premises test but can materially change the proposed business.",
+        "Finally, ask the person who approved the process to read one Thursday delivery file and one Saturday sales appointment. Can they explain the difference without relying on the job title “delivery specialist”? Use the [document tracker](/downloads/fca-application-document-tracker.xlsx) to keep a dated version of the booking promise and staff instructions. Reopen the review when the dealer starts advertising home quotations, changes the visitor’s discretion or adds another type of agreement."
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Prepare a permission enquiry before taking home appointments",
+      "paragraphs": [
+        "Gather the customer-facing invitation, job card, authority to quote, purchase order or contract, agreement type, identity of the finance provider and route for any settlement. Mark what happens on the phone, online and in the home. A legal review becomes more useful when it can assess a real staff instruction instead of a broad promise of “nationwide collection and delivery”.",
+        "Where you already hold permission, check [your register entry](/articles/dealer-fca-register-entry-check) and limitations against what you want to do. If the change would extend them, consider [varying the dealer’s permission](/articles/dealer-variation-of-permission) before launch. Where you are applying for the first time, keep the agreed model with the [application evidence](/fca-application-documents-motor-dealers). Once the required scope is established, [009’s application preparation support](/fca-authorisation-motor-dealers) can help organise the supporting material. Obtain specialist advice about unresolved perimeter or contract questions."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does it matter if the credit agreement is signed online after the visit?",
+      "answer": "Yes, it is part of the sequence, but it does not erase an offer or sale made while the representative was in the dwelling. Record each stage separately."
+    },
+    {
+      "question": "Does a single home sale always make a dealer a domestic premises supplier?",
+      "answer": "The statutory wording addresses occasional activity and whether the business indicates willingness to make home sales visits. Check both facts and the actual offer."
+    },
+    {
+      "question": "Is every hire purchase introduction automatically covered at a customer’s home?",
+      "answer": "No. There are distinct limited-permission conditions. Confirm the agreement, other products, ancillary activities and the precise scope of your permission."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/remote-dealer-finance-applications"
+    },
+    {
+      "href": "/articles/customer-arranged-finance-or-dealer-introduction"
+    },
+    {
+      "href": "/articles/dealer-variation-of-permission"
+    }
+  ],
+  "published": "2026-11-28",
+  "modified": "2026-11-28",
+  "status": "published"
+}

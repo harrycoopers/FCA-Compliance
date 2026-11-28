@@ -1,0 +1,586 @@
+{
+  "stableID": "A018",
+  "programmeID": "replace-smf29-at-a-dealership",
+  "route": "/articles/replace-smf29-at-a-dealership",
+  "sourceSha256": "2f9071e504d9956fc4700eb3dc71d10c16336ef18d0b131b4956506b47a3c4d7",
+  "renderedSha256": "70b6099562ff145a7a4912e51b0259336ea3fe98fba4153cb37974b42f8b9604",
+  "technicalSha256": "ff36f90b1ea7c412861fd1727d9fdd9a393d9eccf11c6161d4e215d97cc96bc4",
+  "independentEvidence": "../../authorisation-2026-11-28/final-independent-report.json",
+  "captured": "2026-11-28T22:19:12.798039+00:00",
+  "checks": {
+    "metrics": {
+      "words": 1245,
+      "bodyLinks": 22,
+      "uniqueDestinations": 22,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 13,
+      "external": 8,
+      "relatedGuidesArticles": 11,
+      "serviceOrContactPricing": 2,
+      "hosts": {
+        "register.fca.org.uk": 1,
+        "www.fca.org.uk": 5,
+        "009compliance.com": 14,
+        "handbook.fca.org.uk": 2
+      },
+      "faqs": 4,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "SMF29",
+      "primary": 7,
+      "brand": 0
+    },
+    "links": [
+      {
+        "href": "https://register.fca.org.uk/",
+        "anchor": "Financial Services Register",
+        "context": "role",
+        "host": "register.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/senior-managers-certification-regime/categorisation-solo-regulated-firms",
+        "anchor": "FCA’s categorisation guidance",
+        "context": "role",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/gap-insurance-appointment-and-credit-authorisation#capacity",
+        "anchor": "insurance appointment",
+        "context": "role",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "anchor": "limited permission guide",
+        "context": "role",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/first-dealer-application-how-many-approved-persons",
+        "anchor": "how many approved persons the proposed dealership needs",
+        "context": "role",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup10c/sup10cs38",
+        "anchor": "SUP 10C.3A rules and worked examples",
+        "context": "notice",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup10c/sup10cs14",
+        "anchor": "SUP 10C.14 on changes to an approved person",
+        "context": "forms",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/senior-management-functions/how-apply",
+        "anchor": "FCA’s senior management application process",
+        "context": "forms",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-director-adverse-financial-history#facts",
+        "anchor": "material disclosures",
+        "context": "forms",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/senior-management-functions/prepare-apply",
+        "anchor": "FCA preparation guidance",
+        "context": "forms",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/criminal-record-checks-dealer-application",
+        "anchor": "role-specific criminal record check guide",
+        "context": "forms",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+        "anchor": "application document tracker",
+        "context": "forms",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-lender-compliance-audit#pack",
+        "anchor": "file review",
+        "context": "handover",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/contact?topic=ongoing#book-meeting",
+        "anchor": "discuss administrative cover during the handover",
+        "context": "handover",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers#guide-section-1",
+        "anchor": "finance advert",
+        "context": "handover",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-lender-commission-disclosure#audit",
+        "anchor": "commission disclosure",
+        "context": "handover",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/when-is-ccr009-due",
+        "anchor": "reporting deadline",
+        "context": "handover",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "anchor": "post-authorisation task guide",
+        "context": "handover",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-investors-and-fca-application",
+        "anchor": "map the incoming controllers’ rights",
+        "context": "handover",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/change-control",
+        "anchor": "separate change in control question",
+        "context": "handover",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/change-legal-status",
+        "anchor": "FCA’s change of legal status process",
+        "context": "handover",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009’s administrative assistance",
+        "context": "handover",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 14
+        },
+        "total": 14,
+        "per1000": 11.24
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 1,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 1,
+        "per1000": 0.8
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Our approved person is leaving: how do we replace the SMF29 holder without putting our permission at risk": 1
+        },
+        "total": 1,
+        "per1000": 0.8
+      },
+      "SMF29": {
+        "matches": {
+          "SMF29": 7
+        },
+        "total": 7,
+        "per1000": 5.62
+      },
+      "approved person": {
+        "matches": {
+          "approved person": 2
+        },
+        "total": 2,
+        "per1000": 1.61
+      },
+      "12-week rule": {
+        "matches": {
+          "12-week rule": 1
+        },
+        "total": 1,
+        "per1000": 0.8
+      },
+      "senior manager": {
+        "matches": {
+          "senior manager": 2
+        },
+        "total": 2,
+        "per1000": 1.61
+      }
+    },
+    "h1": [
+      "Our approved person is leaving: how do we replace the SMF29 holder without putting our permission at risk?"
+    ]
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/criminal-record-checks-dealer-application",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/criminal-record-checks-dealer-application",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-director-adverse-financial-history#facts",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-director-adverse-financial-history",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-investors-and-fca-application",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-investors-and-fca-application",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-lender-commission-disclosure#audit",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-lender-commission-disclosure",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-lender-compliance-audit#pack",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-lender-compliance-audit",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/first-dealer-application-how-many-approved-persons",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/first-dealer-application-how-many-approved-persons",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/gap-insurance-appointment-and-credit-authorisation#capacity",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/gap-insurance-appointment-and-credit-authorisation",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/scope-of-dealer-application-help",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/scope-of-dealer-application-help",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/contact?topic=ongoing#book-meeting",
+      "status": 200,
+      "finalURL": "https://009compliance.com/contact?topic=ongoing",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "status": 200,
+      "finalURL": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/website-compliance-motor-dealers#guide-section-1",
+      "status": 200,
+      "finalURL": "https://009compliance.com/website-compliance-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/when-is-ccr009-due",
+      "status": 200,
+      "finalURL": "https://009compliance.com/when-is-ccr009-due",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup10c/sup10cs14",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup10c/sup10cs14",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup10c/sup10cs38",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup10c/sup10cs38",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://register.fca.org.uk/",
+      "status": 200,
+      "finalURL": "https://register.fca.org.uk/s/",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/change-control",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/change-control",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/change-legal-status",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/change-legal-status",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/senior-management-functions/how-apply",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/senior-management-functions/how-apply",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/senior-management-functions/prepare-apply",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/senior-management-functions/prepare-apply",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/senior-managers-certification-regime/categorisation-solo-regulated-firms",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/senior-managers-certification-regime/categorisation-solo-regulated-firms",
+      "fragmentFound": true
+    }
+  ],
+  "contentEvidence": "authorisation-2026-11-28/pages/A018.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "For a planned SMF29 departure, identify a suitable successor and arrange the required FCA approval before they take over.",
+      "technicalSha256": "ff36f90b1ea7c412861fd1727d9fdd9a393d9eccf11c6161d4e215d97cc96bc4",
+      "top": 500,
+      "bottom": 554,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#role",
+          "targets": 1
+        },
+        {
+          "href": "#notice",
+          "targets": 1
+        },
+        {
+          "href": "#forms",
+          "targets": 1
+        },
+        {
+          "href": "#handover",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 16,
+      "visibleTables": []
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "For a planned SMF29 departure, identify a suitable successor and arrange the required FCA approval before they take over.",
+      "technicalSha256": "ff36f90b1ea7c412861fd1727d9fdd9a393d9eccf11c6161d4e215d97cc96bc4",
+      "top": 463,
+      "bottom": 566,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#role",
+          "targets": 1
+        },
+        {
+          "href": "#notice",
+          "targets": 1
+        },
+        {
+          "href": "#forms",
+          "targets": 1
+        },
+        {
+          "href": "#handover",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 16,
+      "visibleTables": []
+    }
+  ],
+  "additionalViewport": {
+    "width": 320,
+    "rootOverflow": 0,
+    "firstSentence": "For a planned SMF29 departure, identify a suitable successor and arrange the required FCA approval before they take over.",
+    "technicalSha256": "ff36f90b1ea7c412861fd1727d9fdd9a393d9eccf11c6161d4e215d97cc96bc4",
+    "top": 531,
+    "bottom": 688,
+    "duplicateIDs": [],
+    "toc": [
+      {
+        "href": "#role",
+        "targets": 1
+      },
+      {
+        "href": "#notice",
+        "targets": 1
+      },
+      {
+        "href": "#forms",
+        "targets": 1
+      },
+      {
+        "href": "#handover",
+        "targets": 1
+      },
+      {
+        "href": "#questions",
+        "targets": 1
+      }
+    ],
+    "linksIntoArticles": 16,
+    "visibleTables": []
+  }
+}

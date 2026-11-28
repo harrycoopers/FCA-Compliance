@@ -1,0 +1,2846 @@
+{
+  "reviewer": "Independent verification agent; read-only repository access. Implementation was performed by a separate agent.",
+  "reviewedUTC": "2026-11-28T22:19:31.115343+00:00",
+  "method": "The separate reviewer read the pages on the local preview, checked primary material, reviewed anchors in their surrounding text, inspected mobile tables and revisited corrected versions. Raw browser responses and traces were captured outside the repository. Body versions and technical fields are SHA-256 over UTF-8 sorted-key JSON from the final rendered page; article source versions additionally bind the exact checked-in-or-new JSON bytes. Guide source fingerprint uses the route-specific registries in review_versions.py. Technical SHA-256 uses capture_layout.py with identical desktop and mobile HTML.",
+  "testedCSSPixels": [
+    1440,
+    390,
+    320
+  ],
+  "scope": {
+    "new": 21,
+    "amendedTopicPages": 4,
+    "amendedExistingArticlesForDiscovery": 7,
+    "evidenceHolds": 3
+  },
+  "held": {
+    "R01": "Anonymised, authorised per-application starting-document availability, observation dates and definition of a complete starting file, date range, eligible applications and missing notes.",
+    "R02": "Authorised linked preparation-start and submission dates, agreed milestone/pauses, date range, eligible applications and counts excluded or missing each date.",
+    "R03": "Authorised post-submission question records and stable anonymous application IDs, question coding/duplicates, date range, all eligible applications including those with no questions, and missing files."
+  },
+  "site": {
+    "sitemapTotal": 182,
+    "sitemapUnique": 182,
+    "articles": 140,
+    "coveredOtherPublic": 41,
+    "hubMissing": [],
+    "duplicateLocs": [],
+    "outsideLeaks": {},
+    "outsideErrors": {},
+    "priority": {
+      "status": 200,
+      "leaks": [],
+      "title": "FCA Authorisation Motor Dealers | Get Started For £100",
+      "h1": [
+        "FCA Authorisation Motor Dealers | Get Started For £100"
+      ],
+      "canonical": [
+        "https://009compliance.com/fca-authorisation-motor-dealers"
+      ]
+    }
+  },
+  "favicon": {
+    "status": 200,
+    "mime": "image/x-icon",
+    "redirects": [],
+    "decodedFrames": [
+      [
+        16,
+        16
+      ],
+      [
+        32,
+        32
+      ],
+      [
+        48,
+        48
+      ]
+    ],
+    "lightAndDarkPNGsAndSingleUnconditionalIconOnBothPages": true,
+    "optical16px": "White 009 numerals and car-roof symbol on a dark tile; inspected decoded native 16px frame on light and dark backgrounds."
+  },
+  "linkChecks": {
+    "distinctRemoteAndLocalBodyAndCardTargets": 173,
+    "faults": {},
+    "targets": [
+      {
+        "target": "https://www.fca.org.uk/publication/policy/guide-for-fca-solo-regulated-firms.pdf",
+        "status": 200,
+        "final": "https://www.fca.org.uk/publication/policy/guide-for-fca-solo-regulated-firms.pdf",
+        "fragments": {}
+      },
+      {
+        "target": "https://handbook.fca.org.uk/handbook/sup10c/sup10cs6",
+        "status": 200,
+        "final": "https://handbook.fca.org.uk/handbook/sup10c/sup10cs6",
+        "fragments": {}
+      },
+      {
+        "target": "https://handbook.fca.org.uk/handbook/sysc4/sysc4s4",
+        "status": 200,
+        "final": "https://handbook.fca.org.uk/handbook/sysc4/sysc4s4",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.fca.org.uk/firms/senior-managers-certification-regime/categorisation-solo-regulated-firms",
+        "status": 200,
+        "final": "https://www.fca.org.uk/firms/senior-managers-certification-regime/categorisation-solo-regulated-firms",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+        "status": 200,
+        "final": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+        "fragments": {
+          "entities": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "status": 200,
+        "final": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "fragments": {
+          "guide-section-1": true,
+          "guide-section-3": true,
+          "guide-section-4": true,
+          "guide-section-2": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/articles/dealer-principal-or-sales-manager-fca-application",
+        "status": 200,
+        "final": "https://009compliance.com/articles/dealer-principal-or-sales-manager-fca-application",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/appointed-representative-or-direct-authorisation",
+        "status": 200,
+        "final": "https://009compliance.com/articles/appointed-representative-or-direct-authorisation",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "status": 200,
+        "final": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/credit-permission-after-insurance-authorisation",
+        "status": 200,
+        "final": "https://009compliance.com/articles/credit-permission-after-insurance-authorisation",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers",
+        "status": 200,
+        "final": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers",
+        "fragments": {
+          "guide-section-1": true,
+          "guide-section-5": true,
+          "guide-section-3": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/articles/dealer-complaints-procedure-when-lender-handles-finance",
+        "status": 200,
+        "final": "https://009compliance.com/articles/dealer-complaints-procedure-when-lender-handles-finance",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/two-person-dealer-compliance-monitoring-plan",
+        "status": 200,
+        "final": "https://009compliance.com/articles/two-person-dealer-compliance-monitoring-plan",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/dealer-fca-connect-access-and-submission",
+        "status": 200,
+        "final": "https://009compliance.com/articles/dealer-fca-connect-access-and-submission",
+        "fragments": {
+          "receipt": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/articles/family-dealership-succession-and-permission",
+        "status": 200,
+        "final": "https://009compliance.com/articles/family-dealership-succession-and-permission",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/bank-plan-or-fca-regulatory-business-plan",
+        "status": 200,
+        "final": "https://009compliance.com/articles/bank-plan-or-fca-regulatory-business-plan",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.fca.org.uk/firms/senior-management-functions/how-apply",
+        "status": 200,
+        "final": "https://www.fca.org.uk/firms/senior-management-functions/how-apply",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/criminal-record-checks-dealer-application",
+        "status": 200,
+        "final": "https://009compliance.com/articles/criminal-record-checks-dealer-application",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/closed-employer-fca-employment-history-references",
+        "status": 200,
+        "final": "https://009compliance.com/articles/closed-employer-fca-employment-history-references",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+        "status": 200,
+        "final": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/replace-smf29-at-a-dealership",
+        "status": 200,
+        "final": "https://009compliance.com/articles/replace-smf29-at-a-dealership",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "status": 200,
+        "final": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "fragments": {
+          "included": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/articles/first-dealer-application-how-many-approved-persons",
+        "status": 200,
+        "final": "https://009compliance.com/articles/first-dealer-application-how-many-approved-persons",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/who-signs-off-dealer-finance-adverts",
+        "status": 200,
+        "final": "https://009compliance.com/articles/who-signs-off-dealer-finance-adverts",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/broker-hosted-form-web-agency-outsourcing-policy",
+        "status": 200,
+        "final": "https://009compliance.com/articles/broker-hosted-form-web-agency-outsourcing-policy",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/dealer-investors-and-fca-application",
+        "status": 200,
+        "final": "https://009compliance.com/articles/dealer-investors-and-fca-application",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/dealer-fca-case-officer-interview",
+        "status": 200,
+        "final": "https://009compliance.com/articles/dealer-fca-case-officer-interview",
+        "fragments": {
+          "walkthrough": true
+        }
+      },
+      {
+        "target": "https://www.fca.org.uk/firms/authorisation/apply/preparing-financial-information",
+        "status": 200,
+        "final": "https://www.fca.org.uk/firms/authorisation/apply/preparing-financial-information",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/dealer-finance-payout-timing",
+        "status": 200,
+        "final": "https://009compliance.com/articles/dealer-finance-payout-timing",
+        "fragments": {
+          "example": true,
+          "check": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/articles/dealer-commission-paid-through-a-broker",
+        "status": 200,
+        "final": "https://009compliance.com/articles/dealer-commission-paid-through-a-broker",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/documents-to-join-a-lender-panel",
+        "status": 200,
+        "final": "https://009compliance.com/articles/documents-to-join-a-lender-panel",
+        "fragments": {
+          "providers": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/articles/adequate-resources-small-dealer",
+        "status": 200,
+        "final": "https://009compliance.com/articles/adequate-resources-small-dealer",
+        "fragments": {
+          "cash": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/articles/show-fca-customer-journey-before-first-finance-deal",
+        "status": 200,
+        "final": "https://009compliance.com/articles/show-fca-customer-journey-before-first-finance-deal",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/forecourt-stock-finance-or-customer-finance",
+        "status": 200,
+        "final": "https://009compliance.com/articles/forecourt-stock-finance-or-customer-finance",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/directors-loan-fca-application-source-of-funds",
+        "status": 200,
+        "final": "https://009compliance.com/articles/directors-loan-fca-application-source-of-funds",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/credit-broking-permission-motor-dealers",
+        "status": 200,
+        "final": "https://009compliance.com/credit-broking-permission-motor-dealers",
+        "fragments": {
+          "referrals-without-commission": true,
+          "guide-section-3": true,
+          "guide-section-4": true,
+          "guide-section-2": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+        "status": 200,
+        "final": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/finance-broker-panel-or-direct-lenders",
+        "status": 200,
+        "final": "https://009compliance.com/articles/finance-broker-panel-or-direct-lenders",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+        "status": 200,
+        "final": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/first-finance-forecast-established-dealership",
+        "status": 200,
+        "final": "https://009compliance.com/articles/first-finance-forecast-established-dealership",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.gov.uk/directors-loans",
+        "status": 200,
+        "final": "https://www.gov.uk/directors-loans",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/lender-changes-product-during-fca-application",
+        "status": 200,
+        "final": "https://009compliance.com/articles/lender-changes-product-during-fca-application",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.fca.org.uk/publication/correspondence/consumer-duty-letter-credit-brokers.pdf",
+        "status": 200,
+        "final": "https://www.fca.org.uk/publication/correspondence/consumer-duty-letter-credit-brokers.pdf",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/consumer-duty-motor-dealers",
+        "status": 200,
+        "final": "https://009compliance.com/consumer-duty-motor-dealers",
+        "fragments": {
+          "guide-section-4": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/website-compliance-motor-dealers",
+        "status": 200,
+        "final": "https://009compliance.com/website-compliance-motor-dealers",
+        "fragments": {
+          "guide-section-1": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/articles/dealer-lender-compliance-responsibilities",
+        "status": 200,
+        "final": "https://009compliance.com/articles/dealer-lender-compliance-responsibilities",
+        "fragments": {
+          "complaints": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/articles/broker-platform-dealer-it-questionnaire",
+        "status": 200,
+        "final": "https://009compliance.com/articles/broker-platform-dealer-it-questionnaire",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/lender-compliance-pack-or-dealer-policies",
+        "status": 200,
+        "final": "https://009compliance.com/articles/lender-compliance-pack-or-dealer-policies",
+        "fragments": {}
+      },
+      {
+        "target": "https://handbook.fca.org.uk/handbook/prin2a",
+        "status": 200,
+        "final": "https://handbook.fca.org.uk/handbook/prin2a",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/fca-compliance-motor-dealers-guide",
+        "status": 200,
+        "final": "https://009compliance.com/fca-compliance-motor-dealers-guide",
+        "fragments": {
+          "guide-section-4": true
+        }
+      },
+      {
+        "target": "https://handbook.fca.org.uk/handbook/prin2a/prin2as8",
+        "status": 200,
+        "final": "https://handbook.fca.org.uk/handbook/prin2a/prin2as8",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.fca.org.uk/publications/finalised-guidance/guidance-firms-fair-treatment-vulnerable-customers",
+        "status": 200,
+        "final": "https://www.fca.org.uk/publications/finalised-guidance/guidance-firms-fair-treatment-vulnerable-customers",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers",
+        "status": 200,
+        "final": "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "status": 200,
+        "final": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "fragments": {
+          "guide-section-2": true
+        }
+      },
+      {
+        "target": "https://www.fca.org.uk/firms/outsourcing-and-operational-resilience",
+        "status": 200,
+        "final": "https://www.fca.org.uk/firms/outsourcing-and-operational-resilience",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/website-introductions-staff-completing-finance-forms",
+        "status": 200,
+        "final": "https://009compliance.com/articles/website-introductions-staff-completing-finance-forms",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/switch-finance-broker-live-deals",
+        "status": 200,
+        "final": "https://009compliance.com/articles/switch-finance-broker-live-deals",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/dealer-or-broker-finance-conversations",
+        "status": 200,
+        "final": "https://009compliance.com/articles/dealer-or-broker-finance-conversations",
+        "fragments": {
+          "handover": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+        "status": 200,
+        "final": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+        "fragments": {
+          "exit": true
+        }
+      },
+      {
+        "target": "https://www.legislation.gov.uk/ukpga/2000/8/section/21",
+        "status": 200,
+        "final": "https://www.legislation.gov.uk/ukpga/2000/8/section/21",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.fca.org.uk/firms/financial-promotions-adverts",
+        "status": 200,
+        "final": "https://www.fca.org.uk/firms/financial-promotions-adverts",
+        "fragments": {}
+      },
+      {
+        "target": "https://handbook.fca.org.uk/handbook/conc3",
+        "status": 200,
+        "final": "https://handbook.fca.org.uk/handbook/conc3",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/advertising-finance-before-fca-authorisation",
+        "status": 200,
+        "final": "https://009compliance.com/articles/advertising-finance-before-fca-authorisation",
+        "fragments": {
+          "approve": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/articles/monthly-finance-prices-on-autotrader",
+        "status": 200,
+        "final": "https://009compliance.com/articles/monthly-finance-prices-on-autotrader",
+        "fragments": {
+          "figures": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/articles/dealer-funded-or-lender-funded-quoting",
+        "status": 200,
+        "final": "https://009compliance.com/articles/dealer-funded-or-lender-funded-quoting",
+        "fragments": {}
+      },
+      {
+        "target": "https://handbook.fca.org.uk/handbook/disp1",
+        "status": 200,
+        "final": "https://handbook.fca.org.uk/handbook/disp1",
+        "fragments": {}
+      },
+      {
+        "target": "https://handbook.fca.org.uk/handbook/disp1/disp1s7",
+        "status": 200,
+        "final": "https://handbook.fca.org.uk/handbook/disp1/disp1s7",
+        "fragments": {}
+      },
+      {
+        "target": "https://handbook.fca.org.uk/handbook/disp1/disp1s6",
+        "status": 200,
+        "final": "https://handbook.fca.org.uk/handbook/disp1/disp1s6",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/dealer-records-motor-finance-redress",
+        "status": 200,
+        "final": "https://009compliance.com/articles/dealer-records-motor-finance-redress",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/dealer-lender-commission-disclosure",
+        "status": 200,
+        "final": "https://009compliance.com/articles/dealer-lender-commission-disclosure",
+        "fragments": {
+          "audit": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/articles/customer-arranged-finance-or-dealer-introduction",
+        "status": 200,
+        "final": "https://009compliance.com/articles/customer-arranged-finance-or-dealer-introduction",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+        "status": 200,
+        "final": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/disclosing-dealer-finance-complaints",
+        "status": 200,
+        "final": "https://009compliance.com/articles/disclosing-dealer-finance-complaints",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/which-return-for-dealer-finance-complaints",
+        "status": 200,
+        "final": "https://009compliance.com/articles/which-return-for-dealer-finance-complaints",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.fca.org.uk/firms/authorisation/apply",
+        "status": 200,
+        "final": "https://www.fca.org.uk/firms/authorisation/apply",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+        "status": 200,
+        "final": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+        "fragments": {
+          "clocks": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/articles/saf-training-or-fca-authorisation",
+        "status": 200,
+        "final": "https://009compliance.com/articles/saf-training-or-fca-authorisation",
+        "fragments": {}
+      },
+      {
+        "target": "https://handbook.fca.org.uk/handbook/sysc22/sysc22s2",
+        "status": 200,
+        "final": "https://handbook.fca.org.uk/handbook/sysc22/sysc22s2",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.gov.uk/get-information-about-a-company",
+        "status": 200,
+        "final": "https://www.gov.uk/get-information-about-a-company",
+        "fragments": {}
+      },
+      {
+        "target": "https://handbook.fca.org.uk/handbook/sysc22/sysc22s7",
+        "status": 200,
+        "final": "https://handbook.fca.org.uk/handbook/sysc22/sysc22s7",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/dealer-application-previous-trading-name",
+        "status": 200,
+        "final": "https://009compliance.com/articles/dealer-application-previous-trading-name",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/incomplete-fca-dealer-application",
+        "status": 200,
+        "final": "https://009compliance.com/articles/incomplete-fca-dealer-application",
+        "fragments": {
+          "schedule": true
+        }
+      },
+      {
+        "target": "https://www.fca.org.uk/firms/connect",
+        "status": 200,
+        "final": "https://www.fca.org.uk/firms/connect",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/terms",
+        "status": 200,
+        "final": "https://009compliance.com/terms",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/scope-of-dealer-application-help",
+        "status": 200,
+        "final": "https://009compliance.com/articles/scope-of-dealer-application-help",
+        "fragments": {
+          "handover": true,
+          "review-your-draft": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/articles/choosing-fca-application-advisers",
+        "status": 200,
+        "final": "https://009compliance.com/articles/choosing-fca-application-advisers",
+        "fragments": {
+          "alternatives": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/articles/dealer-reporting-provider-handover",
+        "status": 200,
+        "final": "https://009compliance.com/articles/dealer-reporting-provider-handover",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/mock-fca-interview-or-document-review",
+        "status": 200,
+        "final": "https://009compliance.com/articles/mock-fca-interview-or-document-review",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/why-fca-applications-get-delayed",
+        "status": 200,
+        "final": "https://009compliance.com/why-fca-applications-get-delayed",
+        "fragments": {
+          "guide-section-3": true
+        }
+      },
+      {
+        "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "status": 200,
+        "final": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/adding-personal-contract-hire",
+        "status": 200,
+        "final": "https://009compliance.com/articles/adding-personal-contract-hire",
+        "fragments": {
+          "customer": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/articles/finance-for-repairs-and-servicing",
+        "status": 200,
+        "final": "https://009compliance.com/articles/finance-for-repairs-and-servicing",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/change-fca-application-consultant-after-submission",
+        "status": 200,
+        "final": "https://009compliance.com/articles/change-fca-application-consultant-after-submission",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/dealer-variation-of-permission",
+        "status": 200,
+        "final": "https://009compliance.com/articles/dealer-variation-of-permission",
+        "fragments": {
+          "gap": true
+        }
+      },
+      {
+        "target": "https://www.legislation.gov.uk/uksi/2001/544/article/36A",
+        "status": 200,
+        "final": "https://www.legislation.gov.uk/uksi/2001/544/article/36A",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.legislation.gov.uk/uksi/2001/544/article/36C",
+        "status": 200,
+        "final": "https://www.legislation.gov.uk/uksi/2001/544/article/36C",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/dealer-fca-register-entry-check",
+        "status": 200,
+        "final": "https://009compliance.com/articles/dealer-fca-register-entry-check",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/selecting-a-dealer-finance-broker",
+        "status": 200,
+        "final": "https://009compliance.com/articles/selecting-a-dealer-finance-broker",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.legislation.gov.uk/ukpga/2000/8/schedule/6",
+        "status": 200,
+        "final": "https://www.legislation.gov.uk/ukpga/2000/8/schedule/6",
+        "fragments": {}
+      },
+      {
+        "target": "https://handbook.fca.org.uk/handbook/cond2/cond2s5",
+        "status": 200,
+        "final": "https://handbook.fca.org.uk/handbook/cond2/cond2s5",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+        "status": 200,
+        "final": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/fca-authorisation-cost-car-dealers",
+        "status": 200,
+        "final": "https://009compliance.com/fca-authorisation-cost-car-dealers",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/how-to-prepare-for-ccr009-return",
+        "status": 200,
+        "final": "https://009compliance.com/how-to-prepare-for-ccr009-return",
+        "fragments": {
+          "guide-section-4": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/when-is-ccr009-due",
+        "status": 200,
+        "final": "https://009compliance.com/when-is-ccr009-due",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/finance-and-compliance-one-provider-or-two",
+        "status": 200,
+        "final": "https://009compliance.com/articles/finance-and-compliance-one-provider-or-two",
+        "fragments": {
+          "map": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/articles/dealer-lender-compliance-audit",
+        "status": 200,
+        "final": "https://009compliance.com/articles/dealer-lender-compliance-audit",
+        "fragments": {
+          "pack": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/articles/online-only-dealer-fca-application",
+        "status": 200,
+        "final": "https://009compliance.com/articles/online-only-dealer-fca-application",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/dealer-lending-own-money",
+        "status": 200,
+        "final": "https://009compliance.com/articles/dealer-lending-own-money",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/new-dealership-fca-application",
+        "status": 200,
+        "final": "https://009compliance.com/articles/new-dealership-fca-application",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/",
+        "status": 200,
+        "final": "https://009compliance.com/",
+        "fragments": {
+          "how-title": true,
+          "testimonials-heading": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/articles/dealer-fca-application-consultant-costs",
+        "status": 200,
+        "final": "https://009compliance.com/articles/dealer-fca-application-consultant-costs",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.fca.org.uk/firms/authorisation/apply/fees",
+        "status": 200,
+        "final": "https://www.fca.org.uk/firms/authorisation/apply/fees",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/how-to-offer-car-finance-dealers",
+        "status": 200,
+        "final": "https://009compliance.com/how-to-offer-car-finance-dealers",
+        "fragments": {
+          "guide-section-3": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/motor-dealer-compliance",
+        "status": 200,
+        "final": "https://009compliance.com/motor-dealer-compliance",
+        "fragments": {
+          "included": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/pricing",
+        "status": 200,
+        "final": "https://009compliance.com/pricing",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/motor-finance-for-dealerships",
+        "status": 200,
+        "final": "https://009compliance.com/motor-finance-for-dealerships",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/fca-application-diy-or-paid-help",
+        "status": 200,
+        "final": "https://009compliance.com/articles/fca-application-diy-or-paid-help",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/fca-compliance-software-or-support",
+        "status": 200,
+        "final": "https://009compliance.com/articles/fca-compliance-software-or-support",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/contact?topic=authorisation",
+        "status": 200,
+        "final": "https://009compliance.com/contact?topic=authorisation",
+        "fragments": {
+          "book-meeting": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/do-motor-dealers-need-fca-authorisation",
+        "status": 200,
+        "final": "https://009compliance.com/do-motor-dealers-need-fca-authorisation",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+        "status": 200,
+        "final": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/remote-dealer-finance-applications",
+        "status": 200,
+        "final": "https://009compliance.com/articles/remote-dealer-finance-applications",
+        "fragments": {
+          "form": true
+        }
+      },
+      {
+        "target": "https://www.financingyourcar.org.uk/special-automotive-finance/saf-approved",
+        "status": 200,
+        "final": "https://www.financingyourcar.org.uk/special-automotive-finance/saf-approved",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.specialistautomotivefinance.org.uk/resources/finance-leasing-association-fla-0.html",
+        "status": 200,
+        "final": "https://www.specialistautomotivefinance.org.uk/resources/finance-leasing-association-fla-0.html",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+        "status": 200,
+        "final": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/dealer-interest-free-instalments",
+        "status": 200,
+        "final": "https://009compliance.com/articles/dealer-interest-free-instalments",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/backup-dealer-lender-panel",
+        "status": 200,
+        "final": "https://009compliance.com/articles/backup-dealer-lender-panel",
+        "fragments": {
+          "worked": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/what-information-is-needed-for-ccr009",
+        "status": 200,
+        "final": "https://009compliance.com/what-information-is-needed-for-ccr009",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+        "status": 200,
+        "final": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+        "fragments": {
+          "records": true
+        }
+      },
+      {
+        "target": "https://www.legislation.gov.uk/ukpga/2000/8/schedule/6/paragraph/2G",
+        "status": 200,
+        "final": "https://www.legislation.gov.uk/ukpga/2000/8/schedule/6/paragraph/2G",
+        "fragments": {}
+      },
+      {
+        "target": "https://handbook.fca.org.uk/handbook/cond1/cond1s6",
+        "status": 200,
+        "final": "https://handbook.fca.org.uk/handbook/cond1/cond1s6",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/negative-equity-part-exchange-finance",
+        "status": 200,
+        "final": "https://009compliance.com/articles/negative-equity-part-exchange-finance",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/long-term-dealer-consumer-hire",
+        "status": 200,
+        "final": "https://009compliance.com/articles/long-term-dealer-consumer-hire",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.fca.org.uk/firms/regulating-buy-now-pay-later",
+        "status": 200,
+        "final": "https://www.fca.org.uk/firms/regulating-buy-now-pay-later",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.legislation.gov.uk/uksi/2001/544/article/36FB",
+        "status": 200,
+        "final": "https://www.legislation.gov.uk/uksi/2001/544/article/36FB",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/home-delivery-or-selling-in-the-customers-home",
+        "status": 200,
+        "final": "https://009compliance.com/articles/home-delivery-or-selling-in-the-customers-home",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.fca.org.uk/firms/authorisation/apply/exemptions-exclusions",
+        "status": 200,
+        "final": "https://www.fca.org.uk/firms/authorisation/apply/exemptions-exclusions",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.fca.org.uk/firms/ccr007-consumer-credit-data",
+        "status": 200,
+        "final": "https://www.fca.org.uk/firms/ccr007-consumer-credit-data",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.fca.org.uk/firms/variation-permission",
+        "status": 200,
+        "final": "https://www.fca.org.uk/firms/variation-permission",
+        "fragments": {}
+      },
+      {
+        "target": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+        "status": 200,
+        "final": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.fca.org.uk/firms/credit-broking-rules",
+        "status": 200,
+        "final": "https://www.fca.org.uk/firms/credit-broking-rules",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.fca.org.uk/firms/senior-management-functions/prepare-apply",
+        "status": 200,
+        "final": "https://www.fca.org.uk/firms/senior-management-functions/prepare-apply",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/reviewing-dealer-compliance-documents",
+        "status": 200,
+        "final": "https://009compliance.com/articles/reviewing-dealer-compliance-documents",
+        "fragments": {
+          "test": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/articles/flat-or-percentage-dealer-commission",
+        "status": 200,
+        "final": "https://009compliance.com/articles/flat-or-percentage-dealer-commission",
+        "fragments": {
+          "arithmetic": true
+        }
+      },
+      {
+        "target": "https://www.fca.org.uk/firms/authorisation/sample-business-plan",
+        "status": 200,
+        "final": "https://www.fca.org.uk/firms/authorisation/sample-business-plan",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/fca-application-refused-motor-dealers",
+        "status": 200,
+        "final": "https://009compliance.com/fca-application-refused-motor-dealers",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/separate-dealership-finance-and-insurance-company",
+        "status": 200,
+        "final": "https://009compliance.com/articles/separate-dealership-finance-and-insurance-company",
+        "fragments": {}
+      },
+      {
+        "target": "https://register.fca.org.uk/",
+        "status": 200,
+        "final": "https://register.fca.org.uk/s/",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.automoneytrust.co.uk/apply-centre/partner-with-automoney-trust/",
+        "status": 200,
+        "final": "https://www.automoneytrust.co.uk/apply-centre/partner-with-automoney-trust/",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.marshfinance.com/partner-faq-hub",
+        "status": 200,
+        "final": "https://www.marshfinance.com/partner-faq-hub",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/sole-trader-to-company-fca-permission",
+        "status": 200,
+        "final": "https://009compliance.com/articles/sole-trader-to-company-fca-permission",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission",
+        "status": 200,
+        "final": "https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/lender-declined-dealer-onboarding",
+        "status": 200,
+        "final": "https://009compliance.com/articles/lender-declined-dealer-onboarding",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/services",
+        "status": 200,
+        "final": "https://009compliance.com/services",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/van-commercial-vehicle-dealers-fca-permissions",
+        "status": 200,
+        "final": "https://009compliance.com/van-commercial-vehicle-dealers-fca-permissions",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/vehicle-sourcing-credit-permission",
+        "status": 200,
+        "final": "https://009compliance.com/articles/vehicle-sourcing-credit-permission",
+        "fragments": {
+          "activity": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/articles/overseas-director-uk-dealer-fca-application",
+        "status": 200,
+        "final": "https://009compliance.com/articles/overseas-director-uk-dealer-fca-application",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.fca.org.uk/publications/good-and-poor-practice/digital-design-customers-online-journeys",
+        "status": 200,
+        "final": "https://www.fca.org.uk/publications/good-and-poor-practice/digital-design-customers-online-journeys",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/broking-personal-loans-alongside-hp-pcp",
+        "status": 200,
+        "final": "https://009compliance.com/articles/broking-personal-loans-alongside-hp-pcp",
+        "fragments": {
+          "product": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/articles/dealer-credit-information-services",
+        "status": 200,
+        "final": "https://009compliance.com/articles/dealer-credit-information-services",
+        "fragments": {}
+      },
+      {
+        "target": "https://handbook.fca.org.uk/handbook/conc2/conc2s7",
+        "status": 200,
+        "final": "https://handbook.fca.org.uk/handbook/conc2/conc2s7",
+        "fragments": {}
+      },
+      {
+        "target": "https://handbook.fca.org.uk/handbook/conc4/conc4s2",
+        "status": 200,
+        "final": "https://handbook.fca.org.uk/handbook/conc4/conc4s2",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.legislation.gov.uk/ukpga/1974/39/section/66A",
+        "status": 200,
+        "final": "https://www.legislation.gov.uk/ukpga/1974/39/section/66A",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/29",
+        "status": 200,
+        "final": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/29",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/38",
+        "status": 200,
+        "final": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/38",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+        "status": 200,
+        "final": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+        "fragments": {
+          "mi-title": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/articles/gap-insurance-appointment-and-credit-authorisation",
+        "status": 200,
+        "final": "https://009compliance.com/articles/gap-insurance-appointment-and-credit-authorisation",
+        "fragments": {
+          "capacity": true
+        }
+      },
+      {
+        "target": "https://handbook.fca.org.uk/handbook/sup10c/sup10cs38",
+        "status": 200,
+        "final": "https://handbook.fca.org.uk/handbook/sup10c/sup10cs38",
+        "fragments": {}
+      },
+      {
+        "target": "https://handbook.fca.org.uk/handbook/sup10c/sup10cs14",
+        "status": 200,
+        "final": "https://handbook.fca.org.uk/handbook/sup10c/sup10cs14",
+        "fragments": {}
+      },
+      {
+        "target": "https://009compliance.com/articles/dealer-director-adverse-financial-history",
+        "status": 200,
+        "final": "https://009compliance.com/articles/dealer-director-adverse-financial-history",
+        "fragments": {
+          "facts": true
+        }
+      },
+      {
+        "target": "https://009compliance.com/contact?topic=ongoing",
+        "status": 200,
+        "final": "https://009compliance.com/contact?topic=ongoing",
+        "fragments": {
+          "book-meeting": true
+        }
+      },
+      {
+        "target": "https://www.fca.org.uk/firms/change-control",
+        "status": 200,
+        "final": "https://www.fca.org.uk/firms/change-control",
+        "fragments": {}
+      },
+      {
+        "target": "https://www.fca.org.uk/firms/change-legal-status",
+        "status": 200,
+        "final": "https://www.fca.org.uk/firms/change-legal-status",
+        "fragments": {}
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "A01",
+      "route": "/articles/first-dealer-application-how-many-approved-persons",
+      "title": "How many approved persons does a limited-permission motor dealer need for its first FCA application?",
+      "source": "config/articles/first-dealer-application-how-many-approved-persons.json",
+      "sourceVersion": "0743a67ac10d7e0ea897e9e96704f5662be62f5e65717834631967e20ec8e4c5",
+      "renderedVersion": "341af41ae273f618c9e0248ac8d89a1f650bdfa7ce640f93ee918a251b8b77c9",
+      "technicalVersion": "cfcf9db8742d9ffd60140c6a3d8af7a137b098e56fcf56242cf5a2cf5f6051de",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:09:01.392475+00:00",
+          "renderedVersion": "5cf64a174ff89284466581744624d539ab518e302e5e81a60ef235b0089dfd28"
+        },
+        {
+          "atUTC": "2026-11-28T22:14:20.688236+00:00",
+          "renderedVersion": "341af41ae273f618c9e0248ac8d89a1f650bdfa7ce640f93ee918a251b8b77c9"
+        },
+        {
+          "atUTC": "2026-11-28T22:15:41.390043+00:00",
+          "renderedVersion": "341af41ae273f618c9e0248ac8d89a1f650bdfa7ce640f93ee918a251b8b77c9",
+          "sourceVersion": "0743a67ac10d7e0ea897e9e96704f5662be62f5e65717834631967e20ec8e4c5"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:15.313230+00:00",
+          "renderedVersion": "341af41ae273f618c9e0248ac8d89a1f650bdfa7ce640f93ee918a251b8b77c9",
+          "sourceVersion": "0743a67ac10d7e0ea897e9e96704f5662be62f5e65717834631967e20ec8e4c5"
+        }
+      ],
+      "firstAnswerBottomPxAt390": 593,
+      "reviewedAtUTC": "2026-11-28T22:19:09.425288+00:00",
+      "verdict": "accepted",
+      "readerFinding": "Checked SUP 10C.6, the SYSC 4.4 allocation table and sole-regulated-firm categorisation. Ordinary standalone firm, joint chief executives and the sole-trader employee/certification exceptions are separated. The first appointment is distinguished from replacing an incumbent.",
+      "ruleChecks": "SUP 10C.6; SYSC 4.4.5R table; FCA solo-firm categorisation.",
+      "citedSources": [
+        "https://www.fca.org.uk/publication/policy/guide-for-fca-solo-regulated-firms.pdf",
+        "https://handbook.fca.org.uk/handbook/sup10c/sup10cs6",
+        "https://handbook.fca.org.uk/handbook/sysc4/sysc4s4",
+        "https://www.fca.org.uk/firms/senior-managers-certification-regime/categorisation-solo-regulated-firms",
+        "https://www.fca.org.uk/firms/senior-management-functions/how-apply"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "009’s support assembling a first FCA application",
+          "context": "Use the application tracker to index evidence and restrict who can access personal details. Verify the arrangement again if a candidate leaves before the decision. The SMF29 replacement article concerns an existing holder leaving. A new applicant should ask the FCA how to update the pending file. Where the people and activities are settled, 009’s support assembling a first FCA application can help organise the evidence. The FCA decides whether to approve an individual."
+        }
+      ],
+      "editorialPlacements": 23,
+      "visibleFAQCount": 3,
+      "readNextDestinations": [
+        "/articles/dealer-principal-or-sales-manager-fca-application",
+        "/articles/closed-employer-fca-employment-history-references",
+        "/articles/replace-smf29-at-a-dealership"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "A02",
+      "route": "/articles/dealer-principal-or-sales-manager-fca-application",
+      "title": "Should the dealer principal or sales manager be named on our first FCA application?",
+      "source": "config/articles/dealer-principal-or-sales-manager-fca-application.json",
+      "sourceVersion": "28b12f18085af087d019f880088f303be4c4e278588d3ab32f9fc2a8b9a40bfd",
+      "renderedVersion": "8a2a11eeacde86c5a74a43d6945b549019becb714c225a7a7bc3c21f42c1d62d",
+      "technicalVersion": "8c4da9100830930ad734baa4773f82da686bf48ee97a593bcd918556adde2298",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:02:28.184799+00:00",
+          "renderedVersion": "2f1a3d998e403e2b14c7df09498f0cc6ce4d93239f573c09336576df2b6787a7"
+        },
+        {
+          "atUTC": "2026-11-28T22:09:01.532451+00:00",
+          "renderedVersion": "2f1a3d998e403e2b14c7df09498f0cc6ce4d93239f573c09336576df2b6787a7"
+        },
+        {
+          "atUTC": "2026-11-28T22:14:20.833046+00:00",
+          "renderedVersion": "8a2a11eeacde86c5a74a43d6945b549019becb714c225a7a7bc3c21f42c1d62d"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:15.522562+00:00",
+          "renderedVersion": "8a2a11eeacde86c5a74a43d6945b549019becb714c225a7a7bc3c21f42c1d62d",
+          "sourceVersion": "28b12f18085af087d019f880088f303be4c4e278588d3ab32f9fc2a8b9a40bfd"
+        }
+      ],
+      "firstAnswerBottomPxAt390": 532,
+      "reviewedAtUTC": "2026-11-28T22:19:09.591495+00:00",
+      "verdict": "accepted",
+      "readerFinding": "Checked the chief-executive starting allocation and separate administrative contact, day-to-day operator and approved manager. The case identifies actual decision and stop powers and avoids treating a title as sufficient for SMF29. Group exceptions acknowledged.",
+      "ruleChecks": "SYSC 4.4.5R table; SUP 10C limited scope function.",
+      "citedSources": [
+        "https://handbook.fca.org.uk/handbook/sysc4/sysc4s4",
+        "https://handbook.fca.org.uk/handbook/sup10c/sup10cs6",
+        "https://www.fca.org.uk/firms/senior-management-functions/how-apply"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "administrative help bringing its candidate and company documents together",
+          "context": "Keep a brief note of how you reached the allocation, with the relevant rule and any advice on an unusual structure. Use the application documents checklist to reconcile names across forms. If the firm needs administrative help bringing its candidate and company documents together, agree what the preparer can do and what the candidate must check. Leave individual access and final review with the people responsible. The Connect submission guide explains the separate administrative roles."
+        }
+      ],
+      "editorialPlacements": 21,
+      "visibleFAQCount": 3,
+      "readNextDestinations": [
+        "/articles/first-dealer-application-how-many-approved-persons",
+        "/articles/two-person-dealer-compliance-monitoring-plan",
+        "/articles/dealer-fca-connect-access-and-submission"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "A03",
+      "route": "/articles/first-finance-forecast-established-dealership",
+      "title": "We’ve sold cars for five years. What figures belong in our first FCA finance forecast?",
+      "source": "config/articles/first-finance-forecast-established-dealership.json",
+      "sourceVersion": "91e43b7e4ae1980c9ecb906cdf2e467fafac8c658339cb2b83b07a1059cf4cb2",
+      "renderedVersion": "aff3327517ff1898726801773d5e4b3dec5e0414cd5d0d97054cba58d24558c1",
+      "technicalVersion": "c34b11ea73320f946fc8077fbd2743e1569ef9e7949a4803ca0e4d0822a241d6",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:02:28.318258+00:00",
+          "renderedVersion": "976260702a7d54d39fb5f328a6cf2a271b00bd49ea796a3d4388b624040fa499"
+        },
+        {
+          "atUTC": "2026-11-28T22:09:01.661382+00:00",
+          "renderedVersion": "fe8a9de2a864a990eb4504b385d9b281124fbefc2f2b958bd6a1c3a0bde7b24c"
+        },
+        {
+          "atUTC": "2026-11-28T22:16:05.180829+00:00",
+          "renderedVersion": "aff3327517ff1898726801773d5e4b3dec5e0414cd5d0d97054cba58d24558c1",
+          "sourceVersion": "91e43b7e4ae1980c9ecb906cdf2e467fafac8c658339cb2b83b07a1059cf4cb2"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:15.719932+00:00",
+          "renderedVersion": "aff3327517ff1898726801773d5e4b3dec5e0414cd5d0d97054cba58d24558c1",
+          "sourceVersion": "91e43b7e4ae1980c9ecb906cdf2e467fafac8c658339cb2b83b07a1059cf4cb2"
+        }
+      ],
+      "firstAnswerBottomPxAt390": 477,
+      "reviewedAtUTC": "2026-11-28T22:19:09.753870+00:00",
+      "verdict": "accepted",
+      "readerFinding": "Recalculated the worked forecast and checked the source-led cash timings against the FCA financial information and motor-dealer supporting material. Historic whole-firm sales and untested conversion and commission assumptions are identified. Confirmed launch condition in the revised FAQ.",
+      "citedSources": [
+        "https://www.fca.org.uk/firms/authorisation/apply/preparing-financial-information",
+        "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "help preparing your dealership’s application documents",
+          "context": "Keep the full model and a short explanatory page in the application evidence pack. If you want help preparing your dealership’s application documents, hand over the reconciled ledger, forecast and assumptions together. Bookkeeping judgements and unsupported rates still need the appropriate evidence or professional input. The FCA motor dealer supporting-material guidance tells the owner what the financial documents are intended to explain."
+        }
+      ],
+      "editorialPlacements": 21,
+      "visibleFAQCount": 3,
+      "readNextDestinations": [
+        "/articles/directors-loan-fca-application-source-of-funds",
+        "/articles/bank-plan-or-fca-regulatory-business-plan",
+        "/articles/adequate-resources-small-dealer"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "A04",
+      "route": "/articles/directors-loan-fca-application-source-of-funds",
+      "title": "Our dealership is funded by a director’s loan. How do we evidence the money for our FCA application?",
+      "source": "config/articles/directors-loan-fca-application-source-of-funds.json",
+      "sourceVersion": "f8450322436d8532995fdb9f3dfc994a18418df1761c75534f8303ac1f8a586f",
+      "renderedVersion": "0c47898a00c28be857c0a89b112c3fe101abe4b2ecaf5eca3bf685d6a0205443",
+      "technicalVersion": "d679c529072a309e2130ad4772814b1f8896b38e35b29da629c891302e4e35c1",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:02:28.457658+00:00",
+          "renderedVersion": "0858943549309cb6534bbe8ce021cb276ae2c6982cd0c03c4c6ca4a9effcfb10"
+        },
+        {
+          "atUTC": "2026-11-28T22:09:01.801256+00:00",
+          "renderedVersion": "0858943549309cb6534bbe8ce021cb276ae2c6982cd0c03c4c6ca4a9effcfb10"
+        },
+        {
+          "atUTC": "2026-11-28T22:16:05.370712+00:00",
+          "renderedVersion": "0c47898a00c28be857c0a89b112c3fe101abe4b2ecaf5eca3bf685d6a0205443",
+          "sourceVersion": "f8450322436d8532995fdb9f3dfc994a18418df1761c75534f8303ac1f8a586f"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:15.913181+00:00",
+          "renderedVersion": "0c47898a00c28be857c0a89b112c3fe101abe4b2ecaf5eca3bf685d6a0205443",
+          "sourceVersion": "f8450322436d8532995fdb9f3dfc994a18418df1761c75534f8303ac1f8a586f"
+        }
+      ],
+      "firstAnswerBottomPxAt390": 593,
+      "reviewedAtUTC": "2026-11-28T22:19:09.927661+00:00",
+      "verdict": "accepted",
+      "readerFinding": "Traced lender/source to transfer, ledger, genuine loan terms and resources. The examples avoid a universal personal-bank-record requirement or treating a director's loan as share capital. Checked FCA financial guidance and GOV.UK director-loan records.",
+      "citedSources": [
+        "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+        "https://www.fca.org.uk/firms/authorisation/apply/preparing-financial-information",
+        "https://www.gov.uk/directors-loans"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "009’s administrative application service",
+          "context": "Where the evidence exists but sits with the accountant, director and office manager, 009’s administrative application service describes help organising the file. Agree who will retrieve personal evidence, who can see it, and who will check the final account. The firm remains responsible for understanding where its funding comes from and how it will meet its commitments."
+        }
+      ],
+      "editorialPlacements": 20,
+      "visibleFAQCount": 3,
+      "readNextDestinations": [
+        "/articles/first-finance-forecast-established-dealership",
+        "/articles/dealer-investors-and-fca-application",
+        "/articles/adequate-resources-small-dealer"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "A05",
+      "route": "/articles/two-person-dealer-compliance-monitoring-plan",
+      "title": "What should a two-person motor dealership put in its FCA compliance monitoring plan?",
+      "source": "config/articles/two-person-dealer-compliance-monitoring-plan.json",
+      "sourceVersion": "7a961b31db14fa255ca045550970d6b639254fd755c515ff378317662bf40128",
+      "renderedVersion": "56399b2b78925b8ecdcb43e7a188aabec5dc6394f38734be4f6cefe701dce36b",
+      "technicalVersion": "e2bef53431b97c087577865d1d30d4f7df417e7f34bf151688a7da02a09effc7",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:04:25.924999+00:00",
+          "renderedVersion": "74b80747dd8455e14211751da2a3df10aaab565f366c39261341b9368d766bc8"
+        },
+        {
+          "atUTC": "2026-11-28T22:09:01.925102+00:00",
+          "renderedVersion": "08797faf1f84a3f2cb286b28a4be2b844f68148c6cc95f3b955ad5cf7f9f95e0"
+        },
+        {
+          "atUTC": "2026-11-28T22:16:05.536610+00:00",
+          "renderedVersion": "56399b2b78925b8ecdcb43e7a188aabec5dc6394f38734be4f6cefe701dce36b",
+          "sourceVersion": "7a961b31db14fa255ca045550970d6b639254fd755c515ff378317662bf40128"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:16.121360+00:00",
+          "renderedVersion": "56399b2b78925b8ecdcb43e7a188aabec5dc6394f38734be4f6cefe701dce36b",
+          "sourceVersion": "7a961b31db14fa255ca045550970d6b639254fd755c515ff378317662bf40128"
+        }
+      ],
+      "firstAnswerBottomPxAt390": 532,
+      "reviewedAtUTC": "2026-11-28T22:19:10.103539+00:00",
+      "verdict": "accepted",
+      "readerFinding": "Reviewed the two-person roster, risk-based samples, evidence, closure and repeat checks against FCA supporting-material expectations and the credit-broker Duty letter. The suggested intervals and examples are proportionate guidance; they are not presented as compulsory frequencies.",
+      "citedSources": [
+        "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+        "https://www.fca.org.uk/publication/correspondence/consumer-duty-letter-credit-brokers.pdf"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "009’s support preparing a dealership’s application pack",
+          "context": "Where staff know the checks but have not put them into a usable document, review 009’s support preparing a dealership’s application pack. Ask for the scope of the drafting and review in writing. The people doing the checks should approve the version they can operate and retain their own record of corrections."
+        }
+      ],
+      "editorialPlacements": 19,
+      "visibleFAQCount": 3,
+      "readNextDestinations": [
+        "/consumer-duty-motor-dealers",
+        "/articles/who-signs-off-dealer-finance-adverts",
+        "/articles/dealer-complaints-procedure-when-lender-handles-finance"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "A06",
+      "route": "/consumer-duty-motor-dealers",
+      "title": "Consumer Duty for Motor Dealers: Outcomes and Practical Checks",
+      "source": "config/guide-content.json + config/guide-links.json (route-specific entries)",
+      "sourceVersion": "2a564af2f855b51aed2d2a4e551f3b27cbc1fb40ef33dabae6e1701a6770212a",
+      "renderedVersion": "57bb609a1bc2ae48e587a3c49f104ec23ade42eb390e43e8ff1b1a6f5f866dfb",
+      "technicalVersion": "16d811fcc9b9eaa381b70a28046016e801b5e33199f33e195c38d05d1cd2fca8",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T21:54:52.172220+00:00",
+          "renderedVersion": "7759c9e7d1521d80d8088e3b621fd01ecd9222632c581582b99c5f6d294e96e2"
+        },
+        {
+          "atUTC": "2026-11-28T22:10:12.527973+00:00",
+          "renderedVersion": "62c117b99157b0593d8180c42007c1719aef77d727295d02248966a458febcdb"
+        },
+        {
+          "atUTC": "2026-11-28T22:14:21.193475+00:00",
+          "renderedVersion": "7f0a778ecdaa4cf16ae35314e8ca59382a69c38af06cb96610854337138db7dc"
+        },
+        {
+          "atUTC": "2026-11-28T22:15:41.875774+00:00",
+          "renderedVersion": "7f0a778ecdaa4cf16ae35314e8ca59382a69c38af06cb96610854337138db7dc",
+          "sourceVersion": "49bc8b6486b183dfee1600b8e9cc6f22894f6b6e42d90c783bc95b37040904c0"
+        },
+        {
+          "atUTC": "2026-11-28T22:16:06.280038+00:00",
+          "renderedVersion": "57bb609a1bc2ae48e587a3c49f104ec23ade42eb390e43e8ff1b1a6f5f866dfb",
+          "sourceVersion": "2a564af2f855b51aed2d2a4e551f3b27cbc1fb40ef33dabae6e1701a6770212a"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:16.330879+00:00",
+          "renderedVersion": "57bb609a1bc2ae48e587a3c49f104ec23ade42eb390e43e8ff1b1a6f5f866dfb",
+          "sourceVersion": "2a564af2f855b51aed2d2a4e551f3b27cbc1fb40ef33dabae6e1701a6770212a"
+        }
+      ],
+      "firstAnswerBottomPxAt390": 561,
+      "reviewedAtUTC": "2026-11-28T22:19:10.279013+00:00",
+      "verdict": "accepted",
+      "readerFinding": "Read the complete Consumer Duty guide and new forecourt exercise. FG21/1 and the broker Duty letter support flexible channels, staff capability and monitoring. The illustrative companion is not presumed authorised; the firm checks privacy, practical support and whether the chosen adjustment worked.",
+      "citedSources": [
+        "https://handbook.fca.org.uk/handbook/prin2a",
+        "https://handbook.fca.org.uk/handbook/prin2a/prin2as8",
+        "https://www.fca.org.uk/publications/finalised-guidance/guidance-firms-fair-treatment-vulnerable-customers",
+        "https://www.fca.org.uk/publication/correspondence/consumer-duty-letter-credit-brokers.pdf",
+        "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "FCA application help for car dealers",
+          "context": "A second staff member can look at the outcome. Did the customer reach the promised contact? Did they understand the next step? Is the alternative available when the principal is away? If several customers abandon the same screen, examine its design and the dealer’s script. A first-time applicant drawing up its support procedure can check the scope of 009’s FCA application help for car dealers and rehearse the finished procedure with the staff who will use it."
+        }
+      ],
+      "editorialPlacements": 16,
+      "visibleFAQCount": 4,
+      "readNextDestinations": [
+        "/website-compliance-motor-dealers",
+        "/after-fca-approval-motor-dealers",
+        "/fca-compliance-motor-dealers-guide"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 2
+    },
+    {
+      "id": "A07",
+      "route": "/articles/broker-hosted-form-web-agency-outsourcing-policy",
+      "title": "Our broker hosts the finance form and our agency runs the website. What goes in the outsourcing policy?",
+      "source": "config/articles/broker-hosted-form-web-agency-outsourcing-policy.json",
+      "sourceVersion": "a76d676e2a4e1976548a7048a74eb0415e37c2fe3a7a1d800e94cc495427c737",
+      "renderedVersion": "74ec8f43ded1a04fab7130554e30f1cb4eeb0334c06e557570b96eeed55dcfc3",
+      "technicalVersion": "ea5c8ceb09e2b64bc7b2565af3e5f84597a256c96174ca3c08f452b321476d60",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:09:02.056823+00:00",
+          "renderedVersion": "1e11c06e2a4279c68a2bbd03e7b7a6f47fd0ecec007c85bbc84eed28e599527e"
+        },
+        {
+          "atUTC": "2026-11-28T22:16:05.701524+00:00",
+          "renderedVersion": "74ec8f43ded1a04fab7130554e30f1cb4eeb0334c06e557570b96eeed55dcfc3",
+          "sourceVersion": "a76d676e2a4e1976548a7048a74eb0415e37c2fe3a7a1d800e94cc495427c737"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:16.566046+00:00",
+          "renderedVersion": "74ec8f43ded1a04fab7130554e30f1cb4eeb0334c06e557570b96eeed55dcfc3",
+          "sourceVersion": "a76d676e2a4e1976548a7048a74eb0415e37c2fe3a7a1d800e94cc495427c737"
+        }
+      ],
+      "firstAnswerBottomPxAt390": 510,
+      "reviewedAtUTC": "2026-11-28T22:19:10.453889+00:00",
+      "verdict": "accepted",
+      "readerFinding": "Checked broker-form versus agency access, the real provider relationship and the dealership's controls against FCA outsourcing guidance and its consumer-credit application evidence. No assertion that every supplier is material outsourcing or subject to the same notification rules.",
+      "citedSources": [
+        "https://www.fca.org.uk/firms/outsourcing-and-operational-resilience",
+        "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "help organising supplier and oversight evidence for the FCA application",
+          "context": "For an application, bring the supplier list, contracts and tested flow together. If you need help organising supplier and oversight evidence for the FCA application, agree who will obtain missing confirmations and who will sign off the dealer’s own controls. The final policy should explain on one reading what the dealer, agency and broker will do when the customer needs help."
+        }
+      ],
+      "editorialPlacements": 19,
+      "visibleFAQCount": 3,
+      "readNextDestinations": [
+        "/articles/broker-platform-dealer-it-questionnaire",
+        "/articles/who-signs-off-dealer-finance-adverts",
+        "/articles/show-fca-customer-journey-before-first-finance-deal"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "A08",
+      "route": "/articles/who-signs-off-dealer-finance-adverts",
+      "title": "Who signs off finance adverts when the web agency and dealership staff can both publish?",
+      "source": "config/articles/who-signs-off-dealer-finance-adverts.json",
+      "sourceVersion": "ed8f5d866213f7c60841361593abbd6d4605963707616d018c65f5ae94c1b7b4",
+      "renderedVersion": "b48ab6e9eb62e90778efee48af38aeba524f0b9e5be3d5095025d1b4a3911c86",
+      "technicalVersion": "fe616072224fea43952b0f94d7afc2cebb126950c6aefc5fcc72a805452b3d5b",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:04:26.084481+00:00",
+          "renderedVersion": "6541446fb61c392b23a4edda4578431b026840d5d1f6805dcf61006c6d48ba81"
+        },
+        {
+          "atUTC": "2026-11-28T22:09:02.177280+00:00",
+          "renderedVersion": "f44c1682d26c0fe7e726ce38a2a2c7f1b81d17714833b420f2c9dda456e0f3bd"
+        },
+        {
+          "atUTC": "2026-11-28T22:16:05.876044+00:00",
+          "renderedVersion": "b48ab6e9eb62e90778efee48af38aeba524f0b9e5be3d5095025d1b4a3911c86",
+          "sourceVersion": "ed8f5d866213f7c60841361593abbd6d4605963707616d018c65f5ae94c1b7b4"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:24.779942+00:00",
+          "renderedVersion": "b48ab6e9eb62e90778efee48af38aeba524f0b9e5be3d5095025d1b4a3911c86",
+          "sourceVersion": "ed8f5d866213f7c60841361593abbd6d4605963707616d018c65f5ae94c1b7b4"
+        }
+      ],
+      "firstAnswerBottomPxAt390": 566,
+      "reviewedAtUTC": "2026-11-28T22:19:10.628841+00:00",
+      "verdict": "accepted",
+      "readerFinding": "The sign-off exercise separates publishing access, an internal check and statutory section 21 approval. Checked FSMA s21, FCA promotions and CONC 3. The agency and staff cannot rely on permission to edit a website as an approval. The firm retains ownership of takedown and the evidence trail.",
+      "ruleChecks": "FSMA s21, CONC 3, FCA approval gateway guidance.",
+      "citedSources": [
+        "https://www.legislation.gov.uk/ukpga/2000/8/section/21",
+        "https://www.fca.org.uk/firms/financial-promotions-adverts",
+        "https://handbook.fca.org.uk/handbook/conc3"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "009’s help preparing dealer application policies",
+          "context": "If the applicant needs to set out its controls in writing, 009’s help preparing dealer application policies describes its administrative role. The applicant needs to agree the actual publishing authority and obtain appropriate advice about the regulatory route. Put the agreed policy with the FCA application evidence, where staff can find the operating version after launch."
+        }
+      ],
+      "editorialPlacements": 21,
+      "visibleFAQCount": 3,
+      "readNextDestinations": [
+        "/articles/broker-hosted-form-web-agency-outsourcing-policy",
+        "/articles/two-person-dealer-compliance-monitoring-plan",
+        "/articles/monthly-finance-prices-on-autotrader"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "A09",
+      "route": "/articles/dealer-complaints-procedure-when-lender-handles-finance",
+      "title": "The lender handles finance complaints. What complaints procedure does our dealership still need?",
+      "source": "config/articles/dealer-complaints-procedure-when-lender-handles-finance.json",
+      "sourceVersion": "1abf900e7e2a4d3f3a5c88b39f2af5b3c0723649a2fd6d54f1483dcb2f5fb88f",
+      "renderedVersion": "ced7a93c95d01c566c858175e0183e9d2fadd148f88e623439467856156fb1f6",
+      "technicalVersion": "7bba714d55c415860be0c3dce9fce7b3c56569c3e2e642c8baf3c3ded5c2f2eb",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:04:26.227836+00:00",
+          "renderedVersion": "6d17e62d89045d327440e49d403684f11fb215bfe916dd0284618024a9bad2bd"
+        },
+        {
+          "atUTC": "2026-11-28T22:09:02.305066+00:00",
+          "renderedVersion": "3eaa33475e3a1997a72cc9e619db031d8c6c07de7c4cfe6973fe4cc511c17884"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:24.940241+00:00",
+          "renderedVersion": "ced7a93c95d01c566c858175e0183e9d2fadd148f88e623439467856156fb1f6",
+          "sourceVersion": "1abf900e7e2a4d3f3a5c88b39f2af5b3c0723649a2fd6d54f1483dcb2f5fb88f"
+        }
+      ],
+      "firstAnswerBottomPxAt390": 587,
+      "reviewedAtUTC": "2026-11-28T22:19:10.797687+00:00",
+      "verdict": "accepted",
+      "readerFinding": "Checked DISP 1.6 and 1.7. Forwarding requires reasonable grounds and written notice, and a joint dealer issue remains its own responsibility. Eight weeks is the general response timetable with the specific motor-finance exception flagged. Reopened corrected text and the triage table.",
+      "ruleChecks": "DISP 1.6 and 1.7; FCA current specific motor-finance complaint arrangements.",
+      "citedSources": [
+        "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+        "https://handbook.fca.org.uk/handbook/disp1",
+        "https://handbook.fca.org.uk/handbook/disp1/disp1s7",
+        "https://handbook.fca.org.uk/handbook/disp1/disp1s6"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "administrative help preparing its complaints procedure for the application",
+          "context": "Where a small dealer needs administrative help preparing its complaints procedure for the application, supply its real handover agreements and job roles. Check that the people named can actually do the work, then file the approved version with the application documents. The template should work just as well for a customer who phones reception as for a carefully worded email."
+        }
+      ],
+      "editorialPlacements": 23,
+      "visibleFAQCount": 3,
+      "readNextDestinations": [
+        "/articles/two-person-dealer-compliance-monitoring-plan",
+        "/articles/disclosing-dealer-finance-complaints",
+        "/articles/which-return-for-dealer-finance-complaints"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "A10",
+      "route": "/articles/show-fca-customer-journey-before-first-finance-deal",
+      "title": "We’ve never completed a finance deal. How can we show the FCA our proposed customer journey?",
+      "source": "config/articles/show-fca-customer-journey-before-first-finance-deal.json",
+      "sourceVersion": "ed4f5098975149a6f71c303fa1faa61affcc6af095b07e99acfbc9a1172523bc",
+      "renderedVersion": "38500c9e57dbe61f28ba8ac3905f605371264679c7dbb9b8a262c5f93b13419a",
+      "technicalVersion": "7a8101735cd40d32f3d7d41df2af836306cd3d34fba574d45217c10f1f5926d6",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:09:02.440869+00:00",
+          "renderedVersion": "4fea29148b19a39292d35ecfce3eda6b5b854c8bc82ec77dd1aa7544a17d5bbf"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:25.088565+00:00",
+          "renderedVersion": "38500c9e57dbe61f28ba8ac3905f605371264679c7dbb9b8a262c5f93b13419a",
+          "sourceVersion": "ed4f5098975149a6f71c303fa1faa61affcc6af095b07e99acfbc9a1172523bc"
+        }
+      ],
+      "firstAnswerBottomPxAt390": 566,
+      "reviewedAtUTC": "2026-11-28T22:19:10.961066+00:00",
+      "verdict": "accepted",
+      "readerFinding": "Read the mock, offline or provider-approved walkthrough; the test deliberately avoids a live credit search and identifies unverified partner actions. FCA applicant material calls for the proposed end-to-end journey. The support and missing acknowledgement tests are practical.",
+      "citedSources": [
+        "https://www.fca.org.uk/firms/authorisation/apply",
+        "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "009’s help organising the proposed journey and supporting documents",
+          "context": "The first real finance transaction checklist belongs after lawful launch. For the application stage, if your team has a real process and needs it documented, look at 009’s help organising the proposed journey and supporting documents. The owner should review the finished walkthrough as if they were the buyer and as if they were the member of staff answering a difficult question on Saturday afternoon."
+        }
+      ],
+      "editorialPlacements": 22,
+      "visibleFAQCount": 3,
+      "readNextDestinations": [
+        "/articles/website-introductions-staff-completing-finance-forms",
+        "/articles/broker-hosted-form-web-agency-outsourcing-policy",
+        "/articles/first-dealer-finance-transaction-after-authorisation"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "A11",
+      "route": "/articles/broker-platform-dealer-it-questionnaire",
+      "title": "Can a motor dealer use the broker’s answers to the FCA IT questionnaire?",
+      "source": "config/articles/broker-platform-dealer-it-questionnaire.json",
+      "sourceVersion": "5c1967e126f7937d4b2066c4e5cdf45d61c913e593edbaf35592e440c99c8ca1",
+      "renderedVersion": "d95209f8ef226cfac6c88ab023bbf365bc606852b26552132bd199616c4569ea",
+      "technicalVersion": "8265afbc75d6344346a57627327226f88e060615b2b20aa7bd93e3f6c9704cd7",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:09:02.586834+00:00",
+          "renderedVersion": "21853900bdce4e3d059be918c98998007844e49258213b1b18f920a9668c0236"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:25.231938+00:00",
+          "renderedVersion": "d95209f8ef226cfac6c88ab023bbf365bc606852b26552132bd199616c4569ea",
+          "sourceVersion": "5c1967e126f7937d4b2066c4e5cdf45d61c913e593edbaf35592e440c99c8ca1"
+        }
+      ],
+      "firstAnswerBottomPxAt390": 470,
+      "reviewedAtUTC": "2026-11-28T22:19:11.124467+00:00",
+      "verdict": "accepted",
+      "readerFinding": "Reconciled FCA applicant IT self-assessment and outsourcing expectations with named platform, dealer logins, website access, devices and continuity. Broker confirmation only supports the stated provider control. The leaver and broken routing tests have separate accountable owners.",
+      "citedSources": [
+        "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+        "https://www.fca.org.uk/firms/outsourcing-and-operational-resilience"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "009’s application assistance for motor dealers",
+          "context": "Use the application evidence checklist and downloadable tracker to tie claims to sources, dates and owners. Record when a new broker or platform change requires rechecking. Where you need help structuring those materials, 009’s application assistance for motor dealers sets out the administrative work available. Ask the technical provider or an appropriately qualified specialist to confirm technical facts."
+        }
+      ],
+      "editorialPlacements": 19,
+      "visibleFAQCount": 3,
+      "readNextDestinations": [
+        "/articles/broker-hosted-form-web-agency-outsourcing-policy",
+        "/articles/two-person-dealer-compliance-monitoring-plan",
+        "/articles/website-introductions-staff-completing-finance-forms"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "A12",
+      "route": "/articles/closed-employer-fca-employment-history-references",
+      "title": "My previous employer closed. How do I prepare employment history and references for an FCA application?",
+      "source": "config/articles/closed-employer-fca-employment-history-references.json",
+      "sourceVersion": "d55641b57e8d4f750320c8860f52c34f8d2376bacb30e483e22df5a5b0d15386",
+      "renderedVersion": "163e84299bc3ea9dc2cff09d113fea57c16a5def77b34d86ee81d6b17ec28da8",
+      "technicalVersion": "be2dea044254a9a5ad5aef5a80e031e3b6002989aff231937c738dea7d52d063",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:09:02.716585+00:00",
+          "renderedVersion": "11f6f2dff2d85fcfbddfb49c9e011ce91ca1950a320f29191aeb988551c2fe64"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:25.432485+00:00",
+          "renderedVersion": "163e84299bc3ea9dc2cff09d113fea57c16a5def77b34d86ee81d6b17ec28da8",
+          "sourceVersion": "d55641b57e8d4f750320c8860f52c34f8d2376bacb30e483e22df5a5b0d15386"
+        }
+      ],
+      "firstAnswerBottomPxAt390": 538,
+      "reviewedAtUTC": "2026-11-28T22:19:11.285820+00:00",
+      "verdict": "accepted",
+      "readerFinding": "Checked official Form A and senior-management guidance on ten years of employment and SYSC 22 on references including applicable six-year window and reasonable steps. Personal corroboration does not masquerade as a reference from the closed employer.",
+      "ruleChecks": "Current Form A employment-history fields and SYSC 22.2 and 22.7.",
+      "citedSources": [
+        "https://www.fca.org.uk/firms/senior-management-functions/how-apply",
+        "https://handbook.fca.org.uk/handbook/sysc22/sysc22s2",
+        "https://www.gov.uk/get-information-about-a-company",
+        "https://handbook.fca.org.uk/handbook/sysc22/sysc22s7"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "009’s administrative support for FCA applicants",
+          "context": "Keep the personal evidence in a restricted area; the application tracker can reference it without reproducing bank or employment details. Where an applicant needs help assembling the timeline and file index, 009’s administrative support for FCA applicants describes the available preparation work. The candidate and applying firm still need to check the facts and applicable declarations. Tell the FCA if new evidence materially changes an answer already submitted."
+        }
+      ],
+      "editorialPlacements": 17,
+      "visibleFAQCount": 3,
+      "readNextDestinations": [
+        "/articles/first-dealer-application-how-many-approved-persons",
+        "/articles/dealer-principal-or-sales-manager-fca-application",
+        "/articles/criminal-record-checks-dealer-application"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "A13",
+      "route": "/articles/change-fca-application-consultant-after-submission",
+      "title": "Can our dealership change compliance consultants after submitting its FCA application?",
+      "source": "config/articles/change-fca-application-consultant-after-submission.json",
+      "sourceVersion": "04fd714f03e6b8afc20eb6ff9f07313dc88070ca5aba02dddd294e7ca098d1d1",
+      "renderedVersion": "8bcbfe65fcd3ec8966f3acf3e50300566f8f77b30702b457fbc11587a61773d1",
+      "technicalVersion": "e6b0e0b7e20022ccd1a32ca2ddbf7bf25c6ea97c44e8ab46dcafb9c86de49833",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:09:02.839875+00:00",
+          "renderedVersion": "2ec5885a91d8708f6efae3a61ee6d097ebb10597f9cf8db228ef94e04a31397d"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:25.636552+00:00",
+          "renderedVersion": "8bcbfe65fcd3ec8966f3acf3e50300566f8f77b30702b457fbc11587a61773d1",
+          "sourceVersion": "04fd714f03e6b8afc20eb6ff9f07313dc88070ca5aba02dddd294e7ca098d1d1"
+        }
+      ],
+      "firstAnswerBottomPxAt390": 559,
+      "reviewedAtUTC": "2026-11-28T22:19:11.458666+00:00",
+      "verdict": "accepted",
+      "readerFinding": "The firm keeps ownership of Connect, deadlines and evidence. The 009 service and published engagement terms support administrative work subject to acceptance, with no general offer to take over a partly submitted case. The service link invites written confirmation of this actual instruction.",
+      "ruleChecks": "009 Terms section 2, service scope and FCA applicant/Connect instructions.",
+      "citedSources": [
+        "https://www.fca.org.uk/firms/authorisation/apply",
+        "https://www.fca.org.uk/firms/connect"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "009’s published scope for application assistance",
+          "context": "009’s published terms of business describe the work it accepts and its administrative role. Once the handover is mapped, compare the outstanding tasks with 009’s published scope for application assistance and obtain written confirmation that it will accept this particular mid-application instruction. Its public description of help with case officer questions is not a blanket promise to take over an existing file or act as legal representative."
+        }
+      ],
+      "editorialPlacements": 21,
+      "visibleFAQCount": 3,
+      "readNextDestinations": [
+        "/articles/dealer-fca-connect-access-and-submission",
+        "/articles/lender-changes-product-during-fca-application",
+        "/articles/scope-of-dealer-application-help"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "A14",
+      "route": "/articles/lender-changes-product-during-fca-application",
+      "title": "Our lender changed the proposed finance agreement during FCA assessment. What should we update?",
+      "source": "config/articles/lender-changes-product-during-fca-application.json",
+      "sourceVersion": "bc1403392c116c57f2e0eb4d0227428844840ee8219395aa84437de3fa3843e0",
+      "renderedVersion": "0f05995e6620877df29387c4aa7ac4576b4f37df2c61fa3389d347cbae83b5b6",
+      "technicalVersion": "648c200090e5b8c320e1eaf76116716b16fd083effe13dd3c672f1c928aef81c",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:09:02.971098+00:00",
+          "renderedVersion": "228abf571802bfd173818f52b6e9ae3e78f847a408fd365f656a8871bca02360"
+        },
+        {
+          "atUTC": "2026-11-28T22:10:12.688952+00:00",
+          "renderedVersion": "aa68461e7ac230c352a4cfb337c370697040b8b16ec18993d3a3baee5fe2a6b1"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:25.831638+00:00",
+          "renderedVersion": "0f05995e6620877df29387c4aa7ac4576b4f37df2c61fa3389d347cbae83b5b6",
+          "sourceVersion": "bc1403392c116c57f2e0eb4d0227428844840ee8219395aa84437de3fa3843e0"
+        }
+      ],
+      "firstAnswerBottomPxAt390": 566,
+      "reviewedAtUTC": "2026-11-28T22:19:11.627791+00:00",
+      "verdict": "accepted",
+      "readerFinding": "Checked the FCA assessment process and grounds for withdrawal against the version-controlled change example. A new product, staff workflow or remuneration can change several files; no premise that every change requires resubmission. Reopened corrected three-column table.",
+      "citedSources": [
+        "https://www.fca.org.uk/firms/authorisation/apply",
+        "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "009 describes its application preparation and case-officer support",
+          "context": "For clerical work on a changed pack, 009 describes its application preparation and case-officer support. Confirm what it can take on under the agreed engagement and who will provide the revised lender agreement. If you are transferring an ongoing file to a different provider, use the mid-application handover checklist before changing the response owner."
+        }
+      ],
+      "editorialPlacements": 23,
+      "visibleFAQCount": 3,
+      "readNextDestinations": [
+        "/articles/change-fca-application-consultant-after-submission",
+        "/articles/website-introductions-staff-completing-finance-forms",
+        "/articles/dealer-variation-of-permission"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "A15",
+      "route": "/articles/website-introductions-staff-completing-finance-forms",
+      "title": "We only introduce buyers online. What changes if sales staff complete the finance form?",
+      "source": "config/articles/website-introductions-staff-completing-finance-forms.json",
+      "sourceVersion": "ef1ecb980b9baa85635ec61bf2c6338f112353183e2207e0f8f09634c9ab8c22",
+      "renderedVersion": "f20ea8e3ba166eb5a53492624d833cd3906d3f2293947f735999bd6447e57191",
+      "technicalVersion": "0877e83a40002e3a9b213181701384aeca995e764370d3f2aa1022d6ea3faa9f",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:09:03.101335+00:00",
+          "renderedVersion": "98c88017ee6ebe36cee9ed08b9f5c1f0ffffed1312801890674f495ecd0c6f6f"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:26.035113+00:00",
+          "renderedVersion": "f20ea8e3ba166eb5a53492624d833cd3906d3f2293947f735999bd6447e57191",
+          "sourceVersion": "ef1ecb980b9baa85635ec61bf2c6338f112353183e2207e0f8f09634c9ab8c22"
+        }
+      ],
+      "firstAnswerBottomPxAt390": 504,
+      "reviewedAtUTC": "2026-11-28T22:19:11.799701+00:00",
+      "verdict": "accepted",
+      "readerFinding": "Checked RAO 36A and 36C. The website link may already make an introduction. Completing fields, presenting or undertaking preparatory work depends on the facts and may involve separate tasks. The no-fee exclusion is confined to (d)–(f); the broker contract is checked separately.",
+      "ruleChecks": "RAO articles 36A(1)(a)–(f) and 36C.",
+      "citedSources": [
+        "https://www.legislation.gov.uk/uksi/2001/544/article/36A",
+        "https://www.legislation.gov.uk/uksi/2001/544/article/36C",
+        "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "009 can help organise the revised application material",
+          "context": "Reopen the monitoring plan to include what customers were told, who entered information, what the buyer confirmed and any disputes. Check that dealer and broker complaints can be allocated using reliable evidence. If the agreed change creates work on a first application, 009 can help organise the revised application material. Agree the scope of any ongoing change work separately."
+        }
+      ],
+      "editorialPlacements": 23,
+      "visibleFAQCount": 3,
+      "readNextDestinations": [
+        "/articles/show-fca-customer-journey-before-first-finance-deal",
+        "/articles/broker-hosted-form-web-agency-outsourcing-policy",
+        "/articles/lender-changes-product-during-fca-application"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "adequate-resources-small-dealer",
+      "route": "/articles/adequate-resources-small-dealer",
+      "title": "Showing the FCA adequate resources: what a small dealership needs to evidence",
+      "source": "config/articles/adequate-resources-small-dealer.json",
+      "sourceVersion": "fbff0d5c90c9f7dfc0a73d2561530e4280342b3503e8cfa9e8e5b2a85a3bb900",
+      "renderedVersion": "e2807df456b5ce8fe33d5c6f18fec256a84940a317381a58841366abe2a1b4ef",
+      "technicalVersion": "16d7828c3c1af2f45a0b2552bdb30a92039bf27576c3b6f432c6855bb39a55b3",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:10:12.416163+00:00",
+          "renderedVersion": "6438d21e9f27a516de43a43640106e68f633f3b49c01c731c9f28e87dfda7dd1"
+        },
+        {
+          "atUTC": "2026-11-28T22:10:53.735127+00:00",
+          "renderedVersion": "e2807df456b5ce8fe33d5c6f18fec256a84940a317381a58841366abe2a1b4ef"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:27.001760+00:00",
+          "renderedVersion": "e2807df456b5ce8fe33d5c6f18fec256a84940a317381a58841366abe2a1b4ef",
+          "sourceVersion": "fbff0d5c90c9f7dfc0a73d2561530e4280342b3503e8cfa9e8e5b2a85a3bb900"
+        }
+      ],
+      "preRunGitHeadArticleBytes": "daff0fa0416fa66411f6233f5ef8c2c1cbb50a4fe5be26d958a5f14ac22fc738",
+      "firstAnswerBottomPxAt390": 532,
+      "reviewedAtUTC": "2026-11-28T22:19:12.454730+00:00",
+      "verdict": "accepted",
+      "readerFinding": "Recalculated the cash stress illustration, checked COND 2.4 and FSMA Sch 6 and reopened the new paragraph pointing an established dealership to the first-finance forecast. The example's figures do not purport to be a minimum capital requirement.",
+      "citedSources": [
+        "https://www.legislation.gov.uk/ukpga/2000/8/schedule/6",
+        "https://handbook.fca.org.uk/handbook/cond2/cond2s5",
+        "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+        "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "009 can organise administrative application material",
+          "context": "009 can organise administrative application material for a dealership. The firm makes the commercial decisions, advisers with appropriate expertise should assess specialist financial or legal issues, and the FCA decides whether the applicant meets its conditions."
+        }
+      ],
+      "editorialPlacements": 27,
+      "visibleFAQCount": 4,
+      "readNextDestinations": [
+        "/articles/new-dealership-fca-application",
+        "/articles/dealer-lending-own-money",
+        "/fca-application-documents-motor-dealers"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "C01",
+      "route": "/articles/scope-of-dealer-application-help",
+      "title": "What should FCA application help include for a motor dealer, and what costs extra?",
+      "source": "config/articles/scope-of-dealer-application-help.json",
+      "sourceVersion": "3cccbad42872b775015ce32ba5d49082161b5f79fbc66efb4d8b61d5e665e83f",
+      "renderedVersion": "de2925a39211dec95a85cad047878f58b7c55fb95c346f0c05ba8ab21e018057",
+      "technicalVersion": "299b9383b4006db55300a4a1457c3db9f6c7baa397abb9e6057883c9a88558da",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T21:54:51.614620+00:00",
+          "renderedVersion": "4a474fa28d6f35f4109ab34a8e8af41c752725f6b8682a3c3030d55693d2a104"
+        },
+        {
+          "atUTC": "2026-11-28T22:10:11.877103+00:00",
+          "renderedVersion": "de2925a39211dec95a85cad047878f58b7c55fb95c346f0c05ba8ab21e018057"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:12.935767+00:00",
+          "renderedVersion": "de2925a39211dec95a85cad047878f58b7c55fb95c346f0c05ba8ab21e018057",
+          "sourceVersion": "3cccbad42872b775015ce32ba5d49082161b5f79fbc66efb4d8b61d5e665e83f"
+        }
+      ],
+      "preRunGitHeadArticleBytes": "f2c003cb049575471c55bb4416fe5fd74670490bfda05a91a45d00b8f8eb643f",
+      "firstAnswerBottomPxAt390": 532,
+      "reviewedAtUTC": "2026-11-28T22:19:07.489758+00:00",
+      "verdict": "accepted",
+      "readerFinding": "The draft already exists. The first comparison identifies the condition for review, preparation or delaying until the firm supplies its decisions. One priority link sits in the example and the review-only scope is subject to agreement. Reopened retained scope, quote, fee, delivery and handover sections; no named competitor introduced.",
+      "citedSources": [
+        "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+        "https://www.fca.org.uk/firms/authorisation/apply/fees",
+        "https://www.fca.org.uk/firms/authorisation/apply"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "what 009 can prepare for your FCA application",
+          "context": "For an illustrative dealer with complete drafts and reliable records, ask the reviewer to trace one customer from advert to broker and show where the evidence agrees or breaks. If the drafts are tidy but the underlying responsibilities are unsettled, pause to settle them with the broker and principal. If the facts are established but the dealer has no usable documents, compare what 009 can prepare for your FCA application with the work the team can do itself. Check whether a review-only instruction would be accepted in writing."
+        }
+      ],
+      "editorialPlacements": 26,
+      "visibleFAQCount": 4,
+      "readNextDestinations": [
+        "/articles/fca-application-diy-or-paid-help",
+        "/fca-authorisation-cost-car-dealers",
+        "/fca-application-documents-motor-dealers"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "C02",
+      "route": "/articles/mock-fca-interview-or-document-review",
+      "title": "Should a motor dealer pay for a mock FCA interview or a document review first?",
+      "source": "config/articles/mock-fca-interview-or-document-review.json",
+      "sourceVersion": "227add9cb241925a4ac78cd1c65abb9cf56bbfbc696e13b2f7a65025727d27de",
+      "renderedVersion": "2e7d80716e601db7221f7b635afbd2a2010a582cc2350fb6d3c5214f993dbd26",
+      "technicalVersion": "d45ad25f985812f8793fc869259b6833ae065e777a8e1abbdac14f0a0139e4f4",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:09:00.369175+00:00",
+          "renderedVersion": "a560ae6ec734ec91a9f190d38f35a0985afc4619591e829f9f957af243f40d44"
+        },
+        {
+          "atUTC": "2026-11-28T22:14:19.629972+00:00",
+          "renderedVersion": "2e7d80716e601db7221f7b635afbd2a2010a582cc2350fb6d3c5214f993dbd26"
+        },
+        {
+          "atUTC": "2026-11-28T22:15:41.223155+00:00",
+          "renderedVersion": "2e7d80716e601db7221f7b635afbd2a2010a582cc2350fb6d3c5214f993dbd26",
+          "sourceVersion": "227add9cb241925a4ac78cd1c65abb9cf56bbfbc696e13b2f7a65025727d27de"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:13.186015+00:00",
+          "renderedVersion": "2e7d80716e601db7221f7b635afbd2a2010a582cc2350fb6d3c5214f993dbd26",
+          "sourceVersion": "227add9cb241925a4ac78cd1c65abb9cf56bbfbc696e13b2f7a65025727d27de"
+        }
+      ],
+      "firstAnswerBottomPxAt390": 532,
+      "reviewedAtUTC": "2026-11-28T22:19:07.673596+00:00",
+      "verdict": "accepted",
+      "readerFinding": "Compared the same handover in a flawed pack and a sound but poorly explained pack. FCA assessment guidance supports a possible interview and applicant responsibility; the service advertises interview preparation. A standalone paid mock or review needs agreement.",
+      "citedSources": [
+        "https://www.fca.org.uk/firms/authorisation/apply",
+        "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "the application support 009 describes for motor dealers",
+          "context": "009 describes interview preparation and help organising application material. Read the application support 009 describes for motor dealers, then agree the particular work in writing under the engagement terms. Ask specifically about a rehearsal or review-only instruction. Retain the final copy and ensure the person named on the application can still explain it when an adviser is unavailable."
+        }
+      ],
+      "editorialPlacements": 19,
+      "visibleFAQCount": 3,
+      "readNextDestinations": [
+        "/articles/dealer-fca-case-officer-interview",
+        "/articles/scope-of-dealer-application-help",
+        "/articles/lender-changes-product-during-fca-application"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "C03",
+      "route": "/articles/bank-plan-or-fca-regulatory-business-plan",
+      "title": "Which parts of a bank business plan can a motor dealer reuse for FCA authorisation?",
+      "source": "config/articles/bank-plan-or-fca-regulatory-business-plan.json",
+      "sourceVersion": "9a3a82de2e56e4d19f9044ee046a4588ce565cc67aaa1d31aac6e39428ad09c5",
+      "renderedVersion": "89653fac388071708013ce90fa77d5e995488e2f284370eea7c14053882794e4",
+      "technicalVersion": "15e3a3092dca30df820ce27a627c8cf24b86a222e25888117b402e0fb557a99b",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:09:00.513427+00:00",
+          "renderedVersion": "c1aaad75719b4050e66d6eea69c58eb1395a26fc0a510912c959abefa4968f1b"
+        },
+        {
+          "atUTC": "2026-11-28T22:14:19.788866+00:00",
+          "renderedVersion": "89653fac388071708013ce90fa77d5e995488e2f284370eea7c14053882794e4"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:13.525967+00:00",
+          "renderedVersion": "89653fac388071708013ce90fa77d5e995488e2f284370eea7c14053882794e4",
+          "sourceVersion": "9a3a82de2e56e4d19f9044ee046a4588ce565cc67aaa1d31aac6e39428ad09c5"
+        }
+      ],
+      "firstAnswerBottomPxAt390": 504,
+      "reviewedAtUTC": "2026-11-28T22:19:07.843998+00:00",
+      "verdict": "accepted",
+      "readerFinding": "The 54 historic sales over three months are labelled illustrative. Verified the evidence chain from applicant identity, cash and funder to forecast and customer journey. Assessed the FCA consumer-finance supporting material and regulated business-plan expectations.",
+      "citedSources": [
+        "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+        "https://www.fca.org.uk/firms/authorisation/apply"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "009’s administrative help preparing an FCA application",
+          "context": "Where the facts are agreed and you need someone to assemble a coherent submission, compare 009’s administrative help preparing an FCA application with a review of your own draft. Keep decisions about the business model with the people who will run it. The FCA’s application assessment guidance explains why the firm needs to understand its file and be ready to operate on authorisation."
+        }
+      ],
+      "editorialPlacements": 21,
+      "visibleFAQCount": 3,
+      "readNextDestinations": [
+        "/articles/first-finance-forecast-established-dealership",
+        "/articles/directors-loan-fca-application-source-of-funds",
+        "/articles/show-fca-customer-journey-before-first-finance-deal"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "C04",
+      "route": "/articles/lender-compliance-pack-or-dealer-policies",
+      "title": "Our lender sent a compliance pack. What must the dealership write itself?",
+      "source": "config/articles/lender-compliance-pack-or-dealer-policies.json",
+      "sourceVersion": "024848fe7ef9d58e18db87dce5003da78981a8922bbd8260fb8bb223223f0943",
+      "renderedVersion": "ec1cf436a18b8916a012e61834d046386044539e7e888fe881ccec902a6eb698",
+      "technicalVersion": "85399c2a84c4b58cf4bb08d9538a6319d5f50886a8060bc473ffd92decce4b74",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:04:25.616764+00:00",
+          "renderedVersion": "eaea48bbe5698b893a8ca2aaa002f0be03945613c657cc7e79d088683058a8b4"
+        },
+        {
+          "atUTC": "2026-11-28T22:09:00.664326+00:00",
+          "renderedVersion": "b4a1e86e2e105671f1c5451fd776047f85cc8a5c408273329c482b7e66843f1f"
+        },
+        {
+          "atUTC": "2026-11-28T22:14:19.931597+00:00",
+          "renderedVersion": "ec1cf436a18b8916a012e61834d046386044539e7e888fe881ccec902a6eb698"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:13.740536+00:00",
+          "renderedVersion": "ec1cf436a18b8916a012e61834d046386044539e7e888fe881ccec902a6eb698",
+          "sourceVersion": "024848fe7ef9d58e18db87dce5003da78981a8922bbd8260fb8bb223223f0943"
+        }
+      ],
+      "firstAnswerBottomPxAt390": 504,
+      "reviewedAtUTC": "2026-11-28T22:19:08.010281+00:00",
+      "verdict": "accepted",
+      "readerFinding": "A partner's platform and onboarding pack can evidence its own work. The dealership supplies its roles and controls for promotions, support, complaints and oversight. The example tests the handover; commercial copy promises administrative help only.",
+      "citedSources": [
+        "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+        "https://handbook.fca.org.uk/handbook/disp1/disp1s7"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "what 009 can prepare from your dealership’s own information",
+          "context": "Where the dealership knows how it will operate and needs help turning the answers into a consistent pack, check what 009 can prepare from your dealership’s own information. Agree who checks the resulting documents and who supplies missing partner terms. If two parties disagree about responsibility, ask for the position in writing before presenting it as settled."
+        }
+      ],
+      "editorialPlacements": 19,
+      "visibleFAQCount": 3,
+      "readNextDestinations": [
+        "/articles/two-person-dealer-compliance-monitoring-plan",
+        "/articles/broker-hosted-form-web-agency-outsourcing-policy",
+        "/articles/dealer-complaints-procedure-when-lender-handles-finance"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "C05",
+      "route": "/articles/saf-training-or-fca-authorisation",
+      "title": "SAF training or FCA authorisation: what does a dealership need before offering finance?",
+      "source": "config/articles/saf-training-or-fca-authorisation.json",
+      "sourceVersion": "596a317c9ad3869308fa1044aa20de3cd34a5d488adac1f52272d91c943c34e8",
+      "renderedVersion": "e0240160cb9c63e9234e9f0f5c336cb9cde0d8a779f00d090383dc164d76c418",
+      "technicalVersion": "afa5475dbf80b13367f5ecb5b1fdcde704b6779ee265806f5acceaf44b740cdb",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:09:00.806220+00:00",
+          "renderedVersion": "d449d9e0323e84d9b40c253bda738a7382e09a273fdf63b266ff6b9cbe795cbd"
+        },
+        {
+          "atUTC": "2026-11-28T22:14:20.091521+00:00",
+          "renderedVersion": "e0240160cb9c63e9234e9f0f5c336cb9cde0d8a779f00d090383dc164d76c418"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:13.961266+00:00",
+          "renderedVersion": "e0240160cb9c63e9234e9f0f5c336cb9cde0d8a779f00d090383dc164d76c418",
+          "sourceVersion": "596a317c9ad3869308fa1044aa20de3cd34a5d488adac1f52272d91c943c34e8"
+        }
+      ],
+      "firstAnswerBottomPxAt390": 477,
+      "reviewedAtUTC": "2026-11-28T22:19:08.203357+00:00",
+      "verdict": "accepted",
+      "readerFinding": "The FLA-operated SAF sites confirm the annual individual assessment, dealership accreditation and equivalent lender-member standard. FCA permission or a valid representative arrangement is a separate issue. Followed both replacement primary URLs after initial direct-link errors.",
+      "citedSources": [
+        "https://www.financingyourcar.org.uk/special-automotive-finance/saf-approved",
+        "https://www.specialistautomotivefinance.org.uk/resources/finance-leasing-association-fla-0.html",
+        "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "009’s help with the authorisation application",
+          "context": "Once the business has agreed its route, review 009’s help with the authorisation application for the preparation tasks you want to delegate. Use the application evidence checklist to separate firm documents from staff records. Ask the lender or training scheme about recognition and enrolment, and the appropriate adviser about perimeter questions. Each answer should come from the party able to give it."
+        }
+      ],
+      "editorialPlacements": 21,
+      "visibleFAQCount": 3,
+      "readNextDestinations": [
+        "/articles/documents-to-join-a-lender-panel",
+        "/articles/show-fca-customer-journey-before-first-finance-deal",
+        "/articles/appointed-representative-or-direct-authorisation"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "C06",
+      "route": "/articles/forecourt-stock-finance-or-customer-finance",
+      "title": "Stock finance or customer finance: does borrowing to fill the forecourt need FCA authorisation?",
+      "source": "config/articles/forecourt-stock-finance-or-customer-finance.json",
+      "sourceVersion": "21b7ce00095127982a0d7622eb46102d088ffc276bf23275c1e037212639611f",
+      "renderedVersion": "4fce299a651e5d938bccc5f6d5abfc1e6bba3c205ae83bb8a03a4ec98a5ee175",
+      "technicalVersion": "e7c82f2b74fd7656219d7ca16cbc303eb3f4c48433309bafe38ea039fcf549af",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:02:28.048932+00:00",
+          "renderedVersion": "306d748538cc591baefcccd564d1285f0fccbae53d66d3865d0010ac9b307476"
+        },
+        {
+          "atUTC": "2026-11-28T22:09:00.970489+00:00",
+          "renderedVersion": "306d748538cc591baefcccd564d1285f0fccbae53d66d3865d0010ac9b307476"
+        },
+        {
+          "atUTC": "2026-11-28T22:14:20.254469+00:00",
+          "renderedVersion": "4fce299a651e5d938bccc5f6d5abfc1e6bba3c205ae83bb8a03a4ec98a5ee175"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:14.168506+00:00",
+          "renderedVersion": "4fce299a651e5d938bccc5f6d5abfc1e6bba3c205ae83bb8a03a4ec98a5ee175",
+          "sourceVersion": "21b7ce00095127982a0d7622eb46102d088ffc276bf23275c1e037212639611f"
+        }
+      ],
+      "firstAnswerBottomPxAt390": 532,
+      "reviewedAtUTC": "2026-11-28T22:19:08.385351+00:00",
+      "verdict": "accepted",
+      "readerFinding": "Borrowing as the dealership for its own stock is separated from regulated introductions and other possible activities. Stock owner, applicant, borrower, invoice and title are tested. No blanket exemption for every business loan. Checked the FCA dealer matrix.",
+      "citedSources": [
+        "https://www.legislation.gov.uk/uksi/2001/544/article/36A",
+        "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "009 can help assemble the dealer’s application documents",
+          "context": "If the business is moving from stocking cars to arranging buyers’ finance, decide whether direct authorisation or a principal arrangement fits before switching on the customer route. For the agreed activities, 009 can help assemble the dealer’s application documents. Put uncertain ownership or legal interpretation to a suitably qualified adviser with the actual agreements. The supporting-document checklist is the place to record the agreed position and its evidence."
+        }
+      ],
+      "editorialPlacements": 20,
+      "visibleFAQCount": 3,
+      "readNextDestinations": [
+        "/articles/customer-arranged-finance-or-dealer-introduction",
+        "/articles/first-finance-forecast-established-dealership",
+        "/articles/sale-or-return-dealer-credit-permission"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "C07",
+      "route": "/articles/customer-arranged-finance-or-dealer-introduction",
+      "title": "The buyer found their own finance. When does taking payment become a dealer introduction?",
+      "source": "config/articles/customer-arranged-finance-or-dealer-introduction.json",
+      "sourceVersion": "32d8594451117def916cfaa40d31cd9266665410d29fa7f61fee394650a9406f",
+      "renderedVersion": "84e40dd37df5bfb471e0b66d916358c727657a4e53cdeb5dcd65c03788021577",
+      "technicalVersion": "998053ab8afc2fbedf8b1e9204c1da23b57a959b192489dbd2375e7da0c78495",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:09:01.126915+00:00",
+          "renderedVersion": "73d50f957f3ddf7b0ba86aae3246e4af41a83ad0dea45939396d6650c5e6bd59"
+        },
+        {
+          "atUTC": "2026-11-28T22:14:20.406860+00:00",
+          "renderedVersion": "84e40dd37df5bfb471e0b66d916358c727657a4e53cdeb5dcd65c03788021577"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:14.359507+00:00",
+          "renderedVersion": "84e40dd37df5bfb471e0b66d916358c727657a4e53cdeb5dcd65c03788021577",
+          "sourceVersion": "32d8594451117def916cfaa40d31cd9266665410d29fa7f61fee394650a9406f"
+        }
+      ],
+      "firstAnswerBottomPxAt390": 532,
+      "reviewedAtUTC": "2026-11-28T22:19:08.557973+00:00",
+      "verdict": "accepted",
+      "readerFinding": "The walkthrough distinguishes receiving an invoice payment from a buyer-selected lender from substantive introductions or preparatory work for the buyer. Checked article 36A, actual staff communications and party identities. No inference from the bank transfer alone.",
+      "citedSources": [
+        "https://www.legislation.gov.uk/uksi/2001/544/article/36A",
+        "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "009’s application preparation service for dealers adding finance",
+          "context": "If the dealer regularly wants to offer introductions, compare the available authorisation routes and 009’s application preparation service for dealers adding finance. If it merely wants cleared payment for the car, establish what its own sales and payment controls require. Confirm any stock release with the forecourt funder, and investigate a payout delay through the dealer finance payout checklist rather than creating a second finance application."
+        }
+      ],
+      "editorialPlacements": 20,
+      "visibleFAQCount": 3,
+      "readNextDestinations": [
+        "/credit-broking-permission-motor-dealers",
+        "/articles/website-introductions-staff-completing-finance-forms",
+        "/articles/forecourt-stock-finance-or-customer-finance"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "C08",
+      "route": "/articles/home-delivery-or-selling-in-the-customers-home",
+      "title": "Home delivery or selling in the customer’s home: can the same FCA permission cover both?",
+      "source": "config/articles/home-delivery-or-selling-in-the-customers-home.json",
+      "sourceVersion": "b63836feb0e2070c890b997bdb695906db960a6179516bb75b60f77ba4e637ab",
+      "renderedVersion": "0f212acb3e68586cdf993ca6160e8a67963b346afc560f8d1d4cc909385b5020",
+      "technicalVersion": "0219bc57fbf5774108e177edbcad5429f385ad213fc57dde95c57b0b93f837e5",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:00:16.848503+00:00",
+          "renderedVersion": "961612a4d7a3568609a5d15153f5a9b8b0d5200312a3db47ee1e652ab163cf40"
+        },
+        {
+          "atUTC": "2026-11-28T22:04:25.778694+00:00",
+          "renderedVersion": "961612a4d7a3568609a5d15153f5a9b8b0d5200312a3db47ee1e652ab163cf40"
+        },
+        {
+          "atUTC": "2026-11-28T22:09:01.258222+00:00",
+          "renderedVersion": "961612a4d7a3568609a5d15153f5a9b8b0d5200312a3db47ee1e652ab163cf40"
+        },
+        {
+          "atUTC": "2026-11-28T22:14:20.549150+00:00",
+          "renderedVersion": "0f212acb3e68586cdf993ca6160e8a67963b346afc560f8d1d4cc909385b5020"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:14.573064+00:00",
+          "renderedVersion": "0f212acb3e68586cdf993ca6160e8a67963b346afc560f8d1d4cc909385b5020",
+          "sourceVersion": "b63836feb0e2070c890b997bdb695906db960a6179516bb75b60f77ba4e637ab"
+        }
+      ],
+      "firstAnswerBottomPxAt390": 566,
+      "reviewedAtUTC": "2026-11-28T22:19:08.755991+00:00",
+      "verdict": "accepted",
+      "readerFinding": "Verified the home-selling and binding-quotation wording, occasional exception and narrower HP/consumer-hire pathway against FSMA Sch 6 para 2G, FCA broker applications and COND. A delivery to the home is assessed separately from an offer made there.",
+      "ruleChecks": "FSMA Sch 6, para 2G(3A)–(3C), (5); FCA standalone HP or consumer-hire route.",
+      "citedSources": [
+        "https://www.legislation.gov.uk/ukpga/2000/8/schedule/6/paragraph/2G",
+        "https://handbook.fca.org.uk/handbook/cond1/cond1s6",
+        "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "009’s application preparation support",
+          "context": "Where you already hold permission, check your register entry and limitations against what you want to do. If the change would extend them, consider varying the dealer’s permission before launch. Where you are applying for the first time, keep the agreed model with the application evidence. Once the required scope is established, 009’s application preparation support can help organise the supporting material. Obtain specialist advice about unresolved perimeter or contract questions."
+        }
+      ],
+      "editorialPlacements": 20,
+      "visibleFAQCount": 3,
+      "readNextDestinations": [
+        "/articles/remote-dealer-finance-applications",
+        "/articles/customer-arranged-finance-or-dealer-introduction",
+        "/articles/dealer-variation-of-permission"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "C09",
+      "route": "/articles/finance-for-repairs-and-servicing",
+      "title": "Offering finance on servicing, repairs or tyres: does it change our dealership's FCA permission?",
+      "source": "config/articles/finance-for-repairs-and-servicing.json",
+      "sourceVersion": "d88e04736f44da079bbb5d0f6a23d883684ba771777b53059885203ece96fd0f",
+      "renderedVersion": "89e707f1b35100c52523c91a22960972b836bcf9182a966f63010e40ab2f46af",
+      "technicalVersion": "ea62b4c90cf037bbdb16a8b39e5f89572f5963148b4fe4487de597fc921fb7df",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T21:54:51.776075+00:00",
+          "renderedVersion": "1ba7311643e82776e40cdb7fb4cda2d256587e36326fefaa6395ed97e569fb22"
+        },
+        {
+          "atUTC": "2026-11-28T22:10:12.056226+00:00",
+          "renderedVersion": "89e707f1b35100c52523c91a22960972b836bcf9182a966f63010e40ab2f46af"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:14.769562+00:00",
+          "renderedVersion": "89e707f1b35100c52523c91a22960972b836bcf9182a966f63010e40ab2f46af",
+          "sourceVersion": "d88e04736f44da079bbb5d0f6a23d883684ba771777b53059885203ece96fd0f"
+        }
+      ],
+      "preRunGitHeadArticleBytes": "1b3d309fe502c1fdff17d95639851c50f2242d7ef5a263a9f0d7c58a02b42044",
+      "firstAnswerBottomPxAt390": 504,
+      "reviewedAtUTC": "2026-11-28T22:19:08.945881+00:00",
+      "verdict": "accepted",
+      "readerFinding": "Verified the 15 July 2026 DPC change, article 36FB domestic-premises exception, third-party lender and deemed-supplier arrangement, and separate supplier-credit criteria including 12 repayments within 12 months. Conventional lending and broking have distinct checks.",
+      "ruleChecks": "RAO article 36FB and SI 2025/859 as made; FCA DPC regulation from 15 July 2026.",
+      "citedSources": [
+        "https://www.fca.org.uk/firms/regulating-buy-now-pay-later",
+        "https://www.legislation.gov.uk/uksi/2001/544/article/36FB",
+        "https://www.fca.org.uk/firms/authorisation/apply/exemptions-exclusions",
+        "https://www.fca.org.uk/firms/ccr007-consumer-credit-data",
+        "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+        "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "https://www.fca.org.uk/firms/variation-permission"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "009 Compliance for help organising the application evidence",
+          "context": "An authorised dealer can consult the FCA’s variation of permission guidance before adding an activity outside its existing scope. Bring the permission details, job card and example finance documents needed for a variation to 009 Compliance for help organising the application evidence. A qualified adviser can assess a disputed permission boundary and the FCA decides the application."
+        }
+      ],
+      "editorialPlacements": 22,
+      "visibleFAQCount": 4,
+      "readNextDestinations": [
+        "/credit-broking-permission-motor-dealers",
+        "/limited-permission-fca-authorisation-motor-dealers",
+        "/website-compliance-motor-dealers"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "C10",
+      "route": "/credit-broking-permission-motor-dealers",
+      "title": "Credit Broking Permission for Car and Motor Dealers",
+      "source": "config/guide-content.json + config/guide-links.json (route-specific entries)",
+      "sourceVersion": "50cbe979552fa32d8b3023fc6b60595f653ac3d4aac1f5242e44c64c42708022",
+      "renderedVersion": "8e083f878c5e87f7df9e4d6d385e317a1be29d4ed6acbdc408df6bd005925fe3",
+      "technicalVersion": "2b7813775b38a1ef83e021e1c2e757ddd56ad9b0ce272ff7931c652dfc5df759",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T21:54:51.985585+00:00",
+          "renderedVersion": "a02ba328793a250424a4b1586f440f4e48518045174012ccd5350b6a3618ac1c"
+        },
+        {
+          "atUTC": "2026-11-28T22:10:12.298788+00:00",
+          "renderedVersion": "381ced86a831376101dc1496e7eb70a4a0be5cc0233b6941402e585a4de9e26a"
+        },
+        {
+          "atUTC": "2026-11-28T22:14:21.026041+00:00",
+          "renderedVersion": "8a4d7abf6fed9b5429af0b34adb57e810253f93db497536e29c13ce65d797d18"
+        },
+        {
+          "atUTC": "2026-11-28T22:15:41.645652+00:00",
+          "renderedVersion": "8a4d7abf6fed9b5429af0b34adb57e810253f93db497536e29c13ce65d797d18",
+          "sourceVersion": "53267d31b55f05b288b213807e93272ee2c8bcf68a6c518b52c46bd180f6b4b5"
+        },
+        {
+          "atUTC": "2026-11-28T22:16:06.087032+00:00",
+          "renderedVersion": "8e083f878c5e87f7df9e4d6d385e317a1be29d4ed6acbdc408df6bd005925fe3",
+          "sourceVersion": "50cbe979552fa32d8b3023fc6b60595f653ac3d4aac1f5242e44c64c42708022"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:15.052877+00:00",
+          "renderedVersion": "8e083f878c5e87f7df9e4d6d385e317a1be29d4ed6acbdc408df6bd005925fe3",
+          "sourceVersion": "50cbe979552fa32d8b3023fc6b60595f653ac3d4aac1f5242e44c64c42708022"
+        }
+      ],
+      "firstAnswerBottomPxAt390": 569,
+      "reviewedAtUTC": "2026-11-28T22:19:09.206910+00:00",
+      "verdict": "accepted",
+      "readerFinding": "Read article 36A(1)(a)–(c) and the separate financial-consideration exclusion in 36C for (d)–(f). The paid/unpaid tables test identical actions. The dealer may still make an introduction by way of business. Checked the retained credit-broking guide, FAQs and service context.",
+      "ruleChecks": "RAO 36A and 36C.",
+      "citedSources": [
+        "https://www.legislation.gov.uk/uksi/2001/544/article/36A",
+        "https://www.legislation.gov.uk/uksi/2001/544/article/36C",
+        "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+        "https://www.fca.org.uk/firms/credit-broking-rules",
+        "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers",
+        "https://www.fca.org.uk/firms/authorisation/apply"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "FCA application help for car dealers",
+          "context": "Before offering a referral route, identify the firm, agreement, handover and permission or principal arrangement. If the decision is to apply, compare the documents you can prepare internally with the FCA application help for car dealers available from 009, and agree who in the dealership will verify the facts."
+        }
+      ],
+      "editorialPlacements": 21,
+      "visibleFAQCount": 5,
+      "readNextDestinations": [
+        "/limited-permission-fca-authorisation-motor-dealers",
+        "/website-compliance-motor-dealers",
+        "/fca-application-documents-motor-dealers"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 2
+    },
+    {
+      "id": "dealer-fca-case-officer-interview",
+      "route": "/articles/dealer-fca-case-officer-interview",
+      "title": "The FCA case officer has questions about our dealership: how to answer them, and prepare for an interview",
+      "source": "config/articles/dealer-fca-case-officer-interview.json",
+      "sourceVersion": "45234715f771575f9e56a13a62a4d7dcd2385cfc2b218917b8b14b17b1f989d9",
+      "renderedVersion": "3b2ef66d62f16b83cb2f87a26fb1b430596cbb17a6ca859cc8574704b74b4861",
+      "technicalVersion": "a01605f5e4f24cea8975d82a46a1c73e8e2e6e3725ace7d03b23f59682dee284",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:10:12.058232+00:00",
+          "renderedVersion": "10858045a9c2730e84b1492a042f2706e12172f1e21ab92f359eed311cdc1016"
+        },
+        {
+          "atUTC": "2026-11-28T22:10:53.441915+00:00",
+          "renderedVersion": "3b2ef66d62f16b83cb2f87a26fb1b430596cbb17a6ca859cc8574704b74b4861"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:26.504087+00:00",
+          "renderedVersion": "3b2ef66d62f16b83cb2f87a26fb1b430596cbb17a6ca859cc8574704b74b4861",
+          "sourceVersion": "45234715f771575f9e56a13a62a4d7dcd2385cfc2b218917b8b14b17b1f989d9"
+        }
+      ],
+      "preRunGitHeadArticleBytes": "aa59556ae9613223f5413e44f4e644256bc7be40bd6af50085d503a519fa1460",
+      "firstAnswerBottomPxAt390": 593,
+      "reviewedAtUTC": "2026-11-28T22:19:12.129504+00:00",
+      "verdict": "accepted",
+      "readerFinding": "Reviewed applicant and senior-manager guidance on questions, meetings and preparation. The new link is placed where a rehearsal exposes contradictory paperwork and points to the related purchasing decision. Existing interview-preparation service scope is supported by 009's service.",
+      "citedSources": [
+        "https://www.fca.org.uk/firms/authorisation/apply",
+        "https://www.fca.org.uk/firms/senior-management-functions/prepare-apply",
+        "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "https://www.fca.org.uk/firms/authorisation/sample-business-plan"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "009’s FCA interview preparation",
+          "context": "The FCA’s current application process says the case officer normally asks follow-up questions and may request documentation, a call or a meeting. It expects to deal directly with the applicant, even when an adviser has helped prepare. If an individual senior management application is involved, check the FCA’s preparation guidance for the candidate and firm. Avoid asking an external administrator to answer operational questions the applicant should understand. A director who wants to rehearse can use 009’s FCA interview preparation to organise the evidence, then practise answering from the dealership’s own records."
+        },
+        {
+          "anchor": "009’s clerical application assistance",
+          "context": "If the firm’s answers reveal a serious change of business model, discuss it transparently rather than rewriting history. If the FCA indicates possible refusal or sends a formal notice, use the withdrawal and representations guide and consider specialist legal advice. 009’s clerical application assistance can organise materials and help the applicant prepare. The people running the dealership need to explain its decisions themselves."
+        }
+      ],
+      "editorialPlacements": 26,
+      "visibleFAQCount": 4,
+      "readNextDestinations": [
+        "/articles/incomplete-fca-dealer-application",
+        "/fca-application-documents-motor-dealers",
+        "/fca-application-refused-motor-dealers"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "documents-to-join-a-lender-panel",
+      "route": "/articles/documents-to-join-a-lender-panel",
+      "title": "What lenders and brokers ask for when a dealer applies to join their panel",
+      "source": "config/articles/documents-to-join-a-lender-panel.json",
+      "sourceVersion": "813ad72a223f9550f490f6594104d30fc15d770c68c9412cf83d38b9cc73cf3b",
+      "renderedVersion": "868219e2f86138081a9a89a4488bda52ea861d707b3ed800c2d4e135c9e1060f",
+      "technicalVersion": "0cd8c4459d50cd36755f7523dd43f928b31840e2ac0978a3161ce4d550899963",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:10:12.227124+00:00",
+          "renderedVersion": "4dac22d74a3be03330c8229e6d82bc6334581061865ed476de57fa93478dfc3f"
+        },
+        {
+          "atUTC": "2026-11-28T22:10:53.586834+00:00",
+          "renderedVersion": "868219e2f86138081a9a89a4488bda52ea861d707b3ed800c2d4e135c9e1060f"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:26.786052+00:00",
+          "renderedVersion": "868219e2f86138081a9a89a4488bda52ea861d707b3ed800c2d4e135c9e1060f",
+          "sourceVersion": "813ad72a223f9550f490f6594104d30fc15d770c68c9412cf83d38b9cc73cf3b"
+        }
+      ],
+      "preRunGitHeadArticleBytes": "4d49c41ee091f2befc335fca421da8195caf9210c6863171e7c2365add8f987f",
+      "firstAnswerBottomPxAt390": 537,
+      "reviewedAtUTC": "2026-11-28T22:19:12.288433+00:00",
+      "verdict": "accepted",
+      "readerFinding": "Checked the two existing lender sources directly: AutoMoney at least two years, Marsh over 12 months and its separate policy/website review. The new sentence distinguishes SAF evidence and authorisation without modifying the earlier named examples or presenting onboarding criteria as FCA rules.",
+      "citedSources": [
+        "https://register.fca.org.uk/",
+        "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "https://www.automoneytrust.co.uk/apply-centre/partner-with-automoney-trust/",
+        "https://www.marshfinance.com/partner-faq-hub",
+        "https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission"
+      ],
+      "sellingPageLinks": [],
+      "editorialPlacements": 23,
+      "visibleFAQCount": 3,
+      "readNextDestinations": [
+        "/articles/dealer-broker-and-lender-agreement-checklist",
+        "/articles/first-dealer-finance-transaction-after-authorisation",
+        "/articles/finance-broker-panel-or-direct-lenders"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "fca-application-diy-or-paid-help",
+      "route": "/articles/fca-application-diy-or-paid-help",
+      "title": "Can I do the FCA application myself, or is it worth paying for help?",
+      "source": "config/articles/fca-application-diy-or-paid-help.json",
+      "sourceVersion": "bb352b66457e44610a780315d2bcfa0bac46f905e04ec79d8dbff1738451d469",
+      "renderedVersion": "2b044fe0f834a9bf36900ac840dba95c0ad00775575efc9d30a8a3753ea06e25",
+      "technicalVersion": "7dfa19072e7581467cc0e6b711aede2d8cd301c7293ddd9d73575e3aa111e53c",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:10:11.877103+00:00",
+          "renderedVersion": "feec95917a8ee920f61164c326c0eb76bd43098271b4c1177ad1ec79225cc80d"
+        },
+        {
+          "atUTC": "2026-11-28T22:10:53.281613+00:00",
+          "renderedVersion": "2b044fe0f834a9bf36900ac840dba95c0ad00775575efc9d30a8a3753ea06e25"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:26.281397+00:00",
+          "renderedVersion": "2b044fe0f834a9bf36900ac840dba95c0ad00775575efc9d30a8a3753ea06e25",
+          "sourceVersion": "bb352b66457e44610a780315d2bcfa0bac46f905e04ec79d8dbff1738451d469"
+        }
+      ],
+      "preRunGitHeadArticleBytes": "f0b816c213e4f5d2427a46eff0e340185e65a972eeaf6124130e93e87388c3f8",
+      "firstAnswerBottomPxAt390": 553,
+      "reviewedAtUTC": "2026-11-28T22:19:11.958545+00:00",
+      "verdict": "accepted",
+      "readerFinding": "The early decision remains whether staff have time, evidence and knowledge to do the job in-house. The new sentence addresses the later decision once a draft exists and lands on C01's comparison section; it leaves earlier service terms and third-party links intact.",
+      "citedSources": [
+        "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "https://www.fca.org.uk/firms/authorisation/apply",
+        "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "application assistance",
+          "context": "Keep the official application fee on a separate line from optional assistance. The FCA fee guide for car dealers explains the official charges. For 009 Compliance Ltd, application assistance is administrative and clerical support. Check the current service pricing and engagement terms together before comparing the commitment with a one-off quote. Ask specifically whether a reply to a later FCA question falls within the quoted scope."
+        }
+      ],
+      "editorialPlacements": 31,
+      "visibleFAQCount": 4,
+      "readNextDestinations": [
+        "/fca-application-documents-motor-dealers",
+        "/fca-authorisation-cost-car-dealers",
+        "/how-to-apply-fca-limited-permission-car-dealers"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "online-only-dealer-fca-application",
+      "route": "/articles/online-only-dealer-fca-application",
+      "title": "Online-only car dealers: what the FCA expects to see when there's no forecourt",
+      "source": "config/articles/online-only-dealer-fca-application.json",
+      "sourceVersion": "973a62d6ca991ddee9f528741cd9e119c6db40cbfe95dc71d63aa3f7a6e03184",
+      "renderedVersion": "eea562775e6637bf52e064a248119d3ca46122bc1cd4a11de1564e620eab25fc",
+      "technicalVersion": "a1b06bfbfb3afc09817076b5175d2d7cb3ca86f6665c5a20a73b2ccb81fd5298",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:10:12.889780+00:00",
+          "renderedVersion": "28da152161d20dc52320306960db893778a614670ca4fca398eb4162c043a852"
+        },
+        {
+          "atUTC": "2026-11-28T22:10:54.194315+00:00",
+          "renderedVersion": "eea562775e6637bf52e064a248119d3ca46122bc1cd4a11de1564e620eab25fc"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:27.704020+00:00",
+          "renderedVersion": "eea562775e6637bf52e064a248119d3ca46122bc1cd4a11de1564e620eab25fc",
+          "sourceVersion": "973a62d6ca991ddee9f528741cd9e119c6db40cbfe95dc71d63aa3f7a6e03184"
+        }
+      ],
+      "preRunGitHeadArticleBytes": "9bca32cd5c34945a57f1ad43135cd733f9793b5394daa0b9d5d4320a1b1c5c00",
+      "firstAnswerBottomPxAt390": 587,
+      "reviewedAtUTC": "2026-11-28T22:19:12.958012+00:00",
+      "verdict": "accepted",
+      "readerFinding": "Verified the FCA online-journey, motor-dealer application and credit-broker sources. Read the screen-to-broker tests and the new staff-completion sentence in its original online-journey context. The link goes to the additional actions considered on A15.",
+      "citedSources": [
+        "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+        "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+        "https://www.fca.org.uk/publications/good-and-poor-practice/digital-design-customers-online-journeys",
+        "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers",
+        "https://www.fca.org.uk/firms/authorisation/apply"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "009 can help assemble dealer documents and information",
+          "context": "If the application needs administrative support, 009 can help assemble dealer documents and information. The applicant still needs to understand the business and demonstrate its controls. The FCA determines the application, and the commercial partner decides whether to activate the finance facilities."
+        }
+      ],
+      "editorialPlacements": 28,
+      "visibleFAQCount": 4,
+      "readNextDestinations": [
+        "/website-compliance-motor-dealers",
+        "/articles/sale-or-return-dealer-credit-permission",
+        "/fca-application-documents-motor-dealers"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "remote-dealer-finance-applications",
+      "route": "/articles/remote-dealer-finance-applications",
+      "title": "Taking finance applications online when customers buy remotely",
+      "source": "config/articles/remote-dealer-finance-applications.json",
+      "sourceVersion": "e7ec6fb9c0e6171d6f6fffc877cd17f82b01dcf94dd5a2e36c3087d1636a9f94",
+      "renderedVersion": "1eb9922999c17b896782307f8db2062ea90902bbf780ec55faa6b550a1bd5d4f",
+      "technicalVersion": "32306d8728d4c536cfebe84a4e8d57bd1e6711b675ce3cb46ef9b0eb2ae96ed6",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:10:12.584098+00:00",
+          "renderedVersion": "5b76aceb003dae47bdd17e74488da9e4ec1de1a96ee2239db55eac3a5812ae62"
+        },
+        {
+          "atUTC": "2026-11-28T22:10:53.905004+00:00",
+          "renderedVersion": "1eb9922999c17b896782307f8db2062ea90902bbf780ec55faa6b550a1bd5d4f"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:27.228395+00:00",
+          "renderedVersion": "1eb9922999c17b896782307f8db2062ea90902bbf780ec55faa6b550a1bd5d4f",
+          "sourceVersion": "e7ec6fb9c0e6171d6f6fffc877cd17f82b01dcf94dd5a2e36c3087d1636a9f94"
+        }
+      ],
+      "preRunGitHeadArticleBytes": "680249f6a249d435e35754c0a26c51c8a59136c637f0c55a3527a6371cc58f9e",
+      "firstAnswerBottomPxAt390": 482,
+      "reviewedAtUTC": "2026-11-28T22:19:12.635679+00:00",
+      "verdict": "accepted",
+      "readerFinding": "Checked CONC 2.7/4.2 scope, the consumer-hire/DPC exclusions, CCA s66A and CCR regulations 29 and 38. The new delivery-versus-selling link qualifies the facts of a formerly remote enquiry and does not confuse distance and doorstep rules.",
+      "citedSources": [
+        "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "https://handbook.fca.org.uk/handbook/conc2/conc2s7",
+        "https://handbook.fca.org.uk/handbook/conc4/conc4s2",
+        "https://www.legislation.gov.uk/ukpga/1974/39/section/66A",
+        "https://www.legislation.gov.uk/uksi/2013/3134/regulation/29",
+        "https://www.legislation.gov.uk/uksi/2013/3134/regulation/38",
+        "https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission",
+        "https://www.fca.org.uk/publications/good-and-poor-practice/digital-design-customers-online-journeys"
+      ],
+      "sellingPageLinks": [],
+      "editorialPlacements": 31,
+      "visibleFAQCount": 4,
+      "readNextDestinations": [
+        "/articles/online-only-dealer-fca-application",
+        "/articles/dealer-or-broker-finance-conversations",
+        "/articles/monthly-finance-prices-on-autotrader"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 1
+    },
+    {
+      "id": "replace-smf29-at-a-dealership",
+      "route": "/articles/replace-smf29-at-a-dealership",
+      "title": "Our approved person is leaving: how do we replace the SMF29 holder without putting our permission at risk?",
+      "source": "config/articles/replace-smf29-at-a-dealership.json",
+      "sourceVersion": "2f9071e504d9956fc4700eb3dc71d10c16336ef18d0b131b4956506b47a3c4d7",
+      "renderedVersion": "70b6099562ff145a7a4912e51b0259336ea3fe98fba4153cb37974b42f8b9604",
+      "technicalVersion": "ff36f90b1ea7c412861fd1727d9fdd9a393d9eccf11c6161d4e215d97cc96bc4",
+      "priorIndependentReads": [
+        {
+          "atUTC": "2026-11-28T22:10:12.741707+00:00",
+          "renderedVersion": "c420ae4b2f766c562c7cb555b45e8de054459707f344e72a53cb3b240005cefe"
+        },
+        {
+          "atUTC": "2026-11-28T22:10:54.056947+00:00",
+          "renderedVersion": "70b6099562ff145a7a4912e51b0259336ea3fe98fba4153cb37974b42f8b9604"
+        },
+        {
+          "atUTC": "2026-11-28T22:18:27.458271+00:00",
+          "renderedVersion": "70b6099562ff145a7a4912e51b0259336ea3fe98fba4153cb37974b42f8b9604",
+          "sourceVersion": "2f9071e504d9956fc4700eb3dc71d10c16336ef18d0b131b4956506b47a3c4d7"
+        }
+      ],
+      "preRunGitHeadArticleBytes": "c8d9679f95b250cbcaade473579661bf28c929bf501d242d89b15d3605c73bf8",
+      "firstAnswerBottomPxAt390": 566,
+      "reviewedAtUTC": "2026-11-28T22:19:12.798039+00:00",
+      "verdict": "accepted",
+      "readerFinding": "Verified SUP 10C.3A cover, its extension conditions and 24 April 2026 change, 10C.14 cessation and Form C. New sentence directs a first-time applicant to counting required functions. Existing planned retirement and exceptional temporary-cover decisions stay distinct.",
+      "citedSources": [
+        "https://register.fca.org.uk/",
+        "https://www.fca.org.uk/firms/senior-managers-certification-regime/categorisation-solo-regulated-firms",
+        "https://handbook.fca.org.uk/handbook/sup10c/sup10cs38",
+        "https://handbook.fca.org.uk/handbook/sup10c/sup10cs14",
+        "https://www.fca.org.uk/firms/senior-management-functions/how-apply",
+        "https://www.fca.org.uk/firms/senior-management-functions/prepare-apply",
+        "https://www.fca.org.uk/firms/change-control",
+        "https://www.fca.org.uk/firms/change-legal-status"
+      ],
+      "sellingPageLinks": [
+        {
+          "anchor": "009’s administrative assistance",
+          "context": "If the retiring director also owns shares, map the incoming controllers’ rights and record their proposed effective dates. If the departure changes ownership, consider the separate change in control question alongside the manager application. If the business changes legal entity, also consider the FCA’s change of legal status process. For help organising the application evidence, check the scope of 009’s administrative assistance. The FCA decides whether to approve an individual."
+        }
+      ],
+      "editorialPlacements": 22,
+      "visibleFAQCount": 4,
+      "readNextDestinations": [
+        "/after-fca-approval-motor-dealers",
+        "/fca-application-documents-motor-dealers",
+        "/articles/scope-of-dealer-application-help"
+      ],
+      "sitemapLastmod": "2026-11-28",
+      "tablesDesktopAndMobile": 0
+    }
+  ],
+  "expandedNavigation": {
+    "outsidePages": 46,
+    "desktopAndMobileChecks": 92,
+    "errorsOrOutsideLinks": 0,
+    "hubArticleLinks": 140,
+    "wrongCategory": [],
+    "missingHubLinks": [],
+    "duplicateHubLinks": []
+  }
+}

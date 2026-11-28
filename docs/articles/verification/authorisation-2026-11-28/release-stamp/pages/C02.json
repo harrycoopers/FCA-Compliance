@@ -1,0 +1,565 @@
+{
+  "stableID": "C02",
+  "programmeID": "C02",
+  "route": "/articles/mock-fca-interview-or-document-review",
+  "sourceSha256": "7aa6cd14722805e7d33a41965932270429842c228bc3fdea4f1613fbb26426a1",
+  "renderedSha256": "7e826df701c91eca2b9ff5f8a2c4f5cd6dcd2bbbd7db6683ab6cde2bcd6f51b9",
+  "technicalSha256": "c765c1365fab32dac0480013eb8abd7eb3b1489a537ad132676519cc46cb2f4e",
+  "independentEvidence": "../independent-date-review.json",
+  "captured": "2026-11-28T22:58:23.778466+00:00",
+  "checks": {
+    "metrics": {
+      "words": 1490,
+      "bodyLinks": 19,
+      "uniqueDestinations": 19,
+      "ownedPracticalHelp": 3,
+      "otherOwned": 14,
+      "external": 2,
+      "relatedGuidesArticles": 14,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 2,
+        "009compliance.com": 17
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "document review",
+      "primary": 3,
+      "brand": 0
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA’s applicant guidance",
+        "context": "diagnose",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/website-introductions-staff-completing-finance-forms",
+        "anchor": "what staff will enter on a buyer’s behalf",
+        "context": "diagnose",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/show-fca-customer-journey-before-first-finance-deal",
+        "anchor": "proposed customer journey",
+        "context": "diagnose",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+        "anchor": "application document tracker",
+        "context": "diagnose",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+        "anchor": "motor dealer supporting-material list",
+        "context": "diagnose",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/consumer-duty-motor-dealers",
+        "anchor": "support available at the forecourt",
+        "context": "worked-example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/broker-hosted-form-web-agency-outsourcing-policy",
+        "anchor": "broker’s responsibilities",
+        "context": "worked-example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-complaints-procedure-when-lender-handles-finance",
+        "anchor": "who takes responsibility for the dealer’s part",
+        "context": "worked-example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers#guide-section-4",
+        "anchor": "dealer’s supporting evidence",
+        "context": "brief-the-provider",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/customer-arranged-finance-or-dealer-introduction",
+        "anchor": "the difference between independent finance and a dealer introduction",
+        "context": "brief-the-provider",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-fca-application-consultant-costs",
+        "anchor": "what affects an application consultant’s price",
+        "context": "brief-the-provider",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-principal-or-sales-manager-fca-application",
+        "anchor": "own responsibilities and authority",
+        "context": "brief-the-provider",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers#guide-section-3",
+        "anchor": "policy that has never been tried in the showroom",
+        "context": "brief-the-provider",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/change-fca-application-consultant-after-submission",
+        "anchor": "controlled handover of the live file",
+        "context": "brief-the-provider",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "anchor": "which permission covers a proposed activity",
+        "context": "buy",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/scope-of-dealer-application-help",
+        "anchor": "draft review and preparation comparison",
+        "context": "buy",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/choosing-fca-application-advisers",
+        "anchor": "compare types of application adviser",
+        "context": "buy",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "the application support 009 describes for motor dealers",
+        "context": "buy",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://009compliance.com/terms",
+        "anchor": "engagement terms",
+        "context": "buy",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": false
+      }
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 7
+        },
+        "total": 7,
+        "per1000": 4.7
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "A mock FCA interview or a document review: which should our dealership pay for first": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "document review": {
+        "matches": {
+          "document review": 3,
+          "document reviews": 0
+        },
+        "total": 3,
+        "per1000": 2.01
+      },
+      "motor dealer": {
+        "matches": {
+          "motor dealer": 3,
+          "motor dealers": 1
+        },
+        "total": 4,
+        "per1000": 2.68
+      },
+      "application assistance": {
+        "matches": {
+          "application assistance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      }
+    },
+    "h1": [
+      "Should a motor dealer pay for a mock FCA interview or a document review first?"
+    ]
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/broker-hosted-form-web-agency-outsourcing-policy",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/broker-hosted-form-web-agency-outsourcing-policy",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/change-fca-application-consultant-after-submission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/change-fca-application-consultant-after-submission",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/choosing-fca-application-advisers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/choosing-fca-application-advisers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/customer-arranged-finance-or-dealer-introduction",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/customer-arranged-finance-or-dealer-introduction",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-complaints-procedure-when-lender-handles-finance",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-complaints-procedure-when-lender-handles-finance",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-fca-application-consultant-costs",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-fca-application-consultant-costs",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-fca-case-officer-interview",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-fca-case-officer-interview",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-principal-or-sales-manager-fca-application",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-principal-or-sales-manager-fca-application",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/lender-changes-product-during-fca-application",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/lender-changes-product-during-fca-application",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/scope-of-dealer-application-help",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/scope-of-dealer-application-help",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/show-fca-customer-journey-before-first-finance-deal",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/show-fca-customer-journey-before-first-finance-deal",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/website-introductions-staff-completing-finance-forms",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/website-introductions-staff-completing-finance-forms",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/consumer-duty-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/consumer-duty-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "status": 200,
+      "finalURL": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers#guide-section-3",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers#guide-section-4",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/terms",
+      "status": 200,
+      "finalURL": "https://009compliance.com/terms",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/apply",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/apply",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+      "fragmentFound": true
+    }
+  ],
+  "contentEvidence": "authorisation-2026-11-28/release-stamp/pages/C02.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Buy a document review first if the application contradicts the way the dealership will actually introduce finance.",
+      "technicalSha256": "c765c1365fab32dac0480013eb8abd7eb3b1489a537ad132676519cc46cb2f4e",
+      "top": 441,
+      "bottom": 494,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#comparison",
+          "targets": 1
+        },
+        {
+          "href": "#diagnose",
+          "targets": 1
+        },
+        {
+          "href": "#worked-example",
+          "targets": 1
+        },
+        {
+          "href": "#brief-the-provider",
+          "targets": 1
+        },
+        {
+          "href": "#buy",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 22,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Buy a document review first if the application contradicts the way the dealership will actually introduce finance.",
+      "technicalSha256": "c765c1365fab32dac0480013eb8abd7eb3b1489a537ad132676519cc46cb2f4e",
+      "top": 429,
+      "bottom": 532,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#comparison",
+          "targets": 1
+        },
+        {
+          "href": "#diagnose",
+          "targets": 1
+        },
+        {
+          "href": "#worked-example",
+          "targets": 1
+        },
+        {
+          "href": "#brief-the-provider",
+          "targets": 1
+        },
+        {
+          "href": "#buy",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 22,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ],
+  "additionalViewport": {
+    "width": 320,
+    "rootOverflow": 0,
+    "firstSentence": "Buy a document review first if the application contradicts the way the dealership will actually introduce finance.",
+    "technicalSha256": "c765c1365fab32dac0480013eb8abd7eb3b1489a537ad132676519cc46cb2f4e",
+    "top": 463,
+    "bottom": 593,
+    "duplicateIDs": [],
+    "toc": [
+      {
+        "href": "#comparison",
+        "targets": 1
+      },
+      {
+        "href": "#diagnose",
+        "targets": 1
+      },
+      {
+        "href": "#worked-example",
+        "targets": 1
+      },
+      {
+        "href": "#brief-the-provider",
+        "targets": 1
+      },
+      {
+        "href": "#buy",
+        "targets": 1
+      },
+      {
+        "href": "#questions",
+        "targets": 1
+      }
+    ],
+    "linksIntoArticles": 22,
+    "visibleTables": [
+      {
+        "rows": 5,
+        "scrollArea": 284,
+        "container": 284
+      }
+    ]
+  },
+  "sourceAndLinkChecksFrom": "authorisation-2026-11-28/pages/C02.json"
+}

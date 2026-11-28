@@ -1,0 +1,112 @@
+{
+  "group": "authorisation",
+  "title": "Should the dealer principal or sales manager be named on our first FCA application?",
+  "metaTitle": "Dealer principal or sales manager for the FCA application?",
+  "description": "Identify the person who must hold the function and distinguish the sales lead, Connect contact and final decision maker in a first dealer application.",
+  "opening": "For a typical standalone limited-scope dealer with a chief executive, start with the actual chief executive for the SMF29 allocation. Giving a sales manager responsibility for the daily finance process does not by itself let them replace that person. If there is no chief executive, or the proposed allocation is shared or sits in a group, check the applicable allocation rule and document who really exercises the authority.",
+  "sections": [
+    {
+      "id": "allocate",
+      "title": "Give three jobs their correct names",
+      "paragraphs": [
+        "A finance application can have a contact, a person running sales and an individual applying for approval. One person might do all three. Giving someone a Connect login or making them the easiest person for the case officer to reach does not in itself perform the regulatory allocation. Start with [which functions the applicant needs](/articles/first-dealer-application-how-many-approved-persons), then apply [the SYSC 4.4 allocation table](https://handbook.fca.org.uk/handbook/sysc4/sysc4s4) and [SUP 10C’s description of the limited scope function](https://handbook.fca.org.uk/handbook/sup10c/sup10cs6)."
+      ],
+      "table": {
+        "caption": "Illustrative role map for a small limited company",
+        "columns": [
+          "Responsibility",
+          "What the person does",
+          "Evidence"
+        ],
+        "rows": [
+          [
+            "Executive oversight",
+            "Sets policy, commits resources, can stop new finance introductions and resolves failures.",
+            "Governance decision, reporting line, authority to act and evidence of time to oversee the business."
+          ],
+          [
+            "Sales operations",
+            "Trains staff, reviews sample handovers and refers exceptions to management.",
+            "Job description, supervision arrangements and examples of escalation."
+          ],
+          [
+            "Application administration",
+            "Collates documents and manages requests using the access actually granted.",
+            "Named contact, controlled access, version record and a decision maker for replies."
+          ],
+          [
+            "Quality check",
+            "Challenges whether reported performance matches the showroom experience.",
+            "Independent second look where practicable, a note of the finding and a named owner to close it."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "legal-role",
+      "title": "Who must be included?",
+      "paragraphs": [
+        "For the ordinary standalone firm the allocation table gives the role to the chief executive where there is one, jointly to all joint chief executives where applicable, with specified additional allocations possible. Where there is no chief executive, examine the alternatives in the table and accompanying guidance. A group member may have a different applicable row. The dealership should identify the function that actually exists and check its firm's category. A generic title such as sales director, owner or dealer principal cannot settle this.",
+        "Ask who can close the finance channel if staff give customers incorrect information. Can the sales manager instruct an external [website agency to take down an advert](/articles/who-signs-off-dealer-finance-adverts)? Can they fund a change to a [broker-hosted form](/articles/broker-hosted-form-web-agency-outsourcing-policy)? If they must ask the principal for every material decision, give an honest account of that division. This is a practical test of the proposed description, not a substitute for checking the allocation specified by the rules.",
+        "Use the [FCA's senior management application guidance](https://www.fca.org.uk/firms/senior-management-functions/how-apply) for the candidate’s responsibility statement and evidence of competence and capacity. Match the statement to the business plan, not just a previous employment title. A salesperson’s experience in selling cars can be useful, but the applicant also needs evidence of its oversight arrangements. Note where a candidate will obtain training or specialist input."
+      ]
+    },
+    {
+      "id": "example",
+      "title": "Illustrative discussion before naming the candidate",
+      "paragraphs": [
+        "An owner-manager working across two sites is the company's sole chief executive. The sales manager knows the broker portal better and answers most questions from the floor. Rather than make the sales manager nominally accountable, the firm lists their tasks under the proposed chief executive's oversight. They supply a sample handover each week, flag support failures promptly and do not change an advertisement without the agreed clearance. The chief executive reviews findings and can stop introductions pending a correction.",
+        "Now imagine that the person called “principal” is a shareholder with no executive involvement. The business has another person who actually performs the chief executive role. Write the reporting lines and decision rights as they operate. Check shareholder disclosure separately through the [ownership and control questions](/articles/dealer-investors-and-fca-application). If the governance records and day-to-day authority disagree, resolve that before handing a candidate a declaration.",
+        "Test absence as well as a normal week. When the principal is away, who can pause sales without waiting for a signature? Who can see customer complaints securely, and who checks whether corrective action was effective? A [two-person monitoring plan](/articles/two-person-dealer-compliance-monitoring-plan) can show these practical controls without inventing a second executive appointment."
+      ]
+    },
+    {
+      "id": "try-the-authority",
+      "title": "Give the two candidates the same management decision",
+      "paragraphs": [
+        "Choose an actual decision the proposed senior manager may have to make. For example, a broker tells the dealer that a weekend system update sent several buyers to an expired product. The principal and sales manager each write down what they would do, what they can authorise immediately and what approval they need from someone else. Do the exercise separately so the second answer is not simply a repetition of the first.",
+        "The sales manager may be able to stop staff using the link, contact buyers who have already asked for help and retrieve the affected introductions. The principal may be the only person authorised to instruct the agency, agree redress, allocate money to a fix or replace the broker. Both roles are consequential. The question is whether the formal allocation and the proposed individual’s statement accurately reflect the real authority and applicable rule. Use the [outsourcing arrangements](/articles/broker-hosted-form-web-agency-outsourcing-policy) to see who can instruct suppliers and the [handling of complaints involving a lender](/articles/dealer-complaints-procedure-when-lender-handles-finance) to identify who can authorise the dealer's response.",
+        "Ask what happens when the executive disagrees with the operational owner. If a salesperson wants to keep taking enquiries while the broker investigates, who makes the final decision, and how is it communicated? Record the escalation and the outcome. A report that circulates to two names without a decision rule may conceal a gap. It will be difficult for an applicant to answer a case officer’s question if both people sincerely believe the other has authority.",
+        "Try the exercise in a business with no person actually functioning as chief executive. Look at the specific alternatives permitted by the allocation table. Name any director or senior manager who meets the relevant conditions and genuinely exercises the responsibilities. If the firm belongs to a group, establish whether group or division arrangements apply to that applicant. A group executive's visibility across the business does not by itself give them authority in every legal entity. Read [how authorisation works across dealerships](/articles/fca-authorisation-for-dealer-groups) and keep the group chart with the [application evidence index](/downloads/fca-application-document-tracker.xlsx).",
+        "Write the evidence for suitability in terms of decisions and experience. “Has twenty years in the motor trade” is useful background. Add what the person has managed, how their decisions will be checked, what skills need strengthening and what time they have alongside buying stock, overseeing staff and handling customers. A [case officer interview example](/articles/dealer-fca-case-officer-interview) can test whether they can explain that in their own words.",
+        "Give the final responsibility statement to the candidate and one colleague who reports to them. Ask each to indicate the sentence that gives authority to stop an unsafe process. Then link it to the [practical policies in the application](/fca-application-documents-motor-dealers#guide-section-3) and the [form-completion step](/how-to-apply-fca-limited-permission-car-dealers#guide-section-3). If nobody can locate or explain that authority, the next job is to settle governance. Merely switching the name on the form would not solve the operating problem."
+      ]
+    },
+    {
+      "id": "document",
+      "title": "Prepare the candidate to stand behind the answers",
+      "paragraphs": [
+        "Gather the role description, responsibilities, relevant experience, [history and references](/articles/closed-employer-fca-employment-history-references), [applicable checks](/articles/criminal-record-checks-dealer-application) and time allocation. Ask the candidate to explain how two concrete customer outcomes reach them, such as a customer unable to use a form or [a complaint which also concerns the lender](/articles/dealer-complaints-procedure-when-lender-handles-finance). If an answer depends on an individual who has never agreed to do the work, change the plan.",
+        "Keep a brief note of how you reached the allocation, with the relevant rule and any advice on an unusual structure. Use [the application documents checklist](/fca-application-documents-motor-dealers) to reconcile names across forms. If the firm needs [administrative help bringing its candidate and company documents together](/fca-authorisation-motor-dealers), agree what the preparer can do and what the candidate must check. Leave individual access and final review with the people responsible. The [Connect submission guide](/articles/dealer-fca-connect-access-and-submission) explains the separate administrative roles."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the sales manager be our main FCA contact?",
+      "answer": "A day-to-day contact can help coordinate replies if authorised to do so. Contact details and the allocation of the senior management function must each reflect their own purpose."
+    },
+    {
+      "question": "What if two people run the dealership together?",
+      "answer": "Establish whether they are joint chief executives or hold different roles. Apply the allocation rule to the actual arrangement and document responsibilities."
+    },
+    {
+      "question": "What should change if the manager leaves before approval?",
+      "answer": "Identify affected forms, responsibility statements and arrangements. Tell the case officer and ask how to amend the pending application before relying on a replacement."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/first-dealer-application-how-many-approved-persons"
+    },
+    {
+      "href": "/articles/two-person-dealer-compliance-monitoring-plan"
+    },
+    {
+      "href": "/articles/dealer-fca-connect-access-and-submission"
+    }
+  ],
+  "published": "2026-11-28",
+  "modified": "2026-11-28",
+  "status": "published"
+}

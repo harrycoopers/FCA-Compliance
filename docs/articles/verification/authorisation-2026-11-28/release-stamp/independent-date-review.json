@@ -1,0 +1,1748 @@
+{
+  "reviewer": "Independent verification agent",
+  "reviewedUTC": "2026-11-28T22:59:16.464459+00:00",
+  "releaseDate": "2026-11-28",
+  "baselineEvidence": {
+    "name": "final-independent-report.json",
+    "sha256": "3e887e5a474d27a6da70e2795f50f20796ee6866158ef4db62ff606224818aff",
+    "capturedUTC": "2026-11-28T22:57:35.075046+00:00"
+  },
+  "method": "The 21 original source files were frozen, byte-hashed and matched to the original independent report and tracker before stamping. Each new file must reproduce the original bytes when exactly one newly inserted published-date line is removed. The complete final rendered editorial text, editorial link placements and context, FAQ text and schema, card destination order and article metadata were compared with the prior desktop-browser captures. Fresh reads after the build at 1440, 390 and 320 CSS pixels validate dates, canonicals and layout. Earlier full editorial and sourcing reads retain their original timestamps.",
+  "sitemaps": {
+    "static": "public/sitemap.xml",
+    "served": "http://127.0.0.1:4196/sitemap.xml",
+    "staticEntries": 182,
+    "servedEntries": 182,
+    "staticUnique": 182,
+    "servedUnique": 182,
+    "servedHTTP": 200,
+    "allLocationLastmodPairsMatch": true,
+    "staticBytesSHA256": "7e643325c162f497b3892736d07f094615095b5cf1137be97fcf2640a00409aa",
+    "servedBytesSHA256": "7e643325c162f497b3892736d07f094615095b5cf1137be97fcf2640a00409aa"
+  },
+  "unamendedCollectionHostsWithCardsToStampedPages": {},
+  "pages": [
+    {
+      "id": "A01",
+      "route": "/articles/first-dealer-application-how-many-approved-persons",
+      "title": "How many approved persons does a limited-permission motor dealer need for its first FCA application?",
+      "sourceVersion": "d0ffe2df91ea6d772752ad23d3228adecc77b4d35402f9262c6fe66142156d2c",
+      "renderedVersion": "40757bb16a7755e09b18b7caf43bb37905f9014073b64977d7eae0d78906e18c",
+      "technicalVersion": "b111248e76466de839ce28d6a864f73b8c898496a3fd4526efe9f5b435a542d4",
+      "reviewedAtUTC": "2026-11-28T22:58:25.631571+00:00",
+      "verdict": "accepted",
+      "previouslySigned": {
+        "sourceVersion": "0743a67ac10d7e0ea897e9e96704f5662be62f5e65717834631967e20ec8e4c5",
+        "renderedVersion": "341af41ae273f618c9e0248ac8d89a1f650bdfa7ce640f93ee918a251b8b77c9",
+        "technicalVersion": "cfcf9db8742d9ffd60140c6a3d8af7a137b098e56fcf56242cf5a2cf5f6051de",
+        "reviewedAtUTC": "2026-11-28T22:19:09.425288+00:00"
+      },
+      "codeChange": {
+        "singleInsertedField": "published",
+        "originalBytesRecoveredByRemovingThatLine": true,
+        "modifiedBefore": "2026-11-28",
+        "modifiedAfter": "2026-11-28",
+        "publishedBefore": null,
+        "publishedAfter": "2026-11-28"
+      },
+      "visibleDateBefore": "Updated 28 November 2026",
+      "visibleDateAfter": "Updated 28 November 2026",
+      "timeDatetime": "2026-11-28",
+      "structuredDatePublishedBefore": null,
+      "structuredDatePublished": "2026-11-28",
+      "structuredDateModifiedBefore": "2026-11-28",
+      "structuredDateModified": "2026-11-28",
+      "canonical": "https://009compliance.com/articles/first-dealer-application-how-many-approved-persons",
+      "httpStatus": 200,
+      "sitemap": {
+        "staticOccurrences": 1,
+        "staticLastmod": "2026-11-28",
+        "servedOccurrences": 1,
+        "servedLastmod": "2026-11-28"
+      },
+      "unchangedBodyFAQAndContextualLinksSha256": "6a8eff22699291738d45add780bcf903443177166e89e950b382cf3035cebce8",
+      "bodyPlacements": 23,
+      "readNextChangedLabels": [
+        {
+          "destination": "/articles/dealer-principal-or-sales-manager-fca-application",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        },
+        {
+          "destination": "/articles/closed-employer-fca-employment-history-references",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "firstAnswerBottomPx": 554,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 390,
+          "firstAnswerBottomPx": 593,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 320,
+          "firstAnswerBottomPx": 716,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        }
+      ]
+    },
+    {
+      "id": "A02",
+      "route": "/articles/dealer-principal-or-sales-manager-fca-application",
+      "title": "Should the dealer principal or sales manager be named on our first FCA application?",
+      "sourceVersion": "13e17974ffffbcda476927b4a48e805ad8c7f3840c15c947ae64c65c2a07438c",
+      "renderedVersion": "fb8b1627f261602e823bb8bc89d9999ee297a3146c72e66de99d69e5f85acb19",
+      "technicalVersion": "c271a412a855844abef9a3ec45ff39ff89a1c7114a598fa2ffcb07ae1f50c458",
+      "reviewedAtUTC": "2026-11-28T22:58:25.814187+00:00",
+      "verdict": "accepted",
+      "previouslySigned": {
+        "sourceVersion": "28b12f18085af087d019f880088f303be4c4e278588d3ab32f9fc2a8b9a40bfd",
+        "renderedVersion": "8a2a11eeacde86c5a74a43d6945b549019becb714c225a7a7bc3c21f42c1d62d",
+        "technicalVersion": "8c4da9100830930ad734baa4773f82da686bf48ee97a593bcd918556adde2298",
+        "reviewedAtUTC": "2026-11-28T22:19:09.591495+00:00"
+      },
+      "codeChange": {
+        "singleInsertedField": "published",
+        "originalBytesRecoveredByRemovingThatLine": true,
+        "modifiedBefore": "2026-11-28",
+        "modifiedAfter": "2026-11-28",
+        "publishedBefore": null,
+        "publishedAfter": "2026-11-28"
+      },
+      "visibleDateBefore": "Updated 28 November 2026",
+      "visibleDateAfter": "Updated 28 November 2026",
+      "timeDatetime": "2026-11-28",
+      "structuredDatePublishedBefore": null,
+      "structuredDatePublished": "2026-11-28",
+      "structuredDateModifiedBefore": "2026-11-28",
+      "structuredDateModified": "2026-11-28",
+      "canonical": "https://009compliance.com/articles/dealer-principal-or-sales-manager-fca-application",
+      "httpStatus": 200,
+      "sitemap": {
+        "staticOccurrences": 1,
+        "staticLastmod": "2026-11-28",
+        "servedOccurrences": 1,
+        "servedLastmod": "2026-11-28"
+      },
+      "unchangedBodyFAQAndContextualLinksSha256": "84f78704f464b46fc299bd08f8f2f2bc7d3e3b5d3fa1ee59a9886e39c24ed4a7",
+      "bodyPlacements": 21,
+      "readNextChangedLabels": [
+        {
+          "destination": "/articles/first-dealer-application-how-many-approved-persons",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        },
+        {
+          "destination": "/articles/two-person-dealer-compliance-monitoring-plan",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "firstAnswerBottomPx": 494,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 390,
+          "firstAnswerBottomPx": 532,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 320,
+          "firstAnswerBottomPx": 627,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        }
+      ]
+    },
+    {
+      "id": "A03",
+      "route": "/articles/first-finance-forecast-established-dealership",
+      "title": "We’ve sold cars for five years. What figures belong in our first FCA finance forecast?",
+      "sourceVersion": "9ef140c735b52e5f29978b903845deead9677b8ccb1316aca3de6d6f2440e68f",
+      "renderedVersion": "ee830a4a35cad549cd5f8af16a220bf042ce1bb4e0405c0efb340975e85a06c2",
+      "technicalVersion": "71b650c7e9564691fa02aa56bd4d9ac3e0c0bbbf175b8ce8430e84712ce109ad",
+      "reviewedAtUTC": "2026-11-28T22:58:25.982065+00:00",
+      "verdict": "accepted",
+      "previouslySigned": {
+        "sourceVersion": "91e43b7e4ae1980c9ecb906cdf2e467fafac8c658339cb2b83b07a1059cf4cb2",
+        "renderedVersion": "aff3327517ff1898726801773d5e4b3dec5e0414cd5d0d97054cba58d24558c1",
+        "technicalVersion": "c34b11ea73320f946fc8077fbd2743e1569ef9e7949a4803ca0e4d0822a241d6",
+        "reviewedAtUTC": "2026-11-28T22:19:09.753870+00:00"
+      },
+      "codeChange": {
+        "singleInsertedField": "published",
+        "originalBytesRecoveredByRemovingThatLine": true,
+        "modifiedBefore": "2026-11-28",
+        "modifiedAfter": "2026-11-28",
+        "publishedBefore": null,
+        "publishedAfter": "2026-11-28"
+      },
+      "visibleDateBefore": "Updated 28 November 2026",
+      "visibleDateAfter": "Updated 28 November 2026",
+      "timeDatetime": "2026-11-28",
+      "structuredDatePublishedBefore": null,
+      "structuredDatePublished": "2026-11-28",
+      "structuredDateModifiedBefore": "2026-11-28",
+      "structuredDateModified": "2026-11-28",
+      "canonical": "https://009compliance.com/articles/first-finance-forecast-established-dealership",
+      "httpStatus": 200,
+      "sitemap": {
+        "staticOccurrences": 1,
+        "staticLastmod": "2026-11-28",
+        "servedOccurrences": 1,
+        "servedLastmod": "2026-11-28"
+      },
+      "unchangedBodyFAQAndContextualLinksSha256": "70891caa368e85ec13d57ffb79c70ab0e9bc46c6941da86ac3248ac8e23e6e59",
+      "bodyPlacements": 21,
+      "readNextChangedLabels": [
+        {
+          "destination": "/articles/directors-loan-fca-application-source-of-funds",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        },
+        {
+          "destination": "/articles/bank-plan-or-fca-regulatory-business-plan",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "firstAnswerBottomPx": 464,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 390,
+          "firstAnswerBottomPx": 477,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 320,
+          "firstAnswerBottomPx": 538,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        }
+      ]
+    },
+    {
+      "id": "A04",
+      "route": "/articles/directors-loan-fca-application-source-of-funds",
+      "title": "Our dealership is funded by a director’s loan. How do we evidence the money for our FCA application?",
+      "sourceVersion": "c74364ac2a3aded4f04408b565ec53ae4c03407bdcfac15697445c4698edc534",
+      "renderedVersion": "3728e6d2fb8624d259190991dc21415699898241055f4897d310cd5235970b1a",
+      "technicalVersion": "b04e69791245e150fd9a86d91306b13331ff88a2538a0f28dd325c1abf9f7063",
+      "reviewedAtUTC": "2026-11-28T22:58:26.159241+00:00",
+      "verdict": "accepted",
+      "previouslySigned": {
+        "sourceVersion": "f8450322436d8532995fdb9f3dfc994a18418df1761c75534f8303ac1f8a586f",
+        "renderedVersion": "0c47898a00c28be857c0a89b112c3fe101abe4b2ecaf5eca3bf685d6a0205443",
+        "technicalVersion": "d679c529072a309e2130ad4772814b1f8896b38e35b29da629c891302e4e35c1",
+        "reviewedAtUTC": "2026-11-28T22:19:09.927661+00:00"
+      },
+      "codeChange": {
+        "singleInsertedField": "published",
+        "originalBytesRecoveredByRemovingThatLine": true,
+        "modifiedBefore": "2026-11-28",
+        "modifiedAfter": "2026-11-28",
+        "publishedBefore": null,
+        "publishedAfter": "2026-11-28"
+      },
+      "visibleDateBefore": "Updated 28 November 2026",
+      "visibleDateAfter": "Updated 28 November 2026",
+      "timeDatetime": "2026-11-28",
+      "structuredDatePublishedBefore": null,
+      "structuredDatePublished": "2026-11-28",
+      "structuredDateModifiedBefore": "2026-11-28",
+      "structuredDateModified": "2026-11-28",
+      "canonical": "https://009compliance.com/articles/directors-loan-fca-application-source-of-funds",
+      "httpStatus": 200,
+      "sitemap": {
+        "staticOccurrences": 1,
+        "staticLastmod": "2026-11-28",
+        "servedOccurrences": 1,
+        "servedLastmod": "2026-11-28"
+      },
+      "unchangedBodyFAQAndContextualLinksSha256": "66820801a20c2e7f029c49690c6ba26c97af3310298f7204381ed1b4db7a1bb3",
+      "bodyPlacements": 20,
+      "readNextChangedLabels": [
+        {
+          "destination": "/articles/first-finance-forecast-established-dealership",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "firstAnswerBottomPx": 554,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 390,
+          "firstAnswerBottomPx": 593,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 320,
+          "firstAnswerBottomPx": 655,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        }
+      ]
+    },
+    {
+      "id": "A05",
+      "route": "/articles/two-person-dealer-compliance-monitoring-plan",
+      "title": "What should a two-person motor dealership put in its FCA compliance monitoring plan?",
+      "sourceVersion": "50725eca7223810ce3460d1901f37a6c5485b4a8eb0d13fb5f8b850a04bf19d0",
+      "renderedVersion": "6a6beb89b740d4086c676bf3fc17b2156c4545cefac9329dca7a5c90dac06bd5",
+      "technicalVersion": "c1b545eb808196c3849c8728491cdaf6f3e5baa573533b306206fcea8a6d2586",
+      "reviewedAtUTC": "2026-11-28T22:58:26.345478+00:00",
+      "verdict": "accepted",
+      "previouslySigned": {
+        "sourceVersion": "7a961b31db14fa255ca045550970d6b639254fd755c515ff378317662bf40128",
+        "renderedVersion": "56399b2b78925b8ecdcb43e7a188aabec5dc6394f38734be4f6cefe701dce36b",
+        "technicalVersion": "e2bef53431b97c087577865d1d30d4f7df417e7f34bf151688a7da02a09effc7",
+        "reviewedAtUTC": "2026-11-28T22:19:10.103539+00:00"
+      },
+      "codeChange": {
+        "singleInsertedField": "published",
+        "originalBytesRecoveredByRemovingThatLine": true,
+        "modifiedBefore": "2026-11-28",
+        "modifiedAfter": "2026-11-28",
+        "publishedBefore": null,
+        "publishedAfter": "2026-11-28"
+      },
+      "visibleDateBefore": "Updated 28 November 2026",
+      "visibleDateAfter": "Updated 28 November 2026",
+      "timeDatetime": "2026-11-28",
+      "structuredDatePublishedBefore": null,
+      "structuredDatePublished": "2026-11-28",
+      "structuredDateModifiedBefore": "2026-11-28",
+      "structuredDateModified": "2026-11-28",
+      "canonical": "https://009compliance.com/articles/two-person-dealer-compliance-monitoring-plan",
+      "httpStatus": 200,
+      "sitemap": {
+        "staticOccurrences": 1,
+        "staticLastmod": "2026-11-28",
+        "servedOccurrences": 1,
+        "servedLastmod": "2026-11-28"
+      },
+      "unchangedBodyFAQAndContextualLinksSha256": "4458422368d88ac38b66f19ee17256869537e70b7782a156c88eda3666231b64",
+      "bodyPlacements": 19,
+      "readNextChangedLabels": [
+        {
+          "destination": "/articles/who-signs-off-dealer-finance-adverts",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        },
+        {
+          "destination": "/articles/dealer-complaints-procedure-when-lender-handles-finance",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "firstAnswerBottomPx": 494,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 390,
+          "firstAnswerBottomPx": 532,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 320,
+          "firstAnswerBottomPx": 627,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        }
+      ]
+    },
+    {
+      "id": "A07",
+      "route": "/articles/broker-hosted-form-web-agency-outsourcing-policy",
+      "title": "Our broker hosts the finance form and our agency runs the website. What goes in the outsourcing policy?",
+      "sourceVersion": "313a29ef630f75b6ed71cd2a600958f23fd63ec8c223dd58cf1f4dd2010052d4",
+      "renderedVersion": "a612343adf01ac3918030e8cd113e25f109b3479dc34baa1030675cc75e1c110",
+      "technicalVersion": "ef5c9266af7739e3ec916ed64aacb64ccf96b6646578e64fca5fe78a047ee3cb",
+      "reviewedAtUTC": "2026-11-28T22:58:26.725368+00:00",
+      "verdict": "accepted",
+      "previouslySigned": {
+        "sourceVersion": "a76d676e2a4e1976548a7048a74eb0415e37c2fe3a7a1d800e94cc495427c737",
+        "renderedVersion": "74ec8f43ded1a04fab7130554e30f1cb4eeb0334c06e557570b96eeed55dcfc3",
+        "technicalVersion": "ea5c8ceb09e2b64bc7b2565af3e5f84597a256c96174ca3c08f452b321476d60",
+        "reviewedAtUTC": "2026-11-28T22:19:10.453889+00:00"
+      },
+      "codeChange": {
+        "singleInsertedField": "published",
+        "originalBytesRecoveredByRemovingThatLine": true,
+        "modifiedBefore": "2026-11-28",
+        "modifiedAfter": "2026-11-28",
+        "publishedBefore": null,
+        "publishedAfter": "2026-11-28"
+      },
+      "visibleDateBefore": "Updated 28 November 2026",
+      "visibleDateAfter": "Updated 28 November 2026",
+      "timeDatetime": "2026-11-28",
+      "structuredDatePublishedBefore": null,
+      "structuredDatePublished": "2026-11-28",
+      "structuredDateModifiedBefore": "2026-11-28",
+      "structuredDateModified": "2026-11-28",
+      "canonical": "https://009compliance.com/articles/broker-hosted-form-web-agency-outsourcing-policy",
+      "httpStatus": 200,
+      "sitemap": {
+        "staticOccurrences": 1,
+        "staticLastmod": "2026-11-28",
+        "servedOccurrences": 1,
+        "servedLastmod": "2026-11-28"
+      },
+      "unchangedBodyFAQAndContextualLinksSha256": "725ddc9fbdc417c25b317ad94ba02661260a489fee4eda59f94e95c86b18d0bf",
+      "bodyPlacements": 19,
+      "readNextChangedLabels": [
+        {
+          "destination": "/articles/broker-platform-dealer-it-questionnaire",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        },
+        {
+          "destination": "/articles/who-signs-off-dealer-finance-adverts",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        },
+        {
+          "destination": "/articles/show-fca-customer-journey-before-first-finance-deal",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "firstAnswerBottomPx": 523,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 390,
+          "firstAnswerBottomPx": 510,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 320,
+          "firstAnswerBottomPx": 640,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        }
+      ]
+    },
+    {
+      "id": "A08",
+      "route": "/articles/who-signs-off-dealer-finance-adverts",
+      "title": "Who signs off finance adverts when the web agency and dealership staff can both publish?",
+      "sourceVersion": "8ef0f26ccc44543cfc1a12dce00b4ae15b66d5b27453866f85e81e42637241c4",
+      "renderedVersion": "76f3d08f6f18472722728d73c7b0cba65cef9b2c7031e8e547b24737e9db018a",
+      "technicalVersion": "6bfbf23dcc599a7bf1dc886af2333532ca52cc62082d16c38c751dd5c42ded86",
+      "reviewedAtUTC": "2026-11-28T22:58:26.915212+00:00",
+      "verdict": "accepted",
+      "previouslySigned": {
+        "sourceVersion": "ed8f5d866213f7c60841361593abbd6d4605963707616d018c65f5ae94c1b7b4",
+        "renderedVersion": "b48ab6e9eb62e90778efee48af38aeba524f0b9e5be3d5095025d1b4a3911c86",
+        "technicalVersion": "fe616072224fea43952b0f94d7afc2cebb126950c6aefc5fcc72a805452b3d5b",
+        "reviewedAtUTC": "2026-11-28T22:19:10.628841+00:00"
+      },
+      "codeChange": {
+        "singleInsertedField": "published",
+        "originalBytesRecoveredByRemovingThatLine": true,
+        "modifiedBefore": "2026-11-28",
+        "modifiedAfter": "2026-11-28",
+        "publishedBefore": null,
+        "publishedAfter": "2026-11-28"
+      },
+      "visibleDateBefore": "Updated 28 November 2026",
+      "visibleDateAfter": "Updated 28 November 2026",
+      "timeDatetime": "2026-11-28",
+      "structuredDatePublishedBefore": null,
+      "structuredDatePublished": "2026-11-28",
+      "structuredDateModifiedBefore": "2026-11-28",
+      "structuredDateModified": "2026-11-28",
+      "canonical": "https://009compliance.com/articles/who-signs-off-dealer-finance-adverts",
+      "httpStatus": 200,
+      "sitemap": {
+        "staticOccurrences": 1,
+        "staticLastmod": "2026-11-28",
+        "servedOccurrences": 1,
+        "servedLastmod": "2026-11-28"
+      },
+      "unchangedBodyFAQAndContextualLinksSha256": "1ba335c38f853652d125c4e4dd6de5dc9db57d2ef5ff19e01f2f970bbea64df5",
+      "bodyPlacements": 21,
+      "readNextChangedLabels": [
+        {
+          "destination": "/articles/broker-hosted-form-web-agency-outsourcing-policy",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        },
+        {
+          "destination": "/articles/two-person-dealer-compliance-monitoring-plan",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "firstAnswerBottomPx": 494,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 390,
+          "firstAnswerBottomPx": 566,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 320,
+          "firstAnswerBottomPx": 655,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        }
+      ]
+    },
+    {
+      "id": "A09",
+      "route": "/articles/dealer-complaints-procedure-when-lender-handles-finance",
+      "title": "The lender handles finance complaints. What complaints procedure does our dealership still need?",
+      "sourceVersion": "353721a6ae76d63949976eab8c69b9ac769d05fc269462bc382144723f012fab",
+      "renderedVersion": "85c4b627785bb31b658f3b047480e79da5ca9a5c0296772dcd65ec7fad116aa7",
+      "technicalVersion": "33012bc1523342d66c3591382fd668d8d7bba5c73ac794dd917388d02ad58e2d",
+      "reviewedAtUTC": "2026-11-28T22:58:27.099514+00:00",
+      "verdict": "accepted",
+      "previouslySigned": {
+        "sourceVersion": "1abf900e7e2a4d3f3a5c88b39f2af5b3c0723649a2fd6d54f1483dcb2f5fb88f",
+        "renderedVersion": "ced7a93c95d01c566c858175e0183e9d2fadd148f88e623439467856156fb1f6",
+        "technicalVersion": "7bba714d55c415860be0c3dce9fce7b3c56569c3e2e642c8baf3c3ded5c2f2eb",
+        "reviewedAtUTC": "2026-11-28T22:19:10.797687+00:00"
+      },
+      "codeChange": {
+        "singleInsertedField": "published",
+        "originalBytesRecoveredByRemovingThatLine": true,
+        "modifiedBefore": "2026-11-28",
+        "modifiedAfter": "2026-11-28",
+        "publishedBefore": null,
+        "publishedAfter": "2026-11-28"
+      },
+      "visibleDateBefore": "Updated 28 November 2026",
+      "visibleDateAfter": "Updated 28 November 2026",
+      "timeDatetime": "2026-11-28",
+      "structuredDatePublishedBefore": null,
+      "structuredDatePublished": "2026-11-28",
+      "structuredDateModifiedBefore": "2026-11-28",
+      "structuredDateModified": "2026-11-28",
+      "canonical": "https://009compliance.com/articles/dealer-complaints-procedure-when-lender-handles-finance",
+      "httpStatus": 200,
+      "sitemap": {
+        "staticOccurrences": 1,
+        "staticLastmod": "2026-11-28",
+        "servedOccurrences": 1,
+        "servedLastmod": "2026-11-28"
+      },
+      "unchangedBodyFAQAndContextualLinksSha256": "54d8e4dfefd65d5c8908596558cc08fc7e3539578d6532ef3db74f9f2cda4441",
+      "bodyPlacements": 23,
+      "readNextChangedLabels": [
+        {
+          "destination": "/articles/two-person-dealer-compliance-monitoring-plan",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "firstAnswerBottomPx": 554,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 390,
+          "firstAnswerBottomPx": 587,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 320,
+          "firstAnswerBottomPx": 716,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        }
+      ]
+    },
+    {
+      "id": "A10",
+      "route": "/articles/show-fca-customer-journey-before-first-finance-deal",
+      "title": "We’ve never completed a finance deal. How can we show the FCA our proposed customer journey?",
+      "sourceVersion": "5bcc56b0aca744473b2028c57543ffbf496f2c17e246ec1074bf74c767e5c96d",
+      "renderedVersion": "35cf23800425efbea8704b3577851635996320ff351847d2ae65e810390e0e24",
+      "technicalVersion": "a9279314e32ef01d0628ae5a793a5e154e07f925b19d0ae7a190e94baabe3f34",
+      "reviewedAtUTC": "2026-11-28T22:58:27.293468+00:00",
+      "verdict": "accepted",
+      "previouslySigned": {
+        "sourceVersion": "ed4f5098975149a6f71c303fa1faa61affcc6af095b07e99acfbc9a1172523bc",
+        "renderedVersion": "38500c9e57dbe61f28ba8ac3905f605371264679c7dbb9b8a262c5f93b13419a",
+        "technicalVersion": "7a8101735cd40d32f3d7d41df2af836306cd3d34fba574d45217c10f1f5926d6",
+        "reviewedAtUTC": "2026-11-28T22:19:10.961066+00:00"
+      },
+      "codeChange": {
+        "singleInsertedField": "published",
+        "originalBytesRecoveredByRemovingThatLine": true,
+        "modifiedBefore": "2026-11-28",
+        "modifiedAfter": "2026-11-28",
+        "publishedBefore": null,
+        "publishedAfter": "2026-11-28"
+      },
+      "visibleDateBefore": "Updated 28 November 2026",
+      "visibleDateAfter": "Updated 28 November 2026",
+      "timeDatetime": "2026-11-28",
+      "structuredDatePublishedBefore": null,
+      "structuredDatePublished": "2026-11-28",
+      "structuredDateModifiedBefore": "2026-11-28",
+      "structuredDateModified": "2026-11-28",
+      "canonical": "https://009compliance.com/articles/show-fca-customer-journey-before-first-finance-deal",
+      "httpStatus": 200,
+      "sitemap": {
+        "staticOccurrences": 1,
+        "staticLastmod": "2026-11-28",
+        "servedOccurrences": 1,
+        "servedLastmod": "2026-11-28"
+      },
+      "unchangedBodyFAQAndContextualLinksSha256": "e06cc3f31994105623e7a2bc074f54c4de409b1afb81228e99124ea57d636ce4",
+      "bodyPlacements": 22,
+      "readNextChangedLabels": [
+        {
+          "destination": "/articles/website-introductions-staff-completing-finance-forms",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        },
+        {
+          "destination": "/articles/broker-hosted-form-web-agency-outsourcing-policy",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "firstAnswerBottomPx": 494,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 390,
+          "firstAnswerBottomPx": 566,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 320,
+          "firstAnswerBottomPx": 688,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        }
+      ]
+    },
+    {
+      "id": "A11",
+      "route": "/articles/broker-platform-dealer-it-questionnaire",
+      "title": "Can a motor dealer use the broker’s answers to the FCA IT questionnaire?",
+      "sourceVersion": "4a529937aad8e59c759de864185909045977ccf508817264e5c30cd84f70ba22",
+      "renderedVersion": "edead2d7bb26b3e8434d98f9dd63bc46b194caffb0a2a484cae951c7b9a34111",
+      "technicalVersion": "fd6a89a987d119f1f3bd51cc40da0ca82dd74f75906530a02a1b5a488561ba47",
+      "reviewedAtUTC": "2026-11-28T22:58:27.505006+00:00",
+      "verdict": "accepted",
+      "previouslySigned": {
+        "sourceVersion": "5c1967e126f7937d4b2066c4e5cdf45d61c913e593edbaf35592e440c99c8ca1",
+        "renderedVersion": "d95209f8ef226cfac6c88ab023bbf365bc606852b26552132bd199616c4569ea",
+        "technicalVersion": "8265afbc75d6344346a57627327226f88e060615b2b20aa7bd93e3f6c9704cd7",
+        "reviewedAtUTC": "2026-11-28T22:19:11.124467+00:00"
+      },
+      "codeChange": {
+        "singleInsertedField": "published",
+        "originalBytesRecoveredByRemovingThatLine": true,
+        "modifiedBefore": "2026-11-28",
+        "modifiedAfter": "2026-11-28",
+        "publishedBefore": null,
+        "publishedAfter": "2026-11-28"
+      },
+      "visibleDateBefore": "Updated 28 November 2026",
+      "visibleDateAfter": "Updated 28 November 2026",
+      "timeDatetime": "2026-11-28",
+      "structuredDatePublishedBefore": null,
+      "structuredDatePublished": "2026-11-28",
+      "structuredDateModifiedBefore": "2026-11-28",
+      "structuredDateModified": "2026-11-28",
+      "canonical": "https://009compliance.com/articles/broker-platform-dealer-it-questionnaire",
+      "httpStatus": 200,
+      "sitemap": {
+        "staticOccurrences": 1,
+        "staticLastmod": "2026-11-28",
+        "servedOccurrences": 1,
+        "servedLastmod": "2026-11-28"
+      },
+      "unchangedBodyFAQAndContextualLinksSha256": "6c11665a1fae7c1ece616fe4206d310797f864aa31da57cf95747f92cf7bf983",
+      "bodyPlacements": 19,
+      "readNextChangedLabels": [
+        {
+          "destination": "/articles/broker-hosted-form-web-agency-outsourcing-policy",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        },
+        {
+          "destination": "/articles/two-person-dealer-compliance-monitoring-plan",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        },
+        {
+          "destination": "/articles/website-introductions-staff-completing-finance-forms",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "firstAnswerBottomPx": 464,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 390,
+          "firstAnswerBottomPx": 470,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 320,
+          "firstAnswerBottomPx": 538,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        }
+      ]
+    },
+    {
+      "id": "A12",
+      "route": "/articles/closed-employer-fca-employment-history-references",
+      "title": "My previous employer closed. How do I prepare employment history and references for an FCA application?",
+      "sourceVersion": "cd81a75a4c043f3675a7b3385806059c4c883d05f79a1d9a865a39664c7cd631",
+      "renderedVersion": "53d69e45403776d1f2746b7aa710c37a32fd9ee84c1a6127c69e9fd61bd66ae6",
+      "technicalVersion": "a797df15b0b65cf2439ec271ca459109682032a6d77cd868f745974313de7817",
+      "reviewedAtUTC": "2026-11-28T22:58:27.693972+00:00",
+      "verdict": "accepted",
+      "previouslySigned": {
+        "sourceVersion": "d55641b57e8d4f750320c8860f52c34f8d2376bacb30e483e22df5a5b0d15386",
+        "renderedVersion": "163e84299bc3ea9dc2cff09d113fea57c16a5def77b34d86ee81d6b17ec28da8",
+        "technicalVersion": "be2dea044254a9a5ad5aef5a80e031e3b6002989aff231937c738dea7d52d063",
+        "reviewedAtUTC": "2026-11-28T22:19:11.285820+00:00"
+      },
+      "codeChange": {
+        "singleInsertedField": "published",
+        "originalBytesRecoveredByRemovingThatLine": true,
+        "modifiedBefore": "2026-11-28",
+        "modifiedAfter": "2026-11-28",
+        "publishedBefore": null,
+        "publishedAfter": "2026-11-28"
+      },
+      "visibleDateBefore": "Updated 28 November 2026",
+      "visibleDateAfter": "Updated 28 November 2026",
+      "timeDatetime": "2026-11-28",
+      "structuredDatePublishedBefore": null,
+      "structuredDatePublished": "2026-11-28",
+      "structuredDateModifiedBefore": "2026-11-28",
+      "structuredDateModified": "2026-11-28",
+      "canonical": "https://009compliance.com/articles/closed-employer-fca-employment-history-references",
+      "httpStatus": 200,
+      "sitemap": {
+        "staticOccurrences": 1,
+        "staticLastmod": "2026-11-28",
+        "servedOccurrences": 1,
+        "servedLastmod": "2026-11-28"
+      },
+      "unchangedBodyFAQAndContextualLinksSha256": "ca4a6dbceeec27f4a869acae22e9230c4dfe606fcbe6c79280f6f0a75db409d8",
+      "bodyPlacements": 17,
+      "readNextChangedLabels": [
+        {
+          "destination": "/articles/first-dealer-application-how-many-approved-persons",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        },
+        {
+          "destination": "/articles/dealer-principal-or-sales-manager-fca-application",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "firstAnswerBottomPx": 523,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 390,
+          "firstAnswerBottomPx": 538,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 320,
+          "firstAnswerBottomPx": 667,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        }
+      ]
+    },
+    {
+      "id": "A13",
+      "route": "/articles/change-fca-application-consultant-after-submission",
+      "title": "Can our dealership change compliance consultants after submitting its FCA application?",
+      "sourceVersion": "c617e0ec5068e2f73bc8d7d7afd27421b4fb8dc2608db4603a677b8629791b84",
+      "renderedVersion": "c207ffda746eec785ca7f279801d7938aa5ccfa17b6848f0a639cb0f4ea8283e",
+      "technicalVersion": "0751c656ac6c123aa2432b6405d224a9bcaa5fae6432d781e7bcd804bc4a1512",
+      "reviewedAtUTC": "2026-11-28T22:58:27.881982+00:00",
+      "verdict": "accepted",
+      "previouslySigned": {
+        "sourceVersion": "04fd714f03e6b8afc20eb6ff9f07313dc88070ca5aba02dddd294e7ca098d1d1",
+        "renderedVersion": "8bcbfe65fcd3ec8966f3acf3e50300566f8f77b30702b457fbc11587a61773d1",
+        "technicalVersion": "e6b0e0b7e20022ccd1a32ca2ddbf7bf25c6ea97c44e8ab46dcafb9c86de49833",
+        "reviewedAtUTC": "2026-11-28T22:19:11.458666+00:00"
+      },
+      "codeChange": {
+        "singleInsertedField": "published",
+        "originalBytesRecoveredByRemovingThatLine": true,
+        "modifiedBefore": "2026-11-28",
+        "modifiedAfter": "2026-11-28",
+        "publishedBefore": null,
+        "publishedAfter": "2026-11-28"
+      },
+      "visibleDateBefore": "Updated 28 November 2026",
+      "visibleDateAfter": "Updated 28 November 2026",
+      "timeDatetime": "2026-11-28",
+      "structuredDatePublishedBefore": null,
+      "structuredDatePublished": "2026-11-28",
+      "structuredDateModifiedBefore": "2026-11-28",
+      "structuredDateModified": "2026-11-28",
+      "canonical": "https://009compliance.com/articles/change-fca-application-consultant-after-submission",
+      "httpStatus": 200,
+      "sitemap": {
+        "staticOccurrences": 1,
+        "staticLastmod": "2026-11-28",
+        "servedOccurrences": 1,
+        "servedLastmod": "2026-11-28"
+      },
+      "unchangedBodyFAQAndContextualLinksSha256": "2d7249048c129657760314eac35dcbed437e78f53aeb8064944fe087bd846eb3",
+      "bodyPlacements": 21,
+      "readNextChangedLabels": [
+        {
+          "destination": "/articles/lender-changes-product-during-fca-application",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "firstAnswerBottomPx": 494,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 390,
+          "firstAnswerBottomPx": 559,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 320,
+          "firstAnswerBottomPx": 716,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        }
+      ]
+    },
+    {
+      "id": "A14",
+      "route": "/articles/lender-changes-product-during-fca-application",
+      "title": "Our lender changed the proposed finance agreement during FCA assessment. What should we update?",
+      "sourceVersion": "cd9fbaad163a127fb59894806ac1c9a12b41960290e9b295ef582c9f369048f3",
+      "renderedVersion": "b078fe4e84036a178e4a971a2a8a57101062fdf84b6493d7e3a0e799cb80a84d",
+      "technicalVersion": "4a7b38811fa7abdcafe884f4d2379b31fa92cf7af5e1b41a1d54fca26212d5e1",
+      "reviewedAtUTC": "2026-11-28T22:58:28.080708+00:00",
+      "verdict": "accepted",
+      "previouslySigned": {
+        "sourceVersion": "bc1403392c116c57f2e0eb4d0227428844840ee8219395aa84437de3fa3843e0",
+        "renderedVersion": "0f05995e6620877df29387c4aa7ac4576b4f37df2c61fa3389d347cbae83b5b6",
+        "technicalVersion": "648c200090e5b8c320e1eaf76116716b16fd083effe13dd3c672f1c928aef81c",
+        "reviewedAtUTC": "2026-11-28T22:19:11.627791+00:00"
+      },
+      "codeChange": {
+        "singleInsertedField": "published",
+        "originalBytesRecoveredByRemovingThatLine": true,
+        "modifiedBefore": "2026-11-28",
+        "modifiedAfter": "2026-11-28",
+        "publishedBefore": null,
+        "publishedAfter": "2026-11-28"
+      },
+      "visibleDateBefore": "Updated 28 November 2026",
+      "visibleDateAfter": "Updated 28 November 2026",
+      "timeDatetime": "2026-11-28",
+      "structuredDatePublishedBefore": null,
+      "structuredDatePublished": "2026-11-28",
+      "structuredDateModifiedBefore": "2026-11-28",
+      "structuredDateModified": "2026-11-28",
+      "canonical": "https://009compliance.com/articles/lender-changes-product-during-fca-application",
+      "httpStatus": 200,
+      "sitemap": {
+        "staticOccurrences": 1,
+        "staticLastmod": "2026-11-28",
+        "servedOccurrences": 1,
+        "servedLastmod": "2026-11-28"
+      },
+      "unchangedBodyFAQAndContextualLinksSha256": "eb9759f1ed6b8120c307cbc905ce88f4569654d274a59ec49349122b8f5ad29b",
+      "bodyPlacements": 23,
+      "readNextChangedLabels": [
+        {
+          "destination": "/articles/change-fca-application-consultant-after-submission",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        },
+        {
+          "destination": "/articles/website-introductions-staff-completing-finance-forms",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "firstAnswerBottomPx": 554,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 390,
+          "firstAnswerBottomPx": 566,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 320,
+          "firstAnswerBottomPx": 695,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        }
+      ]
+    },
+    {
+      "id": "A15",
+      "route": "/articles/website-introductions-staff-completing-finance-forms",
+      "title": "We only introduce buyers online. What changes if sales staff complete the finance form?",
+      "sourceVersion": "47b2005f6a7ac671bcc334ef8cffa47a51b48623b2b4edac5f0d45e7777176a2",
+      "renderedVersion": "91c49d1d1eabb3158837f83f41c896a2325e651bc2e9f453520c6b8154673a70",
+      "technicalVersion": "252b9d11d69f027296a64760058c4b83df05ac9593a75fcbb7452877a8a624ba",
+      "reviewedAtUTC": "2026-11-28T22:58:28.269563+00:00",
+      "verdict": "accepted",
+      "previouslySigned": {
+        "sourceVersion": "ef1ecb980b9baa85635ec61bf2c6338f112353183e2207e0f8f09634c9ab8c22",
+        "renderedVersion": "f20ea8e3ba166eb5a53492624d833cd3906d3f2293947f735999bd6447e57191",
+        "technicalVersion": "0877e83a40002e3a9b213181701384aeca995e764370d3f2aa1022d6ea3faa9f",
+        "reviewedAtUTC": "2026-11-28T22:19:11.799701+00:00"
+      },
+      "codeChange": {
+        "singleInsertedField": "published",
+        "originalBytesRecoveredByRemovingThatLine": true,
+        "modifiedBefore": "2026-11-28",
+        "modifiedAfter": "2026-11-28",
+        "publishedBefore": null,
+        "publishedAfter": "2026-11-28"
+      },
+      "visibleDateBefore": "Updated 28 November 2026",
+      "visibleDateAfter": "Updated 28 November 2026",
+      "timeDatetime": "2026-11-28",
+      "structuredDatePublishedBefore": null,
+      "structuredDatePublished": "2026-11-28",
+      "structuredDateModifiedBefore": "2026-11-28",
+      "structuredDateModified": "2026-11-28",
+      "canonical": "https://009compliance.com/articles/website-introductions-staff-completing-finance-forms",
+      "httpStatus": 200,
+      "sitemap": {
+        "staticOccurrences": 1,
+        "staticLastmod": "2026-11-28",
+        "servedOccurrences": 1,
+        "servedLastmod": "2026-11-28"
+      },
+      "unchangedBodyFAQAndContextualLinksSha256": "d567962dd94bddf5bd28d9a4bc59e79ec9fe2e9ee919a14b8cabe4df5c432d79",
+      "bodyPlacements": 23,
+      "readNextChangedLabels": [
+        {
+          "destination": "/articles/show-fca-customer-journey-before-first-finance-deal",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        },
+        {
+          "destination": "/articles/broker-hosted-form-web-agency-outsourcing-policy",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        },
+        {
+          "destination": "/articles/lender-changes-product-during-fca-application",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "firstAnswerBottomPx": 464,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 390,
+          "firstAnswerBottomPx": 504,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 320,
+          "firstAnswerBottomPx": 572,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "route": "/articles/mock-fca-interview-or-document-review",
+      "title": "Should a motor dealer pay for a mock FCA interview or a document review first?",
+      "sourceVersion": "7aa6cd14722805e7d33a41965932270429842c228bc3fdea4f1613fbb26426a1",
+      "renderedVersion": "7e826df701c91eca2b9ff5f8a2c4f5cd6dcd2bbbd7db6683ab6cde2bcd6f51b9",
+      "technicalVersion": "c765c1365fab32dac0480013eb8abd7eb3b1489a537ad132676519cc46cb2f4e",
+      "reviewedAtUTC": "2026-11-28T22:58:23.778466+00:00",
+      "verdict": "accepted",
+      "previouslySigned": {
+        "sourceVersion": "227add9cb241925a4ac78cd1c65abb9cf56bbfbc696e13b2f7a65025727d27de",
+        "renderedVersion": "2e7d80716e601db7221f7b635afbd2a2010a582cc2350fb6d3c5214f993dbd26",
+        "technicalVersion": "d45ad25f985812f8793fc869259b6833ae065e777a8e1abbdac14f0a0139e4f4",
+        "reviewedAtUTC": "2026-11-28T22:19:07.673596+00:00"
+      },
+      "codeChange": {
+        "singleInsertedField": "published",
+        "originalBytesRecoveredByRemovingThatLine": true,
+        "modifiedBefore": "2026-11-28",
+        "modifiedAfter": "2026-11-28",
+        "publishedBefore": null,
+        "publishedAfter": "2026-11-28"
+      },
+      "visibleDateBefore": "Updated 28 November 2026",
+      "visibleDateAfter": "Updated 28 November 2026",
+      "timeDatetime": "2026-11-28",
+      "structuredDatePublishedBefore": null,
+      "structuredDatePublished": "2026-11-28",
+      "structuredDateModifiedBefore": "2026-11-28",
+      "structuredDateModified": "2026-11-28",
+      "canonical": "https://009compliance.com/articles/mock-fca-interview-or-document-review",
+      "httpStatus": 200,
+      "sitemap": {
+        "staticOccurrences": 1,
+        "staticLastmod": "2026-11-28",
+        "servedOccurrences": 1,
+        "servedLastmod": "2026-11-28"
+      },
+      "unchangedBodyFAQAndContextualLinksSha256": "f87809747087efc99efddd19b2602eb7e799f4f80b1c5dc749aa7a36dafccd43",
+      "bodyPlacements": 19,
+      "readNextChangedLabels": [
+        {
+          "destination": "/articles/lender-changes-product-during-fca-application",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "firstAnswerBottomPx": 494,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 390,
+          "firstAnswerBottomPx": 532,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 320,
+          "firstAnswerBottomPx": 593,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "route": "/articles/bank-plan-or-fca-regulatory-business-plan",
+      "title": "Which parts of a bank business plan can a motor dealer reuse for FCA authorisation?",
+      "sourceVersion": "075d935844e4b25571ce80047f63bc7263de7c1473632e0e473988748db6c9cc",
+      "renderedVersion": "80741eb534d029ed748250e63887a38394ad125626733cd2aac71aa69a982196",
+      "technicalVersion": "a5d447020f08e6e07f3a5b19237bffbf42d27e628b6fc9dfa84cd2ca9ae782d6",
+      "reviewedAtUTC": "2026-11-28T22:58:23.997308+00:00",
+      "verdict": "accepted",
+      "previouslySigned": {
+        "sourceVersion": "9a3a82de2e56e4d19f9044ee046a4588ce565cc67aaa1d31aac6e39428ad09c5",
+        "renderedVersion": "89653fac388071708013ce90fa77d5e995488e2f284370eea7c14053882794e4",
+        "technicalVersion": "15e3a3092dca30df820ce27a627c8cf24b86a222e25888117b402e0fb557a99b",
+        "reviewedAtUTC": "2026-11-28T22:19:07.843998+00:00"
+      },
+      "codeChange": {
+        "singleInsertedField": "published",
+        "originalBytesRecoveredByRemovingThatLine": true,
+        "modifiedBefore": "2026-11-28",
+        "modifiedAfter": "2026-11-28",
+        "publishedBefore": null,
+        "publishedAfter": "2026-11-28"
+      },
+      "visibleDateBefore": "Updated 28 November 2026",
+      "visibleDateAfter": "Updated 28 November 2026",
+      "timeDatetime": "2026-11-28",
+      "structuredDatePublishedBefore": null,
+      "structuredDatePublished": "2026-11-28",
+      "structuredDateModifiedBefore": "2026-11-28",
+      "structuredDateModified": "2026-11-28",
+      "canonical": "https://009compliance.com/articles/bank-plan-or-fca-regulatory-business-plan",
+      "httpStatus": 200,
+      "sitemap": {
+        "staticOccurrences": 1,
+        "staticLastmod": "2026-11-28",
+        "servedOccurrences": 1,
+        "servedLastmod": "2026-11-28"
+      },
+      "unchangedBodyFAQAndContextualLinksSha256": "1737fd109a795192d3e76c8a158fb4b144f17cdd6e4f4e1bb9773993ff0e4db5",
+      "bodyPlacements": 21,
+      "readNextChangedLabels": [
+        {
+          "destination": "/articles/first-finance-forecast-established-dealership",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        },
+        {
+          "destination": "/articles/directors-loan-fca-application-source-of-funds",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        },
+        {
+          "destination": "/articles/show-fca-customer-journey-before-first-finance-deal",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "firstAnswerBottomPx": 464,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 390,
+          "firstAnswerBottomPx": 504,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 320,
+          "firstAnswerBottomPx": 566,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "route": "/articles/lender-compliance-pack-or-dealer-policies",
+      "title": "Our lender sent a compliance pack. What must the dealership write itself?",
+      "sourceVersion": "a2d495ba10044d841f7219cc8347adb1634027b97584df188d25f0c451356f23",
+      "renderedVersion": "d00978dbf9a5ced17434a44004d04fcbae2559a1993341a5175ec037ecea53ad",
+      "technicalVersion": "7e1ef78677f9f5cc89bf6d2b3ba1994211b4b22aa4391926bb145e621ae08089",
+      "reviewedAtUTC": "2026-11-28T22:58:24.198632+00:00",
+      "verdict": "accepted",
+      "previouslySigned": {
+        "sourceVersion": "024848fe7ef9d58e18db87dce5003da78981a8922bbd8260fb8bb223223f0943",
+        "renderedVersion": "ec1cf436a18b8916a012e61834d046386044539e7e888fe881ccec902a6eb698",
+        "technicalVersion": "85399c2a84c4b58cf4bb08d9538a6319d5f50886a8060bc473ffd92decce4b74",
+        "reviewedAtUTC": "2026-11-28T22:19:08.010281+00:00"
+      },
+      "codeChange": {
+        "singleInsertedField": "published",
+        "originalBytesRecoveredByRemovingThatLine": true,
+        "modifiedBefore": "2026-11-28",
+        "modifiedAfter": "2026-11-28",
+        "publishedBefore": null,
+        "publishedAfter": "2026-11-28"
+      },
+      "visibleDateBefore": "Updated 28 November 2026",
+      "visibleDateAfter": "Updated 28 November 2026",
+      "timeDatetime": "2026-11-28",
+      "structuredDatePublishedBefore": null,
+      "structuredDatePublished": "2026-11-28",
+      "structuredDateModifiedBefore": "2026-11-28",
+      "structuredDateModified": "2026-11-28",
+      "canonical": "https://009compliance.com/articles/lender-compliance-pack-or-dealer-policies",
+      "httpStatus": 200,
+      "sitemap": {
+        "staticOccurrences": 1,
+        "staticLastmod": "2026-11-28",
+        "servedOccurrences": 1,
+        "servedLastmod": "2026-11-28"
+      },
+      "unchangedBodyFAQAndContextualLinksSha256": "d5e93787d81b8dc8a7242c60293b49c8eaee1b1d56a100dc2128dcaa149f9dd9",
+      "bodyPlacements": 19,
+      "readNextChangedLabels": [
+        {
+          "destination": "/articles/two-person-dealer-compliance-monitoring-plan",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        },
+        {
+          "destination": "/articles/broker-hosted-form-web-agency-outsourcing-policy",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        },
+        {
+          "destination": "/articles/dealer-complaints-procedure-when-lender-handles-finance",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "firstAnswerBottomPx": 464,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 390,
+          "firstAnswerBottomPx": 504,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 320,
+          "firstAnswerBottomPx": 532,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "route": "/articles/saf-training-or-fca-authorisation",
+      "title": "SAF training or FCA authorisation: what does a dealership need before offering finance?",
+      "sourceVersion": "68abeee5a217d5261165bb6fb17e6da8092ab02e8f53822d4412eb27d1794f9b",
+      "renderedVersion": "1e6b891534a15b24e21810c86feacd9cf2c2c4960b677ee5de8c42f469f1c355",
+      "technicalVersion": "877326593baed12d32efeb677a05e39c69fe66b294a100613e81245d0624b292",
+      "reviewedAtUTC": "2026-11-28T22:58:24.417876+00:00",
+      "verdict": "accepted",
+      "previouslySigned": {
+        "sourceVersion": "596a317c9ad3869308fa1044aa20de3cd34a5d488adac1f52272d91c943c34e8",
+        "renderedVersion": "e0240160cb9c63e9234e9f0f5c336cb9cde0d8a779f00d090383dc164d76c418",
+        "technicalVersion": "afa5475dbf80b13367f5ecb5b1fdcde704b6779ee265806f5acceaf44b740cdb",
+        "reviewedAtUTC": "2026-11-28T22:19:08.203357+00:00"
+      },
+      "codeChange": {
+        "singleInsertedField": "published",
+        "originalBytesRecoveredByRemovingThatLine": true,
+        "modifiedBefore": "2026-11-28",
+        "modifiedAfter": "2026-11-28",
+        "publishedBefore": null,
+        "publishedAfter": "2026-11-28"
+      },
+      "visibleDateBefore": "Updated 28 November 2026",
+      "visibleDateAfter": "Updated 28 November 2026",
+      "timeDatetime": "2026-11-28",
+      "structuredDatePublishedBefore": null,
+      "structuredDatePublished": "2026-11-28",
+      "structuredDateModifiedBefore": "2026-11-28",
+      "structuredDateModified": "2026-11-28",
+      "canonical": "https://009compliance.com/articles/saf-training-or-fca-authorisation",
+      "httpStatus": 200,
+      "sitemap": {
+        "staticOccurrences": 1,
+        "staticLastmod": "2026-11-28",
+        "servedOccurrences": 1,
+        "servedLastmod": "2026-11-28"
+      },
+      "unchangedBodyFAQAndContextualLinksSha256": "73b26c63075729102979268b451945d1409d6318653e0e8d898365b7493231a6",
+      "bodyPlacements": 21,
+      "readNextChangedLabels": [
+        {
+          "destination": "/articles/show-fca-customer-journey-before-first-finance-deal",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "firstAnswerBottomPx": 464,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 390,
+          "firstAnswerBottomPx": 477,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 320,
+          "firstAnswerBottomPx": 544,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "route": "/articles/forecourt-stock-finance-or-customer-finance",
+      "title": "Stock finance or customer finance: does borrowing to fill the forecourt need FCA authorisation?",
+      "sourceVersion": "6bd96c2070277fb492b54bb389a7d1f0489466d5ef24dc2b3411fd2e5e03c767",
+      "renderedVersion": "659275551211bf183c82314ac34d6c70408a2823113f04ccdc825790fbb7ab8d",
+      "technicalVersion": "8f8dddaca28c37119c6737bf847b6d0daa70bb36bcac8b3c8aebe751a8121f4c",
+      "reviewedAtUTC": "2026-11-28T22:58:24.610588+00:00",
+      "verdict": "accepted",
+      "previouslySigned": {
+        "sourceVersion": "21b7ce00095127982a0d7622eb46102d088ffc276bf23275c1e037212639611f",
+        "renderedVersion": "4fce299a651e5d938bccc5f6d5abfc1e6bba3c205ae83bb8a03a4ec98a5ee175",
+        "technicalVersion": "e7c82f2b74fd7656219d7ca16cbc303eb3f4c48433309bafe38ea039fcf549af",
+        "reviewedAtUTC": "2026-11-28T22:19:08.385351+00:00"
+      },
+      "codeChange": {
+        "singleInsertedField": "published",
+        "originalBytesRecoveredByRemovingThatLine": true,
+        "modifiedBefore": "2026-11-28",
+        "modifiedAfter": "2026-11-28",
+        "publishedBefore": null,
+        "publishedAfter": "2026-11-28"
+      },
+      "visibleDateBefore": "Updated 28 November 2026",
+      "visibleDateAfter": "Updated 28 November 2026",
+      "timeDatetime": "2026-11-28",
+      "structuredDatePublishedBefore": null,
+      "structuredDatePublished": "2026-11-28",
+      "structuredDateModifiedBefore": "2026-11-28",
+      "structuredDateModified": "2026-11-28",
+      "canonical": "https://009compliance.com/articles/forecourt-stock-finance-or-customer-finance",
+      "httpStatus": 200,
+      "sitemap": {
+        "staticOccurrences": 1,
+        "staticLastmod": "2026-11-28",
+        "servedOccurrences": 1,
+        "servedLastmod": "2026-11-28"
+      },
+      "unchangedBodyFAQAndContextualLinksSha256": "31b3fc2c231cab6c1d2728da12964303d2f438921e1cd400906643ee3b26e371",
+      "bodyPlacements": 20,
+      "readNextChangedLabels": [
+        {
+          "destination": "/articles/customer-arranged-finance-or-dealer-introduction",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        },
+        {
+          "destination": "/articles/first-finance-forecast-established-dealership",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "firstAnswerBottomPx": 554,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 390,
+          "firstAnswerBottomPx": 532,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 320,
+          "firstAnswerBottomPx": 627,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "route": "/articles/customer-arranged-finance-or-dealer-introduction",
+      "title": "The buyer found their own finance. When does taking payment become a dealer introduction?",
+      "sourceVersion": "93e28826b6d5f327c67500b2475c984d2bfc232d58e17a9202313596db95d0aa",
+      "renderedVersion": "11f1f4f8f02dd130292eaa4b91174d5cd2c3802e8cec43cf7b8e2bc9c7e2857d",
+      "technicalVersion": "4545967a3844056c534a2de73b1636dde372b4185aee45e26ad4bf67663c86dc",
+      "reviewedAtUTC": "2026-11-28T22:58:24.803808+00:00",
+      "verdict": "accepted",
+      "previouslySigned": {
+        "sourceVersion": "32d8594451117def916cfaa40d31cd9266665410d29fa7f61fee394650a9406f",
+        "renderedVersion": "84e40dd37df5bfb471e0b66d916358c727657a4e53cdeb5dcd65c03788021577",
+        "technicalVersion": "998053ab8afc2fbedf8b1e9204c1da23b57a959b192489dbd2375e7da0c78495",
+        "reviewedAtUTC": "2026-11-28T22:19:08.557973+00:00"
+      },
+      "codeChange": {
+        "singleInsertedField": "published",
+        "originalBytesRecoveredByRemovingThatLine": true,
+        "modifiedBefore": "2026-11-28",
+        "modifiedAfter": "2026-11-28",
+        "publishedBefore": null,
+        "publishedAfter": "2026-11-28"
+      },
+      "visibleDateBefore": "Updated 28 November 2026",
+      "visibleDateAfter": "Updated 28 November 2026",
+      "timeDatetime": "2026-11-28",
+      "structuredDatePublishedBefore": null,
+      "structuredDatePublished": "2026-11-28",
+      "structuredDateModifiedBefore": "2026-11-28",
+      "structuredDateModified": "2026-11-28",
+      "canonical": "https://009compliance.com/articles/customer-arranged-finance-or-dealer-introduction",
+      "httpStatus": 200,
+      "sitemap": {
+        "staticOccurrences": 1,
+        "staticLastmod": "2026-11-28",
+        "servedOccurrences": 1,
+        "servedLastmod": "2026-11-28"
+      },
+      "unchangedBodyFAQAndContextualLinksSha256": "2dd2598fd2a1c7ec3515836feda3337fcf118ff8302329a466b1a6b1ab007721",
+      "bodyPlacements": 20,
+      "readNextChangedLabels": [
+        {
+          "destination": "/articles/website-introductions-staff-completing-finance-forms",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        },
+        {
+          "destination": "/articles/forecourt-stock-finance-or-customer-finance",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "firstAnswerBottomPx": 554,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 390,
+          "firstAnswerBottomPx": 532,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 320,
+          "firstAnswerBottomPx": 655,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "route": "/articles/home-delivery-or-selling-in-the-customers-home",
+      "title": "Home delivery or selling in the customer’s home: can the same FCA permission cover both?",
+      "sourceVersion": "b471b1a4bfc722478e676b5463abab5305b2b236220e00d5b0bd44c90f426565",
+      "renderedVersion": "2d2c54ecc4460c2a891166b3e36b4a3c9160e00b4b028f43f180ac81560c521f",
+      "technicalVersion": "10540979a666855a93a8537686708f38a3abcf5f683fe4c52104907fed6c34da",
+      "reviewedAtUTC": "2026-11-28T22:58:24.986507+00:00",
+      "verdict": "accepted",
+      "previouslySigned": {
+        "sourceVersion": "b63836feb0e2070c890b997bdb695906db960a6179516bb75b60f77ba4e637ab",
+        "renderedVersion": "0f212acb3e68586cdf993ca6160e8a67963b346afc560f8d1d4cc909385b5020",
+        "technicalVersion": "0219bc57fbf5774108e177edbcad5429f385ad213fc57dde95c57b0b93f837e5",
+        "reviewedAtUTC": "2026-11-28T22:19:08.755991+00:00"
+      },
+      "codeChange": {
+        "singleInsertedField": "published",
+        "originalBytesRecoveredByRemovingThatLine": true,
+        "modifiedBefore": "2026-11-28",
+        "modifiedAfter": "2026-11-28",
+        "publishedBefore": null,
+        "publishedAfter": "2026-11-28"
+      },
+      "visibleDateBefore": "Updated 28 November 2026",
+      "visibleDateAfter": "Updated 28 November 2026",
+      "timeDatetime": "2026-11-28",
+      "structuredDatePublishedBefore": null,
+      "structuredDatePublished": "2026-11-28",
+      "structuredDateModifiedBefore": "2026-11-28",
+      "structuredDateModified": "2026-11-28",
+      "canonical": "https://009compliance.com/articles/home-delivery-or-selling-in-the-customers-home",
+      "httpStatus": 200,
+      "sitemap": {
+        "staticOccurrences": 1,
+        "staticLastmod": "2026-11-28",
+        "servedOccurrences": 1,
+        "servedLastmod": "2026-11-28"
+      },
+      "unchangedBodyFAQAndContextualLinksSha256": "181afd6f5cf7af9409eafd9b75a5d5dd4e37f7524cf5bbd9a17c1e1f56ee13e4",
+      "bodyPlacements": 20,
+      "readNextChangedLabels": [
+        {
+          "destination": "/articles/customer-arranged-finance-or-dealer-introduction",
+          "previousVisible": "Updated 28 November 2026",
+          "visible": "28 November 2026",
+          "datetime": "2026-11-28"
+        }
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "firstAnswerBottomPx": 494,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 390,
+          "firstAnswerBottomPx": 566,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        },
+        {
+          "width": 320,
+          "firstAnswerBottomPx": 655,
+          "overflowPx": 0,
+          "duplicateIDs": [],
+          "brokenContentsJumps": []
+        }
+      ]
+    }
+  ],
+  "unchangedReviewedHosts": [
+    {
+      "id": "A06",
+      "route": "/consumer-duty-motor-dealers",
+      "priorAndFinalSourceVersion": "2a564af2f855b51aed2d2a4e551f3b27cbc1fb40ef33dabae6e1701a6770212a",
+      "priorAndFinalRenderedVersion": "57bb609a1bc2ae48e587a3c49f104ec23ade42eb390e43e8ff1b1a6f5f866dfb",
+      "priorAndFinalTechnicalVersion": "16d811fcc9b9eaa381b70a28046016e801b5e33199f33e195c38d05d1cd2fca8",
+      "readNextLabelsChanged": false
+    },
+    {
+      "id": "adequate-resources-small-dealer",
+      "route": "/articles/adequate-resources-small-dealer",
+      "priorAndFinalSourceVersion": "fbff0d5c90c9f7dfc0a73d2561530e4280342b3503e8cfa9e8e5b2a85a3bb900",
+      "priorAndFinalRenderedVersion": "e2807df456b5ce8fe33d5c6f18fec256a84940a317381a58841366abe2a1b4ef",
+      "priorAndFinalTechnicalVersion": "16d7828c3c1af2f45a0b2552bdb30a92039bf27576c3b6f432c6855bb39a55b3",
+      "readNextLabelsChanged": false
+    },
+    {
+      "id": "C01",
+      "route": "/articles/scope-of-dealer-application-help",
+      "priorAndFinalSourceVersion": "3cccbad42872b775015ce32ba5d49082161b5f79fbc66efb4d8b61d5e665e83f",
+      "priorAndFinalRenderedVersion": "de2925a39211dec95a85cad047878f58b7c55fb95c346f0c05ba8ab21e018057",
+      "priorAndFinalTechnicalVersion": "299b9383b4006db55300a4a1457c3db9f6c7baa397abb9e6057883c9a88558da",
+      "readNextLabelsChanged": false
+    },
+    {
+      "id": "C09",
+      "route": "/articles/finance-for-repairs-and-servicing",
+      "priorAndFinalSourceVersion": "d88e04736f44da079bbb5d0f6a23d883684ba771777b53059885203ece96fd0f",
+      "priorAndFinalRenderedVersion": "89e707f1b35100c52523c91a22960972b836bcf9182a966f63010e40ab2f46af",
+      "priorAndFinalTechnicalVersion": "ea62b4c90cf037bbdb16a8b39e5f89572f5963148b4fe4487de597fc921fb7df",
+      "readNextLabelsChanged": false
+    },
+    {
+      "id": "C10",
+      "route": "/credit-broking-permission-motor-dealers",
+      "priorAndFinalSourceVersion": "50cbe979552fa32d8b3023fc6b60595f653ac3d4aac1f5242e44c64c42708022",
+      "priorAndFinalRenderedVersion": "8e083f878c5e87f7df9e4d6d385e317a1be29d4ed6acbdc408df6bd005925fe3",
+      "priorAndFinalTechnicalVersion": "2b7813775b38a1ef83e021e1c2e757ddd56ad9b0ce272ff7931c652dfc5df759",
+      "readNextLabelsChanged": false
+    },
+    {
+      "id": "dealer-fca-case-officer-interview",
+      "route": "/articles/dealer-fca-case-officer-interview",
+      "priorAndFinalSourceVersion": "45234715f771575f9e56a13a62a4d7dcd2385cfc2b218917b8b14b17b1f989d9",
+      "priorAndFinalRenderedVersion": "3b2ef66d62f16b83cb2f87a26fb1b430596cbb17a6ca859cc8574704b74b4861",
+      "priorAndFinalTechnicalVersion": "a01605f5e4f24cea8975d82a46a1c73e8e2e6e3725ace7d03b23f59682dee284",
+      "readNextLabelsChanged": false
+    },
+    {
+      "id": "documents-to-join-a-lender-panel",
+      "route": "/articles/documents-to-join-a-lender-panel",
+      "priorAndFinalSourceVersion": "813ad72a223f9550f490f6594104d30fc15d770c68c9412cf83d38b9cc73cf3b",
+      "priorAndFinalRenderedVersion": "868219e2f86138081a9a89a4488bda52ea861d707b3ed800c2d4e135c9e1060f",
+      "priorAndFinalTechnicalVersion": "0cd8c4459d50cd36755f7523dd43f928b31840e2ac0978a3161ce4d550899963",
+      "readNextLabelsChanged": false
+    },
+    {
+      "id": "fca-application-diy-or-paid-help",
+      "route": "/articles/fca-application-diy-or-paid-help",
+      "priorAndFinalSourceVersion": "bb352b66457e44610a780315d2bcfa0bac46f905e04ec79d8dbff1738451d469",
+      "priorAndFinalRenderedVersion": "2b044fe0f834a9bf36900ac840dba95c0ad00775575efc9d30a8a3753ea06e25",
+      "priorAndFinalTechnicalVersion": "7dfa19072e7581467cc0e6b711aede2d8cd301c7293ddd9d73575e3aa111e53c",
+      "readNextLabelsChanged": false
+    },
+    {
+      "id": "online-only-dealer-fca-application",
+      "route": "/articles/online-only-dealer-fca-application",
+      "priorAndFinalSourceVersion": "973a62d6ca991ddee9f528741cd9e119c6db40cbfe95dc71d63aa3f7a6e03184",
+      "priorAndFinalRenderedVersion": "eea562775e6637bf52e064a248119d3ca46122bc1cd4a11de1564e620eab25fc",
+      "priorAndFinalTechnicalVersion": "a1b06bfbfb3afc09817076b5175d2d7cb3ca86f6665c5a20a73b2ccb81fd5298",
+      "readNextLabelsChanged": false
+    },
+    {
+      "id": "remote-dealer-finance-applications",
+      "route": "/articles/remote-dealer-finance-applications",
+      "priorAndFinalSourceVersion": "e7ec6fb9c0e6171d6f6fffc877cd17f82b01dcf94dd5a2e36c3087d1636a9f94",
+      "priorAndFinalRenderedVersion": "1eb9922999c17b896782307f8db2062ea90902bbf780ec55faa6b550a1bd5d4f",
+      "priorAndFinalTechnicalVersion": "32306d8728d4c536cfebe84a4e8d57bd1e6711b675ce3cb46ef9b0eb2ae96ed6",
+      "readNextLabelsChanged": false
+    },
+    {
+      "id": "replace-smf29-at-a-dealership",
+      "route": "/articles/replace-smf29-at-a-dealership",
+      "priorAndFinalSourceVersion": "2f9071e504d9956fc4700eb3dc71d10c16336ef18d0b131b4956506b47a3c4d7",
+      "priorAndFinalRenderedVersion": "70b6099562ff145a7a4912e51b0259336ea3fe98fba4153cb37974b42f8b9604",
+      "priorAndFinalTechnicalVersion": "ff36f90b1ea7c412861fd1727d9fdd9a393d9eccf11c6161d4e215d97cc96bc4",
+      "readNextLabelsChanged": false
+    }
+  ]
+}

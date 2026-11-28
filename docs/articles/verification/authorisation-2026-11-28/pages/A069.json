@@ -1,0 +1,614 @@
+{
+  "stableID": "A069",
+  "programmeID": "documents-to-join-a-lender-panel",
+  "route": "/articles/documents-to-join-a-lender-panel",
+  "sourceSha256": "813ad72a223f9550f490f6594104d30fc15d770c68c9412cf83d38b9cc73cf3b",
+  "renderedSha256": "868219e2f86138081a9a89a4488bda52ea861d707b3ed800c2d4e135c9e1060f",
+  "technicalSha256": "0cd8c4459d50cd36755f7523dd43f928b31840e2ac0978a3161ce4d550899963",
+  "independentEvidence": "../../authorisation-2026-11-28/final-independent-report.json",
+  "captured": "2026-11-28T22:19:12.288433+00:00",
+  "checks": {
+    "metrics": {
+      "words": 1358,
+      "bodyLinks": 23,
+      "uniqueDestinations": 22,
+      "ownedPracticalHelp": 0,
+      "otherOwned": 18,
+      "external": 5,
+      "relatedGuidesArticles": 15,
+      "serviceOrContactPricing": 2,
+      "hosts": {
+        "009compliance.com": 18,
+        "register.fca.org.uk": 1,
+        "www.fca.org.uk": 2,
+        "www.automoneytrust.co.uk": 1,
+        "www.marshfinance.com": 1
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "lender panel",
+      "primary": 3,
+      "brand": 0
+    },
+    "links": [
+      {
+        "href": "https://009compliance.com/articles/separate-dealership-finance-and-insurance-company",
+        "anchor": "trace one introduction through the group",
+        "context": "which-applicant",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://register.fca.org.uk/",
+        "anchor": "Financial Services Register",
+        "context": "which-applicant",
+        "host": "register.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA’s dealer activity guidance",
+        "context": "which-applicant",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+        "anchor": "own-stock and sourced-vehicle guidance",
+        "context": "which-applicant",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/saf-training-or-fca-authorisation",
+        "anchor": "SAF training and accreditation from FCA authorisation",
+        "context": "which-applicant",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.automoneytrust.co.uk/apply-centre/partner-with-automoney-trust/",
+        "anchor": "AutoMoney Trust’s partner page",
+        "context": "providers",
+        "host": "www.automoneytrust.co.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.marshfinance.com/partner-faq-hub",
+        "anchor": "Marsh Finance’s partner FAQ",
+        "context": "providers",
+        "host": "www.marshfinance.com",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/motor-dealer-compliance#included",
+        "anchor": "check the scope of ongoing documentation assistance",
+        "context": "providers",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://009compliance.com/articles/sole-trader-to-company-fca-permission",
+        "anchor": "sole trader to company guide",
+        "context": "providers",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-lender-commission-disclosure#audit",
+        "anchor": "commission communications",
+        "context": "warehouse",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-finance-payout-timing#check",
+        "anchor": "payout bank verification",
+        "context": "warehouse",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/sole-trader-to-company-fca-permission",
+        "anchor": "incorporation",
+        "context": "warehouse",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-application-previous-trading-name",
+        "anchor": "old trading name",
+        "context": "warehouse",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission",
+        "anchor": "FCA commission communications guidance",
+        "context": "process",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "dealer website guide",
+        "context": "process",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/consumer-duty-motor-dealers",
+        "anchor": "Consumer Duty guide for dealers",
+        "context": "process",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "anchor": "after-authorisation ownership checklist",
+        "context": "process",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/finance-broker-panel-or-direct-lenders",
+        "anchor": "broker panel and direct agreement comparison",
+        "context": "process",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+        "anchor": "dealer agreement checklist",
+        "context": "before-signing",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/lender-declined-dealer-onboarding",
+        "anchor": "a lender declines the dealer application",
+        "context": "before-signing",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+        "anchor": "first live finance transaction checklist",
+        "context": "before-signing",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/motor-finance-for-dealerships",
+        "anchor": "009’s dealership finance service",
+        "context": "before-signing",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://009compliance.com/services",
+        "anchor": "compare those two service scopes",
+        "context": "before-signing",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": false
+      }
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 7
+        },
+        "total": 7,
+        "per1000": 5.15
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 4,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 4,
+        "per1000": 2.95
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 3,
+          "lender panels": 0
+        },
+        "total": 3,
+        "per1000": 2.21
+      },
+      "full buyer question": {
+        "matches": {
+          "What lenders and brokers ask for when a dealer applies to join their panel": 1
+        },
+        "total": 1,
+        "per1000": 0.74
+      },
+      "lender panels": {
+        "matches": {
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "dealer": {
+        "matches": {
+          "dealer": 21
+        },
+        "total": 21,
+        "per1000": 15.46
+      },
+      "dealers": {
+        "matches": {
+          "dealers": 3
+        },
+        "total": 3,
+        "per1000": 2.21
+      },
+      "onboarding": {
+        "matches": {
+          "onboarding": 8
+        },
+        "total": 8,
+        "per1000": 5.89
+      }
+    },
+    "h1": [
+      "What lenders and brokers ask for when a dealer applies to join their panel"
+    ]
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-application-previous-trading-name",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-application-previous-trading-name",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-finance-payout-timing#check",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-finance-payout-timing",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-lender-commission-disclosure#audit",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-lender-commission-disclosure",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/finance-broker-panel-or-direct-lenders",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/finance-broker-panel-or-direct-lenders",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/lender-declined-dealer-onboarding",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/lender-declined-dealer-onboarding",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/saf-training-or-fca-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/saf-training-or-fca-authorisation",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/separate-dealership-finance-and-insurance-company",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/separate-dealership-finance-and-insurance-company",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/sole-trader-to-company-fca-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/sole-trader-to-company-fca-permission",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/consumer-duty-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/consumer-duty-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/motor-dealer-compliance#included",
+      "status": 200,
+      "finalURL": "https://009compliance.com/motor-dealer-compliance",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/motor-finance-for-dealerships",
+      "status": 200,
+      "finalURL": "https://009compliance.com/motor-finance-for-dealerships",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/services",
+      "status": 200,
+      "finalURL": "https://009compliance.com/services",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/website-compliance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/website-compliance-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://register.fca.org.uk/",
+      "status": 200,
+      "finalURL": "https://register.fca.org.uk/s/",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.automoneytrust.co.uk/apply-centre/partner-with-automoney-trust/",
+      "status": 200,
+      "finalURL": "https://www.automoneytrust.co.uk/apply-centre/partner-with-automoney-trust/",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.marshfinance.com/partner-faq-hub",
+      "status": 200,
+      "finalURL": "https://www.marshfinance.com/partner-faq-hub",
+      "fragmentFound": true
+    }
+  ],
+  "contentEvidence": "authorisation-2026-11-28/pages/A069.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "When you apply to join a lender panel, expect the lender or broker to check the dealership’s legal identity, regulatory status, trading history, stock and sales process, then ask for evidence under its own onboarding criteria.",
+      "technicalSha256": "0cd8c4459d50cd36755f7523dd43f928b31840e2ac0978a3161ce4d550899963",
+      "top": 441,
+      "bottom": 525,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#which-applicant",
+          "targets": 1
+        },
+        {
+          "href": "#providers",
+          "targets": 1
+        },
+        {
+          "href": "#warehouse",
+          "targets": 1
+        },
+        {
+          "href": "#process",
+          "targets": 1
+        },
+        {
+          "href": "#before-signing",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 24,
+      "visibleTables": [
+        {
+          "rows": 7,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "When you apply to join a lender panel, expect the lender or broker to check the dealership’s legal identity, regulatory status, trading history, stock and sales process, then ask for evidence under its own onboarding criteria.",
+      "technicalSha256": "0cd8c4459d50cd36755f7523dd43f928b31840e2ac0978a3161ce4d550899963",
+      "top": 352,
+      "bottom": 537,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#which-applicant",
+          "targets": 1
+        },
+        {
+          "href": "#providers",
+          "targets": 1
+        },
+        {
+          "href": "#warehouse",
+          "targets": 1
+        },
+        {
+          "href": "#process",
+          "targets": 1
+        },
+        {
+          "href": "#before-signing",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 24,
+      "visibleTables": [
+        {
+          "rows": 7,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ],
+  "additionalViewport": {
+    "width": 320,
+    "rootOverflow": 0,
+    "firstSentence": "When you apply to join a lender panel, expect the lender or broker to check the dealership’s legal identity, regulatory status, trading history, stock and sales process, then ask for evidence under its own onboarding criteria.",
+    "technicalSha256": "0cd8c4459d50cd36755f7523dd43f928b31840e2ac0978a3161ce4d550899963",
+    "top": 410,
+    "bottom": 650,
+    "duplicateIDs": [],
+    "toc": [
+      {
+        "href": "#which-applicant",
+        "targets": 1
+      },
+      {
+        "href": "#providers",
+        "targets": 1
+      },
+      {
+        "href": "#warehouse",
+        "targets": 1
+      },
+      {
+        "href": "#process",
+        "targets": 1
+      },
+      {
+        "href": "#before-signing",
+        "targets": 1
+      },
+      {
+        "href": "#questions",
+        "targets": 1
+      }
+    ],
+    "linksIntoArticles": 24,
+    "visibleTables": [
+      {
+        "rows": 7,
+        "scrollArea": 284,
+        "container": 284
+      }
+    ]
+  }
+}

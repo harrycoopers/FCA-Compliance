@@ -1,0 +1,483 @@
+{
+  "stableID": "A06",
+  "programmeID": "A06",
+  "route": "/consumer-duty-motor-dealers",
+  "sourceSha256": "2a564af2f855b51aed2d2a4e551f3b27cbc1fb40ef33dabae6e1701a6770212a",
+  "renderedSha256": "57bb609a1bc2ae48e587a3c49f104ec23ade42eb390e43e8ff1b1a6f5f866dfb",
+  "technicalSha256": "16d811fcc9b9eaa381b70a28046016e801b5e33199f33e195c38d05d1cd2fca8",
+  "independentEvidence": "../../authorisation-2026-11-28/final-independent-report.json",
+  "captured": "2026-11-28T22:19:10.279013+00:00",
+  "checks": {
+    "metrics": {
+      "words": 1218,
+      "bodyLinks": 16,
+      "uniqueDestinations": 9,
+      "ownedPracticalHelp": 0,
+      "otherOwned": 5,
+      "external": 11,
+      "relatedGuidesArticles": 4,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "handbook.fca.org.uk": 6,
+        "009compliance.com": 5,
+        "www.fca.org.uk": 5
+      },
+      "faqs": 4,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "Consumer Duty",
+      "primary": 9,
+      "brand": 1
+    },
+    "links": [
+      {
+        "href": "https://handbook.fca.org.uk/handbook/prin2a",
+        "anchor": "FCA Handbook: PRIN 2A: Consumer Duty",
+        "context": "guide-section-1",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/credit-broking-permission-motor-dealers",
+        "anchor": "different role from the lender",
+        "context": "guide-section-2",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/prin2a",
+        "anchor": "FCA Handbook: PRIN 2A: Consumer Duty",
+        "context": "guide-section-2",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "unclear role wording",
+        "context": "guide-section-3",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "Check customer facing website content",
+        "context": "guide-section-4",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-compliance-motor-dealers-guide",
+        "anchor": "Organise the wider compliance process",
+        "context": "guide-section-4",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/prin2a",
+        "anchor": "FCA Handbook: PRIN 2A: Consumer Duty",
+        "context": "guide-section-4",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/prin2a/prin2as8",
+        "anchor": "FCA Handbook: PRIN 2A.8: governance and culture",
+        "context": "guide-section-4",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "FCA application help for car dealers",
+        "context": "forecourt-extra-support",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://www.fca.org.uk/publications/finalised-guidance/guidance-firms-fair-treatment-vulnerable-customers",
+        "anchor": "FCA guidance on fair treatment of vulnerable customers",
+        "context": "forecourt-extra-support",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/correspondence/consumer-duty-letter-credit-brokers.pdf",
+        "anchor": "FCA Consumer Duty expectations for credit brokers",
+        "context": "forecourt-extra-support",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/prin2a",
+        "anchor": "FCA Handbook: PRIN 2A: Consumer Duty",
+        "context": "guide-sources",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/prin2a/prin2as8",
+        "anchor": "FCA Handbook: PRIN 2A.8: governance and culture",
+        "context": "guide-sources",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers",
+        "anchor": "FCA: regulatory guide for credit brokers",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publications/finalised-guidance/guidance-firms-fair-treatment-vulnerable-customers",
+        "anchor": "FCA guidance on fair treatment of vulnerable customers",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/correspondence/consumer-duty-letter-credit-brokers.pdf",
+        "anchor": "FCA Consumer Duty expectations for credit brokers",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      }
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 14
+        },
+        "total": 14,
+        "per1000": 11.49
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 1
+        },
+        "total": 1,
+        "per1000": 0.82
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "What should a small forecourt actually do when a finance customer needs extra support": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "Consumer Duty": {
+        "matches": {
+          "Consumer Duty": 9
+        },
+        "total": 9,
+        "per1000": 7.39
+      }
+    },
+    "h1": [
+      "Consumer Duty for Motor Dealers: Outcomes and Practical Checks"
+    ]
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-compliance-motor-dealers-guide",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-compliance-motor-dealers-guide",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/website-compliance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/website-compliance-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/prin2a",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/prin2a",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/prin2a/prin2as8",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/prin2a/prin2as8",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/correspondence/consumer-duty-letter-credit-brokers.pdf",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/correspondence/consumer-duty-letter-credit-brokers.pdf",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publications/finalised-guidance/guidance-firms-fair-treatment-vulnerable-customers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publications/finalised-guidance/guidance-firms-fair-treatment-vulnerable-customers",
+      "fragmentFound": true
+    }
+  ],
+  "contentEvidence": "authorisation-2026-11-28/pages/A06.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Consumer Duty requires firms in scope to act to deliver good outcomes for retail customers.",
+      "technicalSha256": "16d811fcc9b9eaa381b70a28046016e801b5e33199f33e195c38d05d1cd2fca8",
+      "top": 450,
+      "bottom": 504,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#guide-section-1",
+          "targets": 1
+        },
+        {
+          "href": "#guide-section-2",
+          "targets": 1
+        },
+        {
+          "href": "#guide-section-3",
+          "targets": 1
+        },
+        {
+          "href": "#guide-section-4",
+          "targets": 1
+        },
+        {
+          "href": "#forecourt-extra-support",
+          "targets": 1
+        },
+        {
+          "href": "#guide-faq",
+          "targets": 1
+        },
+        {
+          "href": "#guide-sources",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 0,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        },
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Consumer Duty requires firms in scope to act to deliver good outcomes for retail customers.",
+      "technicalSha256": "16d811fcc9b9eaa381b70a28046016e801b5e33199f33e195c38d05d1cd2fca8",
+      "top": 486,
+      "bottom": 561,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#guide-section-1",
+          "targets": 1
+        },
+        {
+          "href": "#guide-section-2",
+          "targets": 1
+        },
+        {
+          "href": "#guide-section-3",
+          "targets": 1
+        },
+        {
+          "href": "#guide-section-4",
+          "targets": 1
+        },
+        {
+          "href": "#forecourt-extra-support",
+          "targets": 1
+        },
+        {
+          "href": "#guide-faq",
+          "targets": 1
+        },
+        {
+          "href": "#guide-sources",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 0,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        },
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ],
+  "additionalViewport": {
+    "width": 320,
+    "rootOverflow": 0,
+    "firstSentence": "Consumer Duty requires firms in scope to act to deliver good outcomes for retail customers.",
+    "technicalSha256": "16d811fcc9b9eaa381b70a28046016e801b5e33199f33e195c38d05d1cd2fca8",
+    "top": 520,
+    "bottom": 622,
+    "duplicateIDs": [],
+    "toc": [
+      {
+        "href": "#guide-section-1",
+        "targets": 1
+      },
+      {
+        "href": "#guide-section-2",
+        "targets": 1
+      },
+      {
+        "href": "#guide-section-3",
+        "targets": 1
+      },
+      {
+        "href": "#guide-section-4",
+        "targets": 1
+      },
+      {
+        "href": "#forecourt-extra-support",
+        "targets": 1
+      },
+      {
+        "href": "#guide-faq",
+        "targets": 1
+      },
+      {
+        "href": "#guide-sources",
+        "targets": 1
+      }
+    ],
+    "linksIntoArticles": 0,
+    "visibleTables": [
+      {
+        "rows": 5,
+        "scrollArea": 284,
+        "container": 284
+      },
+      {
+        "rows": 5,
+        "scrollArea": 284,
+        "container": 284
+      }
+    ]
+  }
+}

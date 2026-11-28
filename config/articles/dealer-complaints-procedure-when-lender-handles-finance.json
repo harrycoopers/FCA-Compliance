@@ -1,0 +1,113 @@
+{
+  "group": "authorisation",
+  "title": "The lender handles finance complaints. What complaints procedure does our dealership still need?",
+  "metaTitle": "Dealer complaints procedure when the lender handles finance",
+  "description": "Trace a complaint about a salesperson and a credit agreement. Allocate ownership, tell the customer who will reply and check what the dealer must fix.",
+  "opening": "Your procedure must let staff recognise and handle complaints about the dealership’s own regulated work, including what it said or did when introducing finance. Explain how you identify a lender-only issue, a dealer issue and a complaint involving both. Sending everything to the lender leaves the dealership’s own conduct unexamined.",
+  "sections": [
+    {
+      "id": "triage",
+      "title": "Give reception a route for the first conversation",
+      "paragraphs": [
+        "The [FCA’s consumer finance application guidance](https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance) asks for a complaints policy among the relevant evidence. The operative [DISP complaint-handling rules](https://handbook.fca.org.uk/handbook/disp1) govern complaints within scope. Build the procedure around how a customer actually contacts the dealership, including telephone calls, the showroom and messages passed on by a partner. The customer may describe a problem without using the word complaint."
+      ],
+      "table": {
+        "caption": "Illustrative first triage",
+        "columns": [
+          "Issue",
+          "What the customer reports",
+          "Action to allocate and record"
+        ],
+        "rows": [
+          [
+            "Dealer’s conduct",
+            "Salesperson promised acceptance or described the dealer as the lender.",
+            "Record the allegation, retain the relevant advert or sales note and assign the dealership’s investigation."
+          ],
+          [
+            "Lender’s conduct",
+            "Customer disputes a lender decision or account handling, with no apparent dealer involvement.",
+            "Identify the appropriate respondent and use the applicable forwarding process where its conditions are met."
+          ],
+          [
+            "Mixed issue",
+            "Buyer disputes the dealer’s explanation and the lender’s subsequent response.",
+            "Split issues, keep ownership of the dealer part and tell the customer clearly who is handling which part."
+          ],
+          [
+            "Uncertain scope",
+            "A customer reports a problem after a repair or cancellation and several firms may be involved.",
+            "Gather the facts promptly. Avoid delaying the initial response while firms decide how to divide the work."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "forwarding",
+      "title": "What the rules say about another firm",
+      "paragraphs": [
+        "[DISP 1.7 on referring complaints](https://handbook.fca.org.uk/handbook/disp1/disp1s7) sets conditions for forwarding a complaint where there are reasonable grounds to conclude another respondent may be solely or jointly responsible. Where you forward it, do so promptly in writing and promptly tell the complainant in writing, giving the other respondent’s contact details. If the dealer may be jointly responsible, it still has to deal with its part under the applicable rules. An instruction in a commercial agreement saying the lender “handles finance complaints” cannot resolve the factual question of responsibility.",
+        "Create a contact record with current details for each partner, how to pass information securely and how to confirm receipt. The [broker and lender agreement checklist](/articles/dealer-broker-and-lender-agreement-checklist) helps identify contract arrangements. Use the [lender pack comparison](/articles/lender-compliance-pack-or-dealer-policies) to record where the dealer’s own procedure starts. Avoid sending unrelated customer information just because two firms were involved in the sale.",
+        "Keep the date of receipt and the applicable response timetable visible. For an ordinary complaint, the usual [DISP 1.6 deadline](https://handbook.fca.org.uk/handbook/disp1/disp1s6) is eight weeks for a final response or a qualifying written response explaining the delay and the relevant Financial Ombudsman Service rights. Check the current rules for the specific complaint before stating a deadline, especially for motor finance commission complaints subject to specific rules or schemes. The [dealer redress records guide](/articles/dealer-records-motor-finance-redress) addresses historical evidence. Give the complainant the required information about progress, outcome and ombudsman rights where applicable. A transfer is not a reason to ignore a deadline for the dealer’s own part."
+      ]
+    },
+    {
+      "id": "example",
+      "title": "Illustrative complaint received on a Saturday",
+      "paragraphs": [
+        "A buyer tells the salesperson, “You said it would be approved, then the lender turned me down. I spent money getting here.” The salesperson recognises possible dissatisfaction and potential loss or inconvenience. The duty manager logs the time, preferred contact method and the two issues. They secure the saved advert, messages and a factual account from the member of staff. They avoid promising either an approval or compensation before investigating.",
+        "The dealer examines what its staff actually said. Compare the customer’s account with the [signed-off advertisement](/articles/who-signs-off-dealer-finance-adverts) and the actual [broker handover](/articles/dealer-or-broker-finance-conversations). The lending decision belongs to a different part of the story. Where the forwarding conditions apply, the dealer explains how it has sent that issue on and who will respond about its own conduct. If the customer needs an accessible reply, record [how they prefer to be supported](/consumer-duty-motor-dealers).",
+        "At closure, document the reasoning, any remedy, response sent, outstanding partner action and management learning. If a misleading script was involved, correct it and check a later conversation. Put the result through the dealer’s [monitoring plan](/articles/two-person-dealer-compliance-monitoring-plan). Logging “passed to lender” would hide both the actual problem and the work needed to prevent it."
+      ]
+    },
+    {
+      "id": "mixed-case-file",
+      "title": "Build the file for one complaint with two respondents",
+      "paragraphs": [
+        "Use a blank case sheet split into customer account, dealer evidence, lender issue and next communication. Start with the customer’s own words. A buyer might say, “I was told the deposit would be returned and now I am being charged.” Ask enough questions to identify what was said, by whom, when, and what effect is alleged. Do not force the customer to decide whether the issue is the finance agreement, a dealer promise or both before staff record it.",
+        "Then recover the sales information for the right date. The current website may be correct while the vehicle listing the customer saw last month was different. Obtain the [version of the monthly finance advert](/articles/monthly-finance-prices-on-autotrader) and any relevant [commission or role explanation](/articles/dealer-lender-commission-disclosure). Where the buyer arranged an independent loan and the dealer solely received payment, investigate the facts of the vehicle sale and any statements staff made. The [independent payment example](/articles/customer-arranged-finance-or-dealer-introduction) illustrates why the source of funds alone does not identify the respondent.",
+        "Suppose the lender replies that it cannot find the customer on its system. The dealer still has its own sales note and the complaint it received. Check whether the application went to an intermediary or whether the customer abandoned the broker form. Ask the customer for the minimum further information needed and use secure channels. Repeating “contact the lender” while nobody establishes who handled the introduction leaves the original issue unanswered. Check the dealer’s [broker-hosted form responsibilities](/articles/broker-hosted-form-web-agency-outsourcing-policy) and the process for [multiple lender introductions](/articles/ccr009-introductions-declines-multiple-lenders) where applicable.",
+        "Treat the decision about an individual case separately from a general process fix. The customer may receive a clear account and appropriate redress, while the underlying script continues to mislead other buyers. The manager should consider whether to review other sales files or correct the advert, who can authorise that work and how to test whether it succeeded. Use the [website compliance guide](/website-compliance-motor-dealers) to map replicated wording and the [dealer policy evidence checklist](/fca-application-documents-motor-dealers#guide-section-3) to keep the current procedure aligned with practice.",
+        "If the firm has only two staff, record how a case concerning the principal will be investigated fairly and competently. State which outside help the business may obtain and what the principal cannot decide alone under its process. Do not tell the FCA the lender acts as an independent investigator for every dealer complaint unless a real and applicable arrangement supports that statement. A step labelled “review” needs a reviewer with access, competence and authority to act.",
+        "Keep the complaint, secure evidence, customer communications, outcome and learning connected by a reference. A [document tracker](/downloads/fca-application-document-tracker.xlsx) can index an anonymised example for the application but should not expose private allegations to every employee. For training, substitute a labelled fictional example. The case record is useful when someone else can identify the customer outcome and the next check without reconstructing the entire history from inboxes."
+      ]
+    },
+    {
+      "id": "prepare",
+      "title": "Build the evidence before the first real complaint",
+      "paragraphs": [
+        "For a first application there may be no dealer finance complaint history. Show the proposed procedure, a clearly labelled fictional walkthrough and the role that will challenge responses. If the dealer has received relevant complaints about past activity, assess what must be disclosed using [the historical complaints application guide](/articles/disclosing-dealer-finance-complaints). Distinguish existing records from a rehearsal.",
+        "Include the named owner, deputy, contact channels, secure log, escalation, applicable deadlines and version control. Decide who can authorise redress and who explains the outcome when the salesperson is also the subject of the complaint. Keep [regulated complaints reporting](/articles/which-return-for-dealer-finance-complaints) separate from the act of investigating a customer’s case. A reporting return cannot stand in for a response.",
+        "Where a small dealer needs [administrative help preparing its complaints procedure for the application](/fca-authorisation-motor-dealers), supply its real handover agreements and job roles. Check that the people named can actually do the work, then file the approved version with the [application documents](/fca-application-documents-motor-dealers). The template should work just as well for a customer who phones reception as for a carefully worded email."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the lender investigate the lending decision while we examine our salesperson’s statement?",
+      "answer": "Yes, where each part belongs to the relevant firm. Follow the applicable forwarding and communication rules and tell the customer who owns the dealer issue."
+    },
+    {
+      "question": "Do we need to wait for a written complaint?",
+      "answer": "No. Staff should recognise relevant expressions of dissatisfaction made orally as well as in writing and route them promptly under the applicable procedure."
+    },
+    {
+      "question": "What if there have been no cases yet?",
+      "answer": "Provide the proposed procedure and a labelled test case. Do not describe the test as a complaint actually received."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/two-person-dealer-compliance-monitoring-plan"
+    },
+    {
+      "href": "/articles/disclosing-dealer-finance-complaints"
+    },
+    {
+      "href": "/articles/which-return-for-dealer-finance-complaints"
+    }
+  ],
+  "published": "2026-11-28",
+  "modified": "2026-11-28",
+  "status": "published"
+}

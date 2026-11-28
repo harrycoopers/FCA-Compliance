@@ -1,0 +1,119 @@
+{
+  "group": "authorisation",
+  "title": "We’ve never completed a finance deal. How can we show the FCA our proposed customer journey?",
+  "metaTitle": "Show the FCA a customer journey before your first deal",
+  "description": "Build a labelled test enquiry with screens, handovers and an exception. Show the proposed roles without putting a real customer through an application.",
+  "opening": "Show a credible proposed journey using clearly labelled mock screens, staff instructions and a walkthrough with fictional details. Identify who does what, what the customer sees and what evidence you can already demonstrate. Keep proposed arrangements and untested partner steps labelled, and do not put a real buyer through regulated activity simply to produce an example.",
+  "sections": [
+    {
+      "id": "evidence",
+      "title": "Build a file a reader can walk through",
+      "paragraphs": [
+        "The [FCA’s application guidance](https://www.fca.org.uk/firms/authorisation/apply) explains that a firm needs to be ready to carry on the activities for which it is seeking permission. Its [consumer finance supporting-material guidance](https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance) asks for evidence relevant to the proposed business. A first-time applicant has a future process to explain. Replacing missing trading history with a fictional “completed customer” account confuses the evidence and risks a false impression."
+      ],
+      "table": {
+        "caption": "Illustrative journey record for a proposed introduction",
+        "columns": [
+          "Stage",
+          "What to show"
+        ],
+        "rows": [
+          [
+            "Enquiry",
+            "A mock vehicle page, the exact finance wording and a clear statement of whom the customer is contacting."
+          ],
+          [
+            "Before the handover",
+            "Staff script or online wording, decisions open to the customer and the information the dealer proposes to request."
+          ],
+          [
+            "Introduction",
+            "The proposed recipient, method of transfer, customer communication and evidence the broker expects to return."
+          ],
+          [
+            "Decision and support",
+            "Which firm will communicate the lending decision, where a customer can get help and what the dealer will do about an issue in its own part."
+          ],
+          [
+            "End or exception",
+            "What the customer sees if they stop, cannot use the form, receive a decline or never hear back from the broker."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prepare",
+      "title": "Use test details and label the assumptions",
+      "paragraphs": [
+        "Choose a simple case within the dealer’s proposed scope. An individual is interested in a vehicle owned by the applicant and asks to be contacted about finance. Use a fictitious name and contact details reserved for testing, an unlisted mock advert and an offline or provider-approved test environment. Avoid generating a real credit search, application or marketing lead. Make the file heading state “Illustrative walkthrough; no customer transaction”.",
+        "Add the names of the parties, their proposed roles and the opening time for the relevant channels. A customer might first see a website, phone the showroom and return later through a broker link. Use the [broker-hosted form and agency map](/articles/broker-hosted-form-web-agency-outsourcing-policy) where the journey crosses suppliers. If the broker has only sent indicative terms, label exactly which step still awaits confirmation. Test evidence of the dealer’s script cannot establish what a lender will do.",
+        "Give each screenshot a short explanation. The reader needs to know what happened just before the screen and what can happen next. For example, the advert links to the dealership’s enquiry form; it does not yet introduce the buyer to a lender. Compare with [what dealer introductions actually involve](/credit-broking-permission-motor-dealers) and [who can change the public advert](/articles/who-signs-off-dealer-finance-adverts). A screenshot without the destination or version can conceal a material change."
+      ]
+    },
+    {
+      "id": "example",
+      "title": "Annotate one handover instead of describing every screen",
+      "paragraphs": [
+        "Illustrative entry: “Stage 3, showroom handover. Sales staff explain that the dealer will introduce the buyer to a broker. The buyer chooses whether to proceed. The salesperson records that choice and sends the minimum agreed contact details through the test route. The broker acknowledges receipt. Open item: broker to confirm the wording of the acknowledgement before launch.” Use the real intended control and text in the application, not this generic wording.",
+        "Now ask the salesperson to explain precisely when they stop. If they begin entering employment or income details for the buyer, the process differs from [a website-only introduction](/articles/website-introductions-staff-completing-finance-forms). If the buyer has already arranged funding, use the [independent finance payment comparison](/articles/customer-arranged-finance-or-dealer-introduction) rather than automatically treating them as a referral. Include both routes on the diagram only if the business genuinely offers both.",
+        "Show what information moves back to the dealership. Does it receive only “accepted”, a funding amount, a decline reason or a commission statement? Which information is actually necessary for the dealership’s work? Link the evidence to the [dealer IT questionnaire](/articles/broker-platform-dealer-it-questionnaire) and [finance forecast](/articles/first-finance-forecast-established-dealership) so neither assumes access to information the firm never sees."
+      ]
+    },
+    {
+      "id": "exception",
+      "title": "Rehearse a buyer who cannot use the intended channel",
+      "paragraphs": [
+        "Ask a colleague to play a customer who cannot comfortably read the form on their phone. Record how the salesperson offers another channel or extra time and how the arrangement is confirmed. Follow [the practical support guidance](/consumer-duty-motor-dealers). An alternative route that depends on entering details without instructions is a different process, not simply friendly service.",
+        "Then rehearse a missing broker acknowledgement. Who checks the lead has been received, who tells the customer what to expect and when must further introductions pause? If the customer complains about the dealer's explanation, show the [dealer’s own complaint route](/articles/dealer-complaints-procedure-when-lender-handles-finance). Keep one record of the failed test and the correction. Successful tests on a revised version are stronger evidence than deleting all trace of the problem."
+      ]
+    },
+    {
+      "id": "evidence-index",
+      "title": "Build four evidence items around the same fictional buyer",
+      "paragraphs": [
+        "Use one test reference across four items: the proposed advert, the dealer’s contact note, the handover to the broker and the exception log. Give the buyer an ordinary reason for asking about finance, such as wanting to understand monthly commitments before choosing a vehicle. Do not imply a decision in principle or affordability judgement has been obtained. The objective is to test what the dealer does, not to manufacture a deal the lender could approve.",
+        "For the first item, show precisely where a buyer learns whom the dealership represents. If a finance figure appears on the proposed advert, say which product details were used and who would clear the publication. A draft might correctly name the broker on a desktop page but lose the explanation on a phone. Keep both views with [the dealer website checklist](/website-compliance-motor-dealers) and [how vehicle listings present monthly figures](/articles/monthly-finance-prices-on-autotrader). If a claim is unverified, keep it off the public site.",
+        "For the second item, ask the salesperson to complete an ordinary contact note without a scriptwriter beside them. The note should reflect what they explained and what the buyer chose to do. In one trial, the salesperson adds income details because they assume the broker needs them. The dealer’s [data and supplier controls](/articles/broker-hosted-form-web-agency-outsourcing-policy) might permit only a name and preferred contact route at that stage. Record the discrepancy, change the instruction and repeat the trial with another colleague.",
+        "For the third item, show the handover as the receiving party sees it. If a dealer record says “lead sent”, what tells the dealership it was received? A timestamp can establish dispatch without establishing delivery or a customer response. Distinguish the dealer, broker and lender responsibilities in the [partner agreement](/articles/dealer-broker-and-lender-agreement-checklist). If a partner fee depends on a funded agreement, check that the [launch forecast](/articles/first-finance-forecast-established-dealership) counts dispatches and funded transactions separately.",
+        "For the fourth item, change a single fact. The buyer returns a week later asking to correct a telephone number, but nobody can find the earlier reference. Show who can safely search, verify identity and update the relevant system without triggering a fresh finance application. In another rehearsal the buyer says they never agreed to the handover. Identify the dealer record that would help investigate [the complaint about its introduction](/articles/dealer-complaints-procedure-when-lender-handles-finance). Retain the unresolved test if the evidence is insufficient.",
+        "Assemble the results in the [application document tracker](/downloads/fca-application-document-tracker.xlsx) with owners and review dates. Give the pack to someone who did not attend the rehearsal and ask them to explain why the buyer moved between firms. Compare their answer with the [business-plan customer description](/fca-application-documents-motor-dealers#guide-section-2) and adjust the pack where the explanation breaks down. This check reveals missing context more readily than adding a generic diagram on the last page of an application."
+      ]
+    },
+    {
+      "id": "submission",
+      "title": "State what will be checked again before launch",
+      "paragraphs": [
+        "List tested steps, unresolved dependencies and the person responsible for reopening each. If a provider has not yet approved the dealership, say so. If a legal or permission question remains, get it settled before starting. Use the [application documents tracker](/downloads/fca-application-document-tracker.xlsx) to tie screens and scripts to the correct legal entity, channel and date.",
+        "The [first real finance transaction checklist](/articles/first-dealer-finance-transaction-after-authorisation) belongs after lawful launch. For the application stage, if your team has a real process and needs it documented, look at [009’s help organising the proposed journey and supporting documents](/fca-authorisation-motor-dealers). The owner should review the finished walkthrough as if they were the buyer and as if they were the member of staff answering a difficult question on Saturday afternoon."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can we use a fictional customer name and figures?",
+      "answer": "Yes, use a clearly labelled test case. Keep it out of live credit applications and avoid suggesting that it represents a completed transaction."
+    },
+    {
+      "question": "Do all screenshots have to show a finished public website?",
+      "answer": "Show the proposed journey honestly, identifying drafts, tested steps and remaining dependencies. Explain what will be checked before launch."
+    },
+    {
+      "question": "What if the broker cannot provide a sandbox?",
+      "answer": "Test the dealer’s own steps offline with a mock handover. Obtain written confirmation of the broker’s stages and label anything you cannot independently demonstrate."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/website-introductions-staff-completing-finance-forms"
+    },
+    {
+      "href": "/articles/broker-hosted-form-web-agency-outsourcing-policy"
+    },
+    {
+      "href": "/articles/first-dealer-finance-transaction-after-authorisation"
+    }
+  ],
+  "published": "2026-11-28",
+  "modified": "2026-11-28",
+  "status": "published"
+}

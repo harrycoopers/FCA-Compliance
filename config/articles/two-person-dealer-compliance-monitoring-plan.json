@@ -1,0 +1,120 @@
+{
+  "group": "authorisation",
+  "title": "What should a two-person motor dealership put in its FCA compliance monitoring plan?",
+  "metaTitle": "A two-person motor dealer’s FCA compliance monitoring plan",
+  "description": "Build a small monitoring plan around adverts, introductions, customer support and complaints. Includes a worked sample, escalation and follow-up.",
+  "opening": "Choose the points where your dealership can harm a customer and give each a check, owner, frequency and follow-up. A two-person team can use small samples and practical cross-checks. Explain how the second person challenges the work and what happens if both were involved in the original transaction.",
+  "sections": [
+    {
+      "id": "working-plan",
+      "title": "Four checks a small team can actually run",
+      "paragraphs": [
+        "The [FCA’s supporting-material guidance](https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance) describes a compliance monitoring plan tailored to the applicant and its risks. A list of regulations tells the reader very little about what you will check on a working Saturday. The frequencies below illustrate one low-volume business. They are suggested starting points to justify and revisit, not regulatory intervals or a minimum sample size."
+      ],
+      "table": {
+        "caption": "Illustrative extract for a dealer principal and one salesperson",
+        "columns": [
+          "Risk",
+          "Sample to check",
+          "Owner and evidence"
+        ],
+        "rows": [
+          [
+            "Wrong public offer",
+            "Inspect a website and social advert when first issued and after a price or product change.",
+            "The salesperson supplies the final copy and the principal checks the live version and records the outcome."
+          ],
+          [
+            "Customer misunderstands the introduction",
+            "Compare a recent sales note, handover and status explanation.",
+            "The person who did not handle the introduction reviews it against the agreed journey."
+          ],
+          [
+            "Customer cannot use the online form",
+            "Select an example where support was requested, or rehearse a fictional request where there are no cases.",
+            "Log the adjustment offered, any outcome known and whether the team needs to change its instructions."
+          ],
+          [
+            "Complaint is passed between firms",
+            "Trace one issue from receipt through acknowledgement, ownership, response and learning.",
+            "Check the dealer investigated its own part, including any correction to scripts or adverts."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "scope",
+      "title": "Decide what deserves the most attention",
+      "paragraphs": [
+        "Start with the journey in your [motor dealer application documents](/fca-application-documents-motor-dealers). Mark points where the dealer can influence the customer’s choice, understanding or support. If the lender makes the credit decision, the dealer can still influence what was said at the counter. If a broker hosts the form, the dealer can still send the wrong link. The [FCA’s Consumer Duty letter to credit brokers](https://www.fca.org.uk/publication/correspondence/consumer-duty-letter-credit-brokers.pdf) explains why a distributor needs to consider its actual influence on customer outcomes.",
+        "Write an objective a colleague can test. “Monitor financial promotions” could mean glancing at the homepage. “Check that the finance advert signed off on Tuesday is the one still visible on the vehicle listing and social feed” leads to evidence. Identify [who can amend or withdraw an advert](/articles/who-signs-off-dealer-finance-adverts) if the check fails. Keep the link, capture date, sign-off record and action together.",
+        "For a new business, use a walkthrough with a fictional enquiry. Label it as a rehearsal to prevent anyone mistaking it for a completed deal. The [worked customer journey before first trade](/articles/show-fca-customer-journey-before-first-finance-deal) can supply inputs. Test an awkward case as well as the preferred route. What if the buyer needs time, cannot use a smartphone or changes their mind after the broker receives the lead?"
+      ]
+    },
+    {
+      "id": "sample",
+      "title": "Illustrative monthly check after launch",
+      "paragraphs": [
+        "Imagine the dealer recorded eight introductions in one month. The salesperson handled six and the principal handled two. Select examples from both roles, one straightforward and one involving an exception if available. Record why you chose them. A sample of the two neatest files selected by the salesperson makes problems hard to find. If a recurring error appears, widen the review to the other affected files or dates.",
+        "In a sampled case the handover note says the customer requested a telephone call, but the confirmation says they will receive an online link. The reviewer asks what the customer was actually told and whether they could continue. They correct the immediate issue through the appropriate contact, update the script if necessary and record who will check the next handover. See [staff responses to a support need](/consumer-duty-motor-dealers) and [who owns the broker’s form](/articles/broker-hosted-form-web-agency-outsourcing-policy) to locate the source of the mismatch.",
+        "Separate discovery from closure. An entry marked “discussed with staff” shows a conversation, not that the problem stopped. Record the action, owner, due date and result of a fresh check. If the same error recurs, consider whether a field, training instruction or supplier agreement is driving it. A [complaints procedure covering both firms](/articles/dealer-complaints-procedure-when-lender-handles-finance) can help identify feedback that never reached the sales log."
+      ]
+    },
+    {
+      "id": "independence",
+      "title": "Handle self-review without inventing staff",
+      "paragraphs": [
+        "A two-person business cannot always provide a completely separate reviewer. Describe the limitation. For example, the owner approves a one-off exception and both staff attended the sale. Retain the evidence, record the conflict and arrange proportionate challenge where the risk warrants it. Identify what a third-party reviewer may access and how findings reach the principal. Outsourcing a check does not make the reviewer the person responsible for the business.",
+        "Link monitoring to the [senior manager’s real authority](/articles/dealer-principal-or-sales-manager-fca-application) and note who covers absence. If the sales manager discovers an unacceptable promotion at closing time, they need an agreed route to stop exposure. Put the escalation decision beside the [website controls](/website-compliance-motor-dealers) and test it during a quiet period. A plan that only works when both staff are present will fail on a day off."
+      ]
+    },
+    {
+      "id": "sample-register",
+      "title": "Complete a monitoring entry all the way to retesting",
+      "paragraphs": [
+        "Here is a worked entry for the first month after a lawful launch. The salesperson handled four introductions, two by telephone and two in the showroom. The principal selects a telephone case and a showroom case. They record the selection reason, the specific evidence inspected and the limit of the check. Two files cannot demonstrate that every customer understood every discussion. They can show whether staff followed the handover in those two situations and expose a question to investigate more widely.",
+        "In the telephone file the dealer promised that the broker would call after lunch. The handover record contains a generic web link and no preferred contact time. The principal first checks whether the customer actually received the promised contact and whether appropriate assistance is needed. They then ask the broker whether the handover form has a usable field for contact preference. If a supplier limitation caused the gap, check the [dealer and broker responsibility agreement](/articles/dealer-lender-compliance-responsibilities) before asking the salesperson to put sensitive information in an improvised text box.",
+        "Next identify what would count as a correction. The form might be changed, the script might stop promising an exact time or a named member of staff might confirm the arrangement with the broker separately. Choose the response that fixes the customer's problem without introducing a worse one. Make the action measurable: “principal will inspect the next two agreed call-backs and check the customer received the promised channel”. A process change alone is not proof of an improved outcome.",
+        "Now imagine the salesperson handled no introductions during a fortnight. A plan requiring five live files weekly would invite invented checks or empty ticks. Record the actual volume, check the online wording and access permissions and use a labelled rehearsal for uncommon risks. The [evidence format for a proposed journey](/articles/show-fca-customer-journey-before-first-finance-deal) and [broker-platform access controls](/articles/broker-platform-dealer-it-questionnaire) provide useful checks even when no deal funds. Avoid using a zero commission entry as proof there were no introductions. The [unpaid referral example](/credit-broking-permission-motor-dealers#referrals-without-commission) shows why those records differ.",
+        "Review management information in proportion to the operation. A percentage based on one customer can be misleading. Record the count and what happened to that person. If one of two buyers using an accessible channel waited longer than promised, write “one of two” and investigate. Do not present a stable trend on two observations. Compare the result with staff capacity in [the resource plan](/articles/adequate-resources-small-dealer) and the commitments in [the lender pack](/articles/lender-compliance-pack-or-dealer-policies).",
+        "Keep one completed monitoring sheet with the [policy-writing part of the application guidance](/fca-application-documents-motor-dealers#guide-section-3) and the blank working version with its owner. When staff or volumes change, amend the sampling plan and explain why. This gives a case officer a practical account of management judgement: how the issue was recognised, who corrected the individual outcome and how the dealership will check whether the same thing happens again."
+      ]
+    },
+    {
+      "id": "review",
+      "title": "What to keep with the application",
+      "paragraphs": [
+        "Submit the actual plan relevant to the business where requested, plus clearly labelled examples of how checks will operate. Explain how the plan changes as transaction volume, staff, providers or products change. Use the [document tracker](/downloads/fca-application-document-tracker.xlsx) to distinguish the current plan from superseded versions. A dated first review point is more credible than a promise to monitor everything continuously.",
+        "Where staff know the checks but have not put them into a usable document, review [009’s support preparing a dealership’s application pack](/fca-authorisation-motor-dealers). Ask for the scope of the drafting and review in writing. The people doing the checks should approve the version they can operate and retain their own record of corrections."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do two people need a separate compliance department?",
+      "answer": "Describe the actual allocation of work and proportionate challenge. A job title alone does not prove the firm has the time, skills or authority to carry out its checks."
+    },
+    {
+      "question": "What do we sample if there are no introductions yet?",
+      "answer": "Rehearse the proposed process using fictional details and retain the test result. Start monitoring actual transactions once it is lawful to operate and the activity begins."
+    },
+    {
+      "question": "Should every finding go straight to the lender?",
+      "answer": "Identify the party responsible and the effect on customers. Escalate relevant issues under the applicable rules and agreement, and retain ownership of the dealership’s own corrective work."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/consumer-duty-motor-dealers"
+    },
+    {
+      "href": "/articles/who-signs-off-dealer-finance-adverts"
+    },
+    {
+      "href": "/articles/dealer-complaints-procedure-when-lender-handles-finance"
+    }
+  ],
+  "published": "2026-11-28",
+  "modified": "2026-11-28",
+  "status": "published"
+}

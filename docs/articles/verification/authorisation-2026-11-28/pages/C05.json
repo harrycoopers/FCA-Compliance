@@ -1,0 +1,595 @@
+{
+  "stableID": "C05",
+  "programmeID": "C05",
+  "route": "/articles/saf-training-or-fca-authorisation",
+  "sourceSha256": "596a317c9ad3869308fa1044aa20de3cd34a5d488adac1f52272d91c943c34e8",
+  "renderedSha256": "e0240160cb9c63e9234e9f0f5c336cb9cde0d8a779f00d090383dc164d76c418",
+  "technicalSha256": "afa5475dbf80b13367f5ecb5b1fdcde704b6779ee265806f5acceaf44b740cdb",
+  "independentEvidence": "../../authorisation-2026-11-28/final-independent-report.json",
+  "captured": "2026-11-28T22:19:08.203357+00:00",
+  "checks": {
+    "metrics": {
+      "words": 1435,
+      "bodyLinks": 21,
+      "uniqueDestinations": 21,
+      "ownedPracticalHelp": 2,
+      "otherOwned": 16,
+      "external": 3,
+      "relatedGuidesArticles": 16,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.financingyourcar.org.uk": 1,
+        "009compliance.com": 18,
+        "www.specialistautomotivefinance.org.uk": 1,
+        "www.fca.org.uk": 1
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "SAF",
+      "primary": 11,
+      "brand": 0
+    },
+    "links": [
+      {
+        "href": "https://www.financingyourcar.org.uk/special-automotive-finance/saf-approved",
+        "anchor": "Finance & Leasing Association’s SAF description",
+        "context": "scheme",
+        "host": "www.financingyourcar.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/documents-to-join-a-lender-panel",
+        "anchor": "lender onboarding documents",
+        "context": "scheme",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.specialistautomotivefinance.org.uk/resources/finance-leasing-association-fla-0.html",
+        "anchor": "FLA’s account of its lender-member accreditation requirement",
+        "context": "scheme",
+        "host": "www.specialistautomotivefinance.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/show-fca-customer-journey-before-first-finance-deal",
+        "anchor": "proposed-customer-journey rehearsal",
+        "context": "scheme",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/consumer-duty-motor-dealers",
+        "anchor": "support scenario for staff",
+        "context": "scheme",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA’s motor dealer activity table",
+        "context": "permission",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/do-motor-dealers-need-fca-authorisation",
+        "anchor": "whether your dealership needs authorisation",
+        "context": "permission",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "anchor": "limited permission or another route",
+        "context": "permission",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/appointed-representative-or-direct-authorisation",
+        "anchor": "appointed representative instead of applying directly",
+        "context": "permission",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-fca-register-entry-check",
+        "anchor": "what your register entry means",
+        "context": "permission",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/advertising-finance-before-fca-authorisation",
+        "anchor": "finance advertising before authorisation",
+        "context": "worked-example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/who-signs-off-dealer-finance-adverts",
+        "anchor": "who can publish the final wording",
+        "context": "worked-example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/website-introductions-staff-completing-finance-forms",
+        "anchor": "what changes when staff complete application fields",
+        "context": "worked-example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+        "anchor": "first lawful finance transaction",
+        "context": "opening-day",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+        "anchor": "dealer group authorisation example",
+        "context": "opening-day",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers#guide-section-5",
+        "anchor": "application steps after submission",
+        "context": "opening-day",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/first-dealer-application-how-many-approved-persons",
+        "anchor": "approved person for the firm’s first application",
+        "context": "opening-day",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+        "anchor": "dealer application tracker",
+        "context": "opening-day",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/fca-application-diy-or-paid-help",
+        "anchor": "in-house and paid-help comparison",
+        "context": "opening-day",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009’s help with the authorisation application",
+        "context": "decide",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "application evidence checklist",
+        "context": "decide",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      }
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 7
+        },
+        "total": 7,
+        "per1000": 4.88
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 4,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 4,
+        "per1000": 2.79
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 1,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 1,
+        "per1000": 0.7
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "SAF training or FCA authorisation: which does our dealership need before offering finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "SAF": {
+        "matches": {
+          "SAF": 11
+        },
+        "total": 11,
+        "per1000": 7.67
+      },
+      "motor dealer": {
+        "matches": {
+          "motor dealer": 1,
+          "motor dealers": 0
+        },
+        "total": 1,
+        "per1000": 0.7
+      },
+      "application assistance": {
+        "matches": {
+          "application assistance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      }
+    },
+    "h1": [
+      "SAF training or FCA authorisation: what does a dealership need before offering finance?"
+    ]
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/advertising-finance-before-fca-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/advertising-finance-before-fca-authorisation",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/appointed-representative-or-direct-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/appointed-representative-or-direct-authorisation",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-fca-register-entry-check",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-fca-register-entry-check",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/documents-to-join-a-lender-panel",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/documents-to-join-a-lender-panel",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/fca-application-diy-or-paid-help",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/fca-application-diy-or-paid-help",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/first-dealer-application-how-many-approved-persons",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/first-dealer-application-how-many-approved-persons",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/show-fca-customer-journey-before-first-finance-deal",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/show-fca-customer-journey-before-first-finance-deal",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/website-introductions-staff-completing-finance-forms",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/website-introductions-staff-completing-finance-forms",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/who-signs-off-dealer-finance-adverts",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/who-signs-off-dealer-finance-adverts",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/consumer-duty-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/consumer-duty-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/do-motor-dealers-need-fca-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/do-motor-dealers-need-fca-authorisation",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "status": 200,
+      "finalURL": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers#guide-section-5",
+      "status": 200,
+      "finalURL": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.financingyourcar.org.uk/special-automotive-finance/saf-approved",
+      "status": 200,
+      "finalURL": "https://www.financingyourcar.org.uk/special-automotive-finance/saf-approved",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.specialistautomotivefinance.org.uk/resources/finance-leasing-association-fla-0.html",
+      "status": 200,
+      "finalURL": "https://www.specialistautomotivefinance.org.uk/resources/finance-leasing-association-fla-0.html",
+      "fragmentFound": true
+    }
+  ],
+  "contentEvidence": "authorisation-2026-11-28/pages/C05.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "SAF training develops staff knowledge.",
+      "technicalSha256": "afa5475dbf80b13367f5ecb5b1fdcde704b6779ee265806f5acceaf44b740cdb",
+      "top": 441,
+      "bottom": 464,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#compare",
+          "targets": 1
+        },
+        {
+          "href": "#scheme",
+          "targets": 1
+        },
+        {
+          "href": "#permission",
+          "targets": 1
+        },
+        {
+          "href": "#worked-example",
+          "targets": 1
+        },
+        {
+          "href": "#opening-day",
+          "targets": 1
+        },
+        {
+          "href": "#decide",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 24,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "SAF training develops staff knowledge.",
+      "technicalSha256": "afa5475dbf80b13367f5ecb5b1fdcde704b6779ee265806f5acceaf44b740cdb",
+      "top": 429,
+      "bottom": 477,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#compare",
+          "targets": 1
+        },
+        {
+          "href": "#scheme",
+          "targets": 1
+        },
+        {
+          "href": "#permission",
+          "targets": 1
+        },
+        {
+          "href": "#worked-example",
+          "targets": 1
+        },
+        {
+          "href": "#opening-day",
+          "targets": 1
+        },
+        {
+          "href": "#decide",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 24,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ],
+  "additionalViewport": {
+    "width": 320,
+    "rootOverflow": 0,
+    "firstSentence": "SAF training develops staff knowledge.",
+    "technicalSha256": "afa5475dbf80b13367f5ecb5b1fdcde704b6779ee265806f5acceaf44b740cdb",
+    "top": 497,
+    "bottom": 544,
+    "duplicateIDs": [],
+    "toc": [
+      {
+        "href": "#compare",
+        "targets": 1
+      },
+      {
+        "href": "#scheme",
+        "targets": 1
+      },
+      {
+        "href": "#permission",
+        "targets": 1
+      },
+      {
+        "href": "#worked-example",
+        "targets": 1
+      },
+      {
+        "href": "#opening-day",
+        "targets": 1
+      },
+      {
+        "href": "#decide",
+        "targets": 1
+      },
+      {
+        "href": "#questions",
+        "targets": 1
+      }
+    ],
+    "linksIntoArticles": 24,
+    "visibleTables": [
+      {
+        "rows": 5,
+        "scrollArea": 284,
+        "container": 284
+      }
+    ]
+  }
+}

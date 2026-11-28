@@ -42,16 +42,44 @@ def main():
     def check(test, message):
         if not test:
             faults.append(message)
-    check(len(sources) == len(rows) == 134, "Source or tracker total differs from 134")
-    categories = Counter(r["category"] for r in rows)
+    original = [r for r in rows if not r.get("programme")]
+    supplement = [r for r in rows if r.get("programme")]
+    check(len(sources) == len(original) == 134, "Original source or tracker total differs from 134")
+    categories = Counter(r["category"] for r in original)
     check(list(categories.values()) == [61, 36, 37], "Original category counts differ")
-    for number, (source, row) in enumerate(zip(sources, rows), 1):
+    for number, (source, row) in enumerate(zip(sources, original), 1):
         sid = row["stable_id"]
         check(sid == f"A{number:03}", f"Unstable ID at position {number}")
         check(source == tuple(row[k] for k in ("category", "subheading", "source_number", "original_title", "planning_tags")),
               f"{sid} source title, printed number, category, group or tags differ")
         for field in ("service_area", "searcher", "dealer_question", "decision", "closest_page", "intended_url", "action", "evidence"):
             check(bool(row.get(field)), f"{sid} has no {field}")
+    evidence = ledger["programmeReviews"]["authorisation-2026-11-28"]["evidence"]
+    programme_review = load(DOCS / "verification" / evidence)
+    reviewed = {p["route"]: p for p in programme_review["pages"]}
+    programme_fault_start = len(faults)
+    expected_ids = ({f"C{i:02}" for i in range(1, 11)} | {f"A{i:02}" for i in range(1, 16)}
+                    | {f"R{i:02}" for i in range(1, 4)})
+    check(len(supplement) == len(expected_ids) and {r["stable_id"] for r in supplement} == expected_ids,
+          "Additional dealer-decision IDs differ from the commissioned 28")
+    check(len(reviewed) == 32, "Additional review must cover all 25 answers and seven discovery edits")
+    for row in supplement:
+        sid, route = row["stable_id"], row["intended_url"]
+        check(all(row.get(k) for k in ("original_title", "decision", "closest_page", "selection_reason")),
+              f"{sid} lacks a question, overlap comparison or decision")
+        if row["outcome"] == "evidence hold":
+            check(sid in programme_review["held"] and route is None and bool(row["hold_reason"]),
+                  f"{sid} lacks a documented hold or has a public route")
+            continue
+        proof = reviewed.get(route, {})
+        check(proof.get("id") == sid and proof.get("title") == row["final_title"],
+              f"{sid} has no independent reading of the expected canonical title")
+        check(proof.get("renderedVersion") == row.get("reviewed_render_sha256")
+              and proof.get("sourceVersion") == source_hash(route), f"{sid} has a stale additional review")
+    for route, proof in reviewed.items():
+        check(proof["sourceVersion"] == source_hash(route) and proof["verdict"] == "accepted",
+              f"Additional programme review of {route} is stale or unaccepted")
+    programme_faults = faults[programme_fault_start:]
     standalone = {r["intended_url"]:r["stable_id"] for r in rows if r["action"] == "Create standalone article"}
     check(len(standalone) == sum(r["action"] == "Create standalone article" for r in rows), "Two standalone rows claim the same canonical")
     published = {"/articles/" + p.stem for p in (ROOT / "config/articles").glob("*.json") if load(p).get("status") == "published"}
@@ -61,7 +89,7 @@ def main():
     check(not published - standalone.keys(), "A published article has no standalone owner")
     mapped_guides = {r["intended_url"] for r in rows if r["action"] == "Improve the existing guide"}
     guide_plan = load(DOCS / "batches/mapped-guides-plan.json")["guides"]
-    guide_routes = {"/" + slug for slug in guide_plan}
+    guide_routes = {"/" + slug for slug in guide_plan} | {route for route in reviewed if not route.startswith("/articles/")}
     check(not mapped_guides - guide_routes, "A mapped guide has no review plan")
     observed_guides = {route for route, guide in load(ROOT / "config/guide-content.json").items() if guide.get("organisationByline")}
     if args.final:
@@ -132,7 +160,8 @@ def main():
         check(len(mapped) == len(answered), "One or more mapped decisions lack current independent evidence")
         check(published == set(standalone), "Unimplemented standalone owners remain")
         check(set(accepted) == target_routes, "Missing final reviews: " + ", ".join(sorted(target_routes - set(accepted))))
-    report = {"checkedUtc": datetime.now(timezone.utc).isoformat(), "finalMode": args.final, "sourceCount": len(sources),
+    report = {"checkedUtc": datetime.now(timezone.utc).isoformat(), "finalMode": args.final, "sourceCount": len(rows),
+              "originalSourceCount": len(sources), "additionalSourceCount": len(supplement), "additionalReviewErrors": programme_faults,
               "firstSixPreserved": all(standalone.get(route) == sid and route in published for route, sid in first_six.items()),
               "categories": categories, "reviewedStandalone": len(set(accepted) & published),
               "reviewedExistingGuides": len(set(accepted) & guide_routes), "uniqueRenderedPages": len(target_routes),

@@ -1,0 +1,557 @@
+{
+  "stableID": "A05",
+  "programmeID": "A05",
+  "route": "/articles/two-person-dealer-compliance-monitoring-plan",
+  "sourceSha256": "7a961b31db14fa255ca045550970d6b639254fd755c515ff378317662bf40128",
+  "renderedSha256": "56399b2b78925b8ecdcb43e7a188aabec5dc6394f38734be4f6cefe701dce36b",
+  "technicalSha256": "e2bef53431b97c087577865d1d30d4f7df417e7f34bf151688a7da02a09effc7",
+  "independentEvidence": "../../authorisation-2026-11-28/final-independent-report.json",
+  "captured": "2026-11-28T22:19:10.103539+00:00",
+  "checks": {
+    "metrics": {
+      "words": 1542,
+      "bodyLinks": 19,
+      "uniqueDestinations": 18,
+      "ownedPracticalHelp": 3,
+      "otherOwned": 14,
+      "external": 2,
+      "relatedGuidesArticles": 15,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 2,
+        "009compliance.com": 17
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "monitoring",
+      "primary": 6,
+      "brand": 0
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+        "anchor": "FCA’s supporting-material guidance",
+        "context": "working-plan",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "motor dealer application documents",
+        "context": "scope",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/correspondence/consumer-duty-letter-credit-brokers.pdf",
+        "anchor": "FCA’s Consumer Duty letter to credit brokers",
+        "context": "scope",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/who-signs-off-dealer-finance-adverts",
+        "anchor": "who can amend or withdraw an advert",
+        "context": "scope",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/show-fca-customer-journey-before-first-finance-deal",
+        "anchor": "worked customer journey before first trade",
+        "context": "scope",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/consumer-duty-motor-dealers",
+        "anchor": "staff responses to a support need",
+        "context": "sample",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/broker-hosted-form-web-agency-outsourcing-policy",
+        "anchor": "who owns the broker’s form",
+        "context": "sample",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-complaints-procedure-when-lender-handles-finance",
+        "anchor": "complaints procedure covering both firms",
+        "context": "sample",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-principal-or-sales-manager-fca-application",
+        "anchor": "senior manager’s real authority",
+        "context": "independence",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "website controls",
+        "context": "independence",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-lender-compliance-responsibilities",
+        "anchor": "dealer and broker responsibility agreement",
+        "context": "sample-register",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/show-fca-customer-journey-before-first-finance-deal",
+        "anchor": "evidence format for a proposed journey",
+        "context": "sample-register",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/broker-platform-dealer-it-questionnaire",
+        "anchor": "broker-platform access controls",
+        "context": "sample-register",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/credit-broking-permission-motor-dealers#referrals-without-commission",
+        "anchor": "unpaid referral example",
+        "context": "sample-register",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/adequate-resources-small-dealer",
+        "anchor": "the resource plan",
+        "context": "sample-register",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/lender-compliance-pack-or-dealer-policies",
+        "anchor": "the lender pack",
+        "context": "sample-register",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers#guide-section-3",
+        "anchor": "policy-writing part of the application guidance",
+        "context": "sample-register",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+        "anchor": "document tracker",
+        "context": "review",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009’s support preparing a dealership’s application pack",
+        "context": "review",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 3
+        },
+        "total": 3,
+        "per1000": 1.95
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "What should a two-person dealership put in its FCA compliance monitoring plan": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "monitoring": {
+        "matches": {
+          "monitoring": 6
+        },
+        "total": 6,
+        "per1000": 3.89
+      },
+      "motor dealer": {
+        "matches": {
+          "motor dealer": 1,
+          "motor dealers": 0
+        },
+        "total": 1,
+        "per1000": 0.65
+      },
+      "application assistance": {
+        "matches": {
+          "application assistance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      }
+    },
+    "h1": [
+      "What should a two-person motor dealership put in its FCA compliance monitoring plan?"
+    ]
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/adequate-resources-small-dealer",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/adequate-resources-small-dealer",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/broker-hosted-form-web-agency-outsourcing-policy",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/broker-hosted-form-web-agency-outsourcing-policy",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/broker-platform-dealer-it-questionnaire",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/broker-platform-dealer-it-questionnaire",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-complaints-procedure-when-lender-handles-finance",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-complaints-procedure-when-lender-handles-finance",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-lender-compliance-responsibilities",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-lender-compliance-responsibilities",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-principal-or-sales-manager-fca-application",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-principal-or-sales-manager-fca-application",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/lender-compliance-pack-or-dealer-policies",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/lender-compliance-pack-or-dealer-policies",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/show-fca-customer-journey-before-first-finance-deal",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/show-fca-customer-journey-before-first-finance-deal",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/who-signs-off-dealer-finance-adverts",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/who-signs-off-dealer-finance-adverts",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/consumer-duty-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/consumer-duty-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/credit-broking-permission-motor-dealers#referrals-without-commission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "status": 200,
+      "finalURL": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers#guide-section-3",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/website-compliance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/website-compliance-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/correspondence/consumer-duty-letter-credit-brokers.pdf",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/correspondence/consumer-duty-letter-credit-brokers.pdf",
+      "fragmentFound": true
+    }
+  ],
+  "contentEvidence": "authorisation-2026-11-28/pages/A05.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Choose the points where your dealership can harm a customer and give each a check, owner, frequency and follow-up.",
+      "technicalSha256": "e2bef53431b97c087577865d1d30d4f7df417e7f34bf151688a7da02a09effc7",
+      "top": 441,
+      "bottom": 494,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#working-plan",
+          "targets": 1
+        },
+        {
+          "href": "#scope",
+          "targets": 1
+        },
+        {
+          "href": "#sample",
+          "targets": 1
+        },
+        {
+          "href": "#independence",
+          "targets": 1
+        },
+        {
+          "href": "#sample-register",
+          "targets": 1
+        },
+        {
+          "href": "#review",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 22,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Choose the points where your dealership can harm a customer and give each a check, owner, frequency and follow-up.",
+      "technicalSha256": "e2bef53431b97c087577865d1d30d4f7df417e7f34bf151688a7da02a09effc7",
+      "top": 429,
+      "bottom": 532,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#working-plan",
+          "targets": 1
+        },
+        {
+          "href": "#scope",
+          "targets": 1
+        },
+        {
+          "href": "#sample",
+          "targets": 1
+        },
+        {
+          "href": "#independence",
+          "targets": 1
+        },
+        {
+          "href": "#sample-register",
+          "targets": 1
+        },
+        {
+          "href": "#review",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 22,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ],
+  "additionalViewport": {
+    "width": 320,
+    "rootOverflow": 0,
+    "firstSentence": "Choose the points where your dealership can harm a customer and give each a check, owner, frequency and follow-up.",
+    "technicalSha256": "e2bef53431b97c087577865d1d30d4f7df417e7f34bf151688a7da02a09effc7",
+    "top": 497,
+    "bottom": 627,
+    "duplicateIDs": [],
+    "toc": [
+      {
+        "href": "#working-plan",
+        "targets": 1
+      },
+      {
+        "href": "#scope",
+        "targets": 1
+      },
+      {
+        "href": "#sample",
+        "targets": 1
+      },
+      {
+        "href": "#independence",
+        "targets": 1
+      },
+      {
+        "href": "#sample-register",
+        "targets": 1
+      },
+      {
+        "href": "#review",
+        "targets": 1
+      },
+      {
+        "href": "#questions",
+        "targets": 1
+      }
+    ],
+    "linksIntoArticles": 22,
+    "visibleTables": [
+      {
+        "rows": 5,
+        "scrollArea": 284,
+        "container": 284
+      }
+    ]
+  }
+}

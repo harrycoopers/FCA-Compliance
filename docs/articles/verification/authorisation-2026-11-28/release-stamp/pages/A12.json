@@ -1,0 +1,519 @@
+{
+  "stableID": "A12",
+  "programmeID": "A12",
+  "route": "/articles/closed-employer-fca-employment-history-references",
+  "sourceSha256": "cd81a75a4c043f3675a7b3385806059c4c883d05f79a1d9a865a39664c7cd631",
+  "renderedSha256": "53d69e45403776d1f2746b7aa710c37a32fd9ee84c1a6127c69e9fd61bd66ae6",
+  "technicalSha256": "a797df15b0b65cf2439ec271ca459109682032a6d77cd868f745974313de7817",
+  "independentEvidence": "../independent-date-review.json",
+  "captured": "2026-11-28T22:58:27.693972+00:00",
+  "checks": {
+    "metrics": {
+      "words": 1452,
+      "bodyLinks": 17,
+      "uniqueDestinations": 16,
+      "ownedPracticalHelp": 3,
+      "otherOwned": 10,
+      "external": 4,
+      "relatedGuidesArticles": 11,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 1,
+        "handbook.fca.org.uk": 2,
+        "www.gov.uk": 1,
+        "009compliance.com": 13
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "reference",
+      "primary": 25,
+      "brand": 0
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/senior-management-functions/how-apply",
+        "anchor": "FCA’s senior management application guidance",
+        "context": "separate",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sysc22/sysc22s2",
+        "anchor": "SYSC 22 reference rules",
+        "context": "separate",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.gov.uk/get-information-about-a-company",
+        "anchor": "GOV.UK company information service",
+        "context": "timetable",
+        "host": "www.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/first-dealer-application-how-many-approved-persons",
+        "anchor": "function the candidate will hold",
+        "context": "timetable",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-principal-or-sales-manager-fca-application",
+        "anchor": "what authority the dealership will give them",
+        "context": "timetable",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sysc22/sysc22s7",
+        "anchor": "Handbook guidance on regulatory references",
+        "context": "reasonable-steps",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/criminal-record-checks-dealer-application",
+        "anchor": "criminal record checks",
+        "context": "reasonable-steps",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-application-previous-trading-name",
+        "anchor": "the previous trading name application example",
+        "context": "build-a-chronology",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+        "anchor": "group entity example",
+        "context": "build-a-chronology",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-principal-or-sales-manager-fca-application",
+        "anchor": "senior manager’s assessment",
+        "context": "build-a-chronology",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-fca-connect-access-and-submission",
+        "anchor": "person submitting through Connect",
+        "context": "build-a-chronology",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/incomplete-fca-dealer-application",
+        "anchor": "request for further information",
+        "context": "build-a-chronology",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers#guide-section-3",
+        "anchor": "the individual form stage",
+        "context": "build-a-chronology",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers#guide-section-4",
+        "anchor": "the final evidence check",
+        "context": "build-a-chronology",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "the application pack",
+        "context": "worked-example",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+        "anchor": "application tracker",
+        "context": "worked-example",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009’s administrative support for FCA applicants",
+        "context": "worked-example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 5
+        },
+        "total": 5,
+        "per1000": 3.44
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "My previous employer has closed. How do I prepare the employment history and references for my FCA application": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "reference": {
+        "matches": {
+          "reference": 18,
+          "references": 7
+        },
+        "total": 25,
+        "per1000": 17.22
+      },
+      "motor dealer": {
+        "matches": {
+          "motor dealer": 0,
+          "motor dealers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "application assistance": {
+        "matches": {
+          "application assistance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      }
+    },
+    "h1": [
+      "My previous employer closed. How do I prepare employment history and references for an FCA application?"
+    ]
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/criminal-record-checks-dealer-application",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/criminal-record-checks-dealer-application",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-application-previous-trading-name",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-application-previous-trading-name",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-fca-connect-access-and-submission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-fca-connect-access-and-submission",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-principal-or-sales-manager-fca-application",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-principal-or-sales-manager-fca-application",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/first-dealer-application-how-many-approved-persons",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/first-dealer-application-how-many-approved-persons",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/incomplete-fca-dealer-application",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/incomplete-fca-dealer-application",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "status": 200,
+      "finalURL": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers#guide-section-4",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers#guide-section-3",
+      "status": 200,
+      "finalURL": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sysc22/sysc22s2",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sysc22/sysc22s2",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sysc22/sysc22s7",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sysc22/sysc22s7",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/senior-management-functions/how-apply",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/senior-management-functions/how-apply",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.gov.uk/get-information-about-a-company",
+      "status": 200,
+      "finalURL": "https://www.gov.uk/get-information-about-a-company",
+      "fragmentFound": true
+    }
+  ],
+  "contentEvidence": "authorisation-2026-11-28/release-stamp/pages/A12.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Include the closed employer in the candidate’s history and explain any gaps.",
+      "technicalSha256": "a797df15b0b65cf2439ec271ca459109682032a6d77cd868f745974313de7817",
+      "top": 500,
+      "bottom": 523,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#separate",
+          "targets": 1
+        },
+        {
+          "href": "#timetable",
+          "targets": 1
+        },
+        {
+          "href": "#reasonable-steps",
+          "targets": 1
+        },
+        {
+          "href": "#build-a-chronology",
+          "targets": 1
+        },
+        {
+          "href": "#worked-example",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 20,
+      "visibleTables": [
+        {
+          "rows": 6,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Include the closed employer in the candidate’s history and explain any gaps.",
+      "technicalSha256": "a797df15b0b65cf2439ec271ca459109682032a6d77cd868f745974313de7817",
+      "top": 463,
+      "bottom": 538,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#separate",
+          "targets": 1
+        },
+        {
+          "href": "#timetable",
+          "targets": 1
+        },
+        {
+          "href": "#reasonable-steps",
+          "targets": 1
+        },
+        {
+          "href": "#build-a-chronology",
+          "targets": 1
+        },
+        {
+          "href": "#worked-example",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 20,
+      "visibleTables": [
+        {
+          "rows": 6,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ],
+  "additionalViewport": {
+    "width": 320,
+    "rootOverflow": 0,
+    "firstSentence": "Include the closed employer in the candidate’s history and explain any gaps.",
+    "technicalSha256": "a797df15b0b65cf2439ec271ca459109682032a6d77cd868f745974313de7817",
+    "top": 565,
+    "bottom": 667,
+    "duplicateIDs": [],
+    "toc": [
+      {
+        "href": "#separate",
+        "targets": 1
+      },
+      {
+        "href": "#timetable",
+        "targets": 1
+      },
+      {
+        "href": "#reasonable-steps",
+        "targets": 1
+      },
+      {
+        "href": "#build-a-chronology",
+        "targets": 1
+      },
+      {
+        "href": "#worked-example",
+        "targets": 1
+      },
+      {
+        "href": "#questions",
+        "targets": 1
+      }
+    ],
+    "linksIntoArticles": 20,
+    "visibleTables": [
+      {
+        "rows": 6,
+        "scrollArea": 284,
+        "container": 284
+      }
+    ]
+  },
+  "sourceAndLinkChecksFrom": "authorisation-2026-11-28/pages/A12.json"
+}

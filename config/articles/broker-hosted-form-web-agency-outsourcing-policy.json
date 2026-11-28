@@ -1,0 +1,118 @@
+{
+  "group": "authorisation",
+  "title": "Our broker hosts the finance form and our agency runs the website. What goes in the outsourcing policy?",
+  "metaTitle": "Dealer outsourcing policy for broker forms and web agencies",
+  "description": "Map the dealer, website agency and broker separately. Record who owns each control, how the dealer checks it and what happens if the form fails.",
+  "opening": "Describe each firm’s actual job and what happens when its service fails. The web agency may perform work the dealer would otherwise do itself, while the broker may carry on its own regulated business as well as supplying technology. Classify each activity separately and explain how the dealership retains oversight of its own customer journey.",
+  "sections": [
+    {
+      "id": "map",
+      "title": "Split one web page into the services behind it",
+      "paragraphs": [
+        "The [FCA’s outsourcing guidance](https://www.fca.org.uk/firms/outsourcing-and-operational-resilience) distinguishes outsourcing from other third-party provision and explains that the firm remains accountable for its own responsibilities. The detailed rules depend on the firm and function. Buying a service from another business does not automatically make every activity outsourcing, or make every operational resilience rule applicable to a small credit broker. Start with what each supplier actually does."
+      ],
+      "table": {
+        "caption": "Illustrative supplier register for a dealer with an embedded form",
+        "columns": [
+          "Supplier or function",
+          "Responsibility",
+          "Evidence to retain",
+          "Failure to rehearse"
+        ],
+        "rows": [
+          [
+            "Dealer website, managed by web agency",
+            "Dealer decides the public wording and gives the agency defined publishing access.",
+            "Contract, edit permissions, sign-off record and current page capture.",
+            "An agency update sends buyers to an old finance form."
+          ],
+          [
+            "Hosted enquiry form, supplied by broker",
+            "Confirm who chooses the fields, receives the data and responds.",
+            "Data-flow diagram, service terms, support contact and dealer access limits.",
+            "Form completes but the broker receives no enquiry."
+          ],
+          [
+            "Broker’s finance work",
+            "Identify where the broker starts acting in its own right and which customer communications it owns.",
+            "Handover wording, broker acknowledgment and allocation of complaint issues.",
+            "A buyer contacts the dealer about something said by the broker."
+          ],
+          [
+            "Dealer oversight",
+            "Name the manager able to stop introductions and communicate with customers.",
+            "Monitoring log, deputy, escalation route and exit arrangements.",
+            "Both suppliers assume the other has told the dealer about an incident."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "documents",
+      "title": "What belongs in the application policy?",
+      "paragraphs": [
+        "Use the relevant motor dealer section of the [FCA supporting-material guidance](https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance). Identify the arrangements on which the business depends and explain why each is classified as it is. Write down the customer-facing function, who ordinarily performs it, what has been delegated and what the other party does independently. A statement that “all IT is outsourced” misses the dealer’s staff laptops, email, access administration and decisions about website content.",
+        "Arrange a demonstration with both suppliers. Follow one fictional lead and record the point where the domain, branding, privacy explanation or contact changes. Can a buyer tell who is asking for details and why? The [customer journey evidence example](/articles/show-fca-customer-journey-before-first-finance-deal) and [dealer website checks](/website-compliance-motor-dealers) help identify these handovers. The [dealer IT questionnaire](/articles/broker-platform-dealer-it-questionnaire) needs corroborating evidence for the same arrangement, but it is a different document from the outsourcing policy.",
+        "Check subcontracting and change notification in the actual contracts. If the broker changes its hosting provider, does the dealer need to know, and who reviews the practical impact on its own service? Describe what the contract really provides. A wish for immediate notification is different from an agreed timescale. Where a term is unclear, mark it open and ask the provider in writing before making a promise to customers."
+      ]
+    },
+    {
+      "id": "incident",
+      "title": "Illustrative Friday afternoon form failure",
+      "paragraphs": [
+        "Several customers call to ask why nobody has contacted them. The agency can see the form on the site. The broker says it received no leads. The dealer pauses the affected link and provides an agreed customer contact route. It records when the problem began, which step failed, the potential customer impact and who will check recovery. It does not ask staff to collect sensitive finance details in a personal messaging account to clear the queue.",
+        "Use the example to test which information is available from each firm. Does the agency retain a change record? Can the broker confirm receipt using a test identifier without exposing unrelated personal data? Who can tell the business whether genuine submissions were affected? Distinguish a service outage from an incident requiring separate regulatory or data-protection assessment. Assign someone to assess the facts with appropriate advice.",
+        "The team should also rehearse a support request while the service works. A customer who cannot use the embedded form may need a different channel. Agree [what the salesperson can offer](/consumer-duty-motor-dealers), [when assisted form filling changes the process](/articles/website-introductions-staff-completing-finance-forms) and how the broker accepts a handover. Include those boundaries in the dealer’s instructions and monitoring plan."
+      ]
+    },
+    {
+      "id": "supplier-exit",
+      "title": "What the dealer needs if the broker or the agency leaves",
+      "paragraphs": [
+        "Write two exit notes rather than treating all digital work as one arrangement. If the web agency leaves, who controls the dealer’s domain, website content, advertising accounts, backups and ability to disable the form? If the broker leaves, what happens to incomplete applications, records needed for past customer enquiries and customers who believe they have already requested a callback? The same page can keep loading normally while either arrangement has stopped working.",
+        "For an illustrative agency handover, the outgoing agency has always used its own account to publish vehicle pages. The dealer owns the domain but has no documented process to reach the hosting provider outside office hours. Identify what the agency can return, where the dealer will receive it securely and how to test that its own authorised user can remove an outdated finance promotion. Match that handover with [the finance advert withdrawal procedure](/articles/who-signs-off-dealer-finance-adverts) and [the website permissions check](/website-compliance-motor-dealers). Retaining a copy of the contract is less useful than actually testing the access the contract promises.",
+        "For a broker change, record the point at which the business will stop sending new introductions to the outgoing firm. Ask whether partially completed requests can be continued, how the customer will be told and where subsequent complaints should go. Do not simply redirect every open case to the replacement broker. The [change of broker with live deals](/articles/switch-finance-broker-live-deals) involves customer communication, confidentiality, contractual arrangements and the status of the new party. An e-commerce redirect solves none of those by itself.",
+        "Add a genuine test to the policy. Imagine the broker is available but the dealer agency is not, then reverse their availability. In each case ask who can recognise the failure, contact a decision maker and stop further customer harm. If the answer relies on using a shared personal password, revisit [the dealer IT control evidence](/articles/broker-platform-dealer-it-questionnaire). If the fallback requires a salesperson to advise on a product, revisit [who conducts the finance conversation](/articles/dealer-or-broker-finance-conversations) before promising that fallback to buyers.",
+        "Explain the distinction between the supplier’s assurance and the dealer’s own test in the application. “Provider says they keep backups” is one fact. “Dealer retrieved its current approved script and made the contact route available at the showroom during a simulated outage” is a different fact. Identify both in the [policy and procedures checklist](/fca-application-documents-motor-dealers#guide-section-3). The [application document tracker](/downloads/fca-application-document-tracker.xlsx) can record the provider’s version and the date the dealer tested its own fallback without storing individual customer records.",
+        "On renewal, ask what has changed in the partner’s service, subcontractors, data access and route for incident notifications. Tie the answer to the [provider agreement review](/articles/dealer-broker-and-lender-agreement-checklist) and the dealer’s actual volume and channels. A small firm can keep the register short if it makes these dependencies and decisions visible; it does not need a generic policy listing controls no one at the business can carry out."
+      ]
+    },
+    {
+      "id": "oversight",
+      "title": "Decide how to challenge the suppliers",
+      "paragraphs": [
+        "Record a service owner and cover for absence. Under a proportionate [monitoring plan](/articles/two-person-dealer-compliance-monitoring-plan), periodically test the route from the dealer’s website to the broker’s acknowledgement and review relevant complaints. A provider’s assurance certificate can be evidence about its environment. It does not show that your dealership used the correct link or removed access after an employee left.",
+        "Check the [broker agreement](/articles/dealer-broker-and-lender-agreement-checklist) against the policy. Specify how the arrangement can end, how information will be retrieved or securely deleted as appropriate, and who can disable or replace the form. Walk through a [change of broker with live enquiries](/articles/switch-finance-broker-live-deals). Preserve necessary access and communications for cases already in progress.",
+        "For an application, bring the supplier list, contracts and tested flow together. If you need [help organising supplier and oversight evidence for the FCA application](/fca-authorisation-motor-dealers), agree who will obtain missing confirmations and who will sign off the dealer’s own controls. The final policy should explain on one reading what the dealer, agency and broker will do when the customer needs help."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do we need to call the broker’s entire business outsourcing?",
+      "answer": "No. Describe the actual service and distinguish functions performed on your behalf from the broker’s own regulated work. Record why you reached your classification."
+    },
+    {
+      "question": "What if the agency cannot promise immediate fixes?",
+      "answer": "Record the agreed support arrangements and decide how the dealer will detect a problem, stop the affected journey and help customers while waiting."
+    },
+    {
+      "question": "Can the broker’s diagram go straight into our policy?",
+      "answer": "Use it for the systems it actually covers. Add your own website, staff access, customer communications and escalation before relying on it as the dealer’s map."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/broker-platform-dealer-it-questionnaire"
+    },
+    {
+      "href": "/articles/who-signs-off-dealer-finance-adverts"
+    },
+    {
+      "href": "/articles/show-fca-customer-journey-before-first-finance-deal"
+    }
+  ],
+  "published": "2026-11-28",
+  "modified": "2026-11-28",
+  "status": "published"
+}

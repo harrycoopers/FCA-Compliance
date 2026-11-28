@@ -214,6 +214,103 @@
           "reviewedAfter": "350603843ffc2a648366b7011bab3debb0f35467d2cf72804d553d51807e5110"
         }
       ]
+    },
+    "/credit-broking-permission-motor-dealers": {
+      "topics": [
+        "C10"
+      ],
+      "sources": [
+        "https://www.legislation.gov.uk/uksi/2001/544/article/36A",
+        "https://www.legislation.gov.uk/uksi/2001/544/article/36C"
+      ],
+      "changes": [
+        {
+          "path": [
+            "modified"
+          ],
+          "reviewedAfter": "350603843ffc2a648366b7011bab3debb0f35467d2cf72804d553d51807e5110",
+          "before": "2026-11-21"
+        },
+        {
+          "path": [
+            "organisationByline"
+          ],
+          "reviewedAfter": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+        },
+        {
+          "path": [
+            "sections",
+            0
+          ],
+          "reviewedAfter": "cf6d045c52d1a38574f938d732a2f9e7ec9c654288395c61029d57c8c93d44fe"
+        },
+        {
+          "path": [
+            "faqs",
+            4
+          ],
+          "reviewedAfter": "e6792e20888478301b65c63854ae5100cf6960494d4247a37b01458242d73257"
+        },
+        {
+          "path": [
+            "sources",
+            6
+          ],
+          "reviewedAfter": "16a2537b54fd6e18ccced4fca4d1deac8388d00e1c2c0b24527caab45b590f70"
+        }
+      ]
+    },
+    "/consumer-duty-motor-dealers": {
+      "topics": [
+        "A06"
+      ],
+      "sources": [
+        "https://www.fca.org.uk/publications/finalised-guidance/guidance-firms-fair-treatment-vulnerable-customers",
+        "https://www.fca.org.uk/publication/correspondence/consumer-duty-letter-credit-brokers.pdf"
+      ],
+      "changes": [
+        {
+          "path": [
+            "modified"
+          ],
+          "reviewedAfter": "350603843ffc2a648366b7011bab3debb0f35467d2cf72804d553d51807e5110",
+          "before": "2026-11-02"
+        },
+        {
+          "path": [
+            "organisationByline"
+          ],
+          "reviewedAfter": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+        },
+        {
+          "path": [
+            "sections",
+            4
+          ],
+          "reviewedAfter": "d2078f79871d449d29411c96618f81f9175675ea429c763d123674bc4576b29c"
+        },
+        {
+          "path": [
+            "faqs",
+            3
+          ],
+          "reviewedAfter": "ee93063fc0af040e7489ec6437d32395df9a6336e74effee564a41080330a395"
+        },
+        {
+          "path": [
+            "sources",
+            3
+          ],
+          "reviewedAfter": "3e0a219302e2910a8f72acfa23a46ee3475872b4854637bd31f068171cca4105"
+        },
+        {
+          "path": [
+            "sources",
+            4
+          ],
+          "reviewedAfter": "4f021dd40feabcd22aba14a5097f33bc34c1f12dce8b70f8a26a9883dee87a63"
+        }
+      ]
     }
   }
 }

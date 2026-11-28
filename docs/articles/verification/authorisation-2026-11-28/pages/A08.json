@@ -1,0 +1,566 @@
+{
+  "stableID": "A08",
+  "programmeID": "A08",
+  "route": "/articles/who-signs-off-dealer-finance-adverts",
+  "sourceSha256": "ed8f5d866213f7c60841361593abbd6d4605963707616d018c65f5ae94c1b7b4",
+  "renderedSha256": "b48ab6e9eb62e90778efee48af38aeba524f0b9e5be3d5095025d1b4a3911c86",
+  "technicalSha256": "fe616072224fea43952b0f94d7afc2cebb126950c6aefc5fcc72a805452b3d5b",
+  "independentEvidence": "../../authorisation-2026-11-28/final-independent-report.json",
+  "captured": "2026-11-28T22:19:10.628841+00:00",
+  "checks": {
+    "metrics": {
+      "words": 1430,
+      "bodyLinks": 21,
+      "uniqueDestinations": 18,
+      "ownedPracticalHelp": 3,
+      "otherOwned": 15,
+      "external": 3,
+      "relatedGuidesArticles": 16,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.legislation.gov.uk": 1,
+        "www.fca.org.uk": 1,
+        "handbook.fca.org.uk": 1,
+        "009compliance.com": 18
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "finance advert",
+      "primary": 1,
+      "brand": 0
+    },
+    "links": [
+      {
+        "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/21",
+        "anchor": "Section 21 of FSMA",
+        "context": "responsibility",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/financial-promotions-adverts",
+        "anchor": "FCA’s financial promotion guidance",
+        "context": "responsibility",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/conc3",
+        "anchor": "consumer credit financial promotion rules",
+        "context": "channel",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/broker-hosted-form-web-agency-outsourcing-policy",
+        "anchor": "outsourcing policy for the web agency",
+        "context": "channel",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "the website compliance checks",
+        "context": "channel",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/lender-compliance-pack-or-dealer-policies",
+        "anchor": "what a lender’s compliance pack covers",
+        "context": "channel",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/advertising-finance-before-fca-authorisation",
+        "anchor": "still applying for authorisation",
+        "context": "live-example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/show-fca-customer-journey-before-first-finance-deal",
+        "anchor": "a proposed first customer journey",
+        "context": "live-example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/monthly-finance-prices-on-autotrader",
+        "anchor": "Monthly price examples on listings",
+        "context": "live-example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-funded-or-lender-funded-quoting",
+        "anchor": "dealer and lender quoting comparison",
+        "context": "withdrawal-test",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/lender-changes-product-during-fca-application",
+        "anchor": "product or agreement change record",
+        "context": "withdrawal-test",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers#guide-section-3",
+        "anchor": "relevant dealer policy",
+        "context": "withdrawal-test",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/consumer-duty-motor-dealers",
+        "anchor": "Consumer Duty guide",
+        "context": "withdrawal-test",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-complaints-procedure-when-lender-handles-finance",
+        "anchor": "dealer complaints procedure",
+        "context": "withdrawal-test",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/two-person-dealer-compliance-monitoring-plan",
+        "anchor": "the two-person monitoring plan",
+        "context": "withdrawal-test",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+        "anchor": "application evidence tracker",
+        "context": "withdrawal-test",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/show-fca-customer-journey-before-first-finance-deal",
+        "anchor": "dealer’s proposed online and telephone journey",
+        "context": "withdrawal-test",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/two-person-dealer-compliance-monitoring-plan",
+        "anchor": "the dealership’s compliance monitoring plan",
+        "context": "controls",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-funded-or-lender-funded-quoting",
+        "anchor": "broker-hosted calculator",
+        "context": "controls",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009’s help preparing dealer application policies",
+        "context": "controls",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "FCA application evidence",
+        "context": "controls",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      }
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 3
+        },
+        "total": 3,
+        "per1000": 2.1
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Who signs off our finance adverts when the website agency and sales staff can both publish them": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance advert": {
+        "matches": {
+          "finance advert": 0,
+          "finance adverts": 1
+        },
+        "total": 1,
+        "per1000": 0.7
+      },
+      "motor dealer": {
+        "matches": {
+          "motor dealer": 0,
+          "motor dealers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "application assistance": {
+        "matches": {
+          "application assistance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      }
+    },
+    "h1": [
+      "Who signs off finance adverts when the web agency and dealership staff can both publish?"
+    ]
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/advertising-finance-before-fca-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/advertising-finance-before-fca-authorisation",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/broker-hosted-form-web-agency-outsourcing-policy",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/broker-hosted-form-web-agency-outsourcing-policy",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-complaints-procedure-when-lender-handles-finance",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-complaints-procedure-when-lender-handles-finance",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-funded-or-lender-funded-quoting",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-funded-or-lender-funded-quoting",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/lender-changes-product-during-fca-application",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/lender-changes-product-during-fca-application",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/lender-compliance-pack-or-dealer-policies",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/lender-compliance-pack-or-dealer-policies",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/monthly-finance-prices-on-autotrader",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/monthly-finance-prices-on-autotrader",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/show-fca-customer-journey-before-first-finance-deal",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/show-fca-customer-journey-before-first-finance-deal",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/two-person-dealer-compliance-monitoring-plan",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/two-person-dealer-compliance-monitoring-plan",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/consumer-duty-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/consumer-duty-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "status": 200,
+      "finalURL": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers#guide-section-3",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/website-compliance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/website-compliance-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/conc3",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/conc3",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/financial-promotions-adverts",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/financial-promotions-adverts",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/ukpga/2000/8/section/21",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/ukpga/2000/8/section/21",
+      "fragmentFound": true
+    }
+  ],
+  "contentEvidence": "authorisation-2026-11-28/pages/A08.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Give one accountable dealer role control of the agreed sign-off process and restrict who can publish or change finance material.",
+      "technicalSha256": "fe616072224fea43952b0f94d7afc2cebb126950c6aefc5fcc72a805452b3d5b",
+      "top": 441,
+      "bottom": 494,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#responsibility",
+          "targets": 1
+        },
+        {
+          "href": "#channel",
+          "targets": 1
+        },
+        {
+          "href": "#live-example",
+          "targets": 1
+        },
+        {
+          "href": "#withdrawal-test",
+          "targets": 1
+        },
+        {
+          "href": "#controls",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 24,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Give one accountable dealer role control of the agreed sign-off process and restrict who can publish or change finance material.",
+      "technicalSha256": "fe616072224fea43952b0f94d7afc2cebb126950c6aefc5fcc72a805452b3d5b",
+      "top": 463,
+      "bottom": 566,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#responsibility",
+          "targets": 1
+        },
+        {
+          "href": "#channel",
+          "targets": 1
+        },
+        {
+          "href": "#live-example",
+          "targets": 1
+        },
+        {
+          "href": "#withdrawal-test",
+          "targets": 1
+        },
+        {
+          "href": "#controls",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 24,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ],
+  "additionalViewport": {
+    "width": 320,
+    "rootOverflow": 0,
+    "firstSentence": "Give one accountable dealer role control of the agreed sign-off process and restrict who can publish or change finance material.",
+    "technicalSha256": "fe616072224fea43952b0f94d7afc2cebb126950c6aefc5fcc72a805452b3d5b",
+    "top": 497,
+    "bottom": 655,
+    "duplicateIDs": [],
+    "toc": [
+      {
+        "href": "#responsibility",
+        "targets": 1
+      },
+      {
+        "href": "#channel",
+        "targets": 1
+      },
+      {
+        "href": "#live-example",
+        "targets": 1
+      },
+      {
+        "href": "#withdrawal-test",
+        "targets": 1
+      },
+      {
+        "href": "#controls",
+        "targets": 1
+      },
+      {
+        "href": "#questions",
+        "targets": 1
+      }
+    ],
+    "linksIntoArticles": 24,
+    "visibleTables": [
+      {
+        "rows": 5,
+        "scrollArea": 284,
+        "container": 284
+      }
+    ]
+  }
+}

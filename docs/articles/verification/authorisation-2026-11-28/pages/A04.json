@@ -1,0 +1,537 @@
+{
+  "stableID": "A04",
+  "programmeID": "A04",
+  "route": "/articles/directors-loan-fca-application-source-of-funds",
+  "sourceSha256": "f8450322436d8532995fdb9f3dfc994a18418df1761c75534f8303ac1f8a586f",
+  "renderedSha256": "0c47898a00c28be857c0a89b112c3fe101abe4b2ecaf5eca3bf685d6a0205443",
+  "technicalSha256": "d679c529072a309e2130ad4772814b1f8896b38e35b29da629c891302e4e35c1",
+  "independentEvidence": "../../authorisation-2026-11-28/final-independent-report.json",
+  "captured": "2026-11-28T22:19:09.927661+00:00",
+  "checks": {
+    "metrics": {
+      "words": 1487,
+      "bodyLinks": 20,
+      "uniqueDestinations": 15,
+      "ownedPracticalHelp": 3,
+      "otherOwned": 14,
+      "external": 3,
+      "relatedGuidesArticles": 15,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 2,
+        "009compliance.com": 17,
+        "www.gov.uk": 1
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "director’s loan",
+      "primary": 5,
+      "brand": 0
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+        "anchor": "FCA’s supporting-material guidance",
+        "context": "trace",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply/preparing-financial-information",
+        "anchor": "financial information guidance",
+        "context": "trace",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/first-finance-forecast-established-dealership",
+        "anchor": "effect on the financial forecast",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/adequate-resources-small-dealer",
+        "anchor": "resources adequate",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.gov.uk/directors-loans",
+        "anchor": "GOV.UK guide to directors’ loans",
+        "context": "evidence",
+        "host": "www.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-investors-and-fca-application",
+        "anchor": "which investor or controller details the FCA application needs",
+        "context": "evidence",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/forecourt-stock-finance-or-customer-finance",
+        "anchor": "forecourt stocking facility",
+        "context": "evidence",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/bank-plan-or-fca-regulatory-business-plan",
+        "anchor": "bank plan being reused for the FCA",
+        "context": "evidence",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/bank-plan-or-fca-regulatory-business-plan",
+        "anchor": "business plan reused from a bank application",
+        "context": "follow-the-repayment",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/forecourt-stock-finance-or-customer-finance",
+        "anchor": "stock finance and retail finance flows",
+        "context": "follow-the-repayment",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+        "anchor": "group company holding the loan",
+        "context": "follow-the-repayment",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/two-person-dealer-compliance-monitoring-plan",
+        "anchor": "staff and operational controls",
+        "context": "follow-the-repayment",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers#guide-section-4",
+        "anchor": "application document review checklist",
+        "context": "follow-the-repayment",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-investors-and-fca-application",
+        "anchor": "ownership-change and investor questions",
+        "context": "follow-the-repayment",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/lender-changes-product-during-fca-application",
+        "anchor": "pending application change process",
+        "context": "follow-the-repayment",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "application documents checklist",
+        "context": "handle",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+        "anchor": "tracker",
+        "context": "handle",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/first-finance-forecast-established-dealership",
+        "anchor": "first application forecast",
+        "context": "handle",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/lender-changes-product-during-fca-application",
+        "anchor": "an update to a pending application",
+        "context": "handle",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009’s administrative application service",
+        "context": "handle",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 5
+        },
+        "total": 5,
+        "per1000": 3.36
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Our dealership is funded by a director’s loan. How do we show where the money came from in our FCA application": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "director’s loan": {
+        "matches": {
+          "director’s loan": 5
+        },
+        "total": 5,
+        "per1000": 3.36
+      },
+      "motor dealer": {
+        "matches": {
+          "motor dealer": 0,
+          "motor dealers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "application assistance": {
+        "matches": {
+          "application assistance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      }
+    },
+    "h1": [
+      "Our dealership is funded by a director’s loan. How do we evidence the money for our FCA application?"
+    ]
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/adequate-resources-small-dealer",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/adequate-resources-small-dealer",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/bank-plan-or-fca-regulatory-business-plan",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/bank-plan-or-fca-regulatory-business-plan",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-investors-and-fca-application",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-investors-and-fca-application",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/first-finance-forecast-established-dealership",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/first-finance-forecast-established-dealership",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/forecourt-stock-finance-or-customer-finance",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/forecourt-stock-finance-or-customer-finance",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/lender-changes-product-during-fca-application",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/lender-changes-product-during-fca-application",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/two-person-dealer-compliance-monitoring-plan",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/two-person-dealer-compliance-monitoring-plan",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "status": 200,
+      "finalURL": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers#guide-section-4",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/apply/preparing-financial-information",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/apply/preparing-financial-information",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.gov.uk/directors-loans",
+      "status": 200,
+      "finalURL": "https://www.gov.uk/directors-loans",
+      "fragmentFound": true
+    }
+  ],
+  "contentEvidence": "authorisation-2026-11-28/pages/A04.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Show where the director obtained the money, how it reached the applicant company and what rights and repayment obligations came with it.",
+      "technicalSha256": "d679c529072a309e2130ad4772814b1f8896b38e35b29da629c891302e4e35c1",
+      "top": 500,
+      "bottom": 554,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#trace",
+          "targets": 1
+        },
+        {
+          "href": "#example",
+          "targets": 1
+        },
+        {
+          "href": "#evidence",
+          "targets": 1
+        },
+        {
+          "href": "#follow-the-repayment",
+          "targets": 1
+        },
+        {
+          "href": "#handle",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 25,
+      "visibleTables": [
+        {
+          "rows": 6,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Show where the director obtained the money, how it reached the applicant company and what rights and repayment obligations came with it.",
+      "technicalSha256": "d679c529072a309e2130ad4772814b1f8896b38e35b29da629c891302e4e35c1",
+      "top": 463,
+      "bottom": 593,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#trace",
+          "targets": 1
+        },
+        {
+          "href": "#example",
+          "targets": 1
+        },
+        {
+          "href": "#evidence",
+          "targets": 1
+        },
+        {
+          "href": "#follow-the-repayment",
+          "targets": 1
+        },
+        {
+          "href": "#handle",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 25,
+      "visibleTables": [
+        {
+          "rows": 6,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ],
+  "additionalViewport": {
+    "width": 320,
+    "rootOverflow": 0,
+    "firstSentence": "Show where the director obtained the money, how it reached the applicant company and what rights and repayment obligations came with it.",
+    "technicalSha256": "d679c529072a309e2130ad4772814b1f8896b38e35b29da629c891302e4e35c1",
+    "top": 497,
+    "bottom": 655,
+    "duplicateIDs": [],
+    "toc": [
+      {
+        "href": "#trace",
+        "targets": 1
+      },
+      {
+        "href": "#example",
+        "targets": 1
+      },
+      {
+        "href": "#evidence",
+        "targets": 1
+      },
+      {
+        "href": "#follow-the-repayment",
+        "targets": 1
+      },
+      {
+        "href": "#handle",
+        "targets": 1
+      },
+      {
+        "href": "#questions",
+        "targets": 1
+      }
+    ],
+    "linksIntoArticles": 25,
+    "visibleTables": [
+      {
+        "rows": 6,
+        "scrollArea": 284,
+        "container": 284
+      }
+    ]
+  }
+}

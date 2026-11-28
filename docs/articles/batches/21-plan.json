@@ -1,0 +1,374 @@
+{
+  "batch": 21,
+  "checked": "2026-11-28",
+  "scope": "Additional dealer-decision articles. The tracker records overlap with previously accepted work, shared destinations and research evidence holds. Terms are measured in the rendered editorial body.",
+  "articles": {
+    "mock-fca-interview-or-document-review": {
+      "id": "C02",
+      "primary": "document review",
+      "question": "A mock FCA interview or a document review: which should our dealership pay for first?",
+      "supporting": {
+        "document review": [
+          "document review",
+          "document reviews"
+        ],
+        "motor dealer": [
+          "motor dealer",
+          "motor dealers"
+        ],
+        "application assistance": [
+          "application assistance"
+        ]
+      }
+    },
+    "bank-plan-or-fca-regulatory-business-plan": {
+      "id": "C03",
+      "primary": "regulatory business plan",
+      "question": "A bank business plan or an FCA regulatory business plan: what can a car dealer reuse?",
+      "supporting": {
+        "regulatory business plan": [
+          "regulatory business plan",
+          "regulatory business plans"
+        ],
+        "motor dealer": [
+          "motor dealer",
+          "motor dealers"
+        ],
+        "application assistance": [
+          "application assistance"
+        ]
+      }
+    },
+    "lender-compliance-pack-or-dealer-policies": {
+      "id": "C04",
+      "primary": "compliance pack",
+      "question": "Our lender gave us a compliance pack. What does it cover, and what must our dealership write itself?",
+      "supporting": {
+        "compliance pack": [
+          "compliance pack"
+        ],
+        "motor dealer": [
+          "motor dealer",
+          "motor dealers"
+        ],
+        "application assistance": [
+          "application assistance"
+        ]
+      }
+    },
+    "saf-training-or-fca-authorisation": {
+      "id": "C05",
+      "primary": "SAF",
+      "question": "SAF training or FCA authorisation: which does our dealership need before offering finance?",
+      "supporting": {
+        "SAF": [
+          "SAF"
+        ],
+        "motor dealer": [
+          "motor dealer",
+          "motor dealers"
+        ],
+        "application assistance": [
+          "application assistance"
+        ]
+      }
+    },
+    "forecourt-stock-finance-or-customer-finance": {
+      "id": "C06",
+      "primary": "stock finance",
+      "question": "Stock finance or customer finance: does borrowing to fill our forecourt mean we need FCA authorisation?",
+      "supporting": {
+        "stock finance": [
+          "stock finance"
+        ],
+        "motor dealer": [
+          "motor dealer",
+          "motor dealers"
+        ],
+        "application assistance": [
+          "application assistance"
+        ]
+      }
+    },
+    "customer-arranged-finance-or-dealer-introduction": {
+      "id": "C07",
+      "primary": "introduction",
+      "question": "The customer found their own finance. How does taking payment differ from introducing them to our broker?",
+      "supporting": {
+        "introduction": [
+          "introduction",
+          "introductions"
+        ],
+        "motor dealer": [
+          "motor dealer",
+          "motor dealers"
+        ],
+        "application assistance": [
+          "application assistance"
+        ]
+      }
+    },
+    "home-delivery-or-selling-in-the-customers-home": {
+      "id": "C08",
+      "primary": "home delivery",
+      "question": "Home delivery or a sale agreed in the customer’s home: can the same FCA permission cover both?",
+      "supporting": {
+        "home delivery": [
+          "home delivery"
+        ],
+        "motor dealer": [
+          "motor dealer",
+          "motor dealers"
+        ],
+        "application assistance": [
+          "application assistance"
+        ]
+      }
+    },
+    "first-dealer-application-how-many-approved-persons": {
+      "id": "A01",
+      "primary": "approved person",
+      "question": "How many approved persons does a limited-permission motor dealer need when applying for the first time?",
+      "supporting": {
+        "approved person": [
+          "approved person",
+          "approved persons"
+        ],
+        "motor dealer": [
+          "motor dealer",
+          "motor dealers"
+        ],
+        "application assistance": [
+          "application assistance"
+        ]
+      }
+    },
+    "dealer-principal-or-sales-manager-fca-application": {
+      "id": "A02",
+      "primary": "dealer principal",
+      "question": "Should the dealer principal or the sales manager be named on our first FCA application?",
+      "supporting": {
+        "dealer principal": [
+          "dealer principal"
+        ],
+        "motor dealer": [
+          "motor dealer",
+          "motor dealers"
+        ],
+        "application assistance": [
+          "application assistance"
+        ]
+      }
+    },
+    "first-finance-forecast-established-dealership": {
+      "id": "A03",
+      "primary": "forecast",
+      "question": "We’ve sold cars for five years but never offered finance. What figures belong in our FCA forecast?",
+      "supporting": {
+        "forecast": [
+          "forecast",
+          "forecasts"
+        ],
+        "motor dealer": [
+          "motor dealer",
+          "motor dealers"
+        ],
+        "application assistance": [
+          "application assistance"
+        ]
+      }
+    },
+    "directors-loan-fca-application-source-of-funds": {
+      "id": "A04",
+      "primary": "director’s loan",
+      "question": "Our dealership is funded by a director’s loan. How do we show where the money came from in our FCA application?",
+      "supporting": {
+        "director’s loan": [
+          "director’s loan"
+        ],
+        "motor dealer": [
+          "motor dealer",
+          "motor dealers"
+        ],
+        "application assistance": [
+          "application assistance"
+        ]
+      }
+    },
+    "two-person-dealer-compliance-monitoring-plan": {
+      "id": "A05",
+      "primary": "monitoring",
+      "question": "What should a two-person dealership put in its FCA compliance monitoring plan?",
+      "supporting": {
+        "monitoring": [
+          "monitoring"
+        ],
+        "motor dealer": [
+          "motor dealer",
+          "motor dealers"
+        ],
+        "application assistance": [
+          "application assistance"
+        ]
+      }
+    },
+    "broker-hosted-form-web-agency-outsourcing-policy": {
+      "id": "A07",
+      "primary": "outsourcing",
+      "question": "Our broker hosts the finance form and our web agency runs the website. What do we put in our FCA outsourcing policy?",
+      "supporting": {
+        "outsourcing": [
+          "outsourcing"
+        ],
+        "motor dealer": [
+          "motor dealer",
+          "motor dealers"
+        ],
+        "application assistance": [
+          "application assistance"
+        ]
+      }
+    },
+    "who-signs-off-dealer-finance-adverts": {
+      "id": "A08",
+      "primary": "finance advert",
+      "question": "Who signs off our finance adverts when the website agency and sales staff can both publish them?",
+      "supporting": {
+        "finance advert": [
+          "finance advert",
+          "finance adverts"
+        ],
+        "motor dealer": [
+          "motor dealer",
+          "motor dealers"
+        ],
+        "application assistance": [
+          "application assistance"
+        ]
+      }
+    },
+    "dealer-complaints-procedure-when-lender-handles-finance": {
+      "id": "A09",
+      "primary": "complaint",
+      "question": "The lender handles finance complaints. What complaints procedure does our dealership still need for its application?",
+      "supporting": {
+        "complaint": [
+          "complaint",
+          "complaints"
+        ],
+        "motor dealer": [
+          "motor dealer",
+          "motor dealers"
+        ],
+        "application assistance": [
+          "application assistance"
+        ]
+      }
+    },
+    "show-fca-customer-journey-before-first-finance-deal": {
+      "id": "A10",
+      "primary": "customer journey",
+      "question": "We’ve never completed a finance deal. How do we show the FCA our proposed customer journey?",
+      "supporting": {
+        "customer journey": [
+          "customer journey"
+        ],
+        "motor dealer": [
+          "motor dealer",
+          "motor dealers"
+        ],
+        "application assistance": [
+          "application assistance"
+        ]
+      }
+    },
+    "broker-platform-dealer-it-questionnaire": {
+      "id": "A11",
+      "primary": "IT questionnaire",
+      "question": "Can our dealership rely on the broker’s IT questionnaire answers when the finance platform belongs to them?",
+      "supporting": {
+        "IT questionnaire": [
+          "IT questionnaire"
+        ],
+        "motor dealer": [
+          "motor dealer",
+          "motor dealers"
+        ],
+        "application assistance": [
+          "application assistance"
+        ]
+      }
+    },
+    "closed-employer-fca-employment-history-references": {
+      "id": "A12",
+      "primary": "reference",
+      "question": "My previous employer has closed. How do I prepare the employment history and references for my FCA application?",
+      "supporting": {
+        "reference": [
+          "reference",
+          "references"
+        ],
+        "motor dealer": [
+          "motor dealer",
+          "motor dealers"
+        ],
+        "application assistance": [
+          "application assistance"
+        ]
+      }
+    },
+    "change-fca-application-consultant-after-submission": {
+      "id": "A13",
+      "primary": "handover",
+      "question": "Can we change compliance consultants after our dealership has submitted its FCA application?",
+      "supporting": {
+        "handover": [
+          "handover"
+        ],
+        "motor dealer": [
+          "motor dealer",
+          "motor dealers"
+        ],
+        "application assistance": [
+          "application assistance"
+        ]
+      }
+    },
+    "lender-changes-product-during-fca-application": {
+      "id": "A14",
+      "primary": "agreement",
+      "question": "Our lender changed the proposed finance agreement while the FCA was assessing us. What should we update?",
+      "supporting": {
+        "agreement": [
+          "agreement",
+          "agreements"
+        ],
+        "motor dealer": [
+          "motor dealer",
+          "motor dealers"
+        ],
+        "application assistance": [
+          "application assistance"
+        ]
+      }
+    },
+    "website-introductions-staff-completing-finance-forms": {
+      "id": "A15",
+      "primary": "finance form",
+      "question": "We only want to introduce buyers from our website. What changes if sales staff start completing the finance form for them?",
+      "supporting": {
+        "finance form": [
+          "finance form",
+          "finance forms"
+        ],
+        "motor dealer": [
+          "motor dealer",
+          "motor dealers"
+        ],
+        "application assistance": [
+          "application assistance"
+        ]
+      }
+    }
+  }
+}

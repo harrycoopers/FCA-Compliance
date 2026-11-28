@@ -93,7 +93,7 @@ def main():
             gaps={"missing":sorted(expected-set(article_entries)),"duplicates":[r for r,n in Counter(article_entries).items() if n!=1],"unexpected":sorted(set(article_entries)-expected)}
             result=asyncio.run(inspect(base,urls,registry))
             result.update(captured=datetime.now(timezone.utc).isoformat(),sitemapCount=len(urls),articleRegistry=registry,sitemapDiscrepancies=gaps,source="Fresh local registry loaded into the project's isolated development server; desktop 1440x1000 and mobile 390x844.")
-            routes={r["intended_url"] for r in read(ROOT/"docs/articles/tracker.json") if r["intended_url"].startswith("/articles/")}-set(registry)
+            routes={r["intended_url"] for r in read(ROOT/"docs/articles/tracker.json") if (r.get("intended_url") or "").startswith("/articles/")}-set(registry)
             private=[]
             for r in sorted(routes):
                 res=requests.get(base+r,allow_redirects=False,timeout=5)

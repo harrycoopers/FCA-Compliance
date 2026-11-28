@@ -1,0 +1,553 @@
+{
+  "stableID": "C04",
+  "programmeID": "C04",
+  "route": "/articles/lender-compliance-pack-or-dealer-policies",
+  "sourceSha256": "a2d495ba10044d841f7219cc8347adb1634027b97584df188d25f0c451356f23",
+  "renderedSha256": "d00978dbf9a5ced17434a44004d04fcbae2559a1993341a5175ec037ecea53ad",
+  "technicalSha256": "7e1ef78677f9f5cc89bf6d2b3ba1994211b4b22aa4391926bb145e621ae08089",
+  "independentEvidence": "../independent-date-review.json",
+  "captured": "2026-11-28T22:58:24.198632+00:00",
+  "checks": {
+    "metrics": {
+      "words": 1353,
+      "bodyLinks": 19,
+      "uniqueDestinations": 19,
+      "ownedPracticalHelp": 3,
+      "otherOwned": 14,
+      "external": 2,
+      "relatedGuidesArticles": 15,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 1,
+        "009compliance.com": 17,
+        "handbook.fca.org.uk": 1
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "compliance pack",
+      "primary": 1,
+      "brand": 0
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+        "anchor": "FCA’s supporting material for motor dealers",
+        "context": "allocate",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/documents-to-join-a-lender-panel",
+        "anchor": "what a lender may request for panel onboarding",
+        "context": "allocate",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/who-signs-off-dealer-finance-adverts",
+        "anchor": "who signs off its adverts",
+        "context": "allocate",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/disp1/disp1s7",
+        "anchor": "complaints forwarding rules",
+        "context": "example",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-complaints-procedure-when-lender-handles-finance",
+        "anchor": "dealer’s complaints procedure",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/consumer-duty-motor-dealers",
+        "anchor": "forecourt support example",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers#guide-section-3",
+        "anchor": "dealer’s own practical policy checklist",
+        "context": "pack-in-use",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/remote-dealer-finance-applications",
+        "anchor": "a remote customer enquiry",
+        "context": "pack-in-use",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-funded-or-lender-funded-quoting",
+        "anchor": "dealer or lender quotation tool",
+        "context": "pack-in-use",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/saf-training-or-fca-authorisation",
+        "anchor": "SAF training record",
+        "context": "pack-in-use",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/customer-arranged-finance-or-dealer-introduction",
+        "anchor": "dealer finance introduction",
+        "context": "pack-in-use",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-variation-of-permission",
+        "anchor": "permission scope and proposed change process",
+        "context": "pack-in-use",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+        "anchor": "application document tracker",
+        "context": "pack-in-use",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+        "anchor": "broker agreement checklist",
+        "context": "practical",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/broker-hosted-form-web-agency-outsourcing-policy",
+        "anchor": "outsourcing arrangements",
+        "context": "practical",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/broker-platform-dealer-it-questionnaire",
+        "anchor": "IT evidence",
+        "context": "practical",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/two-person-dealer-compliance-monitoring-plan",
+        "anchor": "compliance monitoring plan for a small team",
+        "context": "practical",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "the dealer application checklist",
+        "context": "practical",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "what 009 can prepare from your dealership’s own information",
+        "context": "practical",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 1
+        },
+        "total": 1,
+        "per1000": 0.74
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Our lender gave us a compliance pack. What does it cover, and what must our dealership write itself": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "compliance pack": {
+        "matches": {
+          "compliance pack": 1
+        },
+        "total": 1,
+        "per1000": 0.74
+      },
+      "motor dealer": {
+        "matches": {
+          "motor dealer": 0,
+          "motor dealers": 1
+        },
+        "total": 1,
+        "per1000": 0.74
+      },
+      "application assistance": {
+        "matches": {
+          "application assistance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      }
+    },
+    "h1": [
+      "Our lender sent a compliance pack. What must the dealership write itself?"
+    ]
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/broker-hosted-form-web-agency-outsourcing-policy",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/broker-hosted-form-web-agency-outsourcing-policy",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/broker-platform-dealer-it-questionnaire",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/broker-platform-dealer-it-questionnaire",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/customer-arranged-finance-or-dealer-introduction",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/customer-arranged-finance-or-dealer-introduction",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-complaints-procedure-when-lender-handles-finance",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-complaints-procedure-when-lender-handles-finance",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-funded-or-lender-funded-quoting",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-funded-or-lender-funded-quoting",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-variation-of-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-variation-of-permission",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/documents-to-join-a-lender-panel",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/documents-to-join-a-lender-panel",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/remote-dealer-finance-applications",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/remote-dealer-finance-applications",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/saf-training-or-fca-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/saf-training-or-fca-authorisation",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/two-person-dealer-compliance-monitoring-plan",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/two-person-dealer-compliance-monitoring-plan",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/who-signs-off-dealer-finance-adverts",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/who-signs-off-dealer-finance-adverts",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/consumer-duty-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/consumer-duty-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "status": 200,
+      "finalURL": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers#guide-section-3",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/disp1/disp1s7",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/disp1/disp1s7",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+      "fragmentFound": true
+    }
+  ],
+  "contentEvidence": "authorisation-2026-11-28/release-stamp/pages/C04.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Use the lender’s pack for its products, platform procedures and contractual conditions.",
+      "technicalSha256": "7e1ef78677f9f5cc89bf6d2b3ba1994211b4b22aa4391926bb145e621ae08089",
+      "top": 441,
+      "bottom": 464,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#compare",
+          "targets": 1
+        },
+        {
+          "href": "#allocate",
+          "targets": 1
+        },
+        {
+          "href": "#example",
+          "targets": 1
+        },
+        {
+          "href": "#pack-in-use",
+          "targets": 1
+        },
+        {
+          "href": "#practical",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 24,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Use the lender’s pack for its products, platform procedures and contractual conditions.",
+      "technicalSha256": "7e1ef78677f9f5cc89bf6d2b3ba1994211b4b22aa4391926bb145e621ae08089",
+      "top": 429,
+      "bottom": 504,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#compare",
+          "targets": 1
+        },
+        {
+          "href": "#allocate",
+          "targets": 1
+        },
+        {
+          "href": "#example",
+          "targets": 1
+        },
+        {
+          "href": "#pack-in-use",
+          "targets": 1
+        },
+        {
+          "href": "#practical",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 24,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ],
+  "additionalViewport": {
+    "width": 320,
+    "rootOverflow": 0,
+    "firstSentence": "Use the lender’s pack for its products, platform procedures and contractual conditions.",
+    "technicalSha256": "7e1ef78677f9f5cc89bf6d2b3ba1994211b4b22aa4391926bb145e621ae08089",
+    "top": 429,
+    "bottom": 532,
+    "duplicateIDs": [],
+    "toc": [
+      {
+        "href": "#compare",
+        "targets": 1
+      },
+      {
+        "href": "#allocate",
+        "targets": 1
+      },
+      {
+        "href": "#example",
+        "targets": 1
+      },
+      {
+        "href": "#pack-in-use",
+        "targets": 1
+      },
+      {
+        "href": "#practical",
+        "targets": 1
+      },
+      {
+        "href": "#questions",
+        "targets": 1
+      }
+    ],
+    "linksIntoArticles": 24,
+    "visibleTables": [
+      {
+        "rows": 5,
+        "scrollArea": 284,
+        "container": 284
+      }
+    ]
+  },
+  "sourceAndLinkChecksFrom": "authorisation-2026-11-28/pages/C04.json"
+}

@@ -1,0 +1,674 @@
+{
+  "stableID": "A049",
+  "programmeID": "adequate-resources-small-dealer",
+  "route": "/articles/adequate-resources-small-dealer",
+  "sourceSha256": "fbff0d5c90c9f7dfc0a73d2561530e4280342b3503e8cfa9e8e5b2a85a3bb900",
+  "renderedSha256": "e2807df456b5ce8fe33d5c6f18fec256a84940a317381a58841366abe2a1b4ef",
+  "technicalSha256": "16d7828c3c1af2f45a0b2552bdb30a92039bf27576c3b6f432c6855bb39a55b3",
+  "independentEvidence": "../../authorisation-2026-11-28/final-independent-report.json",
+  "captured": "2026-11-28T22:19:12.454730+00:00",
+  "checks": {
+    "metrics": {
+      "words": 1171,
+      "bodyLinks": 27,
+      "uniqueDestinations": 27,
+      "ownedPracticalHelp": 3,
+      "otherOwned": 20,
+      "external": 4,
+      "relatedGuidesArticles": 21,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.legislation.gov.uk": 1,
+        "handbook.fca.org.uk": 1,
+        "www.fca.org.uk": 2,
+        "009compliance.com": 23
+      },
+      "faqs": 4,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "resources",
+      "primary": 11,
+      "brand": 0
+    },
+    "links": [
+      {
+        "href": "https://www.legislation.gov.uk/ukpga/2000/8/schedule/6",
+        "anchor": "Schedule 6 to the Financial Services and Markets Act, paragraph 2D",
+        "context": "condition",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/cond2/cond2s5",
+        "anchor": "COND 2.4",
+        "context": "condition",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+        "anchor": "FCA credit broker application material",
+        "context": "condition",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "dealer-specific guidance",
+        "context": "condition",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-lender-compliance-responsibilities#complaints",
+        "anchor": "handle customer complaints",
+        "context": "condition",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+        "anchor": "dealer group application guide",
+        "context": "condition",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-finance-payout-timing#example",
+        "anchor": "if receipts also arrived late",
+        "context": "cash",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation#clocks",
+        "anchor": "Delay partner activation",
+        "context": "cash",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-finance-payout-timing",
+        "anchor": "lender payout",
+        "context": "cash",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-cost-car-dealers",
+        "anchor": "first-year dealer cost worksheet",
+        "context": "cash",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/first-finance-forecast-established-dealership",
+        "anchor": "worked first-finance forecast",
+        "context": "cash",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers#guide-section-1",
+        "anchor": "vehicle advert approval",
+        "context": "people",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/how-to-prepare-for-ccr009-return#guide-section-4",
+        "anchor": "regulatory reporting",
+        "context": "people",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/when-is-ccr009-due",
+        "anchor": "reporting schedule",
+        "context": "people",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "anchor": "post-approval task list",
+        "context": "people",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/replace-smf29-at-a-dealership",
+        "anchor": "senior manager handover example",
+        "context": "people",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/scope-of-dealer-application-help",
+        "anchor": "administrative help scope",
+        "context": "people",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+        "anchor": "broker agreement questions",
+        "context": "people",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/finance-and-compliance-one-provider-or-two#map",
+        "anchor": "check which work belongs to each contract",
+        "context": "people",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-lender-compliance-audit#pack",
+        "anchor": "File review plan",
+        "context": "people",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-compliance-motor-dealers-guide#guide-section-4",
+        "anchor": "reporting calendar",
+        "context": "people",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/online-only-dealer-fca-application",
+        "anchor": "online dealer guide",
+        "context": "evidence",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-lending-own-money",
+        "anchor": "dealer lending example",
+        "context": "evidence",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "dealer application file",
+        "context": "evidence",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+        "anchor": "document tracker",
+        "context": "evidence",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-fca-case-officer-interview",
+        "anchor": "case officer interview guide",
+        "context": "evidence",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009 can organise administrative application material",
+        "context": "evidence",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 9
+        },
+        "total": 9,
+        "per1000": 7.69
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Showing the FCA adequate resources: what a small dealership needs to evidence": 1
+        },
+        "total": 1,
+        "per1000": 0.85
+      },
+      "resources": {
+        "matches": {
+          "resources": 8,
+          "resource": 3
+        },
+        "total": 11,
+        "per1000": 9.39
+      },
+      "cash flow": {
+        "matches": {
+          "cash flow": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "financial resources": {
+        "matches": {
+          "financial resources": 1
+        },
+        "total": 1,
+        "per1000": 0.85
+      },
+      "non-financial resources": {
+        "matches": {
+          "non-financial resources": 1
+        },
+        "total": 1,
+        "per1000": 0.85
+      }
+    },
+    "h1": [
+      "Showing the FCA adequate resources: what a small dealership needs to evidence"
+    ]
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-fca-case-officer-interview",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-fca-case-officer-interview",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-finance-payout-timing",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-finance-payout-timing",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-finance-payout-timing#example",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-finance-payout-timing",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-lender-compliance-audit#pack",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-lender-compliance-audit",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-lender-compliance-responsibilities#complaints",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-lender-compliance-responsibilities",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-lending-own-money",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-lending-own-money",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/finance-and-compliance-one-provider-or-two#map",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/finance-and-compliance-one-provider-or-two",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation#clocks",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/first-finance-forecast-established-dealership",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/first-finance-forecast-established-dealership",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/new-dealership-fca-application",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/new-dealership-fca-application",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/online-only-dealer-fca-application",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/online-only-dealer-fca-application",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/replace-smf29-at-a-dealership",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/replace-smf29-at-a-dealership",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/scope-of-dealer-application-help",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/scope-of-dealer-application-help",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "status": 200,
+      "finalURL": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-cost-car-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-cost-car-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-compliance-motor-dealers-guide#guide-section-4",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-compliance-motor-dealers-guide",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/how-to-prepare-for-ccr009-return#guide-section-4",
+      "status": 200,
+      "finalURL": "https://009compliance.com/how-to-prepare-for-ccr009-return",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/website-compliance-motor-dealers#guide-section-1",
+      "status": 200,
+      "finalURL": "https://009compliance.com/website-compliance-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/when-is-ccr009-due",
+      "status": 200,
+      "finalURL": "https://009compliance.com/when-is-ccr009-due",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/cond2/cond2s5",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/cond2/cond2s5",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/ukpga/2000/8/schedule/6",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/ukpga/2000/8/schedule/6",
+      "fragmentFound": true
+    }
+  ],
+  "contentEvidence": "authorisation-2026-11-28/pages/A049.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "A small dealership should show it has enough financial and non-financial resources for the regulated business it proposes.",
+      "technicalSha256": "16d7828c3c1af2f45a0b2552bdb30a92039bf27576c3b6f432c6855bb39a55b3",
+      "top": 441,
+      "bottom": 494,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#condition",
+          "targets": 1
+        },
+        {
+          "href": "#cash",
+          "targets": 1
+        },
+        {
+          "href": "#people",
+          "targets": 1
+        },
+        {
+          "href": "#evidence",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 24,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "A small dealership should show it has enough financial and non-financial resources for the regulated business it proposes.",
+      "technicalSha256": "16d7828c3c1af2f45a0b2552bdb30a92039bf27576c3b6f432c6855bb39a55b3",
+      "top": 429,
+      "bottom": 532,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#condition",
+          "targets": 1
+        },
+        {
+          "href": "#cash",
+          "targets": 1
+        },
+        {
+          "href": "#people",
+          "targets": 1
+        },
+        {
+          "href": "#evidence",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 24,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ],
+  "additionalViewport": {
+    "width": 320,
+    "rootOverflow": 0,
+    "firstSentence": "A small dealership should show it has enough financial and non-financial resources for the regulated business it proposes.",
+    "technicalSha256": "16d7828c3c1af2f45a0b2552bdb30a92039bf27576c3b6f432c6855bb39a55b3",
+    "top": 497,
+    "bottom": 627,
+    "duplicateIDs": [],
+    "toc": [
+      {
+        "href": "#condition",
+        "targets": 1
+      },
+      {
+        "href": "#cash",
+        "targets": 1
+      },
+      {
+        "href": "#people",
+        "targets": 1
+      },
+      {
+        "href": "#evidence",
+        "targets": 1
+      },
+      {
+        "href": "#questions",
+        "targets": 1
+      }
+    ],
+    "linksIntoArticles": 24,
+    "visibleTables": [
+      {
+        "rows": 5,
+        "scrollArea": 284,
+        "container": 284
+      }
+    ]
+  }
+}

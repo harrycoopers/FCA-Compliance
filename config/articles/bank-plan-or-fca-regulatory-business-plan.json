@@ -1,0 +1,120 @@
+{
+  "group": "authorisation",
+  "title": "Which parts of a bank business plan can a motor dealer reuse for FCA authorisation?",
+  "metaTitle": "Bank plan or FCA regulatory business plan for a car dealer",
+  "description": "Mark up a bank business plan for an FCA application. See what to retain, what to replace and how to check that the forecast matches the finance journey.",
+  "opening": "Reuse verified facts about the dealership, its ownership, trading record and resources. Rewrite the parts that need to show how the regulated finance activity will operate, who is accountable and what customers will experience. A lender’s decision to fund the business does not establish that its regulatory plan is ready.",
+  "sections": [
+    {
+      "id": "comparison",
+      "title": "Put the two plans side by side",
+      "paragraphs": [
+        "Start with the bank plan and a fresh copy of the [FCA’s supporting material for consumer credit applications](https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance). Choose the motor dealer section and read its business-plan and financial-forecast guidance. Match headings by the question they answer. A chapter called “Risk” might mean security for the bank, consumer harm for the FCA, or both."
+      ],
+      "table": {
+        "caption": "Reuse test for each chapter",
+        "columns": [
+          "Subject",
+          "In the bank plan",
+          "In the FCA plan"
+        ],
+        "rows": [
+          [
+            "Entity and ownership",
+            "Identify the borrower, owners, assets and liabilities.",
+            "Verify the applicant’s legal identity, control and funding. Explain any difference between the borrower and the firm introducing customers."
+          ],
+          [
+            "Market and income",
+            "Forecast vehicle sales, margin and debt service.",
+            "Separate proven vehicle trading from proposed finance-related income and explain the assumptions."
+          ],
+          [
+            "Operations",
+            "Describe premises, suppliers, stock and staff costs.",
+            "Follow a buyer through advertising, introduction, handover, support and complaint. Assign decisions to named roles."
+          ],
+          [
+            "Downside",
+            "Explain how the loan can still be repaid.",
+            "Explain how a slower launch or loss of a provider affects resources and the ability to support customers."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "facts",
+      "title": "Make a reuse register alongside the draft",
+      "paragraphs": [
+        "Mark each reusable item with its source and date. A Companies House entry, a signed lease and the latest management accounts provide different kinds of evidence. The sales forecast sent to a bank last spring may have been a reasonable estimate then. Replace elapsed months with actuals where available and keep a short explanation of the difference. If the old plan included a proposed investor who never joined, correct both the narrative and the projected funding.",
+        "Check the name on the stock facility against the applicant. A director might borrow personally and lend money to a company, or two companies may share the same trading name. Write down which company owns the vehicles, invoices the buyer and signs the broker agreement. Use the [director’s loan evidence example](/articles/directors-loan-fca-application-source-of-funds) for the movement of money and [ownership and investor checks](/articles/dealer-investors-and-fca-application) for control. Treat [stock finance and customer finance](/articles/forecourt-stock-finance-or-customer-finance) as separate transactions.",
+        "The reusable passages are often the least controversial ones. The site address, number of staff, vehicle types and management reporting cycle can be short. Put the new writing where the reader might otherwise assume that lending to the dealership and introducing a retail buyer are the same business activity."
+      ]
+    },
+    {
+      "id": "example",
+      "title": "Illustrative extract from a dealer’s rewrite",
+      "paragraphs": [
+        "Bank version: “We sell 18 used cars per month and additional funding will allow us to offer finance.” Mark the sales figure as historical or projected and identify the period used. Funding the purchase of more vehicles can improve stock availability without giving the dealership permission to introduce a buyer. Explain the [activity for which authorisation is being sought](/do-motor-dealers-need-fca-authorisation) separately.",
+        "Regulatory version: “Our sales ledger shows 54 retail vehicle sales in the three months reviewed. The proposed sales process asks interested buyers whether they want an introduction to the broker. Our salesperson explains our role. The broker collects the application and the lender decides. We have not yet earned income from this proposed activity.” These figures are illustrative. Check the process against what staff will actually do, including whether they help complete forms.",
+        "Now annotate the paragraph. The sales ledger proves the vehicle number. A broker’s written proposal gives evidence of the intended arrangement, subject to onboarding. A [worked forecast for established dealers](/articles/first-finance-forecast-established-dealership) explains how a proposed conversion rate becomes projected cash. A screenshot or script shows the [first customer journey](/articles/show-fca-customer-journey-before-first-finance-deal). A colleague should be able to follow each statement to the underlying item without asking which spreadsheet the director meant."
+      ]
+    },
+    {
+      "id": "challenge",
+      "title": "Test the new chapters using two failures",
+      "paragraphs": [
+        "Choose a good month and an awkward one. If the dealer sells cars as forecast but finance income arrives a month late, can it still pay staff and support existing customers? If the broker form stops working on a Saturday, does the sales team pause introductions, offer another way to contact the firm, or start collecting information in an uncontrolled place? Test those decisions against the [resources plan](/articles/adequate-resources-small-dealer) and [supplier arrangements](/articles/broker-hosted-form-web-agency-outsourcing-policy).",
+        "A bank presentation often puts qualifications in small print or keeps only the optimistic scenario on the slide. In the regulatory plan make uncertainties easy to locate. Label unsigned terms, assumptions that depend on approval and any role still to be filled. Use [the application documents guide](/fca-application-documents-motor-dealers) to identify the related policies. If a sentence about oversight conflicts with the [person proposed for the senior role](/articles/dealer-principal-or-sales-manager-fca-application), fix the underlying allocation before editing the wording."
+      ]
+    },
+    {
+      "id": "mark-up-a-page",
+      "title": "Mark up a real page rather than rewriting the plan from memory",
+      "paragraphs": [
+        "Try this four-part review on the bank’s operating plan. First, underline a statement you can prove unchanged. “We employ two sales staff and sell used cars from a leased site” might be supported by the current payroll and lease. State which legal entity employs them and which site they cover. If the stock at a second site is held on consignment, check [what selling somebody else’s vehicle changes](/articles/sale-or-return-dealer-credit-permission) before describing every sale as owned stock.",
+        "Second, highlight the prediction. “Finance will lift unit sales by a quarter” is a forecast, even if the bank approved the facility on that basis. What evidence distinguishes extra sales from buyers who would have paid another way? For an internal exercise, take ten historical sales and ask what you really know about their funding. Record any missing evidence. A buyer using a bank transfer might have borrowed elsewhere, as the [independently financed customer example](/articles/customer-arranged-finance-or-dealer-introduction) shows. Counting all ten as future introductions would overstate both volume and income.",
+        "Third, ring each responsibility that the old plan assigns to “management”. Does it mean the principal, the showroom manager, an accountant or a broker? Name who checks customer-facing material before the web agency publishes it. Follow the [finance advert approval record](/articles/who-signs-off-dealer-finance-adverts) to test whether they can also withdraw it. If the person who negotiates with the lender says the lender handles every compliance issue, compare the [partner pack with the tasks the dealer must own](/articles/lender-compliance-pack-or-dealer-policies).",
+        "Fourth, write in the missed downside. The bank plan may model two fewer vehicle sales in a month while assuming the finance provider remains available. Suppose the broker withdraws its proposed terms before launch. Which parts of the forecast remain supported by the existing vehicle business, who would revise the application, and what would customers see on the website? A different panel or product may change the application itself. Use the [lender change schedule](/articles/lender-changes-product-during-fca-application) to identify the affected paragraphs before circulating new versions.",
+        "Keep the mark-up as a working paper and give the person signing a short clean narrative with its evidence list. The official questions concern the applicant’s work. A seven-page marketing history cannot compensate for an absent explanation of how a buyer makes an informed choice. Use the [business-plan portion of the dealer document guide](/fca-application-documents-motor-dealers#guide-section-2) to see which operational questions remain. Then check one sales assumption, one staff responsibility and one customer communication against independently supplied records.",
+        "Before filing, ask someone unfamiliar with the bank pitch to explain how a customer gets from enquiry to lender and who can stop the process. A wrong answer locates the next edit. If they can explain the journey but cannot find the records, the immediate job is indexing rather than more writing. The [downloadable document tracker](/downloads/fca-application-document-tracker.xlsx) can give each assumption an owner and version, including abandoned drafts that should stay out of the submission."
+      ]
+    },
+    {
+      "id": "handover",
+      "title": "What to give a reviewer",
+      "paragraphs": [
+        "Supply the bank plan, a short list of verified reusable chapters, the forecast sources and a marked-up copy of the new customer journey. Ask the reviewer to trace one number and one customer from start to finish. If the proposed reviewer cannot distinguish vehicle-sale income from commission receipts, clarify what work they are selling before you instruct them.",
+        "Where the facts are agreed and you need someone to assemble a coherent submission, compare [009’s administrative help preparing an FCA application](/fca-authorisation-motor-dealers) with a [review of your own draft](/articles/scope-of-dealer-application-help). Keep decisions about the business model with the people who will run it. The [FCA’s application assessment guidance](https://www.fca.org.uk/firms/authorisation/apply) explains why the firm needs to understand its file and be ready to operate on authorisation."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can we attach the bank plan as an appendix?",
+      "answer": "It can provide evidence for a particular fact. Identify the relevant page and date, and give a clear current account of the regulated business in the application itself."
+    },
+    {
+      "question": "Will stronger vehicle margins remove the need to explain finance income?",
+      "answer": "No. Vehicle margins may support the firm’s resources, but the assumptions behind the proposed finance activity still need explaining."
+    },
+    {
+      "question": "Should we delete an old forecast that proved optimistic?",
+      "answer": "Keep its history separately. In the current application use the best available figures and explain material changes so that the reader can reconcile the two plans."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/first-finance-forecast-established-dealership"
+    },
+    {
+      "href": "/articles/directors-loan-fca-application-source-of-funds"
+    },
+    {
+      "href": "/articles/show-fca-customer-journey-before-first-finance-deal"
+    }
+  ],
+  "published": "2026-11-28",
+  "modified": "2026-11-28",
+  "status": "published"
+}

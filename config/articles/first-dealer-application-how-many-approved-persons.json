@@ -1,0 +1,112 @@
+{
+  "group": "authorisation",
+  "title": "How many approved persons does a limited-permission motor dealer need for its first FCA application?",
+  "metaTitle": "How many approved persons does a motor dealer need?",
+  "description": "Work out the applicable functions and candidates for a first limited-permission application. Check sole traders, joint executives and other activities.",
+  "opening": "A standalone limited company applying only for limited-permission credit broking will commonly need one individual approved for the limited scope function, SMF29. Start with the firm’s legal structure, regulatory activities and who must hold the responsibility. Two directors do not automatically mean two approvals, and the answer can change for a sole trader, a firm with other permissions or joint chief executives.",
+  "sections": [
+    {
+      "id": "worksheet",
+      "title": "Count applicable functions before counting people",
+      "paragraphs": [
+        "Use the [FCA guide for solo-regulated firms](https://www.fca.org.uk/publication/policy/guide-for-fca-solo-regulated-firms.pdf) to identify the firm category, then check [SUP 10C’s limited scope function](https://handbook.fca.org.uk/handbook/sup10c/sup10cs6) and the applicable allocation provisions in [SYSC 4.4](https://handbook.fca.org.uk/handbook/sysc4/sysc4s4). SMF29 concerns allocation of responsibilities and oversight of systems and controls in the relevant firm. It is different from appointing a person to upload files or run the showroom rota."
+      ],
+      "table": {
+        "caption": "First-application worksheet",
+        "columns": [
+          "Applicant model",
+          "What to check",
+          "Effect on approvals"
+        ],
+        "rows": [
+          [
+            "Limited company, one chief executive, limited credit permission only",
+            "Confirm the company's activities and actual chief executive.",
+            "For the ordinary standalone firm the allocation rules point first to the chief executive. Identify that person and the approval needed."
+          ],
+          [
+            "Two people jointly acting as chief executive",
+            "Distinguish joint chief executives from two people who are simply directors.",
+            "The allocation table provides for joint chief executives. Do not omit one because the application budget assumed a single candidate."
+          ],
+          [
+            "Sole trader",
+            "Identify any employees who require individual FCA approval or fall within the Certification Regime.",
+            "The [FCA’s categorisation guidance](https://www.fca.org.uk/firms/senior-managers-certification-regime/categorisation-solo-regulated-firms) explains the SMF29 position. A sole trader with no employees does not need SMF29; the position changes with employees requiring approval or certification."
+          ],
+          [
+            "Other activities or a group",
+            "Identify directly authorised insurance or other activities and the legal entity's group position.",
+            "Another category, additional function or different allocation route may apply. Do not use the simple limited-company figure unexamined."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "first-file",
+      "title": "Put the people map next to the business map",
+      "paragraphs": [
+        "Write the applicant’s full legal name at the top, then the activities for which it seeks permission. A person may have management responsibilities in more than one company. Approval or a role in a related showroom does not settle what they will do for the applicant. Check [authorisation across dealer groups](/articles/fca-authorisation-for-dealer-groups) and the [business structure shown in the application](/fca-application-documents-motor-dealers).",
+        "List who has authority to stop introductions, allocate staffing, challenge a provider and change the process after a customer problem. Compare the list with the [dealer principal or sales manager decision](/articles/dealer-principal-or-sales-manager-fca-application). This is evidence about the real allocation of authority. It does not allow the firm to pick any convenient employee in place of the person to whom the relevant rule assigns the function.",
+        "Now check the assumptions. Is the firm applying directly, or [acting as an appointed representative](/articles/appointed-representative-or-direct-authorisation)? Is its insurance activity direct, under a principal, or absent? Is the proposed finance activity [limited-permission broking](/limited-permission-fca-authorisation-motor-dealers) or something else? An application copied from a different regulatory model can ask the wrong people to complete the wrong forms."
+      ]
+    },
+    {
+      "id": "two-directors",
+      "title": "Illustrative first application by a family company",
+      "paragraphs": [
+        "In this example the company has two directors. One runs the business and controls expenditure, staffing, complaints and the decision to launch finance. The other owns shares and helps with vehicle buying. There is one chief executive and the proposed regulated business is limited to secondary credit broking. Start with the actual chief executive for the SMF29 allocation. Document the second director’s genuine role, ownership and any separate forms the application requires. A controller disclosure and an individual senior-management approval answer different questions.",
+        "Change a fact. Both directors have formally and actually agreed to act as joint chief executives. They share decisions and can each commit the business. Return to the allocation rule and record joint functions accurately. Paperwork saying that only one takes responsibility because they are easier to contact would be poor evidence. A candidate should be able to show what they will do when the other is absent.",
+        "Change another fact. The firm wants to introduce insurance business on a different footing. Use the [credit and insurance permission comparison](/articles/credit-permission-after-insurance-authorisation) and check the new function map before treating the old headcount as settled. A lender asking for an extra trained contact for holidays is asking a different question from the FCA."
+      ]
+    },
+    {
+      "id": "candidate-file",
+      "title": "Complete one sample allocation note before asking anyone to sign",
+      "paragraphs": [
+        "Start the note with the firm facts that determine the answer. In this example a single limited company sells vehicles it owns and proposes to introduce retail buyers to a finance broker. The owner is a director and the sole chief executive. Another director buys vehicles but does not share the chief executive role. Record the factual basis for limited permission and the SM&CR category alongside the proposed person. The [first step in the limited-permission application](/how-to-apply-fca-limited-permission-car-dealers#guide-section-1) can help separate entity and activity from the individual forms.",
+        "Now cross out the job titles and test the allocation using ordinary decisions. Which person can change a public script after a [complaint about the dealer’s own explanation](/articles/dealer-complaints-procedure-when-lender-handles-finance)? Who can stop sales when the [monitoring plan](/articles/two-person-dealer-compliance-monitoring-plan) finds a repeated problem? Who can approve overtime or a new supplier to correct it? A person able to do those things has evidence of practical authority. Still check the allocation rule, because evidence of practical work does not automatically make the salesperson an appropriate substitute for an actual chief executive.",
+        "Next write the contacts who do not hold that function. A finance administrator may collect documents, an accountant may supply the latest accounts, and a director may provide details needed for controller checks. Give each person their actual task. The [submission and Connect access example](/articles/dealer-fca-connect-access-and-submission) helps you avoid mistaking a system user for a senior manager. The firm can delegate gathering records without telling the FCA that a consultant runs its governance.",
+        "Stress the note with a holiday. A deputy can detect an error and pause a website link while the principal is away. That operational instruction may be entirely sensible. It does not make them a permanent joint chief executive. Record when they must escalate, how the principal is informed and which actions need a separate approval. If the arrangement is changing permanently, go back to the function and individual approval rather than leaving the new responsibilities undocumented.",
+        "Then stress it with a change of business model. An application prepared for one owner opening a single forecourt may be wrong after a [family succession](/articles/family-dealership-succession-and-permission) or the addition of a second company. Compare the people map with [the applicant’s regulatory business plan](/articles/bank-plan-or-fca-regulatory-business-plan) and the [company and staff evidence requested for the application](/fca-application-documents-motor-dealers#guide-section-1). Dates matter: the authority someone will have at launch can be different from the job they performed in the previous trading year.",
+        "End with a short unresolved-issues line. For example, “confirm whether the insurance activity is direct or through a principal before finalising the function list”. This is more useful than naming an extra candidate simply as a precaution. Ask for specific regulatory advice where the category is uncertain. An accurate list of applicable approvals includes the reason for the count, the person or people to whom the responsibility belongs and the evidence still needed for each."
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "What goes behind the proposed number?",
+      "paragraphs": [
+        "For each applicable function record the legal basis, candidate, role, time available and any gap in the evidence. Follow the [FCA’s senior management application instructions](https://www.fca.org.uk/firms/senior-management-functions/how-apply) on the applicable form, responsibilities, competence and fitness checks. Obtain [the applicable criminal record checks](/articles/criminal-record-checks-dealer-application), and flag a [missing previous employer or reference](/articles/closed-employer-fca-employment-history-references) early. Give candidates their actual responsibilities to check before submission.",
+        "Use the [application tracker](/downloads/fca-application-document-tracker.xlsx) to index evidence and restrict who can access personal details. Verify the arrangement again if a candidate leaves before the decision. The [SMF29 replacement article](/articles/replace-smf29-at-a-dealership) concerns an existing holder leaving. A new applicant should ask the FCA how to update the pending file. Where the people and activities are settled, [009’s support assembling a first FCA application](/fca-authorisation-motor-dealers) can help organise the evidence. The FCA decides whether to approve an individual."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can our consultant count as the approved person because they prepare the application?",
+      "answer": "Preparing documents does not give the consultant the required function. Apply the allocation rule and identify who really holds the relevant management responsibility."
+    },
+    {
+      "question": "Does the owner need approval solely because they own shares?",
+      "answer": "Ownership and performing a senior management function are different questions. Record controllers separately and assess what role the owner actually performs."
+    },
+    {
+      "question": "Is a holiday deputy automatically a second SMF29?",
+      "answer": "Routine cover or administrative support does not itself identify the holder of a senior management function. Document the deputy’s limits and check the rules if they will take on the actual function."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/dealer-principal-or-sales-manager-fca-application"
+    },
+    {
+      "href": "/articles/closed-employer-fca-employment-history-references"
+    },
+    {
+      "href": "/articles/replace-smf29-at-a-dealership"
+    }
+  ],
+  "published": "2026-11-28",
+  "modified": "2026-11-28",
+  "status": "published"
+}

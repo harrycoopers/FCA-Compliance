@@ -1,0 +1,618 @@
+{
+  "stableID": "A14",
+  "programmeID": "A14",
+  "route": "/articles/lender-changes-product-during-fca-application",
+  "sourceSha256": "bc1403392c116c57f2e0eb4d0227428844840ee8219395aa84437de3fa3843e0",
+  "renderedSha256": "0f05995e6620877df29387c4aa7ac4576b4f37df2c61fa3389d347cbae83b5b6",
+  "technicalSha256": "648c200090e5b8c320e1eaf76116716b16fd083effe13dd3c672f1c928aef81c",
+  "independentEvidence": "../../authorisation-2026-11-28/final-independent-report.json",
+  "captured": "2026-11-28T22:19:11.627791+00:00",
+  "checks": {
+    "metrics": {
+      "words": 1389,
+      "bodyLinks": 23,
+      "uniqueDestinations": 23,
+      "ownedPracticalHelp": 2,
+      "otherOwned": 19,
+      "external": 2,
+      "relatedGuidesArticles": 19,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 2,
+        "009compliance.com": 21
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "agreement",
+      "primary": 10,
+      "brand": 0
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA’s application guidance",
+        "context": "notify",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-fca-connect-access-and-submission",
+        "anchor": "Connect correspondence record",
+        "context": "notify",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA’s motor dealer guidance",
+        "context": "notify",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/credit-broking-permission-motor-dealers",
+        "anchor": "credit broking permission guide",
+        "context": "notify",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/website-introductions-staff-completing-finance-forms",
+        "anchor": "what assisted form completion involves",
+        "context": "worked-example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/show-fca-customer-journey-before-first-finance-deal",
+        "anchor": "the proposed customer journey",
+        "context": "worked-example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/broker-platform-dealer-it-questionnaire",
+        "anchor": "the dealer’s IT answers",
+        "context": "worked-example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/broker-hosted-form-web-agency-outsourcing-policy",
+        "anchor": "the outsourcing allocation",
+        "context": "worked-example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/first-finance-forecast-established-dealership",
+        "anchor": "worked established-dealer forecast",
+        "context": "worked-example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/adequate-resources-small-dealer",
+        "anchor": "available resources",
+        "context": "worked-example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-or-broker-finance-conversations",
+        "anchor": "article about dealer and broker conversations",
+        "context": "write-the-update",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/credit-broking-permission-motor-dealers#guide-section-2",
+        "anchor": "the specific broking activity distinction",
+        "context": "write-the-update",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/adding-personal-contract-hire",
+        "anchor": "the personal contract hire implications",
+        "context": "write-the-update",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/finance-for-repairs-and-servicing",
+        "anchor": "the workshop product comparison",
+        "context": "write-the-update",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "public website wording",
+        "context": "write-the-update",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-complaints-procedure-when-lender-handles-finance",
+        "anchor": "complaint route",
+        "context": "write-the-update",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/lender-compliance-pack-or-dealer-policies",
+        "anchor": "dealer and lender pack",
+        "context": "write-the-update",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+        "anchor": "application document tracker",
+        "context": "write-the-update",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers#guide-section-5",
+        "anchor": "post-submission steps",
+        "context": "write-the-update",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "application checklist",
+        "context": "attachments",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/who-signs-off-dealer-finance-adverts",
+        "anchor": "the staff member who signs off finance adverts",
+        "context": "attachments",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009 describes its application preparation and case-officer support",
+        "context": "attachments",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://009compliance.com/articles/change-fca-application-consultant-after-submission",
+        "anchor": "mid-application handover checklist",
+        "context": "attachments",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      }
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 11
+        },
+        "total": 11,
+        "per1000": 7.92
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Our lender changed the proposed finance agreement while the FCA was assessing us. What should we update": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "agreement": {
+        "matches": {
+          "agreement": 9,
+          "agreements": 1
+        },
+        "total": 10,
+        "per1000": 7.2
+      },
+      "motor dealer": {
+        "matches": {
+          "motor dealer": 1,
+          "motor dealers": 0
+        },
+        "total": 1,
+        "per1000": 0.72
+      },
+      "application assistance": {
+        "matches": {
+          "application assistance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      }
+    },
+    "h1": [
+      "Our lender changed the proposed finance agreement during FCA assessment. What should we update?"
+    ]
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/adding-personal-contract-hire",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/adding-personal-contract-hire",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/adequate-resources-small-dealer",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/adequate-resources-small-dealer",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/broker-hosted-form-web-agency-outsourcing-policy",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/broker-hosted-form-web-agency-outsourcing-policy",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/broker-platform-dealer-it-questionnaire",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/broker-platform-dealer-it-questionnaire",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/change-fca-application-consultant-after-submission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/change-fca-application-consultant-after-submission",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-complaints-procedure-when-lender-handles-finance",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-complaints-procedure-when-lender-handles-finance",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-fca-connect-access-and-submission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-fca-connect-access-and-submission",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-or-broker-finance-conversations",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-or-broker-finance-conversations",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-variation-of-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-variation-of-permission",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/finance-for-repairs-and-servicing",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/finance-for-repairs-and-servicing",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/first-finance-forecast-established-dealership",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/first-finance-forecast-established-dealership",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/lender-compliance-pack-or-dealer-policies",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/lender-compliance-pack-or-dealer-policies",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/show-fca-customer-journey-before-first-finance-deal",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/show-fca-customer-journey-before-first-finance-deal",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/website-introductions-staff-completing-finance-forms",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/website-introductions-staff-completing-finance-forms",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/who-signs-off-dealer-finance-adverts",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/who-signs-off-dealer-finance-adverts",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/credit-broking-permission-motor-dealers#guide-section-2",
+      "status": 200,
+      "finalURL": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "status": 200,
+      "finalURL": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers#guide-section-5",
+      "status": 200,
+      "finalURL": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/website-compliance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/website-compliance-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/apply",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/apply",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "fragmentFound": true
+    }
+  ],
+  "contentEvidence": "authorisation-2026-11-28/pages/A14.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Tell the case officer promptly about a material change to the product or agreement on which your pending application relies.",
+      "technicalSha256": "648c200090e5b8c320e1eaf76116716b16fd083effe13dd3c672f1c928aef81c",
+      "top": 500,
+      "bottom": 554,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#decision",
+          "targets": 1
+        },
+        {
+          "href": "#notify",
+          "targets": 1
+        },
+        {
+          "href": "#worked-example",
+          "targets": 1
+        },
+        {
+          "href": "#write-the-update",
+          "targets": 1
+        },
+        {
+          "href": "#attachments",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 26,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Tell the case officer promptly about a material change to the product or agreement on which your pending application relies.",
+      "technicalSha256": "648c200090e5b8c320e1eaf76116716b16fd083effe13dd3c672f1c928aef81c",
+      "top": 463,
+      "bottom": 566,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#decision",
+          "targets": 1
+        },
+        {
+          "href": "#notify",
+          "targets": 1
+        },
+        {
+          "href": "#worked-example",
+          "targets": 1
+        },
+        {
+          "href": "#write-the-update",
+          "targets": 1
+        },
+        {
+          "href": "#attachments",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 26,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ],
+  "additionalViewport": {
+    "width": 320,
+    "rootOverflow": 0,
+    "firstSentence": "Tell the case officer promptly about a material change to the product or agreement on which your pending application relies.",
+    "technicalSha256": "648c200090e5b8c320e1eaf76116716b16fd083effe13dd3c672f1c928aef81c",
+    "top": 565,
+    "bottom": 695,
+    "duplicateIDs": [],
+    "toc": [
+      {
+        "href": "#decision",
+        "targets": 1
+      },
+      {
+        "href": "#notify",
+        "targets": 1
+      },
+      {
+        "href": "#worked-example",
+        "targets": 1
+      },
+      {
+        "href": "#write-the-update",
+        "targets": 1
+      },
+      {
+        "href": "#attachments",
+        "targets": 1
+      },
+      {
+        "href": "#questions",
+        "targets": 1
+      }
+    ],
+    "linksIntoArticles": 26,
+    "visibleTables": [
+      {
+        "rows": 5,
+        "scrollArea": 284,
+        "container": 284
+      }
+    ]
+  }
+}

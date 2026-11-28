@@ -1,0 +1,614 @@
+{
+  "stableID": "A01",
+  "programmeID": "A01",
+  "route": "/articles/first-dealer-application-how-many-approved-persons",
+  "sourceSha256": "d0ffe2df91ea6d772752ad23d3228adecc77b4d35402f9262c6fe66142156d2c",
+  "renderedSha256": "40757bb16a7755e09b18b7caf43bb37905f9014073b64977d7eae0d78906e18c",
+  "technicalSha256": "b111248e76466de839ce28d6a864f73b8c898496a3fd4526efe9f5b435a542d4",
+  "independentEvidence": "../independent-date-review.json",
+  "captured": "2026-11-28T22:58:25.631571+00:00",
+  "checks": {
+    "metrics": {
+      "words": 1432,
+      "bodyLinks": 23,
+      "uniqueDestinations": 23,
+      "ownedPracticalHelp": 3,
+      "otherOwned": 15,
+      "external": 5,
+      "relatedGuidesArticles": 16,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 3,
+        "handbook.fca.org.uk": 2,
+        "009compliance.com": 18
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "approved person",
+      "primary": 2,
+      "brand": 0
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/publication/policy/guide-for-fca-solo-regulated-firms.pdf",
+        "anchor": "FCA guide for solo-regulated firms",
+        "context": "worksheet",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup10c/sup10cs6",
+        "anchor": "SUP 10C’s limited scope function",
+        "context": "worksheet",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sysc4/sysc4s4",
+        "anchor": "SYSC 4.4",
+        "context": "worksheet",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/senior-managers-certification-regime/categorisation-solo-regulated-firms",
+        "anchor": "FCA’s categorisation guidance",
+        "context": "worksheet",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+        "anchor": "authorisation across dealer groups",
+        "context": "first-file",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "business structure shown in the application",
+        "context": "first-file",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-principal-or-sales-manager-fca-application",
+        "anchor": "dealer principal or sales manager decision",
+        "context": "first-file",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/appointed-representative-or-direct-authorisation",
+        "anchor": "acting as an appointed representative",
+        "context": "first-file",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "anchor": "limited-permission broking",
+        "context": "first-file",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/credit-permission-after-insurance-authorisation",
+        "anchor": "credit and insurance permission comparison",
+        "context": "two-directors",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers#guide-section-1",
+        "anchor": "first step in the limited-permission application",
+        "context": "candidate-file",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-complaints-procedure-when-lender-handles-finance",
+        "anchor": "complaint about the dealer’s own explanation",
+        "context": "candidate-file",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/two-person-dealer-compliance-monitoring-plan",
+        "anchor": "monitoring plan",
+        "context": "candidate-file",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-fca-connect-access-and-submission",
+        "anchor": "submission and Connect access example",
+        "context": "candidate-file",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/family-dealership-succession-and-permission",
+        "anchor": "family succession",
+        "context": "candidate-file",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/bank-plan-or-fca-regulatory-business-plan",
+        "anchor": "the applicant’s regulatory business plan",
+        "context": "candidate-file",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers#guide-section-1",
+        "anchor": "company and staff evidence requested for the application",
+        "context": "candidate-file",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/senior-management-functions/how-apply",
+        "anchor": "FCA’s senior management application instructions",
+        "context": "evidence",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/criminal-record-checks-dealer-application",
+        "anchor": "the applicable criminal record checks",
+        "context": "evidence",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/closed-employer-fca-employment-history-references",
+        "anchor": "missing previous employer or reference",
+        "context": "evidence",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+        "anchor": "application tracker",
+        "context": "evidence",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/replace-smf29-at-a-dealership",
+        "anchor": "SMF29 replacement article",
+        "context": "evidence",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009’s support assembling a first FCA application",
+        "context": "evidence",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 10
+        },
+        "total": 10,
+        "per1000": 6.98
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 1,
+          "limited permissions": 0,
+          "limited-permission": 4
+        },
+        "total": 5,
+        "per1000": 3.49
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 1,
+          "finance brokers": 0
+        },
+        "total": 1,
+        "per1000": 0.7
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "How many approved persons does a limited-permission motor dealer need when applying for the first time": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "approved person": {
+        "matches": {
+          "approved person": 1,
+          "approved persons": 1
+        },
+        "total": 2,
+        "per1000": 1.4
+      },
+      "motor dealer": {
+        "matches": {
+          "motor dealer": 1,
+          "motor dealers": 0
+        },
+        "total": 1,
+        "per1000": 0.7
+      },
+      "application assistance": {
+        "matches": {
+          "application assistance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      }
+    },
+    "h1": [
+      "How many approved persons does a limited-permission motor dealer need for its first FCA application?"
+    ]
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/appointed-representative-or-direct-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/appointed-representative-or-direct-authorisation",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/bank-plan-or-fca-regulatory-business-plan",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/bank-plan-or-fca-regulatory-business-plan",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/closed-employer-fca-employment-history-references",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/closed-employer-fca-employment-history-references",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/credit-permission-after-insurance-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/credit-permission-after-insurance-authorisation",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/criminal-record-checks-dealer-application",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/criminal-record-checks-dealer-application",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-complaints-procedure-when-lender-handles-finance",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-complaints-procedure-when-lender-handles-finance",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-fca-connect-access-and-submission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-fca-connect-access-and-submission",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-principal-or-sales-manager-fca-application",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-principal-or-sales-manager-fca-application",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/family-dealership-succession-and-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/family-dealership-succession-and-permission",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/replace-smf29-at-a-dealership",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/replace-smf29-at-a-dealership",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/two-person-dealer-compliance-monitoring-plan",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/two-person-dealer-compliance-monitoring-plan",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "status": 200,
+      "finalURL": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers#guide-section-1",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers#guide-section-1",
+      "status": 200,
+      "finalURL": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup10c/sup10cs6",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup10c/sup10cs6",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sysc4/sysc4s4",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sysc4/sysc4s4",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/senior-management-functions/how-apply",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/senior-management-functions/how-apply",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/senior-managers-certification-regime/categorisation-solo-regulated-firms",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/senior-managers-certification-regime/categorisation-solo-regulated-firms",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/policy/guide-for-fca-solo-regulated-firms.pdf",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/policy/guide-for-fca-solo-regulated-firms.pdf",
+      "fragmentFound": true
+    }
+  ],
+  "contentEvidence": "authorisation-2026-11-28/release-stamp/pages/A01.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "A standalone limited company applying only for limited-permission credit broking will commonly need one individual approved for the limited scope function, SMF29.",
+      "technicalSha256": "b111248e76466de839ce28d6a864f73b8c898496a3fd4526efe9f5b435a542d4",
+      "top": 500,
+      "bottom": 554,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#worksheet",
+          "targets": 1
+        },
+        {
+          "href": "#first-file",
+          "targets": 1
+        },
+        {
+          "href": "#two-directors",
+          "targets": 1
+        },
+        {
+          "href": "#candidate-file",
+          "targets": 1
+        },
+        {
+          "href": "#evidence",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 24,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "A standalone limited company applying only for limited-permission credit broking will commonly need one individual approved for the limited scope function, SMF29.",
+      "technicalSha256": "b111248e76466de839ce28d6a864f73b8c898496a3fd4526efe9f5b435a542d4",
+      "top": 463,
+      "bottom": 593,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#worksheet",
+          "targets": 1
+        },
+        {
+          "href": "#first-file",
+          "targets": 1
+        },
+        {
+          "href": "#two-directors",
+          "targets": 1
+        },
+        {
+          "href": "#candidate-file",
+          "targets": 1
+        },
+        {
+          "href": "#evidence",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 24,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ],
+  "additionalViewport": {
+    "width": 320,
+    "rootOverflow": 0,
+    "firstSentence": "A standalone limited company applying only for limited-permission credit broking will commonly need one individual approved for the limited scope function, SMF29.",
+    "technicalSha256": "b111248e76466de839ce28d6a864f73b8c898496a3fd4526efe9f5b435a542d4",
+    "top": 531,
+    "bottom": 716,
+    "duplicateIDs": [],
+    "toc": [
+      {
+        "href": "#worksheet",
+        "targets": 1
+      },
+      {
+        "href": "#first-file",
+        "targets": 1
+      },
+      {
+        "href": "#two-directors",
+        "targets": 1
+      },
+      {
+        "href": "#candidate-file",
+        "targets": 1
+      },
+      {
+        "href": "#evidence",
+        "targets": 1
+      },
+      {
+        "href": "#questions",
+        "targets": 1
+      }
+    ],
+    "linksIntoArticles": 24,
+    "visibleTables": [
+      {
+        "rows": 5,
+        "scrollArea": 284,
+        "container": 284
+      }
+    ]
+  },
+  "sourceAndLinkChecksFrom": "authorisation-2026-11-28/pages/A01.json"
+}

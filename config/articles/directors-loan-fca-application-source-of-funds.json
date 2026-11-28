@@ -1,0 +1,112 @@
+{
+  "group": "authorisation",
+  "title": "Our dealership is funded by a director’s loan. How do we evidence the money for our FCA application?",
+  "metaTitle": "Director’s loan evidence for a dealer’s FCA application",
+  "description": "Trace a director’s loan into the dealership, reconcile the balance and explain repayment terms. Separate personal evidence, applicant funds and control.",
+  "opening": "Show where the director obtained the money, how it reached the applicant company and what rights and repayment obligations came with it. Join up the source evidence, transfer, ledger and loan terms. A credit on the dealership bank statement establishes receipt but leaves the original source and continuing availability unanswered.",
+  "sections": [
+    {
+      "id": "trace",
+      "title": "Follow one amount through the records",
+      "paragraphs": [
+        "The [FCA’s supporting-material guidance](https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance) asks applicants to explain financial resources, ownership and how the business will operate. Its [financial information guidance](https://www.fca.org.uk/firms/authorisation/apply/preparing-financial-information) sets out the documents used to assess the applicant’s financial position. Evidence should match the real arrangement. There is no claim here that every director must supply the same personal records or use a prescribed loan template."
+      ],
+      "table": {
+        "caption": "Illustrative evidence chain for one director’s advance",
+        "columns": [
+          "Link in the chain",
+          "Example evidence and question"
+        ],
+        "rows": [
+          [
+            "Original source",
+            "Savings from employment, a documented sale or another genuine source. Can the director explain how the amount became available?"
+          ],
+          [
+            "Movement",
+            "Match the outgoing and incoming transaction dates, payer, recipient and amount. Explain any intermediary account or split payments."
+          ],
+          [
+            "Company record",
+            "Reconcile the business bank receipt with the director’s loan account and accounts. Distinguish an advance, reimbursement, equity investment and sales income."
+          ],
+          [
+            "Terms",
+            "Keep the agreement or contemporaneous record of amount, interest, maturity, notice, security and any right to demand repayment."
+          ],
+          [
+            "Continuing resources",
+            "Model what would happen if repayment fell due earlier than expected. What cash remains for the dealership and its customers?"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "example",
+      "title": "Illustrative director’s loan funded by an earlier asset sale",
+      "paragraphs": [
+        "A director advances money from a personal account to fund staff and premises before finance introductions begin. The company records “director injection” in a ledger. For the application that phrase could mean a loan repayable on request, a share issue or an irrevocable gift. Ask the accountant and director to identify the actual transaction. The label alone cannot change the contract.",
+        "If the money came from the sale of an asset, start from evidence of the sale and proceeds received, then identify the transfer into the business. Suppose the sale proceeds were received several months before the company advance. Explain the dates and distinguish money still available from other personal spending. If the advance arrived in two tranches, list both and reconcile their sum. Do not create a backdated loan agreement to make a missing paper trail look complete.",
+        "The next question concerns repayment. An open-ended verbal assurance that “I won’t ask for it back” is different from enforceable terms. Obtain advice about documenting the existing position and how to describe unresolved facts. If repayment is due on demand, show the [effect on the financial forecast](/articles/first-finance-forecast-established-dealership) and why the firm considers its [resources adequate](/articles/adequate-resources-small-dealer). If another business supplied the funds, explain the legal relationship and any restrictions on use."
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Separate ownership, control and lending",
+      "paragraphs": [
+        "The [GOV.UK guide to directors’ loans](https://www.gov.uk/directors-loans) distinguishes money the director borrows from the company and money the director lends to it. If this is a genuine loan to the business, the company owes the money. It is not automatically share capital or a change of control. Check [which investor or controller details the FCA application needs](/articles/dealer-investors-and-fca-application). A funding agreement with voting rights, vetoes or a conversion feature deserves a closer look. Ask for appropriate advice instead of relying on a heading called “simple loan”.",
+        "Separate any [forecourt stocking facility](/articles/forecourt-stock-finance-or-customer-finance) from the funds available to pay operating expenses. The ability to draw funds against vehicles does not mean the full facility can pay for a complaint response or keep a website running. Check restrictions, guarantees and any planned repayments against the applicant’s balance sheet and forecast. A [bank plan being reused for the FCA](/articles/bank-plan-or-fca-regulatory-business-plan) often describes security for the bank but leaves the firm's regulated operations unexplained.",
+        "If a family member is the true origin of the money, don't silently substitute the director as the ultimate source. Identify who lent or gave what to whom and what documents exist. A gap can be described honestly and escalated. The point is to enable a reviewer to follow a real chain without having to infer an unrelated person’s income or relationship."
+      ]
+    },
+    {
+      "id": "follow-the-repayment",
+      "title": "Test the loan when the director asks for some money back",
+      "paragraphs": [
+        "Suppose the opening forecast relies on the full director advance being available for the year. The director later explains that part of it will be needed for a personal tax payment in four months. The money existed at submission, but its availability through the forecast period may have been overstated. Put the repayment in the appropriate month and review the low cash point. Keep the source of the advance separate from the question of how long the firm can retain it.",
+        "Open the proposed loan terms and ask the director to identify the date and condition for repayment. Is there a scheduled instalment, an agreed period of subordination to a stock lender, or a right to demand immediate repayment? If no written terms exist, describe the uncertainty and get appropriate advice. A sentence written by the application preparer cannot change an existing creditor’s rights. A [business plan reused from a bank application](/articles/bank-plan-or-fca-regulatory-business-plan) might mention a restriction that the management forecast has missed.",
+        "An illustrative file has three entries posted on the same day. The director transfers funds, the dealership pays an auction invoice and the stock funder releases a drawdown. The closing bank balance alone cannot show which transaction supplied the working capital. Reconcile the [stock finance and retail finance flows](/articles/forecourt-stock-finance-or-customer-finance), identify the director’s loan ledger entry and show the unpaid liability. If two applicant companies trade from the same site, check the [group company holding the loan](/articles/fca-authorisation-for-dealer-groups) and which company has access to the residual cash.",
+        "A reviewer may reasonably ask why the loan was needed and what happens if the proposed launch is delayed. Prepare a short explanation in the dealer’s own words. For example, an extra staff member is due to start before the first customer finance commission would be paid. Show the relevant [staff and operational controls](/articles/two-person-dealer-compliance-monitoring-plan) and how that cost is funded if introductions stay at zero. If the plan assumes a more favourable commission agreement than the broker has confirmed, the funding gap is not cured merely by calling the loan “long term”.",
+        "One useful second check is to ask an uninvolved colleague to take the bank statement and find the loan terms, ledger balance and repayment line in the forecast. They should also be able to say which evidence is restricted and who may send it to the FCA. Reference it in the [application document review checklist](/fca-application-documents-motor-dealers#guide-section-4) without copying personal information into every business-plan draft.",
+        "If the director later converts a loan to equity or transfers the balance to another person, review ownership, accounting and application information together. The [ownership-change and investor questions](/articles/dealer-investors-and-fca-application) and the [pending application change process](/articles/lender-changes-product-during-fca-application) can help sort the issues. Check the effective date and retain the earlier evidence. A new funding arrangement changes the future narrative; it does not change what happened when the original transfer was made."
+      ]
+    },
+    {
+      "id": "handle",
+      "title": "Give the right evidence to the right recipient",
+      "paragraphs": [
+        "Keep a short index describing what each document proves. Personal bank statements contain transactions unrelated to the dealership. Establish what the recipient needs and what may appropriately be redacted while retaining names, dates, amounts and relevant connections. Use a controlled transfer channel and restrict access to the people preparing and reviewing the relevant answer. Do not upload sensitive evidence to a generic public contact form.",
+        "Use the [application documents checklist](/fca-application-documents-motor-dealers) and [tracker](/downloads/fca-application-document-tracker.xlsx) for file references and versions. If the loan funds both vehicle purchases and regulatory preparation, explain the split and timing with the [first application forecast](/articles/first-finance-forecast-established-dealership). If a case officer asks about a discrepancy, respond to that point and identify the version being corrected. A substantial funding change may also require [an update to a pending application](/articles/lender-changes-product-during-fca-application).",
+        "Where the evidence exists but sits with the accountant, director and office manager, [009’s administrative application service](/fca-authorisation-motor-dealers) describes help organising the file. Agree who will retrieve personal evidence, who can see it, and who will check the final account. The firm remains responsible for understanding where its funding comes from and how it will meet its commitments."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is a bank balance enough to show the source of a director’s loan?",
+      "answer": "It establishes a balance at a point in time. Explain the origin, transfer and terms so the reader can see what the money is and how long the firm can use it."
+    },
+    {
+      "question": "What if the director paid business costs personally instead of transferring cash?",
+      "answer": "Reconcile the underlying invoices, payment and loan account. Explain the difference between an expense paid on behalf of the company and cash actually available to it."
+    },
+    {
+      "question": "Can we omit a loan because the director is also the sole shareholder?",
+      "answer": "Describe the real arrangement in the company’s financial information. Ownership of the shares does not remove a genuine obligation to repay."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/first-finance-forecast-established-dealership"
+    },
+    {
+      "href": "/articles/dealer-investors-and-fca-application"
+    },
+    {
+      "href": "/articles/adequate-resources-small-dealer"
+    }
+  ],
+  "published": "2026-11-28",
+  "modified": "2026-11-28",
+  "status": "published"
+}

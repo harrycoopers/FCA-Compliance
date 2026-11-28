@@ -1,0 +1,574 @@
+{
+  "stableID": "C08",
+  "programmeID": "C08",
+  "route": "/articles/home-delivery-or-selling-in-the-customers-home",
+  "sourceSha256": "b63836feb0e2070c890b997bdb695906db960a6179516bb75b60f77ba4e637ab",
+  "renderedSha256": "0f212acb3e68586cdf993ca6160e8a67963b346afc560f8d1d4cc909385b5020",
+  "technicalSha256": "0219bc57fbf5774108e177edbcad5429f385ad213fc57dde95c57b0b93f837e5",
+  "independentEvidence": "../../authorisation-2026-11-28/final-independent-report.json",
+  "captured": "2026-11-28T22:19:08.755991+00:00",
+  "checks": {
+    "metrics": {
+      "words": 1406,
+      "bodyLinks": 20,
+      "uniqueDestinations": 20,
+      "ownedPracticalHelp": 3,
+      "otherOwned": 14,
+      "external": 3,
+      "relatedGuidesArticles": 15,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.legislation.gov.uk": 1,
+        "handbook.fca.org.uk": 1,
+        "009compliance.com": 17,
+        "www.fca.org.uk": 1
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "home delivery",
+      "primary": 1,
+      "brand": 0
+    },
+    "links": [
+      {
+        "href": "https://www.legislation.gov.uk/ukpga/2000/8/schedule/6/paragraph/2G",
+        "anchor": "Schedule 6 paragraph 2G of the Financial Services and Markets Act",
+        "context": "legal-test",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/cond1/cond1s6",
+        "anchor": "COND guidance on the dwelling test",
+        "context": "legal-test",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "dealer website guide",
+        "context": "legal-test",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/who-signs-off-dealer-finance-adverts",
+        "anchor": "advert sign-off example",
+        "context": "legal-test",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+        "anchor": "FCA’s credit broker application guidance",
+        "context": "legal-test",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+        "anchor": "part-exchange settlement",
+        "context": "legal-test",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/remote-dealer-finance-applications",
+        "anchor": "remote applications",
+        "context": "two-visits",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/show-fca-customer-journey-before-first-finance-deal",
+        "anchor": "the dealer’s proposed customer journey",
+        "context": "two-visits",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "anchor": "dealer permission comparison",
+        "context": "two-visits",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/negative-equity-part-exchange-finance",
+        "anchor": "worked settlement example",
+        "context": "two-visits",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/long-term-dealer-consumer-hire",
+        "anchor": "consumer hire guide",
+        "context": "booking-script",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/adding-personal-contract-hire",
+        "anchor": "example of adding personal contract hire",
+        "context": "booking-script",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers#guide-section-2",
+        "anchor": "business model evidence for the application",
+        "context": "booking-script",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/consumer-duty-motor-dealers",
+        "anchor": "customer support in a different channel",
+        "context": "booking-script",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/website-introductions-staff-completing-finance-forms",
+        "anchor": "assisted application workflow",
+        "context": "booking-script",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+        "anchor": "document tracker",
+        "context": "booking-script",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-fca-register-entry-check",
+        "anchor": "your register entry",
+        "context": "check",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-variation-of-permission",
+        "anchor": "varying the dealer’s permission",
+        "context": "check",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "application evidence",
+        "context": "check",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009’s application preparation support",
+        "context": "check",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 3
+        },
+        "total": 3,
+        "per1000": 2.13
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 3
+        },
+        "total": 3,
+        "per1000": 2.13
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Home delivery or a sale agreed in the customer’s home: can the same FCA permission cover both": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "home delivery": {
+        "matches": {
+          "home delivery": 1
+        },
+        "total": 1,
+        "per1000": 0.71
+      },
+      "motor dealer": {
+        "matches": {
+          "motor dealer": 0,
+          "motor dealers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "application assistance": {
+        "matches": {
+          "application assistance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      }
+    },
+    "h1": [
+      "Home delivery or selling in the customer’s home: can the same FCA permission cover both?"
+    ]
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/adding-personal-contract-hire",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/adding-personal-contract-hire",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/customer-arranged-finance-or-dealer-introduction",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/customer-arranged-finance-or-dealer-introduction",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-fca-register-entry-check",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-fca-register-entry-check",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-variation-of-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-variation-of-permission",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/long-term-dealer-consumer-hire",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/long-term-dealer-consumer-hire",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/negative-equity-part-exchange-finance",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/negative-equity-part-exchange-finance",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/remote-dealer-finance-applications",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/remote-dealer-finance-applications",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/show-fca-customer-journey-before-first-finance-deal",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/show-fca-customer-journey-before-first-finance-deal",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/website-introductions-staff-completing-finance-forms",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/website-introductions-staff-completing-finance-forms",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/who-signs-off-dealer-finance-adverts",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/who-signs-off-dealer-finance-adverts",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/consumer-duty-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/consumer-duty-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "status": 200,
+      "finalURL": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers#guide-section-2",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/website-compliance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/website-compliance-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/cond1/cond1s6",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/cond1/cond1s6",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/ukpga/2000/8/schedule/6/paragraph/2G",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/ukpga/2000/8/schedule/6/paragraph/2G",
+      "fragmentFound": true
+    }
+  ],
+  "contentEvidence": "authorisation-2026-11-28/pages/C08.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Delivering a car already sold is different from offering or agreeing the sale while physically present in the buyer’s home.",
+      "technicalSha256": "0219bc57fbf5774108e177edbcad5429f385ad213fc57dde95c57b0b93f837e5",
+      "top": 441,
+      "bottom": 494,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#compare",
+          "targets": 1
+        },
+        {
+          "href": "#legal-test",
+          "targets": 1
+        },
+        {
+          "href": "#two-visits",
+          "targets": 1
+        },
+        {
+          "href": "#booking-script",
+          "targets": 1
+        },
+        {
+          "href": "#check",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 22,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Delivering a car already sold is different from offering or agreeing the sale while physically present in the buyer’s home.",
+      "technicalSha256": "0219bc57fbf5774108e177edbcad5429f385ad213fc57dde95c57b0b93f837e5",
+      "top": 463,
+      "bottom": 566,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#compare",
+          "targets": 1
+        },
+        {
+          "href": "#legal-test",
+          "targets": 1
+        },
+        {
+          "href": "#two-visits",
+          "targets": 1
+        },
+        {
+          "href": "#booking-script",
+          "targets": 1
+        },
+        {
+          "href": "#check",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 22,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ],
+  "additionalViewport": {
+    "width": 320,
+    "rootOverflow": 0,
+    "firstSentence": "Delivering a car already sold is different from offering or agreeing the sale while physically present in the buyer’s home.",
+    "technicalSha256": "0219bc57fbf5774108e177edbcad5429f385ad213fc57dde95c57b0b93f837e5",
+    "top": 497,
+    "bottom": 655,
+    "duplicateIDs": [],
+    "toc": [
+      {
+        "href": "#compare",
+        "targets": 1
+      },
+      {
+        "href": "#legal-test",
+        "targets": 1
+      },
+      {
+        "href": "#two-visits",
+        "targets": 1
+      },
+      {
+        "href": "#booking-script",
+        "targets": 1
+      },
+      {
+        "href": "#check",
+        "targets": 1
+      },
+      {
+        "href": "#questions",
+        "targets": 1
+      }
+    ],
+    "linksIntoArticles": 22,
+    "visibleTables": [
+      {
+        "rows": 5,
+        "scrollArea": 284,
+        "container": 284
+      }
+    ]
+  }
+}

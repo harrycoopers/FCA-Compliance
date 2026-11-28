@@ -1,0 +1,742 @@
+{
+  "stableID": "A081",
+  "programmeID": "remote-dealer-finance-applications",
+  "route": "/articles/remote-dealer-finance-applications",
+  "sourceSha256": "e7ec6fb9c0e6171d6f6fffc877cd17f82b01dcf94dd5a2e36c3087d1636a9f94",
+  "renderedSha256": "1eb9922999c17b896782307f8db2062ea90902bbf780ec55faa6b550a1bd5d4f",
+  "technicalSha256": "32306d8728d4c536cfebe84a4e8d57bd1e6711b675ce3cb46ef9b0eb2ae96ed6",
+  "independentEvidence": "../../authorisation-2026-11-28/final-independent-report.json",
+  "captured": "2026-11-28T22:19:12.635679+00:00",
+  "checks": {
+    "metrics": {
+      "words": 1519,
+      "bodyLinks": 31,
+      "uniqueDestinations": 31,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 22,
+      "external": 8,
+      "relatedGuidesArticles": 20,
+      "serviceOrContactPricing": 2,
+      "hosts": {
+        "www.fca.org.uk": 3,
+        "009compliance.com": 23,
+        "handbook.fca.org.uk": 2,
+        "www.legislation.gov.uk": 3
+      },
+      "faqs": 4,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "online application",
+      "primary": 2,
+      "brand": 0
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA motor dealer guidance",
+        "context": "journey",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-variation-of-permission",
+        "anchor": "variation decision",
+        "context": "journey",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/online-only-dealer-fca-application",
+        "anchor": "online-only business evidence guide",
+        "context": "journey",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/home-delivery-or-selling-in-the-customers-home",
+        "anchor": "where delivery ends and selling in the customer’s home begins",
+        "context": "journey",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/conc2/conc2s7",
+        "anchor": "CONC 2.7 on distance marketing",
+        "context": "information",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/adding-personal-contract-hire#customer",
+        "anchor": "personal contract hire",
+        "context": "information",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-or-broker-finance-conversations#handover",
+        "anchor": "agree where the dealer’s explanation stops",
+        "context": "information",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/conc4/conc4s2",
+        "anchor": "CONC 4.2",
+        "context": "information",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/ukpga/1974/39/section/66A",
+        "anchor": "section 66A of the Consumer Credit Act 1974",
+        "context": "information",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/29",
+        "anchor": "regulation 29 of the Consumer Contracts Regulations 2013",
+        "context": "information",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/38",
+        "anchor": "regulation 38",
+        "context": "information",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/selecting-a-dealer-finance-broker",
+        "anchor": "third-party finance broker",
+        "context": "form",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-lender-commission-disclosure",
+        "anchor": "Read the commission explanation in the context of the lender’s form",
+        "context": "form",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission",
+        "anchor": "commission communication guidance",
+        "context": "form",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "dealer website guide",
+        "context": "form",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/monthly-finance-prices-on-autotrader#figures",
+        "anchor": "Advert and quote",
+        "context": "form",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/consumer-duty-motor-dealers#guide-section-4",
+        "anchor": "human support",
+        "context": "form",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-lender-compliance-responsibilities#complaints",
+        "anchor": "Handover and aftercare",
+        "context": "form",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist#exit",
+        "anchor": "recovery of old records",
+        "context": "form",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-or-broker-finance-conversations",
+        "anchor": "dealer-led or broker-led conversation",
+        "context": "people",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+        "anchor": "first transaction guide",
+        "context": "people",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-finance-payout-timing",
+        "anchor": "payout timing guide",
+        "context": "people",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/services",
+        "anchor": "compare ongoing support with broker support",
+        "context": "people",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/monthly-finance-prices-on-autotrader",
+        "anchor": "Autotrader finance advert guide",
+        "context": "people",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-lender-compliance-responsibilities",
+        "anchor": "dealer and lender responsibility map",
+        "context": "records",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+        "anchor": "broker agreement checklist",
+        "context": "records",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/what-information-is-needed-for-ccr009",
+        "anchor": "CCR009 reporting",
+        "context": "records",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-return-assistance-motor-dealers#mi-title",
+        "anchor": "check the monthly reporting information 009 helps organise",
+        "context": "records",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://www.fca.org.uk/publications/good-and-poor-practice/digital-design-customers-online-journeys",
+        "anchor": "FCA’s digital journey examples",
+        "context": "records",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/consumer-duty-motor-dealers",
+        "anchor": "Consumer Duty guidance",
+        "context": "records",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/motor-finance-for-dealerships",
+        "anchor": "009’s motor finance service",
+        "context": "records",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 3
+        },
+        "total": 3,
+        "per1000": 1.97
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 1
+        },
+        "total": 1,
+        "per1000": 0.66
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 1,
+          "motor-finance": 0
+        },
+        "total": 1,
+        "per1000": 0.66
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 2,
+          "finance brokers": 0
+        },
+        "total": 2,
+        "per1000": 1.32
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Taking finance applications online when customers buy remotely": 1
+        },
+        "total": 1,
+        "per1000": 0.66
+      },
+      "online application": {
+        "matches": {
+          "online application": 2,
+          "online applications": 0
+        },
+        "total": 2,
+        "per1000": 1.32
+      },
+      "distance contract": {
+        "matches": {
+          "distance contract": 2,
+          "distance contracts": 0
+        },
+        "total": 2,
+        "per1000": 1.32
+      },
+      "credit broker": {
+        "matches": {
+          "credit broker": 0,
+          "credit brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "remote": {
+        "matches": {
+          "remote": 4
+        },
+        "total": 4,
+        "per1000": 2.63
+      }
+    },
+    "h1": [
+      "Taking finance applications online when customers buy remotely"
+    ]
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/adding-personal-contract-hire#customer",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/adding-personal-contract-hire",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist#exit",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-finance-payout-timing",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-finance-payout-timing",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-lender-commission-disclosure",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-lender-commission-disclosure",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-lender-compliance-responsibilities",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-lender-compliance-responsibilities",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-lender-compliance-responsibilities#complaints",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-lender-compliance-responsibilities",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-or-broker-finance-conversations",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-or-broker-finance-conversations",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-or-broker-finance-conversations#handover",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-or-broker-finance-conversations",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-variation-of-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-variation-of-permission",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/home-delivery-or-selling-in-the-customers-home",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/home-delivery-or-selling-in-the-customers-home",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/monthly-finance-prices-on-autotrader",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/monthly-finance-prices-on-autotrader",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/monthly-finance-prices-on-autotrader#figures",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/monthly-finance-prices-on-autotrader",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/online-only-dealer-fca-application",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/online-only-dealer-fca-application",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/selecting-a-dealer-finance-broker",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/selecting-a-dealer-finance-broker",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-return-assistance-motor-dealers#mi-title",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/consumer-duty-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/consumer-duty-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/consumer-duty-motor-dealers#guide-section-4",
+      "status": 200,
+      "finalURL": "https://009compliance.com/consumer-duty-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/motor-finance-for-dealerships",
+      "status": 200,
+      "finalURL": "https://009compliance.com/motor-finance-for-dealerships",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/services",
+      "status": 200,
+      "finalURL": "https://009compliance.com/services",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/website-compliance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/website-compliance-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/what-information-is-needed-for-ccr009",
+      "status": 200,
+      "finalURL": "https://009compliance.com/what-information-is-needed-for-ccr009",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/conc2/conc2s7",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/conc2/conc2s7",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/conc4/conc4s2",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/conc4/conc4s2",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publications/good-and-poor-practice/digital-design-customers-online-journeys",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publications/good-and-poor-practice/digital-design-customers-online-journeys",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/ukpga/1974/39/section/66A",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/ukpga/1974/39/section/66A",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/29",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/29",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/38",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/uksi/2013/3134/regulation/38",
+      "fragmentFound": true
+    }
+  ],
+  "contentEvidence": "authorisation-2026-11-28/pages/A081.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "A dealer can take an online application from a remote buyer when its permissions or appointment, finance partner and customer process cover that work.",
+      "technicalSha256": "32306d8728d4c536cfebe84a4e8d57bd1e6711b675ce3cb46ef9b0eb2ae96ed6",
+      "top": 381,
+      "bottom": 435,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#journey",
+          "targets": 1
+        },
+        {
+          "href": "#information",
+          "targets": 1
+        },
+        {
+          "href": "#form",
+          "targets": 1
+        },
+        {
+          "href": "#people",
+          "targets": 1
+        },
+        {
+          "href": "#records",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 28,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "A dealer can take an online application from a remote buyer when its permissions or appointment, finance partner and customer process cover that work.",
+      "technicalSha256": "32306d8728d4c536cfebe84a4e8d57bd1e6711b675ce3cb46ef9b0eb2ae96ed6",
+      "top": 352,
+      "bottom": 482,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#journey",
+          "targets": 1
+        },
+        {
+          "href": "#information",
+          "targets": 1
+        },
+        {
+          "href": "#form",
+          "targets": 1
+        },
+        {
+          "href": "#people",
+          "targets": 1
+        },
+        {
+          "href": "#records",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 28,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ],
+  "additionalViewport": {
+    "width": 320,
+    "rootOverflow": 0,
+    "firstSentence": "A dealer can take an online application from a remote buyer when its permissions or appointment, finance partner and customer process cover that work.",
+    "technicalSha256": "32306d8728d4c536cfebe84a4e8d57bd1e6711b675ce3cb46ef9b0eb2ae96ed6",
+    "top": 410,
+    "bottom": 567,
+    "duplicateIDs": [],
+    "toc": [
+      {
+        "href": "#journey",
+        "targets": 1
+      },
+      {
+        "href": "#information",
+        "targets": 1
+      },
+      {
+        "href": "#form",
+        "targets": 1
+      },
+      {
+        "href": "#people",
+        "targets": 1
+      },
+      {
+        "href": "#records",
+        "targets": 1
+      },
+      {
+        "href": "#questions",
+        "targets": 1
+      }
+    ],
+    "linksIntoArticles": 28,
+    "visibleTables": [
+      {
+        "rows": 5,
+        "scrollArea": 284,
+        "container": 284
+      }
+    ]
+  }
+}

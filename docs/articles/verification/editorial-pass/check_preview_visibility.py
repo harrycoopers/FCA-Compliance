@@ -43,7 +43,7 @@ def main():
     result['outsideErrorsOrVisibleLinks'] = [row for row in result['viewportChecks']
         if row.get('error') or row.get('before') or row.get('expandedServices') or row.get('expandedGuides')]
     planned = {row['intended_url'] for row in read(ROOT / 'docs/articles/tracker.json')
-               if row['intended_url'].startswith('/articles/')}
+               if (row.get('intended_url') or '').startswith('/articles/')}
     result['unpublished'] = {}
     for route in sorted(planned - registry.keys()):
         response = requests.get(base + route, allow_redirects=False, timeout=10)

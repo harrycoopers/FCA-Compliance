@@ -1,0 +1,108 @@
+{
+  "group": "authorisation",
+  "title": "Can a motor dealer use the broker’s answers to the FCA IT questionnaire?",
+  "metaTitle": "Using broker evidence in the FCA dealer IT questionnaire",
+  "description": "Separate platform evidence from the dealership’s accounts, devices and fallback controls. Trace an access change, an outage and an unsupported answer.",
+  "opening": "Use the broker’s evidence for the controls it runs and has actually confirmed. Answer for the dealership’s own users, devices, website, access decisions and continuity arrangements. Copying the broker’s response as if it described the whole dealership can give the FCA an inaccurate account of who controls what.",
+  "sections": [
+    {
+      "id": "worksheet",
+      "title": "Allocate an answer to the party with evidence",
+      "paragraphs": [
+        "The [FCA’s supporting material for consumer finance applicants](https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance) describes the relevant Connect forms and supporting evidence. Work from the current prompts for your firm rather than another business’s completed questionnaire. A dealer can depend heavily on a hosted platform and still make critical decisions about logins, downloaded information and staff devices."
+      ],
+      "table": {
+        "caption": "Illustrative ownership worksheet",
+        "columns": [
+          "Question to investigate",
+          "Whose evidence?"
+        ],
+        "rows": [
+          [
+            "Where is the finance form hosted?",
+            "Identify the actual platform and any subcontractor arrangements the dealer knows. Obtain a current description from the broker and qualify any limitation."
+          ],
+          [
+            "Who can see customer details?",
+            "The broker describes platform permissions; the dealer supplies its list of authorised staff, role requests and access reviews."
+          ],
+          [
+            "What happens when somebody leaves?",
+            "The dealer identifies the leaver and requests removal. Confirm who disables the account, what the dealer verifies and how local copies are controlled."
+          ],
+          [
+            "What happens during an outage?",
+            "The provider explains its service recovery. The dealer explains how it stops failed introductions, contacts customers and records the interruption."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "scope",
+      "title": "Follow a record outside the hosted platform",
+      "paragraphs": [
+        "Take a representative enquiry and trace its path without using a real person’s private data. A buyer might land on the dealer’s vehicle advert, fill a broker form, receive an email and telephone the salesperson. Even if the application remains on the broker platform, contact details or status updates may appear in the dealer’s email, browser or sales system. Map which systems belong to which party. The [supplier policy example](/articles/broker-hosted-form-web-agency-outsourcing-policy) gives a useful starting point.",
+        "Compare the map with the [proposed customer journey](/articles/show-fca-customer-journey-before-first-finance-deal). If the business plan says the dealer never sees financial information but the staff instruction says to take a screenshot of a completed form, resolve that discrepancy. Ask why the screenshot is needed, where it would be stored and who should have access. A simple decision to stop unnecessary downloading can change the correct response to a questionnaire.",
+        "The [FCA’s outsourcing guidance](https://www.fca.org.uk/firms/outsourcing-and-operational-resilience) makes clear that relevant risks remain the firm’s responsibility even where a service is provided by somebody else. This does not make the dealer an operator of the broker’s servers. It does mean the applicant should know how to obtain enough information about a service on which its customers depend. Cite the scope and date of any provider statement. Distinguish a contractual commitment from a claim made on a marketing page."
+      ]
+    },
+    {
+      "id": "example",
+      "title": "Illustrative annotated answer about access",
+      "paragraphs": [
+        "A weak draft says “the broker uses multi-factor authentication and manages leavers”. A better record separates the claims: “The broker’s service description confirms how a platform user authenticates. The dealer principal requests named accounts for authorised staff and retains the request and date. When a member of staff leaves, the principal asks the broker to disable access and checks confirmation. The dealership separately removes the person’s access to dealer email and systems.” Change the wording to reflect the system you actually use.",
+        "Test a leaver on a fictional roster. The broker has disabled a login but the user still belongs to a shared dealer mailbox and has saved reports on a company laptop. The provider’s confirmation covers only the first action. Assign the remainder to the dealer, record completion and have a colleague check. If the same person requests, approves and checks access, acknowledge the limitation and decide how to obtain proportionate challenge through the [monitoring plan](/articles/two-person-dealer-compliance-monitoring-plan).",
+        "A second test concerns an agency employee with publishing access. They may be unable to see a credit application but able to replace the form link. Ask how the change is approved and detected. Compare the answer with [finance advert sign-off](/articles/who-signs-off-dealer-finance-adverts) and [dealer website controls](/website-compliance-motor-dealers). This separates access to personal data from the ability to alter the customer’s route."
+      ]
+    },
+    {
+      "id": "challenge-answers",
+      "title": "Challenge four easy-to-copy answers before submission",
+      "paragraphs": [
+        "First take the statement “all users have individual accounts”. Ask which users and which system. If each salesperson has an individual broker login but the dealership’s website administration account is shared with its agency, the answer changes with the scope of the question. Split the evidence by system and state what will be changed. Check the [agency publishing controls](/articles/who-signs-off-dealer-finance-adverts) and [access arrangements for the firm’s Connect users](/articles/dealer-fca-connect-access-and-submission) as separate examples of named access.",
+        "Next test “customer data is backed up”. A platform supplier might back up its databases but not the spreadsheets, enquiry emails and complaint notes kept by the dealership. Identify which dealer records are actually necessary, where they are held, who can restore them and what evidence supports that answer. Do not create or keep an unnecessary local copy just to prove a backup exists. If the record relates to a past introduction, the [dealership’s complaints procedure](/articles/dealer-complaints-procedure-when-lender-handles-finance) should identify how the right person can obtain it when needed.",
+        "Then test “our provider notifies us of incidents”. Name the recipient at the dealership, the cover arrangement and the path for action. Suppose a message arrives at 17:45 on Friday saying leads submitted that afternoon might not have reached the broker. What the provider will investigate is one part of the answer. The other part is who will identify affected dealer enquiries, decide what to tell customers and prevent further failed submissions. The [customer handover walkthrough](/articles/show-fca-customer-journey-before-first-finance-deal) should give that person a realistic route to follow.",
+        "Finally look at “staff receive appropriate training”. Ask the salesperson to show how they can tell that the checkout belongs to the correct provider, how they log out on a shared device and what they do when the approved route fails. A [motor finance training certificate](/articles/saf-training-or-fca-authorisation) may document product knowledge without demonstrating those controls. A dealer can retain a short, dated exercise with the mistakes spotted and corrected rather than giving an unsupported assurance about every member of staff.",
+        "Now assemble a response with four columns: the exact question, the dealer’s answer, provider evidence where relevant, and any residual action. For a small operation that is often clearer than attaching a generic security questionnaire written for a bank. Where the actual classification or expected evidence is uncertain, follow the FCA prompts for the applicant and seek technical advice from somebody familiar with the systems. Use the [dealer’s checklist before submission](/fca-application-documents-motor-dealers#guide-section-4) to cross-check the answer against the public journey and supplier contracts.",
+        "The period after an answer is signed matters too. If the broker replaces its platform during assessment or staff introduce an assisted application route, check what the FCA was told and [record material changes with the case officer](/articles/lender-changes-product-during-fca-application). Put the updated evidence reference into the [application tracker](/downloads/fca-application-document-tracker.xlsx). A provider’s latest questionnaire can help the dealer reopen its own answers; it cannot silently replace the version the firm filed."
+      ]
+    },
+    {
+      "id": "evidence-gaps",
+      "title": "What if the broker cannot answer?",
+      "paragraphs": [
+        "Identify the exact missing fact. “We cannot share our full security report” may still allow a dated statement of the relevant control, a contractual clause, a demonstration or an appropriate assurance document. Explain what the dealer can verify and which detail remains unknown. Do not promise a recovery time, encryption method or backup arrangement just because it is common in another provider’s questionnaire.",
+        "If the missing fact leaves a material risk unresolved, escalate it to the business owner before signing the application or switching the service on. Consider what the dealership can do safely while waiting. For instance, a manual fallback using a secure agreed channel differs from an improvised spreadsheet emailed between personal accounts. If fallback staff start helping customers input information, assess [the change in activity](/articles/website-introductions-staff-completing-finance-forms).",
+        "Use the [application evidence checklist](/fca-application-documents-motor-dealers) and [downloadable tracker](/downloads/fca-application-document-tracker.xlsx) to tie claims to sources, dates and owners. Record when a new broker or platform change requires rechecking. Where you need help structuring those materials, [009’s application assistance for motor dealers](/fca-authorisation-motor-dealers) sets out the administrative work available. Ask the technical provider or an appropriately qualified specialist to confirm technical facts."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can we answer “not applicable” to every IT question because the platform is hosted?",
+      "answer": "No. Read the actual question and identify the dealer’s own devices, users, data and dependencies. Give a reason where an item genuinely does not apply."
+    },
+    {
+      "question": "Do we need the broker’s entire confidential security documentation?",
+      "answer": "Ask for proportionate evidence supporting the specific claim. A scoped confirmation may be more helpful than a large report covering unrelated services."
+    },
+    {
+      "question": "What if we change the web agency before the FCA decides?",
+      "answer": "Check which systems, access lists, control owners and evidence have changed. Raise material changes through the pending application’s appropriate contact."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/broker-hosted-form-web-agency-outsourcing-policy"
+    },
+    {
+      "href": "/articles/two-person-dealer-compliance-monitoring-plan"
+    },
+    {
+      "href": "/articles/website-introductions-staff-completing-finance-forms"
+    }
+  ],
+  "published": "2026-11-28",
+  "modified": "2026-11-28",
+  "status": "published"
+}

@@ -1,0 +1,112 @@
+{
+  "group": "authorisation",
+  "title": "We’ve sold cars for five years. What figures belong in our first FCA finance forecast?",
+  "metaTitle": "First FCA finance forecast for an established car dealer",
+  "description": "Separate historic vehicle trading from projected introductions, payouts and costs. Includes a worked monthly forecast and slower-start example.",
+  "opening": "Start with the whole dealership’s actual accounts and sales ledger. Show customer finance as a new activity with its own explicit assumptions about enquiries, introductions, funded agreements, payment timing and costs. Five years of vehicle sales are evidence of trading capacity. They are not five years of finance commission.",
+  "sections": [
+    {
+      "id": "bridge",
+      "title": "Build a bridge from the accounts to the forecast",
+      "paragraphs": [
+        "The [FCA’s financial information guidance](https://www.fca.org.uk/firms/authorisation/apply/preparing-financial-information) covers historical accounts and projected income statement, balance sheet and cash flow for the applicant legal entity. It sets out best practice for trading firms and forward forecasts, including three years of historic accounts and three forecast years in Excel. Follow the materials requested for the particular application. Distinguish an FCA best-practice period from a universal statutory minimum.",
+        "Choose a closed accounting period for the starting balances. Reconcile stock, facility borrowing, director funding and cash to that period, then explain material changes since. A second dealership in the group may have financed many customers. If it is a different company, its results can inform an explicitly labelled assumption, but its bank balance and commission are not the applicant’s assets or track record. Check [which company is applying](/articles/fca-authorisation-for-dealer-groups) before importing a group spreadsheet."
+      ],
+      "table": {
+        "caption": "A worksheet for the first month of finance",
+        "columns": [
+          "Input",
+          "Illustrative assumption and evidence"
+        ],
+        "rows": [
+          [
+            "Retail vehicle sales",
+            "40 deliveries from the sales ledger for a comparable month. Exclude wholesale disposals and explain seasonal differences."
+          ],
+          [
+            "Potential introductions",
+            "Assume 12 of the 40 buyers choose an introduction. Label this as a launch assumption and explain why actual interest might differ."
+          ],
+          [
+            "Funded agreements",
+            "Assume six of the 12 introductions lead to funded purchases. Declines, withdrawals and delayed deliveries separate an enquiry from a payout."
+          ],
+          [
+            "Gross commission",
+            "Assume 100 pounds per funded agreement for illustration. Six agreements produce 600 pounds before costs, reversals or timing adjustments."
+          ],
+          [
+            "Cash arrival",
+            "If the agreement pays the following month, recognise the expected receipt in that later cash period. Check how income is recognised with the accountant."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calculate",
+      "title": "Follow the six funded agreements through the model",
+      "paragraphs": [
+        "Build separate columns for car gross profit, expected finance income and the costs attributable to the new activity. Do not add the total amount lent to customers to dealership income. A lender might transfer most of the price of a car to the dealership as sale proceeds. The [payout record](/articles/dealer-finance-payout-timing) and the [commission arrangement](/articles/dealer-commission-paid-through-a-broker) identify different flows. The reader should be able to see which row changes if the deal pays out ten days late.",
+        "All the figures above are invented to demonstrate arithmetic, not market averages, a lender’s offer or a typical commission. If you do not have terms, mark the rate unconfirmed. Use a range or show what happens at zero commission until an agreement is in place. Keep a copy of the broker's written proposal, its conditions and anything still subject to [panel onboarding](/articles/documents-to-join-a-lender-panel).",
+        "Now stress the example. Suppose the business sells the same 40 vehicles, only four buyers ask for an introduction and two fund. On the same illustrative assumption, projected commission falls from 600 pounds to 200 pounds. If launch is delayed a month, receipts may be zero in that month while staff training, rent and stock funding still need paying. Test [adequate resources for a small dealership](/articles/adequate-resources-small-dealer) using the cash position through the low point, rather than celebrating a positive year-end total."
+      ]
+    },
+    {
+      "id": "support",
+      "title": "Show what supports each assumption",
+      "paragraphs": [
+        "Keep an assumptions tab with date, source, status, person responsible and an alternative case. Vehicle volume can tie to management accounts and a sales ledger. For prospective finance interest you might have a dated count of voluntary enquiries, recorded without promising terms. Explain its limitations. A dozen calls in a holiday week may not represent demand through the winter. A broker’s national conversion rate may concern another customer mix.",
+        "Write a sentence showing why finance is secondary to the underlying sales business if that is the proposed model. Compare with the [limited-permission guide](/limited-permission-fca-authorisation-motor-dealers). Check how it fits the [customer journey in the application](/articles/show-fca-customer-journey-before-first-finance-deal) and the [regulatory plan adapted from a bank plan](/articles/bank-plan-or-fca-regulatory-business-plan). A forecast showing an introduction on every sale is difficult to reconcile with a script that asks whether the buyer wants finance at all.",
+        "Put stock borrowing under its actual terms. The [stock finance comparison](/articles/forecourt-stock-finance-or-customer-finance) explains why a drawdown is not finance sales income. A [director’s loan](/articles/directors-loan-fca-application-source-of-funds) may increase cash today while creating a repayment obligation later. Don't show the same funding twice. If the owner plans to delay repayment in poor trading months, label that as an assumption and attach evidence where available."
+      ]
+    },
+    {
+      "id": "assumptions-log",
+      "title": "Read a forecast month as if the money had already run late",
+      "paragraphs": [
+        "Use a consistent starting point when comparing scenarios. In the illustrative month with 40 vehicles delivered, twelve buyers ask for an introduction and six fund. Half of introductions fund in that example; that is not half of all vehicle sales. Labelling the denominator matters. Changing a column heading from “share of introductions funded” to “share of customers funded” without changing the number produces a different forecast from the same 40 cars.",
+        "Try separating stock constraints from customer behaviour. In month two the site has fewer vehicles because the existing stock facility is nearly full. A forecast that increases finance income at the original rate despite fewer retail sales needs an explanation. If the business expects to introduce buyers to finance for cars it does not supply, that is a different operating assumption and might also alter the regulatory model. Review the [supplier and broking boundary](/credit-broking-permission-motor-dealers#guide-section-3) before using sales by another business to support income.",
+        "Look at payments which might later reverse. A contract may provide for a commission clawback on an eligible early settlement or cancellation. Base your figures on the written terms rather than a guessed rate, and identify where an adjustment appears in cash and earnings. The [dealer commission reversal example](/articles/ccr009-commission-clawbacks-revenue) illustrates why the original payout and later adjustment need their own records. A cash month with new commissions collected can still be affected by older reversals.",
+        "Check a version in which none of the projected finance income arrives. What funds staff and the other operating costs then? If the director can support the business only by drawing additional personal borrowing, distinguish an existing commitment from a possible future resource. If the owner expects a new partner to finance the cost of the launch, ask for its conditions. The [investor and ownership guide](/articles/dealer-investors-and-fca-application) and [different finance partnerships](/articles/finance-broker-panel-or-direct-lenders) help identify facts the accountant may not know.",
+        "Reconcile the tax or year-end figures with a monthly management view. An annual increase in turnover can conceal a shortfall several months before the higher income arrives. Explain the point at which the business would cut a discretionary cost or pause new activity, who can make that decision and what happens to customers already introduced. Link that decision to the [compliance monitoring owner](/articles/two-person-dealer-compliance-monitoring-plan) and the [business-plan narrative](/fca-application-documents-motor-dealers#guide-section-2).",
+        "Finally, keep the forecast live without rewriting history. Record the starting assumptions used for the application and keep an updated working copy cross-referenced to the [application tracker](/downloads/fca-application-document-tracker.xlsx). When a case officer asks why the figures differ, the principal can show the intervening evidence: actual vehicle sales, revised provider terms or a delayed start. The explanation is stronger than silently replacing one workbook with another under the same filename."
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Let someone outside the spreadsheet test it",
+      "paragraphs": [
+        "Ask the bookkeeper to choose a month, find the retail unit count and trace it to the funded-deal line, commission line and cash forecast. Ask the sales manager whether the expected number of follow-ups fits their actual time. Then remove a lender, delay an onboarding date or reduce conversion. Identify which costs endure and at what point management would pause the launch or seek more funding.",
+        "Keep the full model and a short explanatory page in the [application evidence pack](/fca-application-documents-motor-dealers). If you want [help preparing your dealership’s application documents](/fca-authorisation-motor-dealers), hand over the reconciled ledger, forecast and assumptions together. Bookkeeping judgements and unsupported rates still need the appropriate evidence or professional input. The [FCA motor dealer supporting-material guidance](https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance) tells the owner what the financial documents are intended to explain."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can we use zero commission until the lender confirms a rate?",
+      "answer": "Yes, where that is an honest scenario. Explain what remains unconfirmed, model the cash effect and update the forecast when the assumptions change."
+    },
+    {
+      "question": "Should stock purchases go into the customer finance figures?",
+      "answer": "Show stock and its funding in the dealership’s accounts and cash model. Keep the customer introduction and commission assumptions separate."
+    },
+    {
+      "question": "What figures can change while our first application is under assessment?",
+      "answer": "Use new vehicle-sales results and confirmed partner terms to update the assumptions. A pending application gives no permission to start regulated introductions. Compare funded deals with the forecast only once the firm can operate lawfully."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/directors-loan-fca-application-source-of-funds"
+    },
+    {
+      "href": "/articles/bank-plan-or-fca-regulatory-business-plan"
+    },
+    {
+      "href": "/articles/adequate-resources-small-dealer"
+    }
+  ],
+  "published": "2026-11-28",
+  "modified": "2026-11-28",
+  "status": "published"
+}

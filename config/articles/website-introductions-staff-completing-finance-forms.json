@@ -1,0 +1,108 @@
+{
+  "group": "authorisation",
+  "title": "We only introduce buyers online. What changes if sales staff complete the finance form?",
+  "metaTitle": "Website introductions and staff-assisted finance forms",
+  "description": "Compare an online referral with assisted input and presenting an agreement. Check permission scope, customer control, broker terms and staff evidence.",
+  "opening": "Map exactly what staff will do before allowing them to complete a finance form. A web introduction can already be regulated credit broking, while presenting a proposed agreement or doing preparatory work may be a further activity under the broking rules. Check the firm’s actual permissions or principal agreement, remuneration and customer controls instead of assuming that the same website link covers the new process.",
+  "sections": [
+    {
+      "id": "boundaries",
+      "title": "Start with actions rather than a job title",
+      "paragraphs": [
+        "[Article 36A of the Regulated Activities Order](https://www.legislation.gov.uk/uksi/2001/544/article/36A) identifies different credit broking activities, including introductions to lenders or brokers, presenting or offering agreements and certain preparatory work. [Article 36C](https://www.legislation.gov.uk/uksi/2001/544/article/36C) provides a no-fee exclusion for the activities in article 36A(1)(d) to (f), subject to its wording. It does not provide a general no-fee exclusion for introductions under (a) to (c). Assess all financial consideration and the actual arrangement before relying on it."
+      ],
+      "table": {
+        "caption": "Illustrative role check",
+        "columns": [
+          "What the customer asks",
+          "What the dealer should establish"
+        ],
+        "rows": [
+          [
+            "“Where is the link?”",
+            "Staff show how to find a link or explain who the broker is. Check whether the route makes an introduction and what disclosures and authority it requires."
+          ],
+          [
+            "“Can you enter these details for me?”",
+            "Identify the exact fields, who owns the answer, whether staff submit it and the basis on which they may do so."
+          ],
+          [
+            "“Which answer should I put?”",
+            "Stop staff supplying personal facts, affordability figures or a preferred outcome. Escalate the actual question through the agreed route."
+          ],
+          [
+            "“Can you show me the deal and finish the application?”",
+            "Check whether staff are presenting an agreement or undertaking preparatory work and whether any additional activities arise."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "before-change",
+      "title": "Read the permission and agreement together",
+      "paragraphs": [
+        "Start with [the dealership’s register entry](/articles/dealer-fca-register-entry-check), limitations and the scope in its application. If it acts for a principal, check the written appointment. A commercial broker agreement may also restrict what staff may do on its platform even where the firm holds a regulatory permission. Permission does not force a lender to accept staff-assisted applications. Written onboarding terms do not widen the firm's lawful permission.",
+        "Use the [FCA’s motor dealer guidance](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) and [credit broking guide](/credit-broking-permission-motor-dealers) to identify the activity. Do not assume that every keystroke requires an entirely new permission or that staff may do anything a customer requests. A person reading a field label aloud is doing something different from choosing a loan term, deciding which income figure to enter or pressing submit without the buyer checking. Obtain specialist advice on unclear boundaries.",
+        "Check the customer's ability to correct an error and decide whether to proceed. If the customer needs help with a disability or unfamiliar technology, identify [a suitable support adjustment](/consumer-duty-motor-dealers). There may be an accessible broker-led route that allows the person to retain control. The dealer should avoid making a substantive financial decision on the person's behalf as a shortcut to good service."
+      ]
+    },
+    {
+      "id": "walkthrough",
+      "title": "Illustrative assisted application before a launch decision",
+      "paragraphs": [
+        "A showroom buyer asks a salesperson to help with a phone form. The sales manager proposes giving the salesperson a shared portal account so they can finish it on a laptop. Before authorising that, ask the broker to demonstrate the proposed workflow in a test environment. Is there an authorised assisted route, with distinct staff identity and an opportunity for the customer to review the entries? Does the dealership have permission under the broker’s terms to operate it?",
+        "In the example the form asks for household income. The customer is unsure whether to include another person’s income. The salesperson should not invent an answer or choose the larger number to improve the chance of funding. Agree who can explain the field, how the customer's own answer is recorded and when to refer the question back to the broker. Test a correction after submission as well as success.",
+        "Track the changed data route with [the dealer’s IT questionnaire](/articles/broker-platform-dealer-it-questionnaire) and [broker-hosted form policy](/articles/broker-hosted-form-web-agency-outsourcing-policy). A dealer who previously saw only a name and contact number may now see personal financial information on a shared showroom screen. Consider privacy, access, training, security and how part-completed applications are closed or removed. Avoid personal devices and unapproved screenshots."
+      ]
+    },
+    {
+      "id": "staff-permission",
+      "title": "Agree what staff should say when the customer asks them to type",
+      "paragraphs": [
+        "A usable showroom instruction gives staff different responses for different requests. In this illustrative process a buyer says “I cannot see the text on my phone”. The salesperson can offer an accessible channel already agreed with the broker. A buyer who says “please choose which income to put down” is asking for something different. Staff should explain the boundary, obtain the appropriate provider’s factual guidance and allow the customer to supply their own accurate details.",
+        "Test the words that come before any typing. Is the customer asking the dealer to introduce a named broker or to contact “whoever will say yes”? How has the dealer explained its role? What products or panel does it actually use? Check the [broker selection criteria](/articles/selecting-a-dealer-finance-broker) and [the finance partner agreement](/articles/dealer-broker-and-lender-agreement-checklist). An agreement giving the dealer a referral link may prohibit use of the customer-facing portal by staff, even with the customer sitting beside them.",
+        "Then test a disagreement. Suppose the customer says one figure aloud but the screen shows another after the salesperson uses a browser autofill feature. The operating process should allow the customer to review the form and correct errors before submission. Establish how an error discovered later will be reported and how the firm will preserve evidence of the correction. The [dealer and lender complaints responsibilities](/articles/dealer-lender-compliance-responsibilities) can help locate which business should investigate an inaccurate handover.",
+        "Check which party owns and stores each field. If the proposed answer to an FCA form says that the dealer never sees financial details, compare it with the physical set-up on a busy Saturday. Can other customers see a shared screen? Does the browser retain a previous buyer’s entries? Where does the device go when a salesperson leaves the desk? These are practical checks within a [dealer website and systems review](/website-compliance-motor-dealers). They can reveal changes in the activity and controls before staff discover them with a live customer.",
+        "Consider the reverse situation. A buyer reads the dealer’s website then chooses to arrange a personal loan independently. The showroom only confirms an invoice. Follow the [independently arranged payment example](/articles/customer-arranged-finance-or-dealer-introduction) and avoid opening a partner application for a buyer who has not chosen it. In either route the dealer should be able to reconstruct what occurred without assuming all enquiries are introductions or all introductions are full applications.",
+        "Before launch, give the principal the old script, revised staff instruction, provider’s written position, test result and any unresolved legal question. Identify the accounts staff will use and the point at which the buyer confirms the details. Check the [working-procedure section of the application guide](/fca-application-documents-motor-dealers#guide-section-3) and store the version under the [application evidence index](/downloads/fca-application-document-tracker.xlsx). If the principal cannot identify who approves the change or which test demonstrates the customer stays in control, keep that option disabled while the unanswered point is resolved."
+      ]
+    },
+    {
+      "id": "file",
+      "title": "Update the journey before people use it",
+      "paragraphs": [
+        "Prepare a short change note showing the old online-only introduction, the proposed staff-assisted route, the fields affected, the customer's control and the person reviewing the process. Add a fictional and labelled [proposed customer journey walkthrough](/articles/show-fca-customer-journey-before-first-finance-deal). Ask the [senior manager responsible for the dealer’s oversight](/articles/dealer-principal-or-sales-manager-fca-application) to decide whether the route may proceed, needs further evidence or remains paused.",
+        "If the application is still under assessment, assess whether the change affects what you have told the FCA and [raise material changes with the case officer](/articles/lender-changes-product-during-fca-application). For an authorised firm, check whether [a variation of permission](/articles/dealer-variation-of-permission) or a change to a principal agreement is required before starting. Keep the decision and supporting evidence with the [application or operating documents](/fca-application-documents-motor-dealers).",
+        "Reopen the [monitoring plan](/articles/two-person-dealer-compliance-monitoring-plan) to include what customers were told, who entered information, what the buyer confirmed and any disputes. Check that [dealer and broker complaints](/articles/dealer-complaints-procedure-when-lender-handles-finance) can be allocated using reliable evidence. If the agreed change creates work on a first application, [009 can help organise the revised application material](/fca-authorisation-motor-dealers). Agree the scope of any ongoing change work separately."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is handing a customer a tablet always the same as completing a form for them?",
+      "answer": "No. Record who enters the details, who decides the answers, who submits, what staff explain and who controls the account. The actual steps decide which questions arise."
+    },
+    {
+      "question": "What if the broker receives commission but pays the dealership nothing?",
+      "answer": "Check all financial consideration and each activity. The no-fee exclusion for certain preparatory activities does not exempt the dealer’s introductions generally."
+    },
+    {
+      "question": "Can staff submit on the customer’s behalf just because the customer asks?",
+      "answer": "Check the lawful activity, provider authority, customer instructions and controls first. A customer request alone does not establish that the proposed process is permitted."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/show-fca-customer-journey-before-first-finance-deal"
+    },
+    {
+      "href": "/articles/broker-hosted-form-web-agency-outsourcing-policy"
+    },
+    {
+      "href": "/articles/lender-changes-product-during-fca-application"
+    }
+  ],
+  "published": "2026-11-28",
+  "modified": "2026-11-28",
+  "status": "published"
+}

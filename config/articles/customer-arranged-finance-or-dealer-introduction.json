@@ -1,0 +1,111 @@
+{
+  "group": "authorisation",
+  "title": "The buyer found their own finance. When does taking payment become a dealer introduction?",
+  "metaTitle": "Customer-arranged finance or a dealer introduction?",
+  "description": "Compare receiving a third-party payment with passing a lead to your broker. Follow the enquiry, contact details and documents in a worked dealer example.",
+  "opening": "Receiving money for a vehicle after the buyer arranged funding independently is different from introducing that buyer to a broker. Reconstruct what the dealership actually did before payment. Passing contact details, presenting a proposed agreement or helping prepare it can change the analysis, even if the funds arrive by the same bank transfer.",
+  "sections": [
+    {
+      "id": "compare",
+      "title": "Compare the events before the money arrives",
+      "paragraphs": [],
+      "table": {
+        "caption": "Two routes to a paid vehicle invoice",
+        "columns": [
+          "What to examine",
+          "Buyer arranged funding independently",
+          "Dealer introduced the buyer"
+        ],
+        "rows": [
+          [
+            "First contact",
+            "The buyer approached their own bank or finance provider.",
+            "The dealership connected the customer with a lender or another broker."
+          ],
+          [
+            "What the dealer supplied",
+            "Vehicle details, a genuine sale invoice and ordinary payment instructions.",
+            "A referral, a proposed agreement or assistance preparing the customer's finance request."
+          ],
+          [
+            "What to keep",
+            "The invoice, payer details and a short record of what the dealer actually did.",
+            "The enquiry, customer communications, partner handover and what each firm did."
+          ],
+          [
+            "Point to investigate",
+            "A provider asks the dealer to start a new application or sign a dealer agreement.",
+            "Staff say the transaction was a cash sale because the showroom received cleared funds."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "boundary",
+      "title": "The transfer is the end of the story",
+      "paragraphs": [
+        "A bank statement tells the bookkeeper when the money arrived. It generally does not tell a reviewer who introduced whom. Follow the email thread, call note or website enquiry backwards. A buyer may have described a personal loan as “cash”, while a salesperson may have described a dealer-arranged payout as “bank transfer”. Neither shorthand is enough to classify the dealership’s work.",
+        "Read [article 36A of the Regulated Activities Order](https://www.legislation.gov.uk/uksi/2001/544/article/36A). In addition to introductions to lenders or brokers, it describes presenting or offering credit agreements and certain preparatory work. The [FCA’s motor dealer examples](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) put the activity in context. Identify the parties and the agreement, who owned the vehicle and whether staff took a separate step to bring buyer and provider together. Consider any applicable exclusions on the specific facts.",
+        "A person asking for the vehicle identification number and a copy invoice may be checking an existing arrangement. A request for the dealer to enter the buyer’s employment details and select a product raises different questions. Agree [where the broker’s conversation begins](/articles/dealer-or-broker-finance-conversations) and [what staff may enter on the finance form](/articles/website-introductions-staff-completing-finance-forms) before the next request arrives. A booking calendar, flag in a sales system or commission report rarely records the full story."
+      ]
+    },
+    {
+      "id": "example",
+      "title": "Illustrative counter conversation",
+      "paragraphs": [
+        "A buyer phones to say their bank has agreed a personal loan and asks for an invoice. The dealer confirms the car, price, deposit and payment reference. The buyer makes their own arrangements to draw the money. Keep the sale evidence, follow the dealership’s payment checks and record any unusual request. Do not automatically open a broker referral because the buyer mentioned a loan.",
+        "Change one fact. The buyer says the loan has fallen through and asks what else they can do. The salesperson asks permission to pass their number to the dealer’s usual broker and sends it over. The next morning the broker pays the invoice. There is an identifiable introduction to another broker. The [credit broking permission guide](/credit-broking-permission-motor-dealers) covers this even where the dealer earns no referral commission. A privacy consent or request for help does not itself give the firm permission to broker credit.",
+        "Change a different fact. A third-party introducer supplies a lender pack, asks the dealer to act for it and provides a commission schedule. Pause and review the [dealer agreement](/articles/dealer-broker-and-lender-agreement-checklist) and [commission explanation](/articles/dealer-lender-commission-disclosure) before signing. An agreement to do new work is different from confirming the price on a vehicle invoice. Verify the provider and ask who will explain the product, decide the application and handle an issue after payout."
+      ]
+    },
+    {
+      "id": "payment-enquiry",
+      "title": "When the outside finance company asks the showroom to do more",
+      "paragraphs": [
+        "A buyer’s finance provider sends a form headed “supplier confirmation”. Do not decide what it means from the heading alone. One box may ask the dealership to confirm the chassis number and selling price. Another may authorise the provider to register the dealership as an introducer, impose disclosure duties and pay commission. Have somebody with appropriate authority read the whole form. Set the vehicle sale and any proposed ongoing relationship side by side before signing.",
+        "If the provider asks the dealer to verify identity or collect documents, establish on whose instructions, for what purpose and through which secure process. A dealer can have its own legitimate payment and handover checks. Moving from those to undertaking the provider's application work can be a different arrangement. Compare the question with the [broker-hosted platform responsibility map](/articles/broker-hosted-form-web-agency-outsourcing-policy) and [what evidence the dealer can give about staff access](/articles/broker-platform-dealer-it-questionnaire). Avoid sending a complete customer file to a company solely because its email carries a familiar trading name.",
+        "Follow the communications with a coloured pen. Highlight material about the vehicle in one colour: invoice, mileage, condition and handover. Highlight material about arranging finance in another: referral, product explanation, application and remuneration. Mark overlap where there is any. If a member of staff has introduced a different lender after the first one declined the buyer, retain that evidence as its own event. A [second lender route](/articles/backup-dealer-lender-panel) may be useful to an authorised dealership, but the customer’s starting point does not authorise a salesperson to make the next introduction.",
+        "For an illustrative sales-file review, give two colleagues the emails but hide the final bank receipt. Ask each to identify where the buyer found the lender and which dealer action brought the parties together. If they can make the distinction without seeing the payout, the record probably captures something more useful than payment method alone. If they disagree, determine which staff member can supply the missing fact. A [first-transaction checklist](/articles/first-dealer-finance-transaction-after-authorisation) can help identify documents that belong to a genuine referral.",
+        "Use the same distinction in management reporting. The customer may describe the purchase as “finance” even where the dealership had no involvement in arranging it. If recording regulated activity later, check the [business records needed for CCR009](/what-information-is-needed-for-ccr009) and the guidance on [introductions through a broker](/articles/ccr009-through-a-finance-broker). Those links explain what the real transaction record needs to show. Do not create an introduction retrospectively to make the reporting spreadsheet agree with a payment code.",
+        "Before staff use a new finance enquiry route, write a one-paragraph instruction about what they can confirm, what needs referral to a manager and what information they may share. Retain that instruction with the [dealer’s application evidence](/fca-application-documents-motor-dealers#guide-section-3). A supplier can still give a buyer efficient service while being precise about the point at which answering a vehicle question becomes arranging credit."
+      ]
+    },
+    {
+      "id": "record",
+      "title": "Give staff a short route for each type of enquiry",
+      "paragraphs": [
+        "Have a note for a sale paid from independently arranged funds. Include who contacted the dealer, what information was requested, what was sent and any change during the sale. A short contemporaneous account is better than a box labelled “outside finance” ticked when the ledger is reconciled. Keep personal information limited to what the business needs.",
+        "Use a separate record for introductions. Document the handover, the status explanation and the [support a customer can request](/consumer-duty-motor-dealers). Include a stop point if someone asks an untrained member of staff to recommend a product or supply an answer for the customer. For an online form, [map the proposed journey](/articles/show-fca-customer-journey-before-first-finance-deal) through to the broker rather than relying on a screenshot of the submit button.",
+        "If the dealer regularly wants to offer introductions, compare [the available authorisation routes](/limited-permission-fca-authorisation-motor-dealers) and [009’s application preparation service for dealers adding finance](/fca-authorisation-motor-dealers). If it merely wants cleared payment for the car, establish what its own sales and payment controls require. Confirm any stock release with the [forecourt funder](/articles/forecourt-stock-finance-or-customer-finance), and investigate a payout delay through the [dealer finance payout checklist](/articles/dealer-finance-payout-timing) rather than creating a second finance application."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does sending the car’s invoice automatically make us a credit broker?",
+      "answer": "Look at the entire transaction. Supplying genuine sale details for an independently arranged payment is different from bringing the customer to a lender or helping prepare the credit."
+    },
+    {
+      "question": "What if the buyer asks us to call our broker?",
+      "answer": "Treat the proposed call as a new step. Check the firm’s lawful basis and staff process before making an introduction."
+    },
+    {
+      "question": "Should our sales log call every lender transfer dealer finance?",
+      "answer": "Record the payer accurately and classify the dealer’s involvement separately. Two identical-looking transfers can follow very different conversations."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/credit-broking-permission-motor-dealers"
+    },
+    {
+      "href": "/articles/website-introductions-staff-completing-finance-forms"
+    },
+    {
+      "href": "/articles/forecourt-stock-finance-or-customer-finance"
+    }
+  ],
+  "published": "2026-11-28",
+  "modified": "2026-11-28",
+  "status": "published"
+}

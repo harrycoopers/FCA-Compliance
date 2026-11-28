@@ -1,0 +1,604 @@
+{
+  "stableID": "A034",
+  "programmeID": "C09",
+  "route": "/articles/finance-for-repairs-and-servicing",
+  "sourceSha256": "d88e04736f44da079bbb5d0f6a23d883684ba771777b53059885203ece96fd0f",
+  "renderedSha256": "89e707f1b35100c52523c91a22960972b836bcf9182a966f63010e40ab2f46af",
+  "technicalSha256": "ea62b4c90cf037bbdb16a8b39e5f89572f5963148b4fe4487de597fc921fb7df",
+  "independentEvidence": "../../authorisation-2026-11-28/final-independent-report.json",
+  "captured": "2026-11-28T22:19:08.945881+00:00",
+  "checks": {
+    "metrics": {
+      "words": 1354,
+      "bodyLinks": 22,
+      "uniqueDestinations": 22,
+      "ownedPracticalHelp": 0,
+      "otherOwned": 15,
+      "external": 7,
+      "relatedGuidesArticles": 13,
+      "serviceOrContactPricing": 2,
+      "hosts": {
+        "www.fca.org.uk": 6,
+        "www.legislation.gov.uk": 1,
+        "009compliance.com": 15
+      },
+      "faqs": 4,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "repair",
+      "primary": 15,
+      "brand": 1
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/regulating-buy-now-pay-later",
+        "anchor": "FCA’s deferred payment credit guidance",
+        "context": "pay-in-three-or-longer",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/uksi/2001/544/article/36FB",
+        "anchor": "Article 36FB of the Regulated Activities Order",
+        "context": "pay-in-three-or-longer",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/home-delivery-or-selling-in-the-customers-home",
+        "anchor": "domestic premises supplier status",
+        "context": "pay-in-three-or-longer",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+        "anchor": "company operating the workshop",
+        "context": "who-supplies",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply/exemptions-exclusions",
+        "anchor": "supplier-credit exemption criteria",
+        "context": "who-supplies",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/ccr007-consumer-credit-data",
+        "anchor": "consumer credit reporting guidance",
+        "context": "broking",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+        "anchor": "credit broker applicant guidance",
+        "context": "broking",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA motor dealer page",
+        "context": "broking",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-variation-of-permission#gap",
+        "anchor": "proposed repair business do not clearly align",
+        "context": "broking",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "anchor": "limited-permission guide",
+        "context": "broking",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-or-broker-finance-conversations#handover",
+        "anchor": "customer-facing payment explanation",
+        "context": "offer",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-interest-free-instalments",
+        "anchor": "If the customer pays your workshop over time",
+        "context": "offer",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+        "anchor": "dealer agreement checklist",
+        "context": "offer",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "website compliance guide",
+        "context": "offer",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/remote-dealer-finance-applications#form",
+        "anchor": "online booking form",
+        "context": "offer",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-lending-own-money",
+        "anchor": "Lending the dealership’s own money",
+        "context": "offer",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups#entities",
+        "anchor": "separate workshop company issues the invoice",
+        "context": "decision",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/credit-broking-permission-motor-dealers#guide-section-4",
+        "anchor": "which business is permitted to make the introduction",
+        "context": "decision",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/contact?topic=authorisation#book-meeting",
+        "anchor": "arrange an application preparation call",
+        "context": "decision",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/variation-permission",
+        "anchor": "variation of permission guidance",
+        "context": "decision",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-variation-of-permission",
+        "anchor": "permission details, job card and example finance documents needed for a variation",
+        "context": "decision",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009 Compliance for help organising the application evidence",
+        "context": "decision",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 9
+        },
+        "total": 9,
+        "per1000": 6.65
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 2
+        },
+        "total": 2,
+        "per1000": 1.48
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 1
+        },
+        "total": 1,
+        "per1000": 0.74
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Offering finance on servicing, repairs or tyres: does it change our dealership's FCA permission": 1
+        },
+        "total": 1,
+        "per1000": 0.74
+      },
+      "repair": {
+        "matches": {
+          "repair": 12,
+          "repairs": 3
+        },
+        "total": 15,
+        "per1000": 11.08
+      },
+      "workshop": {
+        "matches": {
+          "workshop": 18,
+          "workshops": 0
+        },
+        "total": 18,
+        "per1000": 13.29
+      },
+      "credit broking": {
+        "matches": {
+          "credit broking": 1
+        },
+        "total": 1,
+        "per1000": 0.74
+      }
+    },
+    "h1": [
+      "Offering finance on servicing, repairs or tyres: does it change our dealership's FCA permission?"
+    ]
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-interest-free-instalments",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-interest-free-instalments",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-lending-own-money",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-lending-own-money",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-or-broker-finance-conversations#handover",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-or-broker-finance-conversations",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-variation-of-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-variation-of-permission",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-variation-of-permission#gap",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-variation-of-permission",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups#entities",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/home-delivery-or-selling-in-the-customers-home",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/home-delivery-or-selling-in-the-customers-home",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/remote-dealer-finance-applications#form",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/remote-dealer-finance-applications",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/contact?topic=authorisation#book-meeting",
+      "status": 200,
+      "finalURL": "https://009compliance.com/contact?topic=authorisation",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/credit-broking-permission-motor-dealers#guide-section-4",
+      "status": 200,
+      "finalURL": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/website-compliance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/website-compliance-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/apply/exemptions-exclusions",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/apply/exemptions-exclusions",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/ccr007-consumer-credit-data",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/ccr007-consumer-credit-data",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/regulating-buy-now-pay-later",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/regulating-buy-now-pay-later",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/variation-permission",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/variation-permission",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/uksi/2001/544/article/36FB",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/uksi/2001/544/article/36FB",
+      "fragmentFound": true
+    }
+  ],
+  "contentEvidence": "authorisation-2026-11-28/pages/A034.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "For a repair bill, identify the lender and the legal terms before enabling pay in three or longer-term finance.",
+      "technicalSha256": "ea62b4c90cf037bbdb16a8b39e5f89572f5963148b4fe4487de597fc921fb7df",
+      "top": 441,
+      "bottom": 494,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#pay-in-three-or-longer",
+          "targets": 1
+        },
+        {
+          "href": "#who-supplies",
+          "targets": 1
+        },
+        {
+          "href": "#broking",
+          "targets": 1
+        },
+        {
+          "href": "#offer",
+          "targets": 1
+        },
+        {
+          "href": "#decision",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 19,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "For a repair bill, identify the lender and the legal terms before enabling pay in three or longer-term finance.",
+      "technicalSha256": "ea62b4c90cf037bbdb16a8b39e5f89572f5963148b4fe4487de597fc921fb7df",
+      "top": 429,
+      "bottom": 504,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#pay-in-three-or-longer",
+          "targets": 1
+        },
+        {
+          "href": "#who-supplies",
+          "targets": 1
+        },
+        {
+          "href": "#broking",
+          "targets": 1
+        },
+        {
+          "href": "#offer",
+          "targets": 1
+        },
+        {
+          "href": "#decision",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 19,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ],
+  "additionalViewport": {
+    "width": 320,
+    "rootOverflow": 0,
+    "firstSentence": "For a repair bill, identify the lender and the legal terms before enabling pay in three or longer-term finance.",
+    "technicalSha256": "ea62b4c90cf037bbdb16a8b39e5f89572f5963148b4fe4487de597fc921fb7df",
+    "top": 463,
+    "bottom": 593,
+    "duplicateIDs": [],
+    "toc": [
+      {
+        "href": "#pay-in-three-or-longer",
+        "targets": 1
+      },
+      {
+        "href": "#who-supplies",
+        "targets": 1
+      },
+      {
+        "href": "#broking",
+        "targets": 1
+      },
+      {
+        "href": "#offer",
+        "targets": 1
+      },
+      {
+        "href": "#decision",
+        "targets": 1
+      },
+      {
+        "href": "#questions",
+        "targets": 1
+      }
+    ],
+    "linksIntoArticles": 19,
+    "visibleTables": [
+      {
+        "rows": 5,
+        "scrollArea": 284,
+        "container": 284
+      }
+    ]
+  }
+}

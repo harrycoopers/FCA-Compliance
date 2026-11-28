@@ -1,0 +1,493 @@
+{
+  "method": "Visible local Chromium editorial body, extracted using the checked-in count_rendered.py and capture_guides.py selectors. Practical help uses the fixed keyword-plan list and is counted once in owned. Ref is the count of pages with any editorial link to the FCA service. Unique is per-page destinations including fragments; referrers at destination level count each source URL once. Read next, navigation, bylines and promotional panels excluded.",
+  "sitemapBefore": 161,
+  "sitemapAfter": 182,
+  "llmsDiff": [
+    "--- ",
+    "+++ ",
+    "@@ -1,9 +1,12 @@",
+    " # 009 Compliance",
+    " ",
+    "-> Administrative assistance for UK motor dealers with FCA authorisation, regulatory reporting and ongoing compliance.",
+    "+> 009 Compliance is the trading name of 009 Compliance Ltd. Administrative assistance for UK motor dealers with FCA authorisation, regulatory reporting and ongoing compliance.",
+    " ",
+    " ## Company reference",
+    " - [Company Facts, Services and Pricing](https://009compliance.com/ai-info)",
+    "+",
+    "+## Articles",
+    "+- [Articles for UK motor dealers](https://009compliance.com/articles): Buyer questions, service comparisons, worked examples and practical checklists for UK motor dealers.",
+    " ",
+    " ## Services",
+    " - [FCA Compliance Services for Motor Dealers](https://009compliance.com/services)"
+  ],
+  "cohorts": {
+    "allArticlesBefore": {
+      "pages": 119,
+      "totals": {
+        "words": 147241,
+        "body": 2633,
+        "owned": 2032,
+        "help": 161,
+        "external": 601,
+        "unique": 2583,
+        "readnext": 357,
+        "sales": 62,
+        "ref": 57
+      },
+      "perPage": {
+        "words": 1237.32,
+        "body": 22.13,
+        "owned": 17.08,
+        "help": 1.35,
+        "external": 5.05,
+        "unique": 21.71,
+        "readnext": 3.0,
+        "sales": 0.52,
+        "ref": 0.48
+      },
+      "distinctDestinations": 560
+    },
+    "allArticlesAfter": {
+      "pages": 140,
+      "totals": {
+        "words": 178645,
+        "body": 3078,
+        "owned": 2419,
+        "help": 220,
+        "external": 659,
+        "unique": 3005,
+        "readnext": 420,
+        "sales": 83,
+        "ref": 78
+      },
+      "perPage": {
+        "words": 1276.04,
+        "body": 21.99,
+        "owned": 17.28,
+        "help": 1.57,
+        "external": 4.71,
+        "unique": 21.46,
+        "readnext": 3.0,
+        "sales": 0.59,
+        "ref": 0.56
+      },
+      "distinctDestinations": 611
+    },
+    "newArticles": {
+      "pages": 21,
+      "totals": {
+        "words": 30510,
+        "body": 432,
+        "owned": 377,
+        "help": 59,
+        "external": 55,
+        "unique": 409,
+        "readnext": 63,
+        "sales": 21,
+        "ref": 21
+      },
+      "perPage": {
+        "words": 1452.86,
+        "body": 20.57,
+        "owned": 17.95,
+        "help": 2.81,
+        "external": 2.62,
+        "unique": 19.48,
+        "readnext": 3.0,
+        "sales": 1.0,
+        "ref": 1.0
+      },
+      "distinctDestinations": 119
+    },
+    "amendedArticlesBefore": {
+      "pages": 9,
+      "totals": {
+        "words": 11127,
+        "body": 223,
+        "owned": 178,
+        "help": 13,
+        "external": 45,
+        "unique": 222,
+        "readnext": 27,
+        "sales": 8,
+        "ref": 7
+      },
+      "perPage": {
+        "words": 1236.33,
+        "body": 24.78,
+        "owned": 19.78,
+        "help": 1.44,
+        "external": 5.0,
+        "unique": 24.67,
+        "readnext": 3.0,
+        "sales": 0.89,
+        "ref": 0.78
+      },
+      "distinctDestinations": 132
+    },
+    "amendedArticlesAfter": {
+      "pages": 9,
+      "totals": {
+        "words": 12021,
+        "body": 236,
+        "owned": 188,
+        "help": 13,
+        "external": 48,
+        "unique": 235,
+        "readnext": 27,
+        "sales": 8,
+        "ref": 7
+      },
+      "perPage": {
+        "words": 1335.67,
+        "body": 26.22,
+        "owned": 20.89,
+        "help": 1.44,
+        "external": 5.33,
+        "unique": 26.11,
+        "readnext": 3.0,
+        "sales": 0.89,
+        "ref": 0.78
+      },
+      "distinctDestinations": 143
+    },
+    "amendedGuidesBefore": {
+      "pages": 2,
+      "totals": {
+        "words": 1441,
+        "body": 28,
+        "owned": 11,
+        "help": 1,
+        "external": 17,
+        "unique": 17,
+        "readnext": 6,
+        "sales": 0,
+        "ref": 0
+      },
+      "perPage": {
+        "words": 720.5,
+        "body": 14.0,
+        "owned": 5.5,
+        "help": 0.5,
+        "external": 8.5,
+        "unique": 8.5,
+        "readnext": 3.0,
+        "sales": 0.0,
+        "ref": 0.0
+      },
+      "distinctDestinations": 15
+    },
+    "amendedGuidesAfter": {
+      "pages": 2,
+      "totals": {
+        "words": 2415,
+        "body": 37,
+        "owned": 13,
+        "help": 1,
+        "external": 24,
+        "unique": 22,
+        "readnext": 6,
+        "sales": 2,
+        "ref": 2
+      },
+      "perPage": {
+        "words": 1207.5,
+        "body": 18.5,
+        "owned": 6.5,
+        "help": 0.5,
+        "external": 12.0,
+        "unique": 11.0,
+        "readnext": 3.0,
+        "sales": 1.0,
+        "ref": 1.0
+      },
+      "distinctDestinations": 19
+    },
+    "priorityReuseBefore": {
+      "pages": 4,
+      "totals": {
+        "words": 3464,
+        "body": 70,
+        "owned": 46,
+        "help": 3,
+        "external": 24,
+        "unique": 59,
+        "readnext": 12,
+        "sales": 2,
+        "ref": 2
+      },
+      "perPage": {
+        "words": 866.0,
+        "body": 17.5,
+        "owned": 11.5,
+        "help": 0.75,
+        "external": 6.0,
+        "unique": 14.75,
+        "readnext": 3.0,
+        "sales": 0.5,
+        "ref": 0.5
+      },
+      "distinctDestinations": 50
+    },
+    "priorityReuseAfter": {
+      "pages": 4,
+      "totals": {
+        "words": 5157,
+        "body": 85,
+        "owned": 51,
+        "help": 3,
+        "external": 34,
+        "unique": 70,
+        "readnext": 12,
+        "sales": 4,
+        "ref": 4
+      },
+      "perPage": {
+        "words": 1289.25,
+        "body": 21.25,
+        "owned": 12.75,
+        "help": 0.75,
+        "external": 8.5,
+        "unique": 17.5,
+        "readnext": 3.0,
+        "sales": 1.0,
+        "ref": 1.0
+      },
+      "distinctDestinations": 59
+    },
+    "topicDestinationsAfter": {
+      "pages": 25,
+      "totals": {
+        "words": 35667,
+        "body": 517,
+        "owned": 428,
+        "help": 62,
+        "external": 89,
+        "unique": 479,
+        "readnext": 75,
+        "sales": 25,
+        "ref": 25
+      },
+      "perPage": {
+        "words": 1426.68,
+        "body": 20.68,
+        "owned": 17.12,
+        "help": 2.48,
+        "external": 3.56,
+        "unique": 19.16,
+        "readnext": 3.0,
+        "sales": 1.0,
+        "ref": 1.0
+      },
+      "distinctDestinations": 152
+    },
+    "inboundOnlyBefore": {
+      "pages": 7,
+      "totals": {
+        "words": 9104,
+        "body": 181,
+        "owned": 143,
+        "help": 11,
+        "external": 38,
+        "unique": 180,
+        "readnext": 21,
+        "sales": 6,
+        "ref": 5
+      },
+      "perPage": {
+        "words": 1300.57,
+        "body": 25.86,
+        "owned": 20.43,
+        "help": 1.57,
+        "external": 5.43,
+        "unique": 25.71,
+        "readnext": 3.0,
+        "sales": 0.86,
+        "ref": 0.71
+      },
+      "distinctDestinations": 119
+    },
+    "inboundOnlyAfter": {
+      "pages": 7,
+      "totals": {
+        "words": 9279,
+        "body": 188,
+        "owned": 150,
+        "help": 11,
+        "external": 38,
+        "unique": 187,
+        "readnext": 21,
+        "sales": 6,
+        "ref": 5
+      },
+      "perPage": {
+        "words": 1325.57,
+        "body": 26.86,
+        "owned": 21.43,
+        "help": 1.57,
+        "external": 5.43,
+        "unique": 26.71,
+        "readnext": 3.0,
+        "sales": 0.86,
+        "ref": 0.71
+      },
+      "distinctDestinations": 126
+    },
+    "allGuidesBefore": {
+      "pages": 24,
+      "totals": {
+        "words": 23479,
+        "body": 541,
+        "owned": 181,
+        "help": 47,
+        "external": 360,
+        "unique": 278,
+        "readnext": 72,
+        "sales": 1,
+        "ref": 1
+      },
+      "perPage": {
+        "words": 978.29,
+        "body": 22.54,
+        "owned": 7.54,
+        "help": 1.96,
+        "external": 15.0,
+        "unique": 11.58,
+        "readnext": 3.0,
+        "sales": 0.04,
+        "ref": 0.04
+      },
+      "distinctDestinations": 94
+    },
+    "allGuidesAfter": {
+      "pages": 24,
+      "totals": {
+        "words": 24453,
+        "body": 550,
+        "owned": 183,
+        "help": 47,
+        "external": 367,
+        "unique": 283,
+        "readnext": 72,
+        "sales": 3,
+        "ref": 3
+      },
+      "perPage": {
+        "words": 1018.88,
+        "body": 22.92,
+        "owned": 7.62,
+        "help": 1.96,
+        "external": 15.29,
+        "unique": 11.79,
+        "readnext": 3.0,
+        "sales": 0.12,
+        "ref": 0.12
+      },
+      "distinctDestinations": 97
+    },
+    "touchedBefore": {
+      "pages": 11,
+      "totals": {
+        "words": 12568,
+        "body": 251,
+        "owned": 189,
+        "help": 14,
+        "external": 62,
+        "unique": 239,
+        "readnext": 33,
+        "sales": 8,
+        "ref": 7
+      },
+      "perPage": {
+        "words": 1142.55,
+        "body": 22.82,
+        "owned": 17.18,
+        "help": 1.27,
+        "external": 5.64,
+        "unique": 21.73,
+        "readnext": 3.0,
+        "sales": 0.73,
+        "ref": 0.64
+      },
+      "distinctDestinations": 138
+    },
+    "touchedAfter": {
+      "pages": 32,
+      "totals": {
+        "words": 44946,
+        "body": 705,
+        "owned": 578,
+        "help": 73,
+        "external": 127,
+        "unique": 666,
+        "readnext": 96,
+        "sales": 31,
+        "ref": 30
+      },
+      "perPage": {
+        "words": 1404.56,
+        "body": 22.03,
+        "owned": 18.06,
+        "help": 2.28,
+        "external": 3.97,
+        "unique": 20.81,
+        "readnext": 3.0,
+        "sales": 0.97,
+        "ref": 0.94
+      },
+      "distinctDestinations": 216
+    },
+    "allArticlesAndGuidesBefore": {
+      "pages": 143,
+      "totals": {
+        "words": 170720,
+        "body": 3174,
+        "owned": 2213,
+        "help": 208,
+        "external": 961,
+        "unique": 2861,
+        "readnext": 429,
+        "sales": 63,
+        "ref": 58
+      },
+      "perPage": {
+        "words": 1193.85,
+        "body": 22.2,
+        "owned": 15.48,
+        "help": 1.45,
+        "external": 6.72,
+        "unique": 20.01,
+        "readnext": 3.0,
+        "sales": 0.44,
+        "ref": 0.41
+      },
+      "distinctDestinations": 589
+    },
+    "allArticlesAndGuidesAfter": {
+      "pages": 164,
+      "totals": {
+        "words": 203098,
+        "body": 3628,
+        "owned": 2602,
+        "help": 267,
+        "external": 1026,
+        "unique": 3288,
+        "readnext": 492,
+        "sales": 86,
+        "ref": 81
+      },
+      "perPage": {
+        "words": 1238.4,
+        "body": 22.12,
+        "owned": 15.87,
+        "help": 1.63,
+        "external": 6.26,
+        "unique": 20.05,
+        "readnext": 3.0,
+        "sales": 0.52,
+        "ref": 0.49
+      },
+      "distinctDestinations": 639
+    }
+  }
+}

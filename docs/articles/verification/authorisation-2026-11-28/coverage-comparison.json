@@ -1,0 +1,22 @@
+{
+  "command": "python -X utf8 -B docs/articles/verification/audit_coverage.py --final",
+  "baselineCommit": "3d1ae54",
+  "baselineMethod": "Ran the unmodified coverage script against a local git archive of HEAD's config and docs/articles files. Both runs used the actual tracked source bytes.",
+  "before": {
+    "acceptedDistinctPages": 8,
+    "staleStandaloneSourceVersions": 119,
+    "unconfirmedMappings": 6,
+    "missingCurrentReviews": 119
+  },
+  "after": {
+    "acceptedDistinctPages": 40,
+    "staleStandaloneSourceVersions": 110,
+    "unconfirmedMappings": 5,
+    "missingCurrentReviews": 110
+  },
+  "additionalDecisionIDs": 28,
+  "additionalReviewedRoutes": 32,
+  "additionalReviewErrors": [],
+  "newlyMissingCurrentReviews": [],
+  "remainingIssues": "The all-history command exits 1 in both the original checkout and this preview. Current source hashes for untouched articles no longer match their historical independent evidence. The affected routes are wholly contained in the original failures; no signatures were regenerated for unreviewed pages."
+}

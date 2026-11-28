@@ -36,7 +36,7 @@ function publicSeo(req, res, next) {
       return res.redirect(301, (live ? origin : '') + canonicalPath + query);
     }
   }
-  if (!indexable.has(req.path) && !/^\/(?:build|css|js|fonts|images)\//.test(req.path) && !['/robots.txt', '/sitemap.xml', '/llms.txt', '/logo-dark.png', '/logo-light.png'].includes(req.path)) {
+  if (!indexable.has(req.path) && !/^\/(?:build|css|js|fonts|images)\//.test(req.path) && !['/robots.txt', '/sitemap.xml', '/llms.txt', '/favicon.ico', '/logo-dark.png', '/logo-light.png'].includes(req.path)) {
     res.set('X-Robots-Tag', 'noindex, follow');
   }
   // HTML is personalized when signed in: never publicly cache it.
@@ -184,8 +184,9 @@ function sitemap(req, res) {
 function llms(req, res) {
   const link = path => '- [' + (guides[path]?.title || pages[path].title.split(' | ')[0]) + '](' + origin + path + ')';
   const services = Object.keys(pages).filter(path => pages[path].service);
-  res.type('text/plain').send(['# 009 Compliance', '', '> ' + organization(origin).description,
+  res.type('text/plain').send(['# 009 Compliance', '', '> 009 Compliance is the trading name of 009 Compliance Ltd. ' + organization(origin).description,
     '', '## Company reference', link('/ai-info'),
+    '', '## Articles', '- [Articles for UK motor dealers](' + origin + articles.hub + '): Buyer questions, service comparisons, worked examples and practical checklists for UK motor dealers.',
     '', '## Services', ...[...new Set(['/services', ...services, '/pricing'])].map(link),
     '', '## Guides', link(navigation.hub), link(navigation.overview),
     ...navigation.groups.flatMap(group => ['', '### ' + group.title, ...group.links.map(item => link(item.href))]), ''].join('\n'));

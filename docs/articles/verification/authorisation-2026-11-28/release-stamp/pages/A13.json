@@ -1,0 +1,594 @@
+{
+  "stableID": "A13",
+  "programmeID": "A13",
+  "route": "/articles/change-fca-application-consultant-after-submission",
+  "sourceSha256": "c617e0ec5068e2f73bc8d7d7afd27421b4fb8dc2608db4603a677b8629791b84",
+  "renderedSha256": "c207ffda746eec785ca7f279801d7938aa5ccfa17b6848f0a639cb0f4ea8283e",
+  "technicalSha256": "0751c656ac6c123aa2432b6405d224a9bcaa5fae6432d781e7bcd804bc4a1512",
+  "independentEvidence": "../independent-date-review.json",
+  "captured": "2026-11-28T22:58:27.881982+00:00",
+  "checks": {
+    "metrics": {
+      "words": 1508,
+      "bodyLinks": 21,
+      "uniqueDestinations": 21,
+      "ownedPracticalHelp": 2,
+      "otherOwned": 17,
+      "external": 2,
+      "relatedGuidesArticles": 16,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 2,
+        "009compliance.com": 19
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "handover",
+      "primary": 8,
+      "brand": 0
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA’s authorisation guidance",
+        "context": "first-day",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/lender-changes-product-during-fca-application",
+        "anchor": "what changed during assessment",
+        "context": "reconstruct",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/connect",
+        "anchor": "FCA Connect guidance",
+        "context": "reconstruct",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-fca-connect-access-and-submission",
+        "anchor": "dealer guide to submission access",
+        "context": "reconstruct",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/first-finance-forecast-established-dealership",
+        "anchor": "trading and finance forecast",
+        "context": "deadline",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/bank-plan-or-fca-regulatory-business-plan",
+        "anchor": "regulatory business plan",
+        "context": "deadline",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "anchor": "the proposed permission",
+        "context": "deadline",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/terms",
+        "anchor": "published terms of business",
+        "context": "appoint",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009’s published scope for application assistance",
+        "context": "appoint",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://009compliance.com/articles/scope-of-dealer-application-help",
+        "anchor": "draft-review comparison",
+        "context": "appoint",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/choosing-fca-application-advisers",
+        "anchor": "types of application adviser",
+        "context": "appoint",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-reporting-provider-handover",
+        "anchor": "provider handover",
+        "context": "appoint",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-lender-compliance-responsibilities",
+        "anchor": "dealer and partner responsibilities",
+        "context": "handover-agenda",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/broker-hosted-form-web-agency-outsourcing-policy",
+        "anchor": "the dealership’s outsourcing policy",
+        "context": "handover-agenda",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/two-person-dealer-compliance-monitoring-plan",
+        "anchor": "monitoring plan",
+        "context": "handover-agenda",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers#guide-section-1",
+        "anchor": "activities described in the application",
+        "context": "handover-agenda",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/first-dealer-application-how-many-approved-persons",
+        "anchor": "proposed approved person",
+        "context": "handover-agenda",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/mock-fca-interview-or-document-review",
+        "anchor": "interview preparation",
+        "context": "handover-agenda",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers#guide-section-4",
+        "anchor": "application evidence checklist",
+        "context": "handover-agenda",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+        "anchor": "document tracker",
+        "context": "final-check",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/why-fca-applications-get-delayed",
+        "anchor": "application delay guide",
+        "context": "final-check",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      }
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 7
+        },
+        "total": 7,
+        "per1000": 4.64
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Can we change compliance consultants after our dealership has submitted its FCA application": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "handover": {
+        "matches": {
+          "handover": 8
+        },
+        "total": 8,
+        "per1000": 5.31
+      },
+      "motor dealer": {
+        "matches": {
+          "motor dealer": 0,
+          "motor dealers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "application assistance": {
+        "matches": {
+          "application assistance": 1
+        },
+        "total": 1,
+        "per1000": 0.66
+      }
+    },
+    "h1": [
+      "Can our dealership change compliance consultants after submitting its FCA application?"
+    ]
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/bank-plan-or-fca-regulatory-business-plan",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/bank-plan-or-fca-regulatory-business-plan",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/broker-hosted-form-web-agency-outsourcing-policy",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/broker-hosted-form-web-agency-outsourcing-policy",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/choosing-fca-application-advisers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/choosing-fca-application-advisers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-fca-connect-access-and-submission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-fca-connect-access-and-submission",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-lender-compliance-responsibilities",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-lender-compliance-responsibilities",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-reporting-provider-handover",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-reporting-provider-handover",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/first-dealer-application-how-many-approved-persons",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/first-dealer-application-how-many-approved-persons",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/first-finance-forecast-established-dealership",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/first-finance-forecast-established-dealership",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/lender-changes-product-during-fca-application",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/lender-changes-product-during-fca-application",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/mock-fca-interview-or-document-review",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/mock-fca-interview-or-document-review",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/scope-of-dealer-application-help",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/scope-of-dealer-application-help",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/two-person-dealer-compliance-monitoring-plan",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/two-person-dealer-compliance-monitoring-plan",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "status": 200,
+      "finalURL": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers#guide-section-4",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers#guide-section-1",
+      "status": 200,
+      "finalURL": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/terms",
+      "status": 200,
+      "finalURL": "https://009compliance.com/terms",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/why-fca-applications-get-delayed",
+      "status": 200,
+      "finalURL": "https://009compliance.com/why-fca-applications-get-delayed",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/apply",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/apply",
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/connect",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/connect",
+      "fragmentFound": true
+    }
+  ],
+  "contentEvidence": "authorisation-2026-11-28/release-stamp/pages/A13.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "You can change who gives the dealership administrative help, subject to the engagement terms and the arrangements for the live application.",
+      "technicalSha256": "0751c656ac6c123aa2432b6405d224a9bcaa5fae6432d781e7bcd804bc4a1512",
+      "top": 441,
+      "bottom": 494,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#first-day",
+          "targets": 1
+        },
+        {
+          "href": "#reconstruct",
+          "targets": 1
+        },
+        {
+          "href": "#deadline",
+          "targets": 1
+        },
+        {
+          "href": "#appoint",
+          "targets": 1
+        },
+        {
+          "href": "#handover-agenda",
+          "targets": 1
+        },
+        {
+          "href": "#final-check",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 25,
+      "visibleTables": [
+        {
+          "rows": 6,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "You can change who gives the dealership administrative help, subject to the engagement terms and the arrangements for the live application.",
+      "technicalSha256": "0751c656ac6c123aa2432b6405d224a9bcaa5fae6432d781e7bcd804bc4a1512",
+      "top": 429,
+      "bottom": 559,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#first-day",
+          "targets": 1
+        },
+        {
+          "href": "#reconstruct",
+          "targets": 1
+        },
+        {
+          "href": "#deadline",
+          "targets": 1
+        },
+        {
+          "href": "#appoint",
+          "targets": 1
+        },
+        {
+          "href": "#handover-agenda",
+          "targets": 1
+        },
+        {
+          "href": "#final-check",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 25,
+      "visibleTables": [
+        {
+          "rows": 6,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ],
+  "additionalViewport": {
+    "width": 320,
+    "rootOverflow": 0,
+    "firstSentence": "You can change who gives the dealership administrative help, subject to the engagement terms and the arrangements for the live application.",
+    "technicalSha256": "0751c656ac6c123aa2432b6405d224a9bcaa5fae6432d781e7bcd804bc4a1512",
+    "top": 531,
+    "bottom": 716,
+    "duplicateIDs": [],
+    "toc": [
+      {
+        "href": "#first-day",
+        "targets": 1
+      },
+      {
+        "href": "#reconstruct",
+        "targets": 1
+      },
+      {
+        "href": "#deadline",
+        "targets": 1
+      },
+      {
+        "href": "#appoint",
+        "targets": 1
+      },
+      {
+        "href": "#handover-agenda",
+        "targets": 1
+      },
+      {
+        "href": "#final-check",
+        "targets": 1
+      },
+      {
+        "href": "#questions",
+        "targets": 1
+      }
+    ],
+    "linksIntoArticles": 25,
+    "visibleTables": [
+      {
+        "rows": 6,
+        "scrollArea": 284,
+        "container": 284
+      }
+    ]
+  },
+  "sourceAndLinkChecksFrom": "authorisation-2026-11-28/pages/A13.json"
+}

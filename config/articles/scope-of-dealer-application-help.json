@@ -3,8 +3,46 @@
   "title": "What should FCA application help include for a motor dealer, and what costs extra?",
   "metaTitle": "FCA Application Help for Dealers: Scope and Extras",
   "description": "Compare what an application provider will deliver, who approves the work and which fees, follow-ups or specialist questions need a separate agreement.",
-  "opening": "Buy a review if your team can supply a complete draft. If the facts are agreed but the documents are scattered, pay for a named person to assemble the pack. Choose ongoing help only if the written scope covers the follow-up your team cannot handle. Budget separately for the FCA’s application fee.",
+  "opening": "Pay for a review if your dealership already has an evidence-backed draft and needs independent challenge. Choose fuller preparation if key documents still need building from records and decisions your team can supply. Get the scope in writing, including what happens after the review.",
   "sections": [
+    {
+      "id": "review-your-draft",
+      "title": "A draft in hand: pay for review or for preparation?",
+      "paragraphs": [
+        "Give both potential providers the same sample before comparing quotes. For example, hand over the proposed customer journey, the draft business plan and one forecast assumption. Ask what marks a file as ready to review, what they will return and who will do the corrections. A file can look finished and still omit the person who handles a complaint or the source of the commission assumption.",
+        "For an illustrative dealer with complete drafts and reliable records, ask the reviewer to trace one customer from advert to broker and show where the evidence agrees or breaks. If the drafts are tidy but the underlying responsibilities are unsettled, pause to settle them with the broker and principal. If the facts are established but the dealer has no usable documents, compare [what 009 can prepare for your FCA application](/fca-authorisation-motor-dealers) with the work the team can do itself. Check whether a review-only instruction would be accepted in writing."
+      ],
+      "table": {
+        "caption": "Compare the work you are buying",
+        "columns": [
+          "Question",
+          "Review of your draft",
+          "Fuller preparation"
+        ],
+        "rows": [
+          [
+            "Good starting point",
+            "A complete, internally owned draft and evidence ready to test.",
+            "Agreed business facts, but incomplete forms, scattered records or missing written procedures."
+          ],
+          [
+            "Output to agree",
+            "Annotated issues, priority and supporting evidence. Agree who revises the draft.",
+            "Specified documents assembled from your facts, with a version for the dealership to check."
+          ],
+          [
+            "Risk if bought too early",
+            "Paying someone to flag a missing decision only the dealer can make.",
+            "Paying to recreate sound sections or receiving a generic policy nobody follows."
+          ],
+          [
+            "Practical next step",
+            "Test a difficult question in a [mock interview or file review](/articles/mock-fca-interview-or-document-review).",
+            "Decide [what the lender has already supplied](/articles/lender-compliance-pack-or-dealer-policies) and assign the remaining evidence."
+          ]
+        ]
+      }
+    },
     {
       "id": "scope",
       "title": "Describe the work in deliverables",
@@ -39,7 +77,7 @@
       "paragraphs": [
         "Ask the provider to keep the [FCA application fee](https://www.fca.org.uk/firms/authorisation/apply/fees) on a separate line. Official fees depend on the regulatory application. Commercial support fees depend on the work you buy. The [dealer guide to authorisation costs](/fca-authorisation-cost-car-dealers) covers official fee and first-year considerations. Do not infer a provider’s VAT treatment or cancellation period from the amount on its homepage.",
         "One provider may include contacting staff for [missing evidence](/articles/incomplete-fca-dealer-application#schedule); another may expect you to deliver a complete pack. Legal advice on an unusual ownership or permission issue can require a separate adviser. Work [after authorisation](/after-fca-approval-motor-dealers#guide-section-2) can also be a distinct job, including monitoring, reporting or a [new finance partner arrangement](/how-to-offer-car-finance-dealers#guide-section-3). Ask which items trigger fresh written approval before extra fees are incurred. For checks that recur every quarter, compare the quoted follow-up with [the reviews covered by ongoing compliance support](/motor-dealer-compliance#included) before paying for two people to do the same work.",
-        "[009 Compliance Ltd’s application service](/fca-authorisation-motor-dealers) provides administrative and clerical assistance. Compare [the current pricing](/pricing) with [the engagement terms](/terms) and ask how they apply to your circumstances. The [motor finance service](/motor-finance-for-dealerships) concerns a possible broker relationship. It is separate from preparing the regulatory application."
+        "009 Compliance Ltd’s application service provides administrative and clerical assistance. Compare [the current pricing](/pricing) with [the engagement terms](/terms) and ask how they apply to your circumstances. The [motor finance service](/motor-finance-for-dealerships) concerns a possible broker relationship. It is separate from preparing the regulatory application."
       ]
     },
     {
@@ -65,6 +103,10 @@
     {
       "question": "What should persuade us to delay signing?",
       "answer": "Delay if the agreement leaves a material cost, responsibility or handover unresolved. Get a firm written answer or choose a narrower engagement you can understand."
+    },
+    {
+      "question": "What if our reviewer finds half our draft needs rebuilding?",
+      "answer": "Ask for the specific gaps and revised scope before commissioning more work. Keep sound sections, decide who supplies missing facts, and compare the extra preparation against completing the corrections in-house."
     }
   ],
   "readMore": [
