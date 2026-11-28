@@ -1,0 +1,74 @@
+{
+  "group": "reporting",
+  "title": "Paying for finance leads, marketplaces or introducers: where those costs go on CCR009",
+  "metaTitle": "Where do paid leads and marketplace costs go on CCR009?",
+  "description": "Separate advertising, purchased introductions, commission paid and income earned when a dealer pays a marketplace or finance lead supplier.",
+  "opening": "There is no single CCR009 box for everything a dealer calls a lead. Report a payment in the commission or merchant fees paid fields only when the recipient and service meet that field’s definition. Keep ordinary listing charges separate from fees for actual broking activity, and review marketing and sales-channel questions independently.",
+  "sections": [
+    {
+      "id": "invoice",
+      "title": "What did the marketplace actually supply?",
+      "paragraphs": [
+        "Start with the contract and an itemised invoice. A dealer might pay one fixed monthly fee to display cars, another fee for an enhanced advert and a per-case payment for a finance introduction. A marketplace can also charge on behalf of a broker under a separate contract. Booking all of those charges to one advertising account may be convenient for bookkeeping but does not decide their treatment in the return. Follow a [broker-paid commission through the chain](/articles/dealer-commission-paid-through-a-broker#chain) if the same firm both supplies leads and pays the dealership.",
+        "Use the [FCA’s CCR009 data elements workbook](https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx). Fields 126AE–FE address amounts paid to credit brokers, lenders, owners or vendors for the firm's credit broking activities. Identify the capacity of the recipient and the specific service. General advertising of vehicles is not automatically commission paid for credit broking. Equally, a payment labelled “marketing” may need a closer look if it is actually paid to a broker for the regulated finance journey.",
+        "Ask the supplier to describe the customer journey and the event that triggers payment. Does the dealer pay to display all stock, when somebody clicks a button, when a named customer asks for finance, or on a funded credit agreement? Who receives the customer's details? Does the supplier deliver them to the dealership or send them directly to a finance partner? Keep a sample invoice and a blank process example with the [records used to prepare CCR009](/how-to-prepare-for-ccr009-return). Even a consistent fee per lead does not answer every one of these questions."
+      ]
+    },
+    {
+      "id": "cash",
+      "title": "Separate money earned from money spent",
+      "paragraphs": [
+        "The distinction is easy to miss because the workbook uses payment-model descriptions on more than one screen. Field 159A and the firm’s revenue fields 160A–W describe how your firm is remunerated, such as income for a click-through or an introduction. They do not turn a dealer’s payment to somebody else into income of the dealership. Read the [FCA credit broking flow diagram](https://www.fca.org.uk/publication/consumer-credit-information/ccr009-credit-broking-data-flow-diagram.pdf) alongside the workbook before copying a “per click” invoice into a revenue channel. Use the [commission and reversal working example](/articles/ccr009-commission-clawbacks-revenue#gross) when one net payment includes the marketing deduction.",
+        "Take a fictional invoice of £600 for a vehicle listing package and £120 separately described as payment to a credit broker for qualifying credit broking services. After checking the contract, the dealer may be able to support £120 in the appropriate broking fee paid category. The £600 stock listing lacks that basis merely by sharing an invoice. If the same statement separately credits the dealer with £200 of earned finance commission, retain the credit and both charges as distinct lines. A net payment to the supplier cannot show the underlying totals.",
+        "Where one bundle covers several services without a price split, ask the supplier for an allocation or supportable evidence of what the billing represents. Do not invent a percentage for finance from the proportion of vehicles eventually sold on credit. Use the [CCR009 commission reconciliation](/articles/ccr009-commission-clawbacks-revenue) for the outgoing/earned distinction and the [broker agreement checklist](/articles/dealer-broker-and-lender-agreement-checklist) if the supplier's label conflicts with the terms."
+      ]
+    },
+    {
+      "id": "marketing",
+      "title": "Can the channel still need reporting?",
+      "paragraphs": [
+        "Yes. Whether money belongs in a fee box is different from whether your firm uses a channel. The General tab at 401A asks about marketing channels, including online channels, where finance or use of credit is promoted. Credit Broking field 165A asks about channels individuals used to purchase products or services on credit and includes lead generation. The guidance addresses the circumstances of the sale and cross-channel transactions. Follow the exact question on screen, rather than equating the first click with the sales channel.",
+        "For example, a customer finds a vehicle listing on a marketplace, telephones the dealer and chooses a financial product at the forecourt. Record what the marketplace actually advertised and [where the product choice and transaction took place](/articles/remote-dealer-finance-applications#journey). Then use the field instructions. Another customer might complete the substantive finance journey online through a broker. The [dealer website checks](/website-compliance-motor-dealers) can help you distinguish an outbound handover from an embedded proposal and identify which business controls the page. If the advert is on Autotrader and shows a monthly instalment, [identify who supplies the Autotrader finance price](/articles/monthly-finance-prices-on-autotrader) before describing the dealer’s part in the enquiry.",
+        "For each supplier, make a one-page note. Identify the marketing channel, the regulated activity if any, the legal entity, who pays whom, where product choice happens and which evidence supports the answers. If the supplier is a finance broker, check the [CCR009 treatment of broker introductions](/articles/ccr009-through-a-finance-broker). A channel classification cannot replace a partner relationship answer."
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "How do we review the answer at year end?",
+      "paragraphs": [
+        "Pull [sales and purchase ledgers](/articles/reconciling-ccr009-with-statutory-accounts#worksheet) rather than looking only at cash in the bank. A broker can net a deduction from money due to the dealership. Match a sample of charges to the contract, statement, customer journey and ultimate ledger entry. The [CCR009 final checklist](/ccr009-reporting-checklist-motor-dealers) gives a place for unresolved source or period issues. If the dealer wants help filing the supplier evidence during the year, check [which records 009 collects](/ccr009-return-assistance-motor-dealers#mi-title).",
+        "Keep questions visible to the person authorising the return. If the named supplier's role or an indivisible charge is still unclear, ask the supplier for facts and the FCA for clarification on the field where necessary. [009’s return assistance](/ccr009-return-assistance-motor-dealers) can organise the administrative reconciliation. Retain the answer and how you reached it so next year's preparer does not have to infer it from the advertising nominal account."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do all classified advertising invoices go into commission paid?",
+      "answer": "No. Establish whether an amount is paid to a qualifying counterparty for the firm’s credit broking activities. Advertising a vehicle by itself does not establish that."
+    },
+    {
+      "question": "Do we report a lead fee we pay as income under the click-through revenue channel?",
+      "answer": "No. That channel concerns remuneration your firm earns. Keep money paid and money earned on separate working lines."
+    },
+    {
+      "question": "Can a marketplace be relevant to the channel questions even if its invoice is ordinary advertising?",
+      "answer": "Yes. Check whether and how the dealer promoted credit or sold through the channel, using the instructions for the relevant CCR009 field."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/ccr009-commission-clawbacks-revenue",
+      "label": "Separate earned and paid amounts"
+    },
+    {
+      "href": "/articles/ccr009-through-a-finance-broker",
+      "label": "Identify the real finance counterparty"
+    },
+    {
+      "href": "/ccr009-reporting-checklist-motor-dealers",
+      "label": "Review the supporting reports"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

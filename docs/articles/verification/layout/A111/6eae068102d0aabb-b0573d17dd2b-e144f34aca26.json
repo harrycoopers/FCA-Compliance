@@ -1,0 +1,77 @@
+{
+  "id": "A111",
+  "captured": "2026-11-25T20:19:41.419251+00:00",
+  "contentEvidence": "evidence/A111/6eae068102d0aabb-b0573d17dd2b.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Yes, if the dealership holds an in-scope permission and CCR009 is due for the firm, a year with no completed finance deals does not remove the filing requirement.",
+      "technicalSha256": "e144f34aca26d9dbf3d8d260eaa103b33b5bbfa4ba25d436d0863b579ad18cd1",
+      "top": 381,
+      "bottom": 435,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#scope",
+          "targets": 1
+        },
+        {
+          "href": "#zeros",
+          "targets": 1
+        },
+        {
+          "href": "#test",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 19,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Yes, if the dealership holds an in-scope permission and CCR009 is due for the firm, a year with no completed finance deals does not remove the filing requirement.",
+      "technicalSha256": "e144f34aca26d9dbf3d8d260eaa103b33b5bbfa4ba25d436d0863b579ad18cd1",
+      "top": 342,
+      "bottom": 472,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#scope",
+          "targets": 1
+        },
+        {
+          "href": "#zeros",
+          "targets": 1
+        },
+        {
+          "href": "#test",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 19,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ]
+}

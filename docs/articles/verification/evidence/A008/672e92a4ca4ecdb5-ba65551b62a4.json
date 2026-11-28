@@ -1,0 +1,384 @@
+{
+  "stableID": "A008",
+  "captured": "2026-11-25T18:19:29.799373+00:00",
+  "route": "/articles/appointed-representative-or-direct-authorisation",
+  "sourceSha256": "672e92a4ca4ecdb54c6bf84017528f5f9a2a5abf391da112390d3abf1812f37b",
+  "renderedSha256": "ba65551b62a47ab2a2fa49765dbc8127838d0031dfa7da9e596b9b49f1da57c6",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 57,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Appointed representative or our own FCA authorisation: which suits our dealership?"
+    ],
+    "opening": "An appointed representative arrangement can suit a dealership whose finance work fits a principal’s written agreement and that wants the principal to oversee it. Direct Financial Conduct Authority (FCA) authorisation can suit a dealer that needs more control over partners and processes and has someone able to take responsibility for running them.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Appointed representative or direct FCA authorisation?",
+    "description": "Compare an appointed representative agreement with direct FCA authorisation for a dealership, including scope, control, oversight, costs and exit arrangements.",
+    "canonical": [
+      "https://009compliance.com/articles/appointed-representative-or-direct-authorisation"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/principals-appointed-representatives/become",
+        "anchor": "FCA guide to becoming an AR",
+        "context": "journey",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA motor dealer permissions table",
+        "context": "journey",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/credit-broking-permission-motor-dealers",
+        "anchor": "credit broking permission guide",
+        "context": "journey",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/principals-appointed-representatives/responsibilities-how-to-oversee",
+        "anchor": "guidance for principals",
+        "context": "control",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "application document list",
+        "context": "control",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "anchor": "after-approval guide",
+        "context": "control",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/fca-application-diy-or-paid-help",
+        "anchor": "DIY and paid-help comparison",
+        "context": "control",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/compare-payment-models-fca-setup",
+        "anchor": "set-up payment comparison",
+        "context": "exit",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/how-to-offer-car-finance-dealers",
+        "anchor": "finance partner will accept proposals",
+        "context": "exit",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009's administrative application assistance",
+        "context": "exit",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "anchor": "When limited permission fits a dealer",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+        "anchor": "What to check in the finance agreement",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-cost-car-dealers",
+        "anchor": "Budget for FCA authorisation",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Is working with a broker the same as being its appointed representative?",
+        "No. A broker relationship alone does not establish an appointment. Check the written agreement, accepted activities and effective date."
+      ],
+      [
+        "Can an appointed representative use several lenders?",
+        "That depends on the activities and routes the principal agrees to cover and on the relevant commercial agreements. Ask about each route you expect staff to use."
+      ],
+      [
+        "Does direct authorisation mean a lender must take our business?",
+        "No. The lender or broker makes its own onboarding decision and sets the terms on which it accepts a proposal."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 6
+        },
+        "total": 6,
+        "per1000": 6.49
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 1,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 1,
+        "per1000": 1.08
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Appointed representative or our own FCA authorisation: which suits our dealership": 1
+        },
+        "total": 1,
+        "per1000": 1.08
+      },
+      "appointed representative": {
+        "matches": {
+          "appointed representative": 7,
+          "appointed representatives": 0
+        },
+        "total": 7,
+        "per1000": 7.57
+      },
+      "principal": {
+        "matches": {
+          "principal": 12,
+          "principals": 1
+        },
+        "total": 13,
+        "per1000": 14.05
+      },
+      "direct authorisation": {
+        "matches": {
+          "direct authorisation": 5
+        },
+        "total": 5,
+        "per1000": 5.41
+      }
+    },
+    "metrics": {
+      "words": 925,
+      "bodyLinks": 10,
+      "uniqueDestinations": 10,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 6,
+      "external": 3,
+      "relatedGuidesArticles": 6,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 3,
+        "009compliance.com": 7
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "appointed representative",
+      "primary": 7,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Appointed representative or our own FCA authorisation: which suits our dealership?",
+    "breadcrumbGroup": "/articles#authorisation"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/compare-payment-models-fca-setup",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/compare-payment-models-fca-setup",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/fca-application-diy-or-paid-help",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/fca-application-diy-or-paid-help",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-cost-car-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-cost-car-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/how-to-offer-car-finance-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/how-to-offer-car-finance-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/principals-appointed-representatives/become",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/principals-appointed-representatives/become",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/principals-appointed-representatives/responsibilities-how-to-oversee",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/principals-appointed-representatives/responsibilities-how-to-oversee",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

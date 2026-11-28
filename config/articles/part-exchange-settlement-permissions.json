@@ -1,0 +1,73 @@
+{
+  "group": "authorisation",
+  "title": "Settling finance on part exchanges: do we need debt adjusting and debt counselling permission?",
+  "metaTitle": "Settling Part-Exchange Finance: Which Permissions?",
+  "description": "Check whether your dealership’s settlement work needs debt adjusting and debt counselling permissions, and how vehicle ownership changes the route.",
+  "opening": "Yes, a dealership that helps settle outstanding vehicle finance on a part exchange is likely to need both debt adjusting and debt counselling permissions, limited to the relevant settlement activity, alongside any credit broking permission. Whether the route is limited or full depends on whether you own the vehicles you sell, sell for another owner or supply a sourcing service.",
+  "sections": [
+    {
+      "id": "existing-debt",
+      "title": "Trace the old agreement separately from the new sale",
+      "paragraphs": [
+        "Take a completed part-exchange file and draw two lines on paper. The first follows the outstanding agreement from the customer’s request for a settlement figure through to payment and confirmation. The second follows the proposed purchase and any new credit. Label the business and person doing each piece of work. A new credit introduction and work on an existing debt are separate questions.",
+        "Look for activity that sales staff regard as routine. Does the salesperson obtain a lender settlement letter, discuss how much is outstanding, arrange for that balance to be paid or explain the difference between the car’s value and the settlement? These details help your adviser understand the transaction. The fact a lender provides the final figure does not describe everything your dealership does. Use the [guide to credit broking permission](/credit-broking-permission-motor-dealers) for the new introduction. Check the [FCA’s motor dealer tables](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) for the settlement activities."
+      ]
+    },
+    {
+      "id": "model",
+      "title": "Which FCA branch fits the dealer?",
+      "paragraphs": [
+        "For dealers selling motor vehicles they own, the [FCA’s owned-stock and non-owner tables](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) identify limited-permission debt adjusting and debt counselling, limited to relevant credit activities, when the dealer offers part exchange on vehicles with outstanding finance. Read across your whole business model. A dealership which also carries on full-permission activity needs to assess the combined position.",
+        "The result can change for [sale-or-return dealers](/articles/sale-or-return-dealer-credit-permission). In the non-owner examples, a dealer introducing to lenders that only ever provide hire purchase or [consumer hire](/articles/long-term-dealer-consumer-hire#agreement) but also offering part exchanges with outstanding finance is on the full-permission branch. The table includes credit broking and debt adjusting and debt counselling restricted to vehicle-finance settlement. The table also addresses lenders offering other credit.",
+        "For a [vehicle sourcing agent](/articles/vehicle-sourcing-credit-permission), look at whether introductions arise only from supplying the sourcing service and whether most revenue comes from sourcing. The FCA distinguishes sourcing businesses that help settle existing finance from those that do not. Do not transfer the answer from a dealership selling its own stock to an unrelated agency arrangement."
+      ]
+    },
+    {
+      "id": "case",
+      "title": "Example: the settlement figure changes before handover",
+      "paragraphs": [
+        "A buyer offers a car in part exchange and gives the salesperson a settlement letter. By the time the replacement vehicle is ready, the figure has expired. Write down what happens next. Who can ask for a replacement figure? Who will obtain the customer’s instructions? Who will verify the amount and date before releasing any payment? Who checks the old agreement has been dealt with and records the confirmation? If the figure is above the agreed trade-in value, [work through the shortfall separately from the replacement finance](/articles/negative-equity-part-exchange-finance#numbers).",
+        "A process that works for a straightforward balance may break down when [the customer owes more than the vehicle is worth](/articles/negative-equity-part-exchange-finance). Identify who can explain the position and what the dealer has actually agreed to do. Never build a promised lender outcome into the example. If the firm lacks an appropriate route, tell staff to stop and refer the case to the nominated manager before agreeing a settlement or proposing finance.",
+        "Compare the customer-facing explanation with the paperwork. If an agreement allocates the task to a partner but the [sales team undertakes it in practice](/articles/dealer-or-broker-finance-conversations#handover), record and resolve that discrepancy. The [broker and lender agreement checklist](/articles/dealer-broker-and-lender-agreement-checklist) can help you ask the right counterparty about responsibilities, records and access after a deal closes. If staff can explain individual settlements but cannot total them for CCR009, [get help organising the settlement evidence for the return](/ccr009-return-assistance-motor-dealers#how-we-help) from the figures and payment confirmations they hold."
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "What evidence should accompany a permission check?",
+      "paragraphs": [
+        "Collect a blank valuation form, the standard settlement documents, staff instructions, the draft customer explanation and an anonymised closed file. Include deals where finance was outstanding but the proposed sale did not complete. Set out which steps are done directly by the customer or another firm and what the dealership retains. Once reporting is due, the [CCR009 settlement reconciliation](/articles/ccr009-part-exchange-debt-adjusting) shows how those payment records support the event count and amount. List the standard documents in the [application document tracker](/downloads/fca-application-document-tracker.xlsx), naming who will obtain the original settlement letter and by when.",
+        "If an authorised dealer is proposing a change, start with its current permission and limitations. The FCA explains when to [apply for a variation](https://www.fca.org.uk/firms/variation-permission). For a new application, set out the activity in the business plan and use the [application documents checklist](/fca-application-documents-motor-dealers) to coordinate the evidence. [009’s administrative assistance](/fca-authorisation-motor-dealers) can organise those records; get qualified advice if the scope of the activity is disputed. Where the current wording is narrower than the proposed process, use the [variation-of-permission steps](/articles/dealer-variation-of-permission)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does credit broking permission automatically cover settlement work?",
+      "answer": "No. Assess the work on outstanding finance separately and check for both debt adjusting and debt counselling activities and any limits on them."
+    },
+    {
+      "question": "What if there is no finance outstanding on the part exchange?",
+      "answer": "Then there is no outstanding finance to settle on that transaction. Consider the other transactions the business offers and the separate position on any new credit introduction."
+    },
+    {
+      "question": "Does the name on the settlement letter decide which activities we perform?",
+      "answer": "No. It is one piece of evidence. Trace the instructions, discussions and payment steps actually handled by the dealership."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/credit-broking-permission-motor-dealers",
+      "label": "Credit broking permission for dealers"
+    },
+    {
+      "href": "/fca-application-documents-motor-dealers",
+      "label": "Documents for a permission application"
+    },
+    {
+      "href": "/limited-permission-fca-authorisation-motor-dealers",
+      "label": "Limited permission and the dealership’s activities"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

@@ -1,0 +1,201 @@
+{
+  "batch": "09",
+  "checked": "2026-11-25",
+  "sources": [
+    {
+      "url": "https://dealer.firstresponsefinance.co.uk/car-finance-dealers/",
+      "application": "Specialist near-prime and sub-prime dealer segment.",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.marshmallow.com/car-finance-partners",
+      "application": "Direct lender’s published new-to-UK focus, HP, affordability approach.",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.meridian-finance.co.uk/car-finance-new-uk-residents",
+      "application": "Broker approach, documentation examples, subject to status.",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.ayan.co.uk/faq",
+      "application": "Specific Ijara wa Iqtina model, separate ownership transfer and dealer purchase; personal vs business routes.",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.ayan.co.uk/shariah-compliance",
+      "application": "Provider identifies Alhamd Shariah Advisory certification for its own model.",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.firstresponsefinance.co.uk/bad-credit-car-finance/negative-equity-car-finance",
+      "application": "Case-by-case assessment and no automatic roll-in.",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.automoneytrust.co.uk/customer-hub/guides/how-to-part-exchange-a-car-on-finance/",
+      "application": "Trade valuation compared with confirmed settlement, shortfall options.",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "application": "Dealer activity matrix including hire, stock and settlement.",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.honda.co.uk/hfs/motorcycle-finance-explained/applying-for-finance.html",
+      "application": "New and used bikes sold through Honda dealers.",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.honda.co.uk/hfs/motorcycle-finance-explained.html",
+      "application": "HP, PCP and restricted use loan product range.",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://dealer.firstresponsefinance.co.uk/bike-dealers/",
+      "application": "Motorbike dealer channel; separate provider terms.",
+      "date": "Reviewed 25 November 2026"
+    }
+  ],
+  "articles": {
+    "dealer-specialist-finance-poor-credit": {
+      "id": "A072",
+      "primary": "specialist lender",
+      "question": "Adding a near-prime or sub-prime lender: should our dealership offer finance to customers with poor credit?",
+      "supporting": {
+        "specialist lender": [
+          "specialist lender"
+        ],
+        "specialist lenders": [
+          "specialist lenders"
+        ],
+        "near-prime": [
+          "near-prime"
+        ],
+        "sub-prime": [
+          "sub-prime"
+        ],
+        "motor finance": [
+          "motor finance"
+        ]
+      }
+    },
+    "dealer-finance-limited-uk-credit-history": {
+      "id": "A073",
+      "primary": "credit history",
+      "question": "Customers new to the UK or with no credit history: adding a specialist lender",
+      "supporting": {
+        "credit history": [
+          "credit history"
+        ],
+        "credit histories": [
+          "credit histories"
+        ],
+        "new to the UK": [
+          "new to the UK"
+        ],
+        "new-to-UK": [
+          "new-to-UK"
+        ],
+        "finance broker": [
+          "finance broker"
+        ]
+      }
+    },
+    "offering-halal-car-finance": {
+      "id": "A074",
+      "primary": "halal car finance",
+      "question": "Offering halal car finance at your dealership",
+      "supporting": {
+        "halal car finance": [
+          "halal car finance"
+        ],
+        "Shariah": [
+          "Shariah"
+        ],
+        "Ijara wa Iqtina": [
+          "Ijara wa Iqtina"
+        ],
+        "dealer": [
+          "dealer"
+        ],
+        "dealers": [
+          "dealers"
+        ]
+      }
+    },
+    "negative-equity-part-exchange-finance": {
+      "id": "A075",
+      "primary": "negative equity",
+      "question": "Customers with negative equity on their part exchange: which lenders, and what must the dealer explain?",
+      "supporting": {
+        "negative equity": [
+          "negative equity"
+        ],
+        "settlement": [
+          "settlement"
+        ],
+        "settlements": [
+          "settlements"
+        ],
+        "shortfall": [
+          "shortfall"
+        ],
+        "lender": [
+          "lender"
+        ],
+        "lenders": [
+          "lenders"
+        ]
+      }
+    },
+    "adding-personal-contract-hire": {
+      "id": "A077",
+      "primary": "consumer hire",
+      "question": "Adding personal contract hire alongside PCP and HP: what changes for the dealership?",
+      "supporting": {
+        "consumer hire": [
+          "consumer hire"
+        ],
+        "PCH": [
+          "PCH"
+        ],
+        "PCP": [
+          "PCP"
+        ],
+        "HP": [
+          "HP"
+        ],
+        "hire agreement": [
+          "hire agreement"
+        ],
+        "hire agreements": [
+          "hire agreements"
+        ]
+      }
+    },
+    "motorcycle-manufacturer-or-independent-panel": {
+      "id": "A078",
+      "primary": "motorcycle finance",
+      "question": "Motorcycle manufacturer finance schemes or your own lender panel?",
+      "supporting": {
+        "motorcycle finance": [
+          "motorcycle finance"
+        ],
+        "motorcycle": [
+          "motorcycle"
+        ],
+        "motorcycles": [
+          "motorcycles"
+        ],
+        "manufacturer": [
+          "manufacturer"
+        ],
+        "lender panel": [
+          "lender panel"
+        ]
+      }
+    }
+  }
+}

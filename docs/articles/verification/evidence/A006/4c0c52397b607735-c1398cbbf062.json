@@ -1,0 +1,371 @@
+{
+  "stableID": "A006",
+  "captured": "2026-11-25T18:17:25.225681+00:00",
+  "route": "/articles/compare-payment-models-fca-setup",
+  "sourceSha256": "4c0c52397b607735a37723233838d06b7b82f364c9f9c152592a11ceed077091",
+  "renderedSha256": "c1398cbbf0626dff3b285d05dec78639fa78395936d3f118e95768bd82d7cf72",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 56,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "One-off fee, monthly subscription or appointed representative fees: ways to pay for FCA set-up compared"
+    ],
+    "opening": "A one-off fee can suit a defined application project, a subscription can suit ongoing administrative work, and appointed representative fees buy into a different regulatory arrangement with a principal. Choose the regulatory route first. Then compare the full commitment over the same period, including the work and costs you retain.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "FCA Set-Up Costs: One-Off, Monthly or AR Fees?",
+    "description": "Compare one-off project fees, recurring support and appointed representative charges for the same trading period, with permissions and responsibilities in view.",
+    "canonical": [
+      "https://009compliance.com/articles/compare-payment-models-fca-setup"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/principals-appointed-representatives/become",
+        "anchor": "FCA’s AR guidance",
+        "context": "route",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/do-motor-dealers-need-fca-authorisation",
+        "anchor": "who needs FCA authorisation",
+        "context": "route",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/fca-application-diy-or-paid-help",
+        "anchor": "applying yourself or paying for help",
+        "context": "route",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/pricing",
+        "anchor": "current pricing",
+        "context": "sheet",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://009compliance.com/terms",
+        "anchor": "terms",
+        "context": "sheet",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply/fees",
+        "anchor": "FCA’s official application fee",
+        "context": "cost",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-cost-car-dealers",
+        "anchor": "the dealer’s guide to FCA costs",
+        "context": "cost",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/fca-authorisation-low-volume-dealer",
+        "anchor": "low-volume dealer decision",
+        "context": "cost",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/scope-of-dealer-application-help",
+        "anchor": "what application help should include",
+        "context": "terms",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/motor-finance-for-dealerships",
+        "anchor": "motor finance broker support",
+        "context": "terms",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/pricing",
+        "anchor": "Current 009 service pricing",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/fca-application-diy-or-paid-help",
+        "anchor": "Applying independently or paying for help",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+        "anchor": "Finance agreement clauses to check",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Is a monthly payment the same as being an appointed representative?",
+        "No. AR status requires the proper appointment and written agreement with an authorised principal. Paying a consultant or clerical service monthly does not create that arrangement."
+      ],
+      [
+        "Which comparison period should a dealer use?",
+        "Use the same period for every offer, including the full minimum commitment. Show any continuing cost separately if it extends beyond your first comparison period."
+      ],
+      [
+        "Can we compare quotes without knowing our expected sales volume?",
+        "You can compare fixed commitments, but variable fees need at least a low and a central trading scenario. Write down which inputs are estimates and request actual partner terms before deciding."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 5
+        },
+        "total": 5,
+        "per1000": 6.2
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 1,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 1,
+        "per1000": 1.24
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 1,
+          "motor-finance": 0
+        },
+        "total": 1,
+        "per1000": 1.24
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 1,
+          "finance brokers": 0
+        },
+        "total": 1,
+        "per1000": 1.24
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "One-off fee, monthly subscription or appointed representative fees: ways to pay for FCA set-up compared": 1
+        },
+        "total": 1,
+        "per1000": 1.24
+      },
+      "fee": {
+        "matches": {
+          "fee": 9,
+          "fees": 3
+        },
+        "total": 12,
+        "per1000": 14.87
+      },
+      "subscription": {
+        "matches": {
+          "subscription": 3,
+          "subscriptions": 0
+        },
+        "total": 3,
+        "per1000": 3.72
+      },
+      "appointed representative": {
+        "matches": {
+          "appointed representative": 4,
+          "appointed representatives": 0
+        },
+        "total": 4,
+        "per1000": 4.96
+      }
+    },
+    "metrics": {
+      "words": 807,
+      "bodyLinks": 10,
+      "uniqueDestinations": 10,
+      "ownedPracticalHelp": 0,
+      "otherOwned": 8,
+      "external": 2,
+      "relatedGuidesArticles": 5,
+      "serviceOrContactPricing": 2,
+      "hosts": {
+        "www.fca.org.uk": 2,
+        "009compliance.com": 8
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "fee",
+      "primary": 12,
+      "brand": 0
+    },
+    "currentBreadcrumb": "One-off fee, monthly subscription or appointed representative fees: ways to pay for FCA set-up compared",
+    "breadcrumbGroup": "/articles#authorisation"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/fca-application-diy-or-paid-help",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/fca-application-diy-or-paid-help",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/fca-authorisation-low-volume-dealer",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/fca-authorisation-low-volume-dealer",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/scope-of-dealer-application-help",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/scope-of-dealer-application-help",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/do-motor-dealers-need-fca-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/do-motor-dealers-need-fca-authorisation",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-cost-car-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-cost-car-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/motor-finance-for-dealerships",
+      "status": 200,
+      "finalURL": "https://009compliance.com/motor-finance-for-dealerships",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/pricing",
+      "status": 200,
+      "finalURL": "https://009compliance.com/pricing",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/terms",
+      "status": 200,
+      "finalURL": "https://009compliance.com/terms",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/apply/fees",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/apply/fees",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/principals-appointed-representatives/become",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/principals-appointed-representatives/become",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

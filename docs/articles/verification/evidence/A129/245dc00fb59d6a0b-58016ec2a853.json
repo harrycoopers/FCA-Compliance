@@ -1,0 +1,457 @@
+{
+  "stableID": "A129",
+  "captured": "2026-11-25T20:56:07.368236+00:00",
+  "route": "/articles/ccr009-permitted-default-values",
+  "sourceSha256": "245dc00fb59d6a0b0793d6beb03c9a3ba323e52f90230a0c928e4ddedfdbdcf8",
+  "renderedSha256": "58016ec2a8537441cfc95425f185b1bef1f41a4703d80cac397b3dea437e0e92",
+  "visibleText": "H1 When can a dealer use default values on CCR009?\n\nP Use a zero or other specified response on CCR009 only where it accurately answers the field or the field’s own instructions expressly prescribe it. The FCA’s widely cited default-value concessions are for certain overlapping parts of CCR002 and CCR007 when a firm submits CCR009. They are not a general way to fill missing CCR009 records.\n\nH2 First check the code at the top of the return\n\nP A dealer may have CCR009 and CCR007 on the same reporting calendar. Another firm may have scheduled CCR002. The FCA's CCR009 guidance describes how some information overlaps, but the concession is attached to named fields in those other returns. Open the actual task, record the legal entity, return code, field reference and period, then find the corresponding instruction. This prevents a correct statement about one form becoming a wrong zero on another.\n\nP For CCR007, firms submitting CCR009 may report zero in 1A and 3A where those figures relate only to credit broking or not-for-profit debt management. A firm carrying on other limited-permission activities, such as lending or consumer hire, must still report accurate information for those additional activities. Other fields remain accurate, including the complaints and annual fee-income figures. The CCR007 fee-income guide explains why zero in one allowed activity field does not settle question 6.\n\nP For applicable CCR002 rows 9 and 10, the FCA says column B revenue must be accurate. The remaining specified columns may use the published defaults of “Combination” for the fee mechanism and zero for total customers and total transactions. That instruction applies to the specified credit broking or debt management rows. It does not allow the same defaults for an entire CCR002 or for the motor introduction tables in CCR009. Check the comparison of CCR009 with CCR007 when both appear in the schedule.\n\nH2 What does a genuine zero on CCR009 look like?\n\nP A genuine zero comes from evidence. A dealership with an empty deal book should check its assigned return and relevant nil fields. For example, the General tab at 402A–C asks for the firm's own revenue from specified regulated credit activities. The FCA workbook explains that a retail firm can report zero for broking income if it receives no commission or financial incentives and charges no referral fee. The customer may still have paid the full price of a vehicle and the dealership may still have made reportable introductions. Zero revenue does not establish zero activity.\n\nP Another specific instruction appears at Credit Broking 173A for commission-eligible full-time equivalent sales staff. The workbook instructs a sole proprietor with no additional staff to enter 0.00. That is a field-specific answer to a particular staffing situation. It is not a shortcut for a company with payroll records missing. The staff and incentive guide gives a worked FTE example and explains the difference between eligible people and payments received.\n\nP Some fields supply their own “none”, “not applicable” or “unknown” choices for specified facts. Select those only when the available options and activity support them. A text field accepting a zero without displaying an error is a technical validation result, not evidence that the return is factually correct. Consult the Handbook completion guidance and the help text in the form.\n\nH2 What if the underlying number is missing?\n\nP First identify whether the question applies. If it does, give the person collecting evidence a precise request: which firm, reporting dates, field, unit and source are required? For a missing introduction count, ask the lender or broker for proposal history including declines. For commission, ask for a remittance or correction statement. For staff remuneration, reconcile the roles and payroll terms. A bank statement cannot answer all three questions.\n\nP The guide to rebuilding CCR009 records explains how to recover missing partner reports and flag gaps. Use the introduction counting example if the DMS shows only cars sold, and the commission reconciliation if the bank contains net receipts. Check the CCR009 due-date guide against the firm’s actual RegData schedule so a query can be raised while there is still time.\n\nP There is also a distinct transitional annualisation rule in the prescribed data item for a specified first reporting period and cohort. It uses actual data where possible and is governed by its own conditions. Check the cohort and first-period evidence before applying that instruction. A historic transition provision does not let every later applicant annualise, estimate or zero the figures for a missing year. If the field guidance and records do not resolve the answer, ask the FCA for clarification and retain the reply.\n\nH2 Keep a short reason beside every unexpected zero\n\nP A reviewer should be able to trace the difference between no income, no activity, an inapplicable question and missing evidence. Try the following examples as a final check; the answer changes with the return code and facts.\n\nCAPTION WHY A VISIBLE ZERO MAY MEAN VERY DIFFERENT THINGS\n\nTH Situation\n\nTH What to retain\n\nTH No broking income in CCR009 402A\n\nTD Partner remuneration terms, checks for incentives and customer fees, and the underlying introduction evidence.\n\nTH CCR007 1A/3A overlapping activities\n\nTD Applicable FCA instruction and confirmation of any other limited-permission activities needing actual figures.\n\nTH Sole proprietor without additional staff in CCR009 173A\n\nTD Staffing facts and the specific field instruction prescribing 0.00.\n\nTH A lender did not supply records\n\nTD An open exception, requests and alternative evidence. Missing documents alone do not support zero.\n\nH2 Who approves the entry?\n\nP Save the form reference and why the instruction applies with the final CCR009 review checklist. Where an accountant, clerical specialist or another employee prepares the sheet, make sure the dealership checks the actual return and retains the reasoning. 009’s CCR009 assistance can organise that file and draft; it cannot turn an unsupported placeholder into a reportable figure.\n\nH2 Frequently asked questions\n\nH3 Can a dealer with no commission enter zero for all of CCR009?\n\nP No. Zero broking income can coexist with activity, introductions and other required answers. Check each applicable question separately.\n\nH3 Does RegData accepting a zero prove it is permitted?\n\nP No. A validation check cannot establish that a value is accurate for the dealership or that a named concession applies.\n\nH3 Can we put zero in CCR007 question 6 because we also file CCR009?\n\nP No. The concession for fields 1A and 3A does not apply to question 6. Work out the FCA-defined annual income on its own terms.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 160,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "When can a dealer use default values on CCR009?"
+    ],
+    "opening": "Use a zero or other specified response on CCR009 only where it accurately answers the field or the field’s own instructions expressly prescribe it. The FCA’s widely cited default-value concessions are for certain overlapping parts of CCR002 and CCR007 when a firm submits CCR009. They are not a general way to fill missing CCR009 records.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "When can a dealer use default values on CCR009?",
+    "description": "Distinguish a genuine zero or prescribed CCR009 response from the FCA’s special CCR002 and CCR007 defaults. Check fields, permissions and missing evidence.",
+    "canonical": [
+      "https://009compliance.com/articles/ccr009-permitted-default-values"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+        "anchor": "FCA's CCR009 guidance",
+        "context": "form",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/what-is-ccr007",
+        "anchor": "CCR007 fee-income guide",
+        "context": "form",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-vs-ccr007",
+        "anchor": "comparison of CCR009 with CCR007",
+        "context": "form",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-no-finance-deals",
+        "anchor": "check its assigned return and relevant nil fields",
+        "context": "real-zero",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+        "anchor": "FCA workbook",
+        "context": "real-zero",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-dealer-staff-incentives",
+        "anchor": "staff and incentive guide",
+        "context": "real-zero",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+        "anchor": "Handbook completion guidance",
+        "context": "real-zero",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+        "anchor": "guide to rebuilding CCR009 records",
+        "context": "missing",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+        "anchor": "introduction counting example",
+        "context": "missing",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+        "anchor": "commission reconciliation",
+        "context": "missing",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/when-is-ccr009-due",
+        "anchor": "CCR009 due-date guide",
+        "context": "missing",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s152",
+        "anchor": "prescribed data item",
+        "context": "missing",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/first-ccr009-part-year-annualisation",
+        "anchor": "Check the cohort and first-period evidence",
+        "context": "missing",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "final CCR009 review checklist",
+        "context": "handover",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+        "anchor": "009’s CCR009 assistance",
+        "context": "handover",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/what-is-ccr007",
+        "anchor": "Reconcile annual income for CCR007",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+        "anchor": "Recover missing evidence before using a figure",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "Complete the final CCR009 readiness check",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Can a dealer with no commission enter zero for all of CCR009?",
+        "No. Zero broking income can coexist with activity, introductions and other required answers. Check each applicable question separately."
+      ],
+      [
+        "Does RegData accepting a zero prove it is permitted?",
+        "No. A validation check cannot establish that a value is accurate for the dealership or that a named concession applies."
+      ],
+      [
+        "Can we put zero in CCR007 question 6 because we also file CCR009?",
+        "No. The concession for fields 1A and 3A does not apply to question 6. Work out the FCA-defined annual income on its own terms."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 7
+        },
+        "total": 7,
+        "per1000": 6.66
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 2
+        },
+        "total": 2,
+        "per1000": 1.9
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 18
+        },
+        "total": 18,
+        "per1000": 17.13
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "When can a dealer use default values on CCR009": 1
+        },
+        "total": 1,
+        "per1000": 0.95
+      },
+      "CCR002": {
+        "matches": {
+          "CCR002": 4
+        },
+        "total": 4,
+        "per1000": 3.81
+      },
+      "CCR007": {
+        "matches": {
+          "CCR007": 7
+        },
+        "total": 7,
+        "per1000": 6.66
+      },
+      "default": {
+        "matches": {
+          "default": 2
+        },
+        "total": 2,
+        "per1000": 1.9
+      },
+      "defaults": {
+        "matches": {
+          "defaults": 2
+        },
+        "total": 2,
+        "per1000": 1.9
+      },
+      "zero": {
+        "matches": {
+          "zero": 19
+        },
+        "total": 19,
+        "per1000": 18.08
+      }
+    },
+    "metrics": {
+      "words": 1051,
+      "bodyLinks": 15,
+      "uniqueDestinations": 15,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 10,
+      "external": 4,
+      "relatedGuidesArticles": 10,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 2,
+        "009compliance.com": 11,
+        "handbook.fca.org.uk": 2
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "CCR009",
+      "primary": 18,
+      "brand": 0
+    },
+    "currentBreadcrumb": "When can a dealer use default values on CCR009?",
+    "breadcrumbGroup": "/articles#reporting"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 6,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-dealer-staff-incentives",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-dealer-staff-incentives",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-no-finance-deals",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-no-finance-deals",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/first-ccr009-part-year-annualisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/first-ccr009-part-year-annualisation",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-vs-ccr007",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-vs-ccr007",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/what-is-ccr007",
+      "status": 200,
+      "finalURL": "https://009compliance.com/what-is-ccr007",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/when-is-ccr009-due",
+      "status": 200,
+      "finalURL": "https://009compliance.com/when-is-ccr009-due",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup16/sup16s152",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup16/sup16s152",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

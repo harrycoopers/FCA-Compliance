@@ -1,0 +1,30 @@
+<link rel="stylesheet" href="<%= assetPath('/css/legal-layout.css') %>">
+<div class="legal-page">
+  <article class="mx-auto max-w-3xl" aria-labelledby="company-title">
+    <section>
+      <h1 id="company-title"><%= organization.name %> company facts</h1>
+      <p><%= organization.name %> is the trading name of <%= organization.legalName %>, company number <%= organization.identifier.value %>, incorporated on <time datetime="<%= organization.foundingDate %>"><%= new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(organization.foundingDate)) %></time>. Its registered office is C/O <%= organization.address.streetAddress %>, <%= organization.address.addressLocality %>, <%= organization.address.postalCode %>. <a href="<%= organization.sameAs[0] %>">Companies House record</a>.</p>
+      <p>The team has 30+ years in the motor trade. It supports independent and franchised UK car, motorcycle, van and commercial vehicle dealers, from a single forecourt to groups with several sites.</p>
+    </section>
+    <section aria-labelledby="services-title">
+      <h2 id="services-title">What the dealership can ask for</h2>
+      <p><strong>FCA authorisation.</strong> 009 can prepare application forms, a business plan, policies and draft replies to a case officer using the dealer’s records. The dealer checks and approves the material. Only the FCA decides whether to grant permission. <a href="/fca-authorisation-motor-dealers">Application assistance</a> · <a href="https://www.fca.org.uk/firms/authorisation/apply">FCA application process</a>.</p>
+      <p><strong>Ongoing compliance administration.</strong> 009 helps organise management information, compliance records and supporting documents. Its role is administrative. The dealer remains responsible for regulatory decisions and deadlines and should take specialist advice on legal questions. <a href="/motor-dealer-compliance">Ongoing support</a>.</p>
+      <p><strong>CCR009 and CCR007 reporting.</strong> 009 helps gather and reconcile records for the ancillary credit return and the limited-permission key data return where these appear on the firm’s reporting schedule. The dealer checks the draft figures. 009 can submit approved material where the dealer has given authority and the required access is in place. <a href="/ccr009-return-assistance-motor-dealers">Return preparation</a> · FCA guidance on <a href="https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009">CCR009</a> and <a href="https://www.fca.org.uk/firms/ccr007-consumer-credit-data">CCR007</a>.</p>
+      <p><strong>Motor finance.</strong> Dealers can discuss a broker relationship, onboarding and how to handle customer enquiries once the necessary permissions and arrangements are in place. Lenders assess customers and decide whether to offer finance. The broker arrangement has its own terms. <a href="/motor-finance-for-dealerships">Motor finance for dealerships</a>.</p>
+    </section>
+    <section aria-labelledby="subscription-title">
+      <h2 id="subscription-title">Subscription and FCA fees</h2>
+      <% if (campaign.showPrice) { %>
+        <p>The authorisation assistance subscription costs £<%= offer.startPayment %> to start, followed by £<%= offer.monthlyPayment %> a month by <%= offer.paymentMethod %>.<% if (offer.startIsFirstMonth) { %> The first payment counts towards the <%= offer.minimumTermWords %>-month minimum.<% } %> The minimum service commitment is £<%= offer.minimumTotal.amount %> before any applicable referral discount. <%= offer.afterMinimumTerm %></p>
+        <% if (campaign.active) { %><p>The current campaign runs through <time datetime="<%= campaign.closingDateIso %>"><%= campaign.closingLabel %></time>.</p><% } %>
+      <% } else if (campaign.post.mode === 'custom' && (campaign.post.headline || campaign.post.text)) { %>
+        <% if (campaign.post.headline) { %><p><strong><%= campaign.post.headline %></strong></p><% } %>
+        <% if (campaign.post.text) { %><p><%= campaign.post.text %></p><% } %>
+      <% } else { %>
+        <p>Contact 009 Compliance for the current subscription price and terms before starting an application.</p>
+      <% } %>
+      <p><% if (offer.fcaFeeSeparate) { %>The dealer pays the FCA application fee separately to the FCA. <% } %>After authorisation, the continuing subscription covers routine CCR009 and CCR007 reporting assistance within the agreed scope. Standalone services and additional work outside that scope are priced separately. <a href="/pricing">Pricing and scope</a>.</p>
+    </section>
+  </article>
+</div>

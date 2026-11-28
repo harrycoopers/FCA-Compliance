@@ -1,0 +1,424 @@
+{
+  "stableID": "A022",
+  "captured": "2026-11-25T18:46:34.876049+00:00",
+  "route": "/articles/buying-an-authorised-dealership",
+  "sourceSha256": "e2a0c52736d1d4ff950ecdde6380b8bfe59de7cd6d9f92d8ed3d1b58158cdcb2",
+  "renderedSha256": "10832864620992cba7736f6d8624be4399703c4eb7dcac922054c12d5e2ee494",
+  "visibleText": "H1 Buying a dealership that's already FCA authorised: how change in control affects the deal\n\nP Buying shares in an authorised dealership can require prior FCA approval for acquiring or increasing control. Buying its stock, goodwill or premises does not transfer the seller’s permission to your company. Establish which legal person will make the first finance introduction after completion before you finalise the acquisition timetable.\n\nH2 Are you buying shares or a trading business?\n\nP Start with the draft heads of terms, the seller’s register entry and the company that actually receives commission. A vehicle listing may use the name of a forecourt while the finance introducer sits in another company. Identify the legal person whose shares or assets you are buying, its permissions and any limitations. The Financial Services Register and the seller's decision letter should describe the intended target.\n\nP In a share purchase the target company normally remains the same legal person, although the people controlling it may change. That can place the buyer within the FCA change in control regime. In an asset purchase your own business may take the stock, staff or brand while the seller's authorised company stays behind. Check whether the buyer has its own authority for the activities it plans. A statement that the business comes with “an FCA licence” is insufficient in either case. Where the seller is an individual rather than a company, use the sole trader to company changeover guide to check the different starting point.\n\nP Do the same check for any appointed representative arrangement. The FCA lists AR firms among those outside the direct change in control regime described on its page, but the proposed change still needs to be checked with the principal and against its agreement. Direct permission and an AR appointment give the buyer different responsibilities and commercial constraints. Never value the regulatory relationship before establishing which one the target has.\n\nH2 Which people and companies need to be identified?\n\nP Draw the ownership chain before and after the acquisition, from buyer and target through any holding companies to the people who ultimately hold shares or votes. Include shareholder agreements, indirect holdings and rights to influence management. The FCA's control thresholds and bands describe different categories, including a single 33% threshold for limited-permission consumer credit firms. The relevant legal test and influence or aggregated holdings can matter beyond a headline percentage.\n\nP The FCA guidance on acquisitions and increases in control describes how to identify direct and indirect controllers, holdings of parties acting together, and significant influence. Ask the buyer’s legal adviser to apply the appropriate test to the target’s actual permission. A company with direct insurance distribution alongside credit broking may be in a different category from a limited-credit-only dealer. Keep a note of who was assessed and why. If there are investor vetoes or non-standard votes, the dealer investor checklist identifies documents to review.\n\nP An illustration: a new holding company is buying the shares of Example Motors Ltd. Two investors fund that company and a third receives voting rights under a separate agreement. A file containing only the holding company’s Companies House extract does not establish the entire control picture. Give the transaction adviser the full chain, financing terms and rights. Ask for a list of each person or entity required to notify.\n\nH2 Build the regulatory condition into the transaction\n\nP Where the regime applies, the FCA says approval must be obtained before control is acquired or increased. Its notification instructions identify the section 178 notification for each proposed controller and the materials to prepare, including ownership charts, funding evidence, risks and conflicts. Obtain legal advice on the agreement and completion conditions so that voting or management rights do not take effect earlier than intended. Receipt of a notification is not regulatory approval to complete.\n\nP Use the seller’s actual history to prepare the plan. Check whether the dealership has open FCA correspondence, complaints, missed reporting tasks or lender restrictions, and how it will continue meeting the applicable requirements after the deal. Ask who will manage finance on day one if the previous owner leaves. A signed sale contract will not transfer practical knowledge, portal access or authority to a new individual.\n\nP Give each condition its own owner. Separate the FCA decision, funding availability, lender consent or onboarding, premises and stock transfer, key staff and customer file access. Commission statements or historic customer records can be business-critical even when the showroom is ready to trade. The broker and lender agreement checklist helps a buyer ask about change provisions and what happens to deals in progress.\n\nH2 Use one sale to test the proposed completion day\n\nP Imagine a customer who reserved a vehicle yesterday and now wants finance. Which company owns the car? Which company is named as the introducer? Is the specific activity within its authority? Has the actual lender or broker agreed to accept the proposal and pay the right business? If any answer depends on an approval not yet in force, pause that part of the journey rather than putting the customer through the seller’s old login.\n\nP Document the public changes too. The dealer website guide can help identify old disclosures, registration numbers and online finance forms. The post-authorisation guide gives a buyer an ownership checklist for staff, complaints and returns. If an asset buyer needs its own application, use the dealer document checklist and application assistance scope to assemble the new firm's evidence. Financial Conduct Authority authorisation and commercial partner acceptance remain separate decisions.\n\nH2 Frequently asked questions\n\nH3 Do we need FCA approval to buy a showroom and stock?\n\nP An asset purchase alone does not acquire control of the seller’s authorised company. Check the actual transaction, who will carry on regulated work and whether the buyer has appropriate authority.\n\nH3 Can we complete a qualifying share purchase as soon as the notification is submitted?\n\nP No. Where prior approval is required, submission alone does not clear completion. Obtain the necessary approval and check the transaction conditions.\n\nH3 Does the 33% figure apply to every dealer?\n\nP No. It is the published threshold for limited-permission consumer credit firms. Assess the target’s type and the rights, indirect interests and relationships of the proposed controllers.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 76,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Buying a dealership that's already FCA authorised: how change in control affects the deal"
+    ],
+    "opening": "Buying shares in an authorised dealership can require prior FCA approval for acquiring or increasing control. Buying its stock, goodwill or premises does not transfer the seller’s permission to your company. Establish which legal person will make the first finance introduction after completion before you finalise the acquisition timetable.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Buying an FCA-authorised dealership and change in control",
+    "description": "Distinguish a dealership share acquisition from an asset purchase, identify controllers and build FCA approval and finance onboarding into the deal timetable.",
+    "canonical": [
+      "https://009compliance.com/articles/buying-an-authorised-dealership"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://register.fca.org.uk/",
+        "anchor": "Financial Services Register",
+        "context": "deal",
+        "host": "register.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/change-control",
+        "anchor": "FCA change in control regime",
+        "context": "deal",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/sole-trader-to-company-fca-permission",
+        "anchor": "sole trader to company changeover guide",
+        "context": "deal",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/appointed-representative-or-direct-authorisation",
+        "anchor": "Direct permission and an AR appointment",
+        "context": "deal",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/change-control/control-thresholds-bands",
+        "anchor": "control thresholds and bands",
+        "context": "controllers",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/finalised-guidance/fg24-5.pdf",
+        "anchor": "FCA guidance on acquisitions and increases in control",
+        "context": "controllers",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-investors-and-fca-application",
+        "anchor": "the dealer investor checklist",
+        "context": "controllers",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/change-control/submit-notification",
+        "anchor": "notification instructions",
+        "context": "approval",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+        "anchor": "broker and lender agreement checklist",
+        "context": "approval",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "dealer website guide",
+        "context": "completion",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "anchor": "post-authorisation guide",
+        "context": "completion",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "dealer document checklist",
+        "context": "completion",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "application assistance scope",
+        "context": "completion",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/articles/appointed-representative-or-direct-authorisation",
+        "anchor": "Check whether the dealer has its own permission",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+        "anchor": "Review the finance agreements before buying",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "Prepare an application for a new trading entity",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Do we need FCA approval to buy a showroom and stock?",
+        "An asset purchase alone does not acquire control of the seller’s authorised company. Check the actual transaction, who will carry on regulated work and whether the buyer has appropriate authority."
+      ],
+      [
+        "Can we complete a qualifying share purchase as soon as the notification is submitted?",
+        "No. Where prior approval is required, submission alone does not clear completion. Obtain the necessary approval and check the transaction conditions."
+      ],
+      [
+        "Does the 33% figure apply to every dealer?",
+        "No. It is the published threshold for limited-permission consumer credit firms. Assess the target’s type and the rights, indirect interests and relationships of the proposed controllers."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 11
+        },
+        "total": 11,
+        "per1000": 10.83
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 2
+        },
+        "total": 2,
+        "per1000": 1.97
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Buying a dealership that's already FCA authorised: how change in control affects the deal": 1
+        },
+        "total": 1,
+        "per1000": 0.98
+      },
+      "change in control": {
+        "matches": {
+          "change in control": 3,
+          "change of control": 0
+        },
+        "total": 3,
+        "per1000": 2.95
+      },
+      "controller": {
+        "matches": {
+          "controller": 1,
+          "controllers": 2
+        },
+        "total": 3,
+        "per1000": 2.95
+      },
+      "shares": {
+        "matches": {
+          "share": 2,
+          "shares": 5
+        },
+        "total": 7,
+        "per1000": 6.89
+      },
+      "approval": {
+        "matches": {
+          "approval": 7,
+          "approvals": 0
+        },
+        "total": 7,
+        "per1000": 6.89
+      }
+    },
+    "metrics": {
+      "words": 1016,
+      "bodyLinks": 13,
+      "uniqueDestinations": 13,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 7,
+      "external": 5,
+      "relatedGuidesArticles": 7,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "register.fca.org.uk": 1,
+        "www.fca.org.uk": 4,
+        "009compliance.com": 8
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "change in control",
+      "primary": 3,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Buying a dealership that's already FCA authorised: how change in control affects the deal",
+    "breadcrumbGroup": "/articles#authorisation"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/appointed-representative-or-direct-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/appointed-representative-or-direct-authorisation",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-investors-and-fca-application",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-investors-and-fca-application",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/sole-trader-to-company-fca-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/sole-trader-to-company-fca-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/website-compliance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/website-compliance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://register.fca.org.uk/",
+      "status": 200,
+      "finalURL": "https://register.fca.org.uk/s/",
+      "redirects": [
+        301
+      ],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/change-control",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/change-control",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/change-control/control-thresholds-bands",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/change-control/control-thresholds-bands",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/change-control/submit-notification",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/change-control/submit-notification",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/finalised-guidance/fg24-5.pdf",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/finalised-guidance/fg24-5.pdf",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

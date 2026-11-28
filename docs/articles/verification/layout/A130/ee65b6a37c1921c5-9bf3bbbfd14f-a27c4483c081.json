@@ -1,0 +1,85 @@
+{
+  "id": "A130",
+  "captured": "2026-11-25T18:49:21.704784+00:00",
+  "contentEvidence": "evidence/A130/ee65b6a37c1921c5-9bf3bbbfd14f.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Yes, the FCA says it will use CCR009 data alongside Product Sales Data and other sources to supervise consumer credit.",
+      "technicalSha256": "a27c4483c081c3de1fd507ed8f6e148d981bfb17659f499be2cdfd7861b614ec",
+      "top": 381,
+      "bottom": 435,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#published",
+          "targets": 1
+        },
+        {
+          "href": "#example",
+          "targets": 1
+        },
+        {
+          "href": "#check",
+          "targets": 1
+        },
+        {
+          "href": "#fca-query",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 15,
+      "visibleTables": [
+        {
+          "rows": 6,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Yes, the FCA says it will use CCR009 data alongside Product Sales Data and other sources to supervise consumer credit.",
+      "technicalSha256": "a27c4483c081c3de1fd507ed8f6e148d981bfb17659f499be2cdfd7861b614ec",
+      "top": 342,
+      "bottom": 444,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#published",
+          "targets": 1
+        },
+        {
+          "href": "#example",
+          "targets": 1
+        },
+        {
+          "href": "#check",
+          "targets": 1
+        },
+        {
+          "href": "#fca-query",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 15,
+      "visibleTables": [
+        {
+          "rows": 6,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ]
+}

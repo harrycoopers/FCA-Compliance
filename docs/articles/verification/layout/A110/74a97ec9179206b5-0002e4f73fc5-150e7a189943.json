@@ -1,0 +1,85 @@
+{
+  "id": "A110",
+  "captured": "2026-11-25T20:18:54.765737+00:00",
+  "contentEvidence": "evidence/A110/74a97ec9179206b5-0002e4f73fc5.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Answer the FCA’s specific CCR009 question by its stated deadline with the filed field, reporting period, definition, source and reconciliation.",
+      "technicalSha256": "150e7a189943da4f7138fb7b818a7520f78d34387357c9d02048c55e42f016cd",
+      "top": 381,
+      "bottom": 435,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#read",
+          "targets": 1
+        },
+        {
+          "href": "#bridge",
+          "targets": 1
+        },
+        {
+          "href": "#example",
+          "targets": 1
+        },
+        {
+          "href": "#action",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 19,
+      "visibleTables": [
+        {
+          "rows": 6,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Answer the FCA’s specific CCR009 question by its stated deadline with the filed field, reporting period, definition, source and reconciliation.",
+      "technicalSha256": "150e7a189943da4f7138fb7b818a7520f78d34387357c9d02048c55e42f016cd",
+      "top": 342,
+      "bottom": 444,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#read",
+          "targets": 1
+        },
+        {
+          "href": "#bridge",
+          "targets": 1
+        },
+        {
+          "href": "#example",
+          "targets": 1
+        },
+        {
+          "href": "#action",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 19,
+      "visibleTables": [
+        {
+          "rows": 6,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ]
+}

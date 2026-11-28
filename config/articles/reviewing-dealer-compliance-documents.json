@@ -1,0 +1,104 @@
+{
+  "group": "authorisation",
+  "title": "Authorised years ago and nobody has looked at our documents since: when should a dealer review them?",
+  "metaTitle": "When should a dealer review old compliance documents?",
+  "description": "Use changes in products, staff, complaints and customer outcomes to prioritise policy reviews and test whether the updated process works.",
+  "opening": "Review dormant compliance documents now, starting with the customer-facing processes that could cause harm if they no longer match the dealership. Set review dates by risk and act sooner after a significant change. For a firm within the Consumer Duty, the governing body’s annual outcomes assessment is a separate requirement from reviewing individual documents.",
+  "sections": [
+    {
+      "id": "risk",
+      "title": "Find the documents staff and customers actually use",
+      "paragraphs": [
+        "Start with finance adverts, website calculators, initial explanations, commission disclosures, complaints processes, partner agreements, staff instructions and reporting workbooks. Compare what is in the compliance folder with what is printed in the showroom, sent by email or loaded in the provider’s portal. A policy marked “current” may have no connection to the PDF customers receive. Capture the version and where it is used before deciding which document to edit.",
+        "Review the [FCA guide for smaller credit brokers](https://www.fca.org.uk/firms/regulatory-guide-credit-brokers) alongside the [dealer’s ongoing responsibilities list](/after-fca-approval-motor-dealers). It covers running the firm, promotions, dealing with customers, people, controls and complaints. Use those areas to check for a missing process, such as a new social marketing channel or outsourced proposal desk. If an existing document belongs to a former legal entity or names a departed person, correct the underlying responsibilities as well as the text.",
+        "Prioritise by potential effect. A live advert promising a product no partner currently offers may need immediate attention. A slightly out-of-date internal diagram can normally follow after you identify whether it misallocates a decision. If the permission itself is uncertain, review the [FCA Register entry](/articles/dealer-fca-register-entry-check) before using a paperwork review to legitimise a questionable sales practice."
+      ]
+    },
+    {
+      "id": "triggers",
+      "title": "Which changes should trigger an early review?",
+      "paragraphs": [
+        "A new lender or broker can change eligibility, customer disclosures, handover, commission and [complaint routes](/articles/dealer-lender-compliance-responsibilities#complaints). A new product can change the agreement and required permission. A [new site](/articles/report-new-dealer-site-or-trading-name#site), website, senior manager or [staff incentive](/articles/ccr009-dealer-staff-incentives#pay) can change how things happen even if the product name stays the same. Set a review trigger for each event and identify the person who can make changes in the real system.",
+        "For example, the finance manager changes from panel-based introductions to a direct lender account, but an old sales script still says the dealer searches a panel. Correct the customer explanation and review any [commission information](https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission). Check saved quotes, portal templates and training. A change to the document in the office alone will not correct messages automatically sent to a customer. Use the [agreement checklist](/articles/dealer-broker-and-lender-agreement-checklist) and the [website checklist](/website-compliance-motor-dealers) to trace which materials the change touches.",
+        "A complaint, repeated question, monitoring failure or [lender audit](/articles/dealer-lender-compliance-audit#pack) issue can be stronger evidence of a problem than the age of a policy. If several buyers say they believed the dealer was the lender, look at the advert, initial call and proposal wording. The [FCA motor dealer guidance](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) expects firms to explain how customers understand the dealer’s role. Review the whole sequence and test the corrected explanation on the channel that caused the confusion. For example, compare the dated commission wording in a completed customer file with [the lender’s current disclosure form](/articles/dealer-lender-commission-disclosure). Record which version the salesperson gave the customer and who approves any correction to the process."
+      ]
+    },
+    {
+      "id": "annual",
+      "title": "Which annual review does the Consumer Duty require?",
+      "paragraphs": [
+        "For a firm in scope, [PRIN 2A.8.4R and related governance rules](https://handbook.fca.org.uk/handbook/prin2a/prin2as8) require its governing body at least annually to review and approve the report on retail customer outcomes, confirm whether the firm is complying with the Duty, and assess whether its future business strategy is consistent with those responsibilities. The governing body must also agree required actions and any strategy changes under the associated rule. Check the current text for the specific obligations that apply. This annual requirement does not make every document adequate until a year after its last edit. Use the [worked division of ongoing jobs between a dealer and support provider](/after-fca-approval-motor-dealers#ongoing-owners) to identify who gathers the evidence and who agrees action.",
+        "Collect evidence of outcomes proportionate to the business. A small dealer might compare a sample of proposals with the disclosures actually sent, review messages where customers asked about commission and check how complaints were routed. Document the period, denominator, selection and limitations of any figures. A single satisfied customer or an absence of recorded complaints cannot prove the entire finance process works.",
+        "Use the [dealer Consumer Duty guide](/consumer-duty-motor-dealers) to connect a finding with a decision. Who will change the process or training? Which customer files need further examination? When will someone check that the change had the intended effect? If a third-party tool caused the error, identify both the provider contact and the dealer who will confirm the correction."
+      ],
+      "table": {
+        "caption": "A review record that supports a management decision",
+        "columns": [
+          "Field",
+          "Example of what to record"
+        ],
+        "rows": [
+          [
+            "Trigger",
+            "New broker, recurring complaint or change to the product."
+          ],
+          [
+            "Evidence examined",
+            "Named versions, dated customer journey and sample of files."
+          ],
+          [
+            "Finding and action",
+            "What went wrong, [who may be affected and the agreed change](/consumer-duty-motor-dealers#guide-section-3)."
+          ],
+          [
+            "Verification",
+            "Owner, date and test that will show whether the change worked."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "test",
+      "title": "Test the revised documents against a real sale",
+      "paragraphs": [
+        "Select one ordinary transaction and one exception, such as a decline, [customer needing extra support](/consumer-duty-motor-dealers#guide-section-4) or an outstanding [part-exchange settlement](/articles/part-exchange-settlement-permissions#case). Ask staff to demonstrate each step from advert to handover. Can they find the correct document? Can they explain why it is given at that stage? Does the version the customer saw match the current process? If the firm has no recent cases, use a clearly labelled rehearsal and plan a check for the first real sale.",
+        "Compare the policy with the [dealer’s permissions and activity scope](/credit-broking-permission-motor-dealers). If staff are doing something new, a [variation of permission](/articles/dealer-variation-of-permission) or revised principal arrangement may be needed before continuing. A rewritten policy cannot give a dealer a missing permission. If the issue is an outgoing manager, use the [SMF29 handover guide](/articles/replace-smf29-at-a-dealership) to make the new responsibilities real.",
+        "Archive superseded versions securely with dates, give active staff the new version and remove obsolete material from customer channels. Review [regulatory reporting records](/ccr009-reporting-checklist-motor-dealers) after a system change so the dealer can still explain what it did historically. For administrative help maintaining organised records and schedules, review [009 Compliance’s motor dealer support](/motor-dealer-compliance) against the work your firm needs."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do all dealer policies have to be rewritten every year?",
+      "answer": "There is no single timing rule for every document. Check any specific obligation, review periods proportionate to the risk and act promptly when the practice or relevant requirements change."
+    },
+    {
+      "question": "Can we change the review date if nothing else has changed?",
+      "answer": "Record what was tested, the evidence and the conclusion. A fresh date alone does not demonstrate the document still matches practice."
+    },
+    {
+      "question": "Does the governing body need to consider Consumer Duty every year?",
+      "answer": "For a firm within the relevant Duty governance rule, yes. Its governing body must carry out the required review and decisions at least annually."
+    },
+    {
+      "question": "Should we keep old versions?",
+      "answer": "Keep a controlled record of what customers and staff actually used during the relevant period, with the lawful retention requirements for those records. Remove obsolete copies from active use."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/consumer-duty-motor-dealers",
+      "label": "Review customer outcomes under the Duty"
+    },
+    {
+      "href": "/after-fca-approval-motor-dealers",
+      "label": "Assign ongoing dealer compliance tasks"
+    },
+    {
+      "href": "/website-compliance-motor-dealers",
+      "label": "Check live dealer website material"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

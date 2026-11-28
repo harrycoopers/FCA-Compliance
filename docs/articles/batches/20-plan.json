@@ -1,0 +1,228 @@
+{
+  "batch": "20",
+  "checked": "2026-11-25",
+  "sources": [
+    {
+      "url": "https://www.fca.org.uk/publication/policy/ps25-3.pdf",
+      "application": "Original instrument FCA 2025/17; Note 12 periods and original transitional 7 May date",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://api-handbook.fca.org.uk/files/instrument/SYSC-SUP/FCA%202026/26-2026-05-29.pdf",
+      "application": "Signed May 2026 instrument, amendments to the Annex",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2001/544/article/36A",
+      "application": "Broking introductions can include specified exempt underlying agreements",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2001/544/article/60C",
+      "application": "Credit business-purpose exemption threshold and conditions",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2001/544/article/60B",
+      "application": "Borrower and regulated credit definitions",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2001/544/article/3",
+      "application": "Relevant recipient of credit defined",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "application": "Public overview uses £5m or more; principal-specific guidance",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/sup16/sup16s41",
+      "application": "SUP 16.12.29CR Note 12 current frequency, 2025 and later first periods",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/sup16/sup16s152",
+      "application": "Current Annex 38C states 28 March 2025 historical annualisation cohort; distinct from original instrument",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "application": "Verify field 101A, 104A, 114/115 and 402/403",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/sup16/sup16s3",
+      "application": "SUP 16.3 group reporting only where item requires it",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/change-control",
+      "application": "Shareholding changes and controller obligations",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/change-legal-status",
+      "application": "Changes of legal entity and permission",
+      "date": "Checked 25 November 2026"
+    }
+  ],
+  "articles": {
+    "ccr009-for-dealer-groups": {
+      "id": "A113",
+      "primary": "CCR009",
+      "question": "Dealer groups and CCR009: one return per company, or one for the group?",
+      "supporting": {
+        "CCR009": [
+          "CCR009"
+        ],
+        "return": [
+          "return",
+          "returns"
+        ],
+        "dealer group": [
+          "dealer group",
+          "dealer groups"
+        ],
+        "entity": [
+          "entity",
+          "entities"
+        ],
+        "firm": [
+          "firm",
+          "firms"
+        ]
+      }
+    },
+    "ccr009-revenue-threshold-and-frequency": {
+      "id": "A114",
+      "primary": "CCR009",
+      "question": "Approaching £5 million credit-related revenue: preparing for twice-yearly CCR009",
+      "supporting": {
+        "CCR009": [
+          "CCR009"
+        ],
+        "return": [
+          "return",
+          "returns"
+        ],
+        "threshold": [
+          "threshold",
+          "thresholds"
+        ],
+        "revenue": [
+          "revenue",
+          "revenues"
+        ],
+        "reporting period": [
+          "reporting period",
+          "reporting periods"
+        ]
+      }
+    },
+    "first-ccr009-part-year-annualisation": {
+      "id": "A115",
+      "primary": "CCR009",
+      "question": "Authorised part-way through the year: annualising figures on your first CCR009",
+      "supporting": {
+        "CCR009": [
+          "CCR009"
+        ],
+        "return": [
+          "return",
+          "returns"
+        ],
+        "annualise": [
+          "annualise",
+          "annualised",
+          "annualising",
+          "annualisation"
+        ],
+        "reporting period": [
+          "reporting period",
+          "reporting periods"
+        ],
+        "actual": [
+          "actual",
+          "actuals"
+        ]
+      }
+    },
+    "first-ccr009-after-appointed-representative": {
+      "id": "A116",
+      "primary": "CCR009",
+      "question": "Moved from appointed representative to direct authorisation: your first CCR009 on your own",
+      "supporting": {
+        "CCR009": [
+          "CCR009"
+        ],
+        "return": [
+          "return",
+          "returns"
+        ],
+        "appointed representative": [
+          "appointed representative",
+          "appointed representatives"
+        ],
+        "principal": [
+          "principal",
+          "principals"
+        ],
+        "direct authorisation": [
+          "direct authorisation",
+          "directly authorised"
+        ]
+      }
+    },
+    "ccr009-after-dealer-ownership-change": {
+      "id": "A117",
+      "primary": "CCR009",
+      "question": "Ownership changed mid-year: who reports CCR009, and for which period?",
+      "supporting": {
+        "CCR009": [
+          "CCR009"
+        ],
+        "return": [
+          "return",
+          "returns"
+        ],
+        "ownership": [
+          "ownership"
+        ],
+        "company": [
+          "company",
+          "companies"
+        ],
+        "period": [
+          "period",
+          "periods"
+        ]
+      }
+    },
+    "ccr009-business-van-finance": {
+      "id": "A119",
+      "primary": "CCR009",
+      "question": "Van dealers with business finance deals: what stays out of CCR009",
+      "supporting": {
+        "CCR009": [
+          "CCR009"
+        ],
+        "return": [
+          "return",
+          "returns"
+        ],
+        "business finance": [
+          "business finance"
+        ],
+        "credit broking": [
+          "credit broking"
+        ],
+        "van": [
+          "van",
+          "vans"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "batch": "16",
+  "checked": "2026-11-25",
+  "sources": [
+    {
+      "url": "https://www.fca.org.uk/publication/policy/ps26-3.pdf",
+      "application": "PS26/3, rules, factual ties and subsidiary criteria, March 2026",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/news/statements/motor-finance-scheme-partially-suspended",
+      "application": "Partial suspension of mandatory compensation calculations, payments and associated communications",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/news/statements/motor-finance-legal-challenge-be-heard-february-2027",
+      "application": "26 October 2026 timetable incl 16 February–3 March 2027",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/settlement-offers",
+      "application": "12 November 2026 voluntary settlements, disclosures and customer options",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/consumers/car-finance-complaints",
+      "application": "FCA consumer scheme criteria, time-bound historical agreements",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/conc4/conc4s5",
+      "application": "CONC 4.5.2G–4.5.8G: remuneration, conditional disclosure, on request, and DCA ban",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/news/press-releases/fca-ban-motor-finance-discretionary-commission-models",
+      "application": "Motor rate discretion linked to commission ban took effect 28 January 2021",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/news/statements/fca-confirms-motor-finance-redress-scheme",
+      "application": "Published scheme and visible manufacturer links",
+      "date": "Reviewed 25 November 2026"
+    }
+  ],
+  "articles": {
+    "dealer-first-refusal-lender-clause": {
+      "id": "A084",
+      "primary": "first refusal",
+      "question": "Our lender wants first refusal on every deal: what does that mean after the redress scheme?",
+      "supporting": {
+        "first refusal": [
+          "first refusal",
+          "first-refusal"
+        ],
+        "contractual tie": [
+          "contractual tie",
+          "contractual ties"
+        ],
+        "commission": [
+          "commission",
+          "commissions"
+        ],
+        "lender": [
+          "lender",
+          "lenders"
+        ]
+      }
+    },
+    "franchise-finance-tied-arrangements": {
+      "id": "A085",
+      "primary": "tied arrangement",
+      "question": "Franchised dealers using the manufacturer's finance house: does it count as a tied arrangement?",
+      "supporting": {
+        "tied arrangement": [
+          "tied arrangement",
+          "tied arrangements"
+        ],
+        "manufacturer": [
+          "manufacturer",
+          "manufacturers"
+        ],
+        "franchised dealer": [
+          "franchised dealer",
+          "franchised dealers"
+        ],
+        "contractual tie": [
+          "contractual tie",
+          "contractual ties"
+        ]
+      }
+    },
+    "flat-or-percentage-dealer-commission": {
+      "id": "A086",
+      "primary": "commission",
+      "question": "Flat fee or percentage commission: which arrangement should a dealer choose?",
+      "supporting": {
+        "commission": [
+          "commission",
+          "commissions"
+        ],
+        "flat fee": [
+          "flat fee",
+          "flat fees"
+        ],
+        "percentage": [
+          "percentage",
+          "percentages"
+        ],
+        "commission rate": [
+          "commission rate",
+          "commission rates"
+        ]
+      }
+    },
+    "dealer-commission-paid-through-a-broker": {
+      "id": "A087",
+      "primary": "broker commission",
+      "question": "Paid by a broker rather than the lender: how dealer commission works through a broker panel",
+      "supporting": {
+        "broker commission": [
+          "broker commission",
+          "broker commissions"
+        ],
+        "finance broker": [
+          "finance broker",
+          "finance brokers"
+        ],
+        "commission": [
+          "commission",
+          "commissions"
+        ],
+        "broker panel": [
+          "broker panel",
+          "broker panels"
+        ]
+      }
+    },
+    "dealer-lender-commission-disclosure": {
+      "id": "A088",
+      "primary": "commission disclosure",
+      "question": "Commission disclosure: does the lender's form cover us, or do we need our own wording?",
+      "supporting": {
+        "commission disclosure": [
+          "commission disclosure",
+          "commission disclosures"
+        ],
+        "commission": [
+          "commission",
+          "commissions"
+        ],
+        "lender form": [
+          "lender form",
+          "lender forms"
+        ],
+        "disclosure": [
+          "disclosure",
+          "disclosures"
+        ]
+      }
+    },
+    "lender-volume-bonuses-and-commission": {
+      "id": "A089",
+      "primary": "volume bonus",
+      "question": "Volume bonuses and overrides from lenders: what dealers need to disclose",
+      "supporting": {
+        "volume bonus": [
+          "volume bonus",
+          "volume bonuses"
+        ],
+        "override": [
+          "override",
+          "overrides"
+        ],
+        "commission": [
+          "commission",
+          "commissions"
+        ],
+        "incentive": [
+          "incentive",
+          "incentives"
+        ]
+      }
+    }
+  }
+}

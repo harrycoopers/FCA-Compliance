@@ -1,0 +1,382 @@
+{
+  "stableID": "A016",
+  "captured": "2026-11-25T18:32:39.053485+00:00",
+  "route": "/articles/gap-insurance-appointment-and-credit-authorisation",
+  "sourceSha256": "37a1b3951df8cb0ec4a7606a982f8d571ffc933bd166f6511dec09642a075606",
+  "renderedSha256": "2f457907867571f8eb761214e32c28c0306eb3556d194868077dc1558f1a6cff",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 64,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Directly authorised for finance but selling GAP as someone else's appointed representative: can a dealer do both?"
+    ],
+    "opening": "A dealer holding only qualifying limited credit permission may also be able to distribute Guaranteed Asset Protection (GAP) insurance as an appointed representative of a principal with the relevant insurance permission. The FCA says that route is unavailable to a firm with full credit permission. Check the same legal entity, its exact permission and the proposed insurance appointment before offering GAP.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Can a credit-authorised dealer be a GAP insurance AR?",
+    "description": "Check whether a dealer with its own credit permission can distribute GAP insurance for an insurance principal, and how to separate the two customer journeys.",
+    "canonical": [
+      "https://009compliance.com/articles/gap-insurance-appointment-and-credit-authorisation"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/process/insurance-sellers",
+        "anchor": "FCA insurance sellers guide",
+        "context": "capacity",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/39",
+        "anchor": "section 39 of the Financial Services and Markets Act 2000",
+        "context": "capacity",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup12/sup12s2",
+        "anchor": "FCA Handbook on appointments with limited permission",
+        "context": "capacity",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://register.fca.org.uk/",
+        "anchor": "Financial Services Register",
+        "context": "capacity",
+        "host": "register.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/introducer-or-full-appointed-representative",
+        "anchor": "introducer and wider appointment comparison",
+        "context": "insurance",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/process/insurance-sellers",
+        "anchor": "insurance sellers guidance",
+        "context": "insurance",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/icobs6a",
+        "anchor": "ICOBS product-specific GAP rules",
+        "context": "insurance",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/variation-permission",
+        "anchor": "variation of permission",
+        "context": "decision",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "dealer website checklist",
+        "context": "decision",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "anchor": "post-approval ownership guide",
+        "context": "decision",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "administrative and clerical help with dealer FCA applications",
+        "context": "decision",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "anchor": "Check what limited credit permission covers",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/introducer-or-full-appointed-representative",
+        "anchor": "Understand the scope of the proposed appointment",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "anchor": "Review controls after authorisation",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Does all directly authorised credit broking prevent an insurance appointment?",
+        "No. The FCA describes a possible exception for qualifying limited credit permission. A firm with full credit permission cannot use the insurance representative route described here."
+      ],
+      [
+        "Can a GAP provider’s portal login stand in for an appointment?",
+        "No. Check the legal entity, principal, written appointment, effective date and activities before staff use the sales route."
+      ],
+      [
+        "Can the same salesperson handle both conversations?",
+        "Only when the actual roles are within the relevant permissions, appointment and training. Establish separate instructions and evidence for credit and insurance."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 7
+        },
+        "total": 7,
+        "per1000": 7.49
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 2,
+          "limited permissions": 0
+        },
+        "total": 2,
+        "per1000": 2.14
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 1
+        },
+        "total": 1,
+        "per1000": 1.07
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Directly authorised for finance but selling GAP as someone else's appointed representative: can a dealer do both": 1
+        },
+        "total": 1,
+        "per1000": 1.07
+      },
+      "GAP insurance": {
+        "matches": {
+          "GAP insurance": 1
+        },
+        "total": 1,
+        "per1000": 1.07
+      },
+      "GAP": {
+        "matches": {
+          "GAP": 11
+        },
+        "total": 11,
+        "per1000": 11.76
+      },
+      "principal": {
+        "matches": {
+          "principal": 10,
+          "principals": 0
+        },
+        "total": 10,
+        "per1000": 10.7
+      }
+    },
+    "metrics": {
+      "words": 935,
+      "bodyLinks": 11,
+      "uniqueDestinations": 10,
+      "ownedPracticalHelp": 0,
+      "otherOwned": 4,
+      "external": 7,
+      "relatedGuidesArticles": 3,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 3,
+        "www.legislation.gov.uk": 1,
+        "handbook.fca.org.uk": 2,
+        "register.fca.org.uk": 1,
+        "009compliance.com": 4
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "GAP insurance",
+      "primary": 1,
+      "brand": 1
+    },
+    "currentBreadcrumb": "Directly authorised for finance but selling GAP as someone else's appointed representative: can a dealer do both?",
+    "breadcrumbGroup": "/articles#authorisation"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/introducer-or-full-appointed-representative",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/introducer-or-full-appointed-representative",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/website-compliance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/website-compliance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/icobs6a",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/icobs6a",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup12/sup12s2",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup12/sup12s2",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://register.fca.org.uk/",
+      "status": 200,
+      "finalURL": "https://register.fca.org.uk/s/",
+      "redirects": [
+        301
+      ],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/process/insurance-sellers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/process/insurance-sellers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/variation-permission",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/variation-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/ukpga/2000/8/section/39",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/ukpga/2000/8/section/39",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

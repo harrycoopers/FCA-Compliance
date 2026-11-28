@@ -1,0 +1,408 @@
+{
+  "stableID": "A131",
+  "captured": "2026-11-25T18:49:59.452222+00:00",
+  "route": "/articles/reconciling-ccr009-with-statutory-accounts",
+  "sourceSha256": "58a0b57bcee6d60ce7143bde98244237c97f0c3a0988d6ee8cac00f858a42b98",
+  "renderedSha256": "075d0168c3a429c100f9add93d36fcb97cd87982b2b7165db19ffb49e22ef890",
+  "visibleText": "H1 Reconciling CCR009 with your statutory accounts\n\nP Reconcile CCR009 to the accounts with a working schedule, because the return can use a different period, scope and definition of revenue from the statutory accounts. Start with the reporting legal entity, bridge the accounting period to the return dates, then reconcile each relevant regulated activity to the underlying deals and partner statements.\n\nH2 Why can two well-prepared totals legitimately differ?\n\nP A set of company accounts covers an accounting period and presents amounts under the company's accounting policies. CCR009 is submitted by the relevant authorised firm and asks specific questions about credit-related activities. The FCA’s reporting guidance explains the calendar-year basis and directs firms to their own task and due date. If your accounts run to March while the relevant CCR009 period runs to December, a figure lifted from the last signed accounts can omit nine months and include a different three.\n\nP A dealership's primary revenue may come from vehicle sales. In the General tab of the FCA workbook, 402A–C asks for revenue from the firm's own specified credit-related regulated activities. It is not the whole turnover of a showroom that offers finance. The workbook uses an example distinguishing payment for goods from payment for broking. Other fields ask for broking income by relationship or remuneration channel. The same £1 of commission can help reconcile two views of revenue without creating £2 of income.\n\nP Prepare a file with three headings: perimeter, period and definition. Under perimeter, identify the legal business, sites and any reportable appointed representative activity handled in a distinct field. Under period, write the dates shown on the particular return. Under definition, quote the field reference and summarise what it measures. If the statutory accounts are consolidated, get the underlying legal-entity ledger. One group's income statement cannot establish which company introduced a customer or received the commission.\n\nH2 Build a month-by-month bridge\n\nP Ask the bookkeeper for monthly trial balances, sales ledger details, credit notes, finance commission nominals, bank postings and year-end journals. Mark whether a journal relates to a specific transaction, accrual, release, correction or transfer between nominal codes. Use the CCR009 source report checklist to identify the partner reports needed to substantiate the bookkeeping. Add the period, entity, run date and source to every extract so another person can reproduce it.\n\nP Suppose the accounting year is April 2025 to March 2026, while the example return covers January to December 2026. Start with the three months January to March 2026 from that accounting year. Add the nine months April to December 2026 from the next bookkeeping year. A fresh twelve-month nominal export may do the same job, but it should reconcile back to the two accounting periods. Do not wait for the next statutory accounts to be signed if the reporting task is already due; work from verified books and evidence, and ask about unresolved treatment promptly.\n\nP Now take a simplified illustration of the arithmetic. The relevant commission ledger has £3,000 in January to March and £8,500 in April to December, producing £11,500 before checking what the ledger contains. A £700 transfer from a vehicle sales nominal has been coded to commission in error, supported by the invoice and statement. Remove that vehicle revenue from the broking working total and document the correcting entry. This leaves £10,800 of candidate broking income before testing other relevant income, adjustments, party and period. It is an example of a bridge, not a direction to file £10,800 whenever the ledger looks similar.\n\nP Accruals and later clawbacks deserve their own lines. Record the dates of the underlying introduction, agreement, statement, invoice, payment and adjustment where material. Apply the definition of the relevant FCA field and document any difference from the accounting presentation. The commission and clawback guide shows why taking a net bank payment as both the gross income and fee-paid amount can be wrong.\n\nH2 Tie the regulated revenue back to the people who paid it\n\nP For each finance partner, start with a statement or formal remittance. Match its references to the DMS, ledger and bank. Identify who paid the dealership, whom it introduced the individual to and which firm provided the eventual agreement. These can be different parties on one case. The broker introduction guide explains why group totals should not automatically be split between every lender shown on a broker's panel.\n\nP Separate commission earned from charges paid and charges made to customers where applicable. If the nominal ledger puts a credit note and a merchant fee into one account, a positive or negative sign by itself does not say which belongs where. Check the lead and marketplace costs guide when an invoice combines advertising and a broking charge. Keep vehicle proceeds, interest, warranty or insurance income and other non-broking amounts visible rather than sweeping them into a general difference.\n\nP A cross-check for partner totals takes the amount in the partner schedule, identifies any rows absent from a statement, adds amounts properly belonging elsewhere and reconciles to the working regulated revenue. When a partner’s report represents funded agreements only, it cannot also substantiate the full introduction count. Use the introduction counting example to check that a revenue reconciliation has not accidentally become a sales-volume estimate.\n\nH2 Keep an evidence bridge the owner can challenge\n\nP Create a bridge with one entry per adjustment and a source for each amount. The table below is a suggested structure. Use separate schedules where branches have distinct fields. An explanation such as “difference to ledger” does not let the next preparer identify what was included or excluded.\n\nCAPTION SUGGESTED RECONCILIATION FROM THE BOOKS TO A NAMED CCR009 FIELD\n\nTH Working line\n\nTH What to enter and retain\n\nTH Starting book balance\n\nTD Nominal account, entity, dates and report version. Reconcile to the trial balance or explain interim figures.\n\nTH Period changes\n\nTD Add the months in the return but outside the accounts; remove months in the accounts but outside the return.\n\nTH Entity changes\n\nTD Remove other group companies and isolate representative activity where separately required.\n\nTH Classification changes\n\nTD Separate vehicle trading, broking income, other activities, fees paid and customer charges as required.\n\nTH Timing and adjustments\n\nTD Identify accruals, later statements, reversals and corrections with agreement references and field-specific treatment.\n\nTH Partner cross-check\n\nTD Tie accepted amounts to lender or broker source lines and record the genuine reasons for any outstanding difference.\n\nTH Reported total\n\nTD Name the exact field, calculation, responsible reviewer and version submitted.\n\nH2 Which differences should delay sign-off?\n\nP Investigate a source figure that cannot be tied to any real partner, a period bridge that includes the same month twice, or a single group-wide entry split using a guess. A material mismatch between the filed return and the evidence needs a traceable explanation or correction. Errors in the books and errors in a regulatory field are not always identical: fixing one may still leave the other to review.\n\nP If an authorised person and an accountant prepare different schedules, ask each to reproduce one paid case, one declined case and one clawback. The accountant and specialist comparison can help allocate the financial reconciliation and regulatory field check. If statements have not arrived, the records recovery guide sets out acceptable avenues to investigate without substituting unsupported figures.\n\nP For the date and submission responsibility, use the CCR009 due-date guide alongside the actual RegData task. If another return asks about fee-tariff income, check the CCR007 reconciliation guide. Save the supporting schedule, final filing and confirmation together so a later discrepancy can be investigated against the exact version supplied. 009’s CCR009 service provides administrative and clerical assistance organising the records and draft; the reporting firm verifies its own accounts-to-return bridge.\n\nH2 Frequently asked questions\n\nH3 Must total turnover in the accounts equal the credit broking revenue on CCR009?\n\nP No. The regulated field has a different scope. Reconcile the books to it by period, entity and income type and retain the evidence for the differences.\n\nH3 Our accounts are not signed yet. Can we still prepare a reconciliation?\n\nP Yes. Use period-specific books, journals and partner evidence, identify any unresolved amount and check the actual filing deadline.\n\nH3 Does a broker payment received in January always belong to the January reporting period?\n\nP Check the field and underlying transaction. Retain the introduction, statement, entitlement, payment and any adjustment dates so the treatment can be explained.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 80,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Reconciling CCR009 with your statutory accounts"
+    ],
+    "opening": "Reconcile CCR009 to the accounts with a working schedule, because the return can use a different period, scope and definition of revenue from the statutory accounts. Start with the reporting legal entity, bridge the accounting period to the return dates, then reconcile each relevant regulated activity to the underlying deals and partner statements.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Reconciling a dealer’s CCR009 with its statutory accounts",
+    "description": "Build a bridge from the financial year and nominal ledger to CCR009’s reporting period, legal entity, partner relationships and regulated revenue definitions.",
+    "canonical": [
+      "https://009compliance.com/articles/reconciling-ccr009-with-statutory-accounts"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+        "anchor": "FCA’s reporting guidance",
+        "context": "scope",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+        "anchor": "FCA workbook",
+        "context": "scope",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "CCR009 source report checklist",
+        "context": "calendar",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+        "anchor": "commission and clawback guide",
+        "context": "calendar",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+        "anchor": "broker introduction guide",
+        "context": "counterparty",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-paid-leads-introducer-costs",
+        "anchor": "lead and marketplace costs guide",
+        "context": "counterparty",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+        "anchor": "introduction counting example",
+        "context": "counterparty",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-accountant-specialist-or-in-house",
+        "anchor": "accountant and specialist comparison",
+        "context": "queries",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+        "anchor": "records recovery guide",
+        "context": "queries",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/when-is-ccr009-due",
+        "anchor": "CCR009 due-date guide",
+        "context": "queries",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/what-is-ccr007",
+        "anchor": "CCR007 reconciliation guide",
+        "context": "queries",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+        "anchor": "009’s CCR009 service",
+        "context": "queries",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "Gather the dealer, bank and finance partner records",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+        "anchor": "Reconcile mixed commission payments",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/ccr009-vs-ccr007",
+        "anchor": "Compare the CCR009 and CCR007 figures",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Must total turnover in the accounts equal the credit broking revenue on CCR009?",
+        "No. The regulated field has a different scope. Reconcile the books to it by period, entity and income type and retain the evidence for the differences."
+      ],
+      [
+        "Our accounts are not signed yet. Can we still prepare a reconciliation?",
+        "Yes. Use period-specific books, journals and partner evidence, identify any unresolved amount and check the actual filing deadline."
+      ],
+      [
+        "Does a broker payment received in January always belong to the January reporting period?",
+        "Check the field and underlying transaction. Retain the introduction, statement, entitlement, payment and any adjustment dates so the treatment can be explained."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 3
+        },
+        "total": 3,
+        "per1000": 2.2
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 9
+        },
+        "total": 9,
+        "per1000": 6.61
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Reconciling CCR009 with your statutory accounts": 1
+        },
+        "total": 1,
+        "per1000": 0.73
+      },
+      "accounts": {
+        "matches": {
+          "accounts": 13
+        },
+        "total": 13,
+        "per1000": 9.54
+      },
+      "period": {
+        "matches": {
+          "period": 13
+        },
+        "total": 13,
+        "per1000": 9.54
+      },
+      "reconciliation": {
+        "matches": {
+          "reconciliation": 5
+        },
+        "total": 5,
+        "per1000": 3.67
+      },
+      "revenue": {
+        "matches": {
+          "revenue": 9
+        },
+        "total": 9,
+        "per1000": 6.61
+      }
+    },
+    "metrics": {
+      "words": 1362,
+      "bodyLinks": 12,
+      "uniqueDestinations": 12,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 9,
+      "external": 2,
+      "relatedGuidesArticles": 9,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 2,
+        "009compliance.com": 10
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "CCR009",
+      "primary": 9,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Reconciling CCR009 with your statutory accounts",
+    "breadcrumbGroup": "/articles#reporting"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 6,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/ccr009-accountant-specialist-or-in-house",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-accountant-specialist-or-in-house",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-paid-leads-introducer-costs",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-paid-leads-introducer-costs",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-vs-ccr007",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-vs-ccr007",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/what-is-ccr007",
+      "status": 200,
+      "finalURL": "https://009compliance.com/what-is-ccr007",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/when-is-ccr009-due",
+      "status": 200,
+      "finalURL": "https://009compliance.com/when-is-ccr009-due",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

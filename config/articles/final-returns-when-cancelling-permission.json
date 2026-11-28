@@ -1,0 +1,109 @@
+{
+  "group": "reporting",
+  "title": "Cancelling FCA permission: are final returns still due?",
+  "metaTitle": "Are final FCA returns due when a dealer cancels permission?",
+  "description": "Match returns, fee invoices and customer obligations to the firm’s actual cancellation date and RegData schedule. Record any FCA directions.",
+  "opening": "File returns already due and keep checking the firm’s live regulatory schedule while the cancellation application is being assessed. The FCA asks firms to have filed due returns before cancellation. Whether a further return or a specific final period is required depends on the firm, data item, reporting dates and FCA directions; the application itself does not switch reporting off.",
+  "sections": [
+    {
+      "id": "dates",
+      "title": "Put the key dates in the right order",
+      "paragraphs": [
+        "Record the last regulated activity, the last finance agreement entered, the date the dealer applied to cancel, each reporting reference period and due date, and the effective date confirmed in writing. They may be different. A final commission payment received months after an introduction can be relevant to income evidence without making the payment date the last regulated introduction.",
+        "Read the [FCA’s cancellation instructions](https://www.fca.org.uk/firms/authorisation/cancel). They ask the firm, among other things, to stop regulated activity or have a plan to stop within six months of applying, pay outstanding regulatory fees and file due returns. The FCA considers customer and liability arrangements and confirms a grant in writing. [SUP 6.4](https://handbook.fca.org.uk/handbook/sup6/sup6s4) gives more detail on the cancellation assessment. Keep the application receipt separately from the FCA’s grant or any further directions.",
+        "If only some permissions are being removed, the dealer remains authorised for others and its reporting requirements may change. The [retain, vary or cancel decision](/articles/cancel-or-retain-unused-fca-permission) and [variation guide](/articles/dealer-variation-of-permission) help identify the actual change. A firm that merely stops selling vehicles on finance cannot assume all returns disappear."
+      ]
+    },
+    {
+      "id": "inventory",
+      "title": "Which items should the dealer put on the closure list?",
+      "paragraphs": [
+        "Open the firm’s [RegData schedule](https://www.fca.org.uk/firms/regdata) and list each outstanding, open and forthcoming item with its own period and due date. Flag items already submitted but awaiting action, and save acknowledgements. Include CCR009 and CCR007 where they are scheduled, plus complaints or other items that actually apply. The [CCR009 and CCR007 guide](/ccr009-vs-ccr007) explains what separates the activity return from the limited-permission income return.",
+        "For CCR009, the [FCA reporting guidance](https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009) describes calendar-year reporting and the applicable windows. Do not shorten the reporting period to the last day of trading or annualise a number solely because a cancellation application was lodged mid-year. Check the actual assignment, item notes and any specific FCA instruction. For CCR007, identify the applicable period and the fee income field separately. The [CCR007 guide](/what-is-ccr007) explains how to reconcile the tariff data.",
+        "Also identify annual [Firm Details Attestation](/articles/dealer-firm-details-attestation) in Connect, [any outstanding fee invoice](/articles/unpaid-dealer-fca-fee-invoice), requests for information and unresolved customer complaints. They are separate obligations on different systems. Clearing a RegData task does not clear the invoicing account or a query from the case team."
+      ],
+      "table": {
+        "caption": "Closure schedule to retain with the cancellation file",
+        "columns": [
+          "Item",
+          "Record now",
+          "Evidence of resolution"
+        ],
+        "rows": [
+          [
+            "[CCR009 or CCR007](/ccr009-vs-ccr007#guide-section-1)",
+            "Firm, item, period, due date, scheduled status.",
+            "Submitted return and acknowledgement, or written FCA instruction."
+          ],
+          [
+            "[Other tasks and fees](/articles/unpaid-dealer-fca-fee-invoice#identify)",
+            "System, date, amount if invoiced, responsible person.",
+            "Official receipt or confirmation."
+          ],
+          [
+            "Customer liabilities",
+            "[Open complaints](/articles/which-return-for-dealer-finance-complaints#log), agreements, contacts and records.",
+            "Agreed route for access and redress."
+          ],
+          [
+            "Cancellation",
+            "Applied date, correspondence, effective date.",
+            "Written FCA decision and [checked Register entry](/fca-licence-car-dealers#guide-section-2)."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "example",
+      "title": "What if a return opens while the FCA is assessing us?",
+      "paragraphs": [
+        "Consider an example where the dealer stops new introductions in November, applies to cancel in December and a calendar-year return later appears for its FRN. The January or February reporting work describes earlier regulated activity. The decision to stop does not erase that history. If the firm is still authorised and the item is assigned, gather the records and deal with it by the applicable deadline. If cancellation has taken effect or the assignment looks inconsistent, ask the FCA for a specific instruction rather than assuming either a [nil return](/articles/ccr009-no-finance-deals#test) or no return.",
+        "Send the FCA the FRN, cancellation status and effective date, item name, reporting period, due date and what RegData displays. Explain any inability to access a closed account. Keep the response with the final file. If a task falls due before an answer, contact the FCA promptly to establish the required action; an enquiry or technical ticket does not itself extend the due date.",
+        "Use the [reporting checklist](/ccr009-reporting-checklist-motor-dealers) to locate provider statements, proposal logs, bank entries and complaint information. For historical commissions received by a broker, match the named recipient, agreement and period using the [broker-chain example](/articles/ccr009-through-a-finance-broker). If records are missing, use the [reconstruction guide](/articles/rebuild-missing-ccr009-records), label uncertainties and seek clarification. Do not [create a zero](/articles/ccr009-permitted-default-values#real-zero) simply because the former finance manager has left."
+      ]
+    },
+    {
+      "id": "access",
+      "title": "Keep the evidence and the people needed to finish the work",
+      "paragraphs": [
+        "Agree who retains lawful access to business records after the website, lender portals or trading premises close. Obtain necessary statements before terminating portal access. Preserve what customers were told and how complaints can reach the correct legal entity. The FCA can ask how customers will be protected after cancellation. Include disputed, contingent or future liabilities in the appropriate wind-down assessment rather than relying on a final bank balance. If the current user will leave with the business, [arrange a RegData access handover](/articles/regdata-access-after-principal-user-leaves#transfer) while the firm can still check the replacement login.",
+        "If an administrator or accountant will assist, specify which documents they compile and which authorised person checks the figures, submits and retains the return. The [CCR009 internal or external preparation comparison](/articles/ccr009-accountant-specialist-or-in-house) shows how to divide the work. [009’s administrative assistance with CCR009](/ccr009-return-assistance-motor-dealers) can help organise supporting information. Ask separately for the FCA’s confirmation where the reporting period or assignment after cancellation is unclear.",
+        "Once the grant arrives, compare the effective date and status with the [Register entry](/articles/dealer-fca-register-entry-check), confirm outstanding matters with the FCA and retain copies of every submission, instruction and receipt. Do not describe the duty as finished merely because a provider agreement ended or a draft return vanished from the dashboard."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does clicking Submit on a cancellation form cancel a scheduled return?",
+      "answer": "No. Check the actual RegData assignment and the FCA’s written decision or instructions. Deal with returns already due."
+    },
+    {
+      "question": "Should the dealer submit a nil return simply because it has stopped trading?",
+      "answer": "No. Use the relevant period, field definitions and actual records. The reporting period can include activity before trading stopped."
+    },
+    {
+      "question": "Must every dealer submit the same final CCR009 after cancellation?",
+      "answer": "The answer depends on the firm’s scope, reporting schedule, effective date and any direction. Obtain written clarification for an unexpected or ambiguous final item."
+    },
+    {
+      "question": "Can we close the lender portal before finishing the figures?",
+      "answer": "First obtain the records required for reporting, customer enquiries and any lawful retention or wind-down duties. Agree a route to later information before ending access."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/cancel-or-retain-unused-fca-permission",
+      "label": "Decide whether to vary or cancel permission"
+    },
+    {
+      "href": "/ccr009-vs-ccr007",
+      "label": "Identify CCR009 and CCR007 obligations"
+    },
+    {
+      "href": "/ccr009-reporting-checklist-motor-dealers",
+      "label": "Collect the evidence for outstanding returns"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

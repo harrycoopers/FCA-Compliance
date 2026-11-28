@@ -1,0 +1,362 @@
+{
+  "stableID": "A121",
+  "captured": "2026-11-25T19:54:59.432148+00:00",
+  "route": "/articles/ccr009-introductions-declines-multiple-lenders",
+  "sourceSha256": "260fa349210adda7f2ea6ea14d93bb15a590b91ea0c1de9ad1b72c5feec76b2d",
+  "renderedSha256": "b1a8d296df9fd67a9973d87e66c6661508cb881666f0a610649b3385c99764dc",
+  "visibleText": "H1 What counts as an \"introduction\" on CCR009 when customers are declined or sent to several lenders?\n\nP Count a genuine introduction even if the customer is declined. For motor credit, CCR009 asks both about introductions made and, elsewhere, the number of individuals introduced. Keep separate identifiers for the customer, the event and the partner so that sending one customer to two lenders is recorded correctly for each field.\n\nH2 Which CCR009 field are you answering?\n\nP Open the Credit Broking tab in the FCA’s CCR009 data elements workbook. Section 1.3.2, fields 114A–W, asks about the firm’s own introductions for motor vehicle credit agreements. The guidance includes introductions to prospective lenders whatever the outcome, and excludes activity by appointed representatives from the firm's own line. Classify the event in the applicable product column. Do not use only completed hire-purchase deals as the source.\n\nP Section 1.6.1, fields 126AF–FF, uses a different unit: individuals introduced regardless of outcome, within the applicable relationship column. Preserve the person reference so the same person is counted once in a particular individuals column even when two genuine introductions fall into that column. Different relationship columns or counterparty-specific questions have their own populations. A total of the top partner rows is not automatically a unique-person count across the full set.\n\nP The CCR009 completion guidance and the credit broking flow diagram help identify the questions you actually see. A finance agreement through a broker, direct contact with two lenders and giving someone a generic finance leaflet are different facts. Record what your dealership did and to whom. A broker subsequently sending a case to its panel is not evidence that the dealer itself made each onward introduction.\n\nH2 One customer, two lenders, one completed sale\n\nP Illustrative example. A dealership sends Alex’s application for vehicle hire purchase directly to Lender A on Monday. A declines it. With the appropriate customer arrangements, the dealership sends a separate proposal to unrelated Lender B on Tuesday. B approves and the vehicle is sold. The DMS sales ledger shows one sale, the portal history shows two genuine introductions and the customer key identifies one individual.\n\nP For this example, retain two events for the relevant motor credit introduction column. Both count despite the first decline. For an individuals count covering introductions to unrelated lenders, Alex is one individual in that relationship column. In a counterparty-specific question, Alex may appear once for Lender A and once for Lender B. Use the form's instructions for the relevant table; adding those two people counts together and calling the result two different customers would be misleading.\n\nP Change one detail. If Lender A merely sends a fresh status after requesting proof of address, that update does not establish a new introduction by the dealer. If the original message was a speculative customer enquiry that never reached a lender or broker, do not turn it into a completed introduction simply because a salesperson created a local DMS entry. The dealer records recovery guide explains how to establish what actually left the business.\n\nH2 Build the working file from proposal history\n\nP Pull the full-year application or proposal reports, including declined, withdrawn and completed cases, from each broker and lender. Export the DMS enquiry table as well as the sold-vehicle ledger. Use the CCR009 source report checklist to record which sites, dates and legal entities each report covers. For shared group systems, verify the legal introducer of a case before attributing it to your firm.\n\nP Build one events table and one derived people count. At event level store date released, customer reference, product, dealer firm, actual recipient and recipient reference. Add enough information to distinguish an amendment from a genuinely separate onward route. At people level use a consistent internal customer key. The same person may appear under a different partner reference or an abbreviated name in the DMS. Investigate ambiguous matches without distributing customer data outside the agreed secure process.\n\nCAPTION QUESTIONS FOR THE PERSON SIGNING OFF THE COUNTS\n\nTH Finding\n\nTH Check before entering a figure\n\nTH Decline absent from DMS sales\n\nTD Locate the outgoing introduction and partner response; a lost sale can still be reportable.\n\nTH Duplicate partner statuses\n\nTD Trace to the event ID. One event can generate several timestamps and status messages.\n\nTH One applicant and two lenders\n\nTD Keep both introduction events and preserve the single individual within each applicable people count.\n\nTH Broker sends the application onwards\n\nTD Check the dealer’s actual recipient and the form branch. Do not assume every panel lender was introduced to directly by the dealer.\n\nTH Activity carried on by an AR\n\nTD Use the relevant principal/AR instructions and avoid duplicating it in the firm’s own line.\n\nH2 What does the separate declines question ask?\n\nP CCR009 field 158A asks whether the firm introduces individuals declined by a lender or owner to another partner outside its standard panel. It is a question about the dealer’s practice. It does not instruct the firm to remove declines from an unrelated count. Check the exact wording in the FCA workbook and ask the sales manager what really happens to declined cases.\n\nP A useful final reconciliation compares sold vehicles, completed funded agreements, introductions and individuals. Differences are expected where a customer is declined, makes more than one application or buys for cash. Explain the differences in words and retain the working numbers. If records are incomplete, use the CCR009 information guide and common reporting mistakes to identify further evidence. 009’s return assistance can organise a draft, while the firm approves the figures and the way each field was counted.\n\nH2 Frequently asked questions\n\nH3 Does a decline count even if the dealership earns nothing?\n\nP Yes, where the field asks for introductions regardless of outcome and an introduction actually occurred. Commission and completed agreements answer different questions.\n\nH3 Should every lender status update count as another introduction?\n\nP No. Trace updates back to the underlying event. A request for a document or change of status on one proposal does not itself establish a new introduction.\n\nH3 Can we calculate introductions from the annual count of cars sold on finance?\n\nP No. Start with the proposal and referral trail because sold vehicles omit unsuccessful introductions and cannot identify repeated approaches for the same person.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 132,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "What counts as an \"introduction\" on CCR009 when customers are declined or sent to several lenders?"
+    ],
+    "opening": "Count a genuine introduction even if the customer is declined. For motor credit, CCR009 asks both about introductions made and, elsewhere, the number of individuals introduced. Keep separate identifiers for the customer, the event and the partner so that sending one customer to two lenders is recorded correctly for each field.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Counting CCR009 introductions, declines and repeat proposals",
+    "description": "Count introductions and people for CCR009 using declined proposals, two-lender cases and portal duplicates. See what evidence the dealer needs.",
+    "canonical": [
+      "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+        "anchor": "FCA’s CCR009 data elements workbook",
+        "context": "unit",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+        "anchor": "CCR009 completion guidance",
+        "context": "unit",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/ccr009-credit-broking-data-flow-diagram.pdf",
+        "anchor": "credit broking flow diagram",
+        "context": "unit",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+        "anchor": "dealer records recovery guide",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "CCR009 source report checklist",
+        "context": "join",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+        "anchor": "FCA workbook",
+        "context": "declines",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/what-information-is-needed-for-ccr009",
+        "anchor": "CCR009 information guide",
+        "context": "declines",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/common-ccr009-reporting-mistakes",
+        "anchor": "common reporting mistakes",
+        "context": "declines",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+        "anchor": "009’s return assistance",
+        "context": "declines",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+        "anchor": "Reconstruct incomplete partner records",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "Identify the DMS, portal and bank reports",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-accountant-specialist-or-in-house",
+        "anchor": "Choose who prepares and reviews CCR009",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Does a decline count even if the dealership earns nothing?",
+        "Yes, where the field asks for introductions regardless of outcome and an introduction actually occurred. Commission and completed agreements answer different questions."
+      ],
+      [
+        "Should every lender status update count as another introduction?",
+        "No. Trace updates back to the underlying event. A request for a document or change of status on one proposal does not itself establish a new introduction."
+      ],
+      [
+        "Can we calculate introductions from the annual count of cars sold on finance?",
+        "No. Start with the proposal and referral trail because sold vehicles omit unsuccessful introductions and cannot identify repeated approaches for the same person."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 2
+        },
+        "total": 2,
+        "per1000": 1.96
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 8
+        },
+        "total": 8,
+        "per1000": 7.85
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "What counts as an \"introduction\" on CCR009 when customers are declined or sent to several lenders": 1
+        },
+        "total": 1,
+        "per1000": 0.98
+      },
+      "introduction": {
+        "matches": {
+          "introduction": 11,
+          "introductions": 10
+        },
+        "total": 21,
+        "per1000": 20.61
+      },
+      "introductions": {
+        "matches": {
+          "introductions": 10
+        },
+        "total": 10,
+        "per1000": 9.81
+      },
+      "individual": {
+        "matches": {
+          "individual": 3
+        },
+        "total": 3,
+        "per1000": 2.94
+      },
+      "individuals": {
+        "matches": {
+          "individuals": 6
+        },
+        "total": 6,
+        "per1000": 5.89
+      },
+      "declined": {
+        "matches": {
+          "declined": 6
+        },
+        "total": 6,
+        "per1000": 5.89
+      }
+    },
+    "metrics": {
+      "words": 1019,
+      "bodyLinks": 9,
+      "uniqueDestinations": 8,
+      "ownedPracticalHelp": 2,
+      "otherOwned": 3,
+      "external": 4,
+      "relatedGuidesArticles": 4,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 3,
+        "handbook.fca.org.uk": 1,
+        "009compliance.com": 5
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "introduction",
+      "primary": 21,
+      "brand": 0
+    },
+    "currentBreadcrumb": "What counts as an \"introduction\" on CCR009 when customers are declined or sent to several lenders?",
+    "breadcrumbGroup": "/articles#reporting"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/ccr009-accountant-specialist-or-in-house",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-accountant-specialist-or-in-house",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/common-ccr009-reporting-mistakes",
+      "status": 200,
+      "finalURL": "https://009compliance.com/common-ccr009-reporting-mistakes",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/what-information-is-needed-for-ccr009",
+      "status": 200,
+      "finalURL": "https://009compliance.com/what-information-is-needed-for-ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/consumer-credit-information/ccr009-credit-broking-data-flow-diagram.pdf",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/consumer-credit-information/ccr009-credit-broking-data-flow-diagram.pdf",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

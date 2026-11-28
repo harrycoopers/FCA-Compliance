@@ -1,0 +1,85 @@
+{
+  "id": "A101",
+  "captured": "2026-11-25T21:03:35.006772+00:00",
+  "contentEvidence": "evidence/A101/272633699b1a578c-98b70a5266f8.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Keep a monthly finance record if proposals, partner statements or staff knowledge would be hard to recover at year-end.",
+      "technicalSha256": "50e5f71c391f8e7a228decf8f39f7377f470fee366ee3956d652eeecf0acdd1e",
+      "top": 441,
+      "bottom": 494,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#choice",
+          "targets": 1
+        },
+        {
+          "href": "#monthly",
+          "targets": 1
+        },
+        {
+          "href": "#periodic",
+          "targets": 1
+        },
+        {
+          "href": "#yearend",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 19,
+      "visibleTables": [
+        {
+          "rows": 4,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Keep a monthly finance record if proposals, partner statements or staff knowledge would be hard to recover at year-end.",
+      "technicalSha256": "50e5f71c391f8e7a228decf8f39f7377f470fee366ee3956d652eeecf0acdd1e",
+      "top": 410,
+      "bottom": 512,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#choice",
+          "targets": 1
+        },
+        {
+          "href": "#monthly",
+          "targets": 1
+        },
+        {
+          "href": "#periodic",
+          "targets": 1
+        },
+        {
+          "href": "#yearend",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 19,
+      "visibleTables": [
+        {
+          "rows": 4,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ]
+}

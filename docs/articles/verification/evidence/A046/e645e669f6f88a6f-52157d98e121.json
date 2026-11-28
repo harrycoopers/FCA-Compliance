@@ -1,0 +1,820 @@
+{
+  "stableID": "A046",
+  "captured": "2026-11-25T18:28:22.514675+00:00",
+  "route": "/fca-application-refused-motor-dealers",
+  "sourceSha256": "e645e669f6f88a6f01ae9ab763ed3a2daad20dc09b6b2316535e6f57742489c6",
+  "renderedSha256": "52157d98e121a4bcef672d9c987fcc744ca3be057ebc8dc1e297d0b946de87f0",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 59,
+  "status": 200,
+  "checks": {
+    "links": [
+      {
+        "href": "https://009compliance.com/why-fca-applications-get-delayed",
+        "anchor": "Why FCA Applications Get Delayed: A Motor Dealer Guide",
+        "context": "opening",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA: how to apply for authorisation",
+        "context": "guide-section-1",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply/refusal-process",
+        "anchor": "FCA: our refusal process",
+        "context": "guide-section-1",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply/fees",
+        "anchor": "FCA: authorisation application fees",
+        "context": "guide-section-1",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/55V",
+        "anchor": "legislation.gov.uk: FSMA 2000 s.55V: determination of applications",
+        "context": "guide-section-1",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/why-fca-applications-get-delayed",
+        "anchor": "See why FCA applications get delayed",
+        "context": "guide-section-2",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/cond2/cond2s4",
+        "anchor": "FCA Handbook: COND 2.3: effective supervision",
+        "context": "guide-section-2",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/cond2/cond2s5",
+        "anchor": "FCA Handbook: COND 2.4: appropriate resources",
+        "context": "guide-section-2",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publications/good-poor-practice/authorisation-registration-applications",
+        "anchor": "FCA: authorisation applications: good practice and areas for improvement",
+        "context": "guide-section-2",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA: how to apply for authorisation",
+        "context": "guide-section-2",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply/refusal-process",
+        "anchor": "FCA: our refusal process",
+        "context": "guide-section-3",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/55X",
+        "anchor": "legislation.gov.uk: FSMA 2000 s.55X: warning and decision notices",
+        "context": "guide-section-3",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/387",
+        "anchor": "legislation.gov.uk: FSMA 2000 s.387: warning notices",
+        "context": "guide-section-3",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/388",
+        "anchor": "legislation.gov.uk: FSMA 2000 s.388: decision notices",
+        "context": "guide-section-3",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/55Z3",
+        "anchor": "legislation.gov.uk: FSMA 2000 s.55Z3: right to refer to the Tribunal",
+        "context": "guide-section-3",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "Rebuild the application documents",
+        "context": "guide-section-4",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers",
+        "anchor": "Follow the application steps",
+        "context": "guide-section-4",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA: how to apply for authorisation",
+        "context": "guide-section-4",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publications/good-poor-practice/authorisation-registration-applications",
+        "anchor": "FCA: authorisation applications: good practice and areas for improvement",
+        "context": "guide-section-4",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA: permissions and applications for motor dealers",
+        "context": "guide-section-5",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply/refusal-process",
+        "anchor": "FCA: our refusal process",
+        "context": "guide-section-5",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "Check the documents supporting your response",
+        "context": "withdraw-or-continue",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply/refusal-process",
+        "anchor": "FCA: our refusal process",
+        "context": "withdraw-or-continue",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/387",
+        "anchor": "legislation.gov.uk: FSMA 2000 s.387: warning notices",
+        "context": "withdraw-or-continue",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/388",
+        "anchor": "legislation.gov.uk: FSMA 2000 s.388: decision notices",
+        "context": "withdraw-or-continue",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA: how to apply for authorisation",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply/refusal-process",
+        "anchor": "FCA: our refusal process",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply/fees",
+        "anchor": "FCA: authorisation application fees",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/55V",
+        "anchor": "legislation.gov.uk: FSMA 2000 s.55V: determination of applications",
+        "context": "guide-sources",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/cond2/cond2s4",
+        "anchor": "FCA Handbook: COND 2.3: effective supervision",
+        "context": "guide-sources",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/cond2/cond2s5",
+        "anchor": "FCA Handbook: COND 2.4: appropriate resources",
+        "context": "guide-sources",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publications/good-poor-practice/authorisation-registration-applications",
+        "anchor": "FCA: authorisation applications: good practice and areas for improvement",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/55X",
+        "anchor": "legislation.gov.uk: FSMA 2000 s.55X: warning and decision notices",
+        "context": "guide-sources",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/387",
+        "anchor": "legislation.gov.uk: FSMA 2000 s.387: warning notices",
+        "context": "guide-sources",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/388",
+        "anchor": "legislation.gov.uk: FSMA 2000 s.388: decision notices",
+        "context": "guide-sources",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/55Z3",
+        "anchor": "legislation.gov.uk: FSMA 2000 s.55Z3: right to refer to the Tribunal",
+        "context": "guide-sources",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA: permissions and applications for motor dealers",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/why-fca-applications-get-delayed",
+        "anchor": "Why FCA Applications Get Delayed: A Motor Dealer Guide",
+        "context": "opening"
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "FCA Application Documents for Motor Dealers: Preparation Checklist",
+        "context": "opening"
+      },
+      {
+        "href": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers",
+        "anchor": "How to Apply for FCA Limited Permission as a Car Dealer",
+        "context": "opening"
+      }
+    ],
+    "faqs": [
+      [
+        "Is the application fee refunded if the FCA refuses my application?",
+        "No. The FCA says the application fee is non-refundable, including after a refusal or a withdrawal. A submission rejected for missing minimum information can be resubmitted with that information; check the FCA’s current fees page on refunds."
+      ],
+      [
+        "Can I withdraw instead of being refused?",
+        "Yes, at any time before the application is determined, including after informal feedback. Once a decision notice is given, the application has been determined and cannot be withdrawn."
+      ],
+      [
+        "How long do I have to respond to a warning notice?",
+        "The warning notice sets the period, which must be at least 14 days. The FCA can extend it."
+      ],
+      [
+        "Can I challenge a refusal?",
+        "Yes. An applicant can refer the decision to the Upper Tribunal. The decision notice confirms the right, the procedure and the deadline."
+      ]
+    ],
+    "h1": [
+      "FCA Application Refused or Rejected: What Motor Dealers Can Do"
+    ],
+    "byline": "By 009 Compliance",
+    "opening": "If the FCA signals likely refusal, first identify the concern and the response deadline. Withdrawal can make sense if the business needs to change materially before it is ready. Continuing can make sense if you have evidence that answers the concern within the time allowed. A warning notice sets its own representations deadline, so seek specialist legal advice promptly where the decision is disputed.",
+    "date": "2026-11-25",
+    "title": "FCA Application Refused? What Car Dealers Can Do",
+    "description": "You can withdraw before a decision or reply to an FCA warning notice in writing. You can refer the decision notice to the Upper Tribunal.",
+    "canonical": [
+      "https://009compliance.com/fca-application-refused-motor-dealers"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "currentBreadcrumb": "FCA Application Refused or Rejected: What Motor Dealers Can Do",
+    "breadcrumbGroup": null,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://009compliance.com/#organization",
+        "name": "009 Compliance",
+        "legalName": "009 Compliance Ltd",
+        "url": "https://009compliance.com",
+        "logo": "https://009compliance.com/images/logo1resized.png",
+        "description": "Administrative assistance for UK motor dealers with FCA authorisation, regulatory reporting and ongoing compliance.",
+        "foundingDate": "2025-12-15",
+        "areaServed": {
+          "@type": "Country",
+          "name": "GB"
+        },
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "Companies House company number",
+          "value": "16910484"
+        },
+        "sameAs": [
+          "https://find-and-update.company-information.service.gov.uk/company/16910484"
+        ],
+        "email": "info@009compliance.com",
+        "telephone": "03300432377",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Hilton Jones Hollinwood Business Centre, Albert Street",
+          "addressLocality": "Oldham",
+          "postalCode": "OL8 3QL",
+          "addressCountry": "GB"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "@id": "https://009compliance.com/fca-application-refused-motor-dealers#article",
+        "headline": "FCA Application Refused or Rejected: What Motor Dealers Can Do",
+        "description": "You can withdraw before a decision or reply to an FCA warning notice in writing. You can refer the decision notice to the Upper Tribunal.",
+        "author": {
+          "@type": "Organization",
+          "@id": "https://009compliance.com/#organization",
+          "name": "009 Compliance"
+        },
+        "image": "https://009compliance.com/images/logo1resized.png",
+        "datePublished": "2026-11-21",
+        "dateModified": "2026-11-25",
+        "mainEntityOfPage": {
+          "@id": "https://009compliance.com/fca-application-refused-motor-dealers#webpage"
+        },
+        "inLanguage": "en-GB",
+        "publisher": {
+          "@id": "https://009compliance.com/#organization"
+        },
+        "citation": [
+          "https://www.fca.org.uk/firms/authorisation/apply",
+          "https://www.fca.org.uk/firms/authorisation/apply/refusal-process",
+          "https://www.fca.org.uk/firms/authorisation/apply/fees",
+          "https://www.legislation.gov.uk/ukpga/2000/8/section/55V",
+          "https://handbook.fca.org.uk/handbook/cond2/cond2s4",
+          "https://handbook.fca.org.uk/handbook/cond2/cond2s5",
+          "https://www.fca.org.uk/publications/good-poor-practice/authorisation-registration-applications",
+          "https://www.legislation.gov.uk/ukpga/2000/8/section/55X",
+          "https://www.legislation.gov.uk/ukpga/2000/8/section/387",
+          "https://www.legislation.gov.uk/ukpga/2000/8/section/388",
+          "https://www.legislation.gov.uk/ukpga/2000/8/section/55Z3",
+          "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is the application fee refunded if the FCA refuses my application?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The FCA says the application fee is non-refundable, including after a refusal or a withdrawal. A submission rejected for missing minimum information can be resubmitted with that information; check the FCA’s current fees page on refunds."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I withdraw instead of being refused?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, at any time before the application is determined, including after informal feedback. Once a decision notice is given, the application has been determined and cannot be withdrawn."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long do I have to respond to a warning notice?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The warning notice sets the period, which must be at least 14 days. The FCA can extend it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I challenge a refusal?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. An applicant can refer the decision to the Upper Tribunal. The decision notice confirms the right, the procedure and the deadline."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://009compliance.com/fca-application-refused-motor-dealers#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://009compliance.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Motor dealer guides",
+            "item": "https://009compliance.com/guides"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "FCA Application Refused or Rejected: What Motor Dealers Can Do",
+            "item": "https://009compliance.com/fca-application-refused-motor-dealers"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://009compliance.com/fca-application-refused-motor-dealers#webpage",
+        "url": "https://009compliance.com/fca-application-refused-motor-dealers",
+        "name": "FCA Application Refused? What Car Dealers Can Do",
+        "description": "You can withdraw before a decision or reply to an FCA warning notice in writing. You can refer the decision notice to the Upper Tribunal.",
+        "inLanguage": "en-GB",
+        "isPartOf": {
+          "@id": "https://009compliance.com/#website"
+        },
+        "publisher": {
+          "@id": "https://009compliance.com/#organization"
+        }
+      }
+    ],
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "insideArticles": [],
+    "readMoreHeading": "Read more",
+    "sourceCount": 12,
+    "xRobotsTag": null,
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 44
+        },
+        "total": 44,
+        "per1000": 31.79
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 1,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 1,
+        "per1000": 0.72
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 1
+        },
+        "total": 1,
+        "per1000": 0.72
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "The FCA has signalled it may refuse our application: withdraw, or keep going": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "refusal": {
+        "matches": {
+          "refusal": 12
+        },
+        "total": 12,
+        "per1000": 8.67
+      },
+      "refused": {
+        "matches": {
+          "refused": 5
+        },
+        "total": 5,
+        "per1000": 3.61
+      },
+      "withdraw": {
+        "matches": {
+          "withdraw": 3
+        },
+        "total": 3,
+        "per1000": 2.17
+      },
+      "withdrawal": {
+        "matches": {
+          "withdrawal": 6
+        },
+        "total": 6,
+        "per1000": 4.34
+      },
+      "representations": {
+        "matches": {
+          "representations": 6
+        },
+        "total": 6,
+        "per1000": 4.34
+      },
+      "warning notice": {
+        "matches": {
+          "warning notice": 9
+        },
+        "total": 9,
+        "per1000": 6.5
+      },
+      "decision notice": {
+        "matches": {
+          "decision notice": 10
+        },
+        "total": 10,
+        "per1000": 7.23
+      }
+    },
+    "metrics": {
+      "words": 1384,
+      "bodyLinks": 37,
+      "uniqueDestinations": 15,
+      "ownedPracticalHelp": 2,
+      "otherOwned": 3,
+      "external": 32,
+      "relatedGuidesArticles": 5,
+      "serviceOrContactPricing": 0,
+      "hosts": {
+        "009compliance.com": 5,
+        "www.fca.org.uk": 16,
+        "www.legislation.gov.uk": 12,
+        "handbook.fca.org.uk": 4
+      },
+      "faqs": 4,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "refusal",
+      "primary": 12,
+      "brand": 1
+    }
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 2,
+    "contents": 8,
+    "templatePromotion": 9,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/why-fca-applications-get-delayed",
+      "status": 200,
+      "finalURL": "https://009compliance.com/why-fca-applications-get-delayed",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/cond2/cond2s4",
+      "status": 429,
+      "finalURL": "https://handbook.fca.org.uk/handbook/cond2/cond2s4",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/cond2/cond2s5",
+      "status": 429,
+      "finalURL": "https://handbook.fca.org.uk/handbook/cond2/cond2s5",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/apply",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/apply",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/apply/fees",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/apply/fees",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/apply/refusal-process",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/apply/refusal-process",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publications/good-poor-practice/authorisation-registration-applications",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publications/good-poor-practice/authorisation-registration-applications",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/ukpga/2000/8/section/387",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/ukpga/2000/8/section/387",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/ukpga/2000/8/section/388",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/ukpga/2000/8/section/388",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/ukpga/2000/8/section/55V",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/ukpga/2000/8/section/55V",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/ukpga/2000/8/section/55X",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/ukpga/2000/8/section/55X",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/ukpga/2000/8/section/55Z3",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/ukpga/2000/8/section/55Z3",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ],
+  "visibleText": "H1 FCA Application Refused or Rejected: What Motor Dealers Can Do\n\nP If the FCA signals likely refusal, first identify the concern and the response deadline. Withdrawal can make sense if the business needs to change materially before it is ready. Continuing can make sense if you have evidence that answers the concern within the time allowed. A warning notice sets its own representations deadline, so seek specialist legal advice promptly where the decision is disputed.\n\nLI If you need to understand delays rather than refusals instead, see Why FCA Applications Get Delayed: A Motor Dealer Guide.\n\nH2 Rejected, withdrawn or refused: the difference\n\nCAPTION Rejected, withdrawn or refused: the difference\n\nTH Outcome\n\nTH What it means\n\nTH Next step\n\nTH Rejected\n\nTD The FCA rejects a submission without assessing it if minimum information is missing and explains why.\n\nTD Resubmit with the missing information. Check the FCA’s current fees page on refunds.\n\nTH Withdrawn\n\nTD The applicant can withdraw at any time before the application is determined. The fee is not refunded.\n\nTD Another application can be made later.\n\nTH Refused\n\nTD The FCA recommends refusal where it thinks the application does not meet the standard for authorisation. The fee is not refunded.\n\nTD The warning notice and decision notice process applies.\n\nP Official sources: FCA: how to apply for authorisation · FCA: our refusal process · FCA: authorisation application fees · legislation.gov.uk: FSMA 2000 s.55V: determination of applications\n\nH2 Why applications fall short\n\nP The FCA assesses applicants against the threshold conditions, which include effective supervision and appropriate resources. Its review of applications gives examples of weaknesses, such as relying on a compliance consultant without being able to show the firm understands its own obligations, and not submitting historic financial accounts with the initial application.\n\nP The FCA also says a business model should not be generic, and that it might refuse an application if information is deliberately withheld, false or incomplete.\n\nLI See why FCA applications get delayed\n\nP Official sources: FCA Handbook: COND 2.3: effective supervision · FCA Handbook: COND 2.4: appropriate resources · FCA: authorisation applications: good practice and areas for improvement · FCA: how to apply for authorisation\n\nH2 Warning notice, representations and decision notice\n\nP The deadline for referring a decision notice to the Upper Tribunal is confirmed in the notice itself.\n\nLI Before a warning notice, the FCA case officer may give informal feedback where appropriate but is not required to do so. If the firm withdraws at this stage, the assessment ends.\n\nLI A warning notice sets out the proposed refusal and the reasons, and allows at least 14 days for representations. The FCA can extend the period.\n\nLI Representations are normally made in writing to the FCA’s decision maker, who can still decide not to refuse.\n\nLI A decision notice states any right to refer the matter to the Upper Tribunal and the procedure. Once it is given, the application has been determined and cannot be withdrawn.\n\nLI If the decision notice is not referred, the FCA issues a final notice. The FCA may publish decision and final notices.\n\nP Official sources: FCA: our refusal process · legislation.gov.uk: FSMA 2000 s.55X: warning and decision notices · legislation.gov.uk: FSMA 2000 s.387: warning notices · legislation.gov.uk: FSMA 2000 s.388: decision notices · legislation.gov.uk: FSMA 2000 s.55Z3: right to refer to the Tribunal\n\nH2 Before you apply again\n\nP The FCA confirms that another application can be made after a withdrawal. Before reapplying, deal with every point raised in feedback or notices, check that the business plan describes how your dealership actually works, and make sure the people named can explain the application without relying on an adviser.\n\nP After a formal refusal, read the decision notice carefully and consider any Tribunal reference before deciding how to proceed.\n\nLI Rebuild the application documents\n\nLI Follow the application steps\n\nP Official sources: FCA: how to apply for authorisation · FCA: authorisation applications: good practice and areas for improvement\n\nH2 Fictional example: withdrawing and reapplying\n\nP Fictional example. Example Autos Ltd submits a limited permission application with a business plan copied from a template. The case officer’s questions show the plan does not explain how the dealership handles part exchanges with outstanding finance, and the FCA gives feedback that the application does not meet its standards.\n\nP The company withdraws, rewrites the plan around its actual customer journey, adds the permission it needs for part exchanges and reapplies. This example is illustrative and does not predict any FCA decision.\n\nP Official sources: FCA: permissions and applications for motor dealers · FCA: our refusal process\n\nH2 Should the dealer withdraw or continue?\n\nP Write the concern in the FCA’s words, then put each disputed fact beside the evidence available on the date of assessment. Separate a factual misunderstanding from an actual weakness. A signed document already in the original pack may answer a misunderstanding. A control the firm hopes to introduce next month is a different proposition. Check earlier submissions and confirm the director, partner or sole trader can explain the difference.\n\nP For example, a case officer says the forecast does not show how the firm can meet its costs. If the cash balance and committed funding already exist, an annotated reconciliation and evidence of availability may answer the specific concern. If the dealer must still raise funds or change its model, rushing in a new forecast is unlikely to demonstrate that the old assumptions were sound. Record what has to change and the realistic evidence date before deciding how to respond.\n\nP Check which document you have. Informal feedback, a warning notice and a decision notice call for different responses. A warning notice states the timeframe for representations; read the date, recipient and procedure in that notice and seek specialist legal advice promptly if you want to challenge it. Ask about any extension in good time and do not assume it is granted. A decision notice determines the application; the remaining route may be referral to the Upper Tribunal within the timeframe identified in the notice.\n\nP If considering withdrawal, obtain confirmation of the step required at the current stage, retain the file and write an action plan for any fresh application. Withdrawal does not resolve an underlying problem or guarantee success next time. If continuing, answer each concern in order, identify the dated evidence and make clear what you are asking the decision maker to reconsider.\n\nLI Check the documents supporting your response\n\nP Official sources: FCA: our refusal process · legislation.gov.uk: FSMA 2000 s.387: warning notices · legislation.gov.uk: FSMA 2000 s.388: decision notices\n\nH2 Frequently asked questions\n\nSUMMARY Is the application fee refunded if the FCA refuses my application?\n\nP No. The FCA says the application fee is non-refundable, including after a refusal or a withdrawal. A submission rejected for missing minimum information can be resubmitted with that information; check the FCA’s current fees page on refunds.\n\nSUMMARY Can I withdraw instead of being refused?\n\nP Yes, at any time before the application is determined, including after informal feedback. Once a decision notice is given, the application has been determined and cannot be withdrawn.\n\nSUMMARY How long do I have to respond to a warning notice?\n\nP The warning notice sets the period, which must be at least 14 days. The FCA can extend it.\n\nSUMMARY Can I challenge a refusal?\n\nP Yes. An applicant can refer the decision to the Upper Tribunal. The decision notice confirms the right, the procedure and the deadline.\n\nH2 Sources and scope\n\nP The original regulatory explanations were checked on 21 November 2026. Added the dealer’s withdrawal and representations decision, checked against the FCA refusal process on 25 November 2026. Suggested checklists and fictional examples are identified separately. Requirements depend on the firm and activity; check the current rules and your firm’s actual permissions and schedule.\n\nLI FCA: how to apply for authorisation\n\nLI FCA: our refusal process\n\nLI FCA: authorisation application fees\n\nLI legislation.gov.uk: FSMA 2000 s.55V: determination of applications\n\nLI FCA Handbook: COND 2.3: effective supervision\n\nLI FCA Handbook: COND 2.4: appropriate resources\n\nLI FCA: authorisation applications: good practice and areas for improvement\n\nLI legislation.gov.uk: FSMA 2000 s.55X: warning and decision notices\n\nLI legislation.gov.uk: FSMA 2000 s.387: warning notices\n\nLI legislation.gov.uk: FSMA 2000 s.388: decision notices\n\nLI legislation.gov.uk: FSMA 2000 s.55Z3: right to refer to the Tribunal\n\nLI FCA: permissions and applications for motor dealers\n\nP 009 Compliance provides administrative assistance, not legal or regulatory advice. The applicant or authorised firm remains responsible for its information, activities and obligations. The FCA makes authorisation decisions."
+}

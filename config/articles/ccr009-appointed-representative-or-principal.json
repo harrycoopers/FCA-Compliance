@@ -1,0 +1,103 @@
+{
+  "group": "reporting",
+  "title": "Appointed representatives and CCR009: does the dealer or the principal report?",
+  "metaTitle": "CCR009 for appointed representatives and their principals",
+  "description": "Separate a dealer’s appointed activity from its own permissions, assign source records to the right firm and check the FCA’s principal-only CCR009 fields.",
+  "opening": "For a dealership acting solely as an appointed representative under its principal’s credit permission, the principal reports the relevant appointed activity in its CCR009. The dealer supplies accurate records to the principal. A dealer that also holds an in-scope permission in its own name must check its own schedule and separate the activity carried on in each capacity.",
+  "sections": [
+    {
+      "id": "capacity",
+      "title": "Who held the permission for this introduction?",
+      "paragraphs": [
+        "Start with the dealership’s legal name, the finance activity and the date. Check the [Financial Services Register](https://www.fca.org.uk/firms/financial-services-register), principal agreement and dates for the activity concerned. A data request from the principal is different from a RegData return assigned to the dealer in its own right. Similarly, an individual’s access to a principal’s reporting system does not transfer the principal’s firm-level obligation.",
+        "The [FCA’s CCR009 guidance for principal firms](https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009) gives separate data-flow diagrams for principals with appointed representatives. It identifies credit broking, debt adjusting, debt counselling and providing credit information services as the relevant permissions. The [FCA’s appointed representative information](https://www.fca.org.uk/firms/principals-appointed-representatives/become) explains the principal relationship. A dealership might act as an appointed representative for one activity and be directly authorised for a different one. Check which route supports the actual agreement being reported.",
+        "A dealer appointed for insurance distribution only does not thereby create credit-broking activity for its insurance principal. A credit referral performed under the dealer’s own credit permission belongs in the appropriate own-firm analysis. For a mixed model, use the [direct finance and insurance appointment guide](/articles/gap-insurance-appointment-and-credit-authorisation) and check any specific limitations. An introducer appointed representative also has a narrower scope than a wider appointment; the [introducer and wider AR comparison](/articles/introducer-or-full-appointed-representative) helps identify which steps the agreement permits. A dealer considering moving from an appointment to direct permission can [check what help is available with an application](/fca-authorisation-motor-dealers). Agree who supplies the former principal’s reporting records separately."
+      ],
+      "table": {
+        "caption": "Identify the reporting owner from the actual role",
+        "columns": [
+          "Dealer position",
+          "Reporting analysis",
+          "Evidence to retain"
+        ],
+        "rows": [
+          [
+            "Solely AR for the credit activity",
+            "Principal reports the applicable AR activity; dealer supplies records",
+            "Appointment, effective dates and principal’s reporting request"
+          ],
+          [
+            "Directly authorised for its own credit broking",
+            "Firm checks its own CCR009 schedule and own activity",
+            "Register, FRN, schedule and dealer proposal log"
+          ],
+          [
+            "Both appointed and directly authorised for relevant but distinct business",
+            "Separate each case by legal authority and time",
+            "Case-level labels, signed terms and reconciliation with principal"
+          ],
+          [
+            "[Appointment starts or ends mid-period](/articles/first-ccr009-after-appointed-representative#records)",
+            "Match events to start/end dates and underlying role",
+            "Effective dates, pipeline cut-off and principal’s acknowledgement"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fields",
+      "title": "Where does the principal actually put appointed activity?",
+      "paragraphs": [
+        "The [FCA data-element workbook](https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx) illustrates the separation. In Credit Broking section 1.3.2, 114A–W asks about the firm’s own motor-credit introductions excluding appointed representatives, while 115A–W asks about introductions made by its appointed representatives. For relevant motor consumer-hire business, 116A–W and 117A–W make a corresponding own/AR split. Use the actual form branch and record the type of agreement. The [product classification guide](/articles/ccr009-product-classification) helps distinguish personal contract purchase, hire purchase and consumer hire.",
+        "Other sections ask different questions. General 402A–C asks for the principal’s own relevant credit-related regulated activity revenue excluding AR activity; 403A–C asks for revenue from that activity generated by appointed representatives. In Credit Broking section 1.6.2, the 127 series includes income and introductions via appointed representatives. Follow the field definition about whose revenue is requested. The dealer’s remittance alone may show only its own share of a wider payment chain.",
+        "To prepare the pack, record the appointed [dealer, principal, agreement, product](/what-information-is-needed-for-ccr009#guide-section-2), event, date, lender or finance broker, outcomes and relevant commission. Ask the principal to confirm the data format and reporting cut-off. Use [the introduction-count examples](/articles/ccr009-introductions-declines-multiple-lenders) and [broker-chain reporting guidance](/articles/ccr009-through-a-finance-broker) to distinguish a customer, an introduction and a funded agreement. Include declined cases where the field counts introductions regardless of outcome.",
+        "A principal’s return can aggregate applicable records from several appointed representatives. Each dealer should still be able to establish which rows it supplied and whether it later corrected them. The principal should be able to reconcile those rows to its submitted totals and keep own activity out of the AR lines. [CCR009 revenue and commission checks](/articles/ccr009-commission-clawbacks-revenue) cover differences between gross amounts, later adjustments and cash received."
+      ]
+    },
+    {
+      "id": "gap",
+      "title": "What if both firms think the other has filed?",
+      "paragraphs": [
+        "Ask each party a precise question. [Which FRN has an assigned CCR009?](/who-needs-to-submit-ccr009#guide-section-1) Which reporting period? Which roles did the dealer undertake in its own name and which under a written appointment? Has the principal requested supporting data or confirmed receipt, and have either of the firms actually submitted a return in RegData? A signed network contract or exchanged spreadsheet does not answer all four.",
+        "For example, suppose a dealer holds no relevant credit permission itself. Under its appointment it sends six motor-credit introductions to prospective lenders, of which four are funded. The principal requests the dealer’s period log. Give all six relevant introductions, outcomes and available evidence rather than just the four funded sales; let the principal map the data into its own return using the exact fields. Receipt of that log by the principal is an evidence handover, not a CCR009 submission in the dealer’s own name. If the principal asks for the underlying files, use the [DMS and partner export checklist](/ccr009-reporting-checklist-motor-dealers#export-crosswalk) to identify what the dealer can send.",
+        "Now suppose a different business holds a relevant credit permission and has an appointment for an unrelated activity. Four motor-credit referrals under the firm’s own authority are not automatically the appointed principal’s data. The firm must check its own [RegData schedule](https://www.fca.org.uk/firms/regdata) and the [who reports guide](/who-needs-to-submit-ccr009), and document how it distinguishes the activity. If the system assigns an unexpected item, check FRN and permissions with the FCA before ignoring it.",
+        "If the arrangement changes during the reporting period, freeze a dated handover list and identify any cases that straddle the change. A proposal sent as an AR, a later funding date and a commission remittance received under a different arrangement may have different field treatments. The [appointment exit and permission handover guide](/articles/ending-an-appointed-representative-agreement) can help identify the dates. Retain both parties’ records if a [later FCA query](/articles/responding-to-ccr009-queries) requires reconstruction. For a dealer taking out its own permission, use the [first direct CCR009 cut-off example](/articles/first-ccr009-after-appointed-representative) to allocate the former principal’s pipeline.",
+        "The [records checklist](/ccr009-reporting-checklist-motor-dealers) helps the dealer agree what it can supply. [009’s CCR009 assistance](/ccr009-return-assistance-motor-dealers) can help organise records for the reporting firm, subject to scope. Neither a commercial support agreement nor assigning administrative tasks changes the legal capacity in which the original activity took place."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does an appointed representative need its own CCR009 solely because it gives data to the principal?",
+      "answer": "No. Supplying records about appointed activity supports the principal’s return. Check separately whether the dealer holds any in-scope permission itself and has its own scheduled return."
+    },
+    {
+      "question": "Should the principal combine its introductions and AR introductions in the same field?",
+      "answer": "No for motor credit fields 114 and 115: report the principal’s own introductions separately from those made by its appointed representatives. For other fields follow the population that the question specifies."
+    },
+    {
+      "question": "What if the dealer also has its own FCA permission?",
+      "answer": "Check the permissions, activities and capacity used for each transaction. Deal separately with any return due to the dealer and the data needed by the principal."
+    },
+    {
+      "question": "Should the dealer send only the deals that paid out?",
+      "answer": "No, where the principal needs introductions regardless of outcome. Give the underlying proposal records and outcomes so the principal can apply the correct field definitions."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/introducer-or-full-appointed-representative",
+      "label": "Understand an introducer or wider appointment"
+    },
+    {
+      "href": "/articles/ccr009-introductions-declines-multiple-lenders",
+      "label": "Distinguish introductions and individuals"
+    },
+    {
+      "href": "/articles/ccr009-through-a-finance-broker",
+      "label": "Trace reporting through a finance broker"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

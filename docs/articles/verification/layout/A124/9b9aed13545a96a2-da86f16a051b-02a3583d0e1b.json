@@ -1,0 +1,93 @@
+{
+  "id": "A124",
+  "captured": "2026-11-25T20:56:10.143723+00:00",
+  "contentEvidence": "evidence/A124/9b9aed13545a96a2-da86f16a051b.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "If you introduce the customer to another finance broker, identify that broker as the dealership’s actual recipient in the relevant CCR009 relationship questions.",
+      "technicalSha256": "02a3583d0e1b6c56d52e3725a625dd64490f0a2d52ff498ebccc7cc61b6713eb",
+      "top": 500,
+      "bottom": 554,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#recipient",
+          "targets": 1
+        },
+        {
+          "href": "#top-partners",
+          "targets": 1
+        },
+        {
+          "href": "#money",
+          "targets": 1
+        },
+        {
+          "href": "#records",
+          "targets": 1
+        },
+        {
+          "href": "#action",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 18,
+      "visibleTables": [
+        {
+          "rows": 6,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "If you introduce the customer to another finance broker, identify that broker as the dealership’s actual recipient in the relevant CCR009 relationship questions.",
+      "technicalSha256": "02a3583d0e1b6c56d52e3725a625dd64490f0a2d52ff498ebccc7cc61b6713eb",
+      "top": 443,
+      "bottom": 574,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#recipient",
+          "targets": 1
+        },
+        {
+          "href": "#top-partners",
+          "targets": 1
+        },
+        {
+          "href": "#money",
+          "targets": 1
+        },
+        {
+          "href": "#records",
+          "targets": 1
+        },
+        {
+          "href": "#action",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 18,
+      "visibleTables": [
+        {
+          "rows": 6,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ]
+}

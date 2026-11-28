@@ -1,0 +1,79 @@
+{
+  "group": "authorisation",
+  "title": "Our approved person is leaving: how do we replace the SMF29 holder without putting our permission at risk?",
+  "metaTitle": "Replacing the SMF29 at a motor dealership",
+  "description": "Plan a known departure, check when temporary cover is available and prepare the FCA cessation notice, successor’s application and dealer handover.",
+  "opening": "For a planned SMF29 departure, identify a suitable successor and arrange the required FCA approval before they take over. If the absence is temporary or a permanent departure was reasonably unforeseen, the FCA’s 12-week rule may allow interim cover, subject to its conditions. Check which rule applies as soon as you know the leaving date.",
+  "sections": [
+    {
+      "id": "role",
+      "title": "Identify the function and the firm that needs it",
+      "paragraphs": [
+        "SMF29 is the limited scope senior management function. Check the firm’s entry on the [Financial Services Register](https://register.fca.org.uk/), the current holder’s approval and the dealership’s legal structure. Ask what the holder actually oversees on a busy sales day. Someone can have authority over a lender portal, company banking or payroll without being approved to perform SMF29. Equally, replacing the title on an organisation chart does not transfer an approval.",
+        "The [FCA’s categorisation guidance](https://www.fca.org.uk/firms/senior-managers-certification-regime/categorisation-solo-regulated-firms) draws an important distinction for sole traders. A sole trader without employees does not need SMF29. A sole trader who employs someone who must be approved or falls within the Certification Regime must hold SMF29, with further distinctions for some sole traders with governance structures. Check the actual facts before applying a limited company’s arrangements to an owner-driver sale business. An [insurance appointment](/articles/gap-insurance-appointment-and-credit-authorisation#capacity) or additional authorisation can also change the functions in scope. The [limited permission guide](/limited-permission-fca-authorisation-motor-dealers) helps identify the dealer activity to describe to the FCA.",
+        "Record the legal entity, firm reference number, existing senior manager, last date on which they will perform the function and the business reason. A director resigning from the company and a person ceasing an FCA function are two different events. Check board records, HR and regulatory dates separately."
+      ]
+    },
+    {
+      "id": "notice",
+      "title": "Is this a foreseeable change or qualifying temporary cover?",
+      "paragraphs": [
+        "In a planned retirement known well in advance, use the notice period to recruit or designate an appropriate successor, carry out checks and apply. The FCA’s [SUP 10C.3A rules and worked examples](https://handbook.fca.org.uk/handbook/sup10c/sup10cs38) distinguish genuinely temporary absences and reasonably unforeseen permanent departures. The rules apply from 24 April 2026. A known retirement is not an automatic twelve weeks of cover after the last day. Record when the firm first knew about the departure, how long any absence is expected to last and what succession planning was possible.",
+        "If cover qualifies, select a member of the firm’s conduct rules staff, as required by SUP 10C.3A.6R(1), and assess whether that individual is fit and proper to provide this cover under SUP 10C.3A.13R. Record the evidence for that assessment. SUP 10C.3A.6R(3) limits the ordinary cover to less than 12 weeks in a consecutive 12-month period. Under SUP 10C.3A.8R, the absence itself, or its lasting beyond 12 weeks, must have been reasonably unforeseen for the extension to apply. In that case a valid and complete approval application within the original period can extend the interim arrangement pending its determination. A long temporary absence known from the outset does not get that extension simply because the firm submits an application. In a temporary absence the returning manager also matters. Read the examples specific to your circumstances, especially when an originally short absence changes. A calendar entry to “submit something in week twelve” leaves the dealer exposed to an incomplete application.",
+        "If nobody suitable is available, contact the FCA promptly to explain the dates, responsibilities and proposed controls. Identify which activities need to stop or change while coverage is unresolved. Neither sending an application nor retaining a former director’s login appoints a senior manager."
+      ]
+    },
+    {
+      "id": "forms",
+      "title": "Prepare the departures and appointment records separately",
+      "paragraphs": [
+        "Check [SUP 10C.14 on changes to an approved person](https://handbook.fca.org.uk/handbook/sup10c/sup10cs14). For a permanent cessation the ordinary notification is within ten business days after the person ceases to perform the designated function. Form C normally records cessation unless the relevant Form E provision applies. Where a qualified Form C is relevant, including certain fitness or conduct issues, read the separate advance notification requirements and contact the FCA as appropriate. Keep an accurate account of the reasons without turning a live dispute into an unsupported allegation.",
+        "For the successor, follow the [FCA’s senior management application process](https://www.fca.org.uk/firms/senior-management-functions/how-apply). Check the appropriate form in Connect for that individual and firm, their Statement of Responsibilities, the applicable fit and proper checks, references and any [material disclosures](/articles/dealer-director-adverse-financial-history#facts). Use the [FCA preparation guidance](https://www.fca.org.uk/firms/senior-management-functions/prepare-apply) to distinguish requirements for the particular type of limited scope firm. A sole director with staff or external providers cannot simply copy a background-check exception meant for a different case. Use the [role-specific criminal record check guide](/articles/criminal-record-checks-dealer-application) before asking the candidate to obtain a certificate.",
+        "Build a dated checklist showing the person responsible for each item. The [application document tracker](/downloads/fca-application-document-tracker.xlsx) can index evidence, but restrict access to criminal record and employment material. Let the candidate check names, previous firms and dates. Give the person signing enough time to read the full application. A paid administrator can organise documents, while the applicant firm remains responsible for their accuracy."
+      ]
+    },
+    {
+      "id": "handover",
+      "title": "Walk through the work before disconnecting the former holder",
+      "paragraphs": [
+        "For example, a two-site company learns in June that its operations director will retire in autumn. The owner checks whether the proposed replacement has time to oversee both sites and whether they can intervene if a salesperson sends a proposal to an unapproved lender. They schedule a sample-[file review](/articles/dealer-lender-compliance-audit#pack) together, test where customer complaints arrive and check which inbox receives RegData notices. This tests ability to perform the function as well as readiness to fill in a form. For a continuing gap in record keeping, [discuss administrative cover during the handover](/contact?topic=ongoing#book-meeting) separately from the successor’s approval.",
+        "Make the operational handover explicit. Who can suspend a misleading [finance advert](/website-compliance-motor-dealers#guide-section-1)? Who checks a partner’s amended [commission disclosure](/articles/dealer-lender-commission-disclosure#audit)? Who watches the [reporting deadline](/when-is-ccr009-due) and can obtain evidence when a lender statement is missing? Use the [post-authorisation task guide](/after-fca-approval-motor-dealers) to identify routine work. Transfer named access through each provider’s own process, remove unnecessary old access on the agreed date and keep a record of outstanding cases with their new owner.",
+        "If the retiring director also owns shares, [map the incoming controllers’ rights](/articles/dealer-investors-and-fca-application) and record their proposed effective dates. If the departure changes ownership, consider the [separate change in control question](https://www.fca.org.uk/firms/change-control) alongside the manager application. If the business changes legal entity, also consider the [FCA’s change of legal status process](https://www.fca.org.uk/firms/change-legal-status). For help organising the application evidence, check the scope of [009’s administrative assistance](/fca-authorisation-motor-dealers). The FCA decides whether to approve an individual."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a deputy simply act as SMF29 for twelve weeks?",
+      "answer": "Only if the temporary-cover conditions apply and the deputy is suitable. A planned permanent retirement with ample notice is a succession matter, so prepare the approval in advance."
+    },
+    {
+      "question": "Does the dealership automatically lose its permission on the last day?",
+      "answer": "No. The person leaving does not by itself cancel the firm’s permission. Check the firm’s obligations and coverage immediately and address any resulting gap with the FCA."
+    },
+    {
+      "question": "Can we leave the outgoing person on the Register until a successor is ready?",
+      "answer": "Report the actual cessation under the applicable notification rule. Keeping someone listed is no substitute for a person who performs the function."
+    },
+    {
+      "question": "Who decides whether our replacement is approved?",
+      "answer": "The FCA decides the approval application. The dealership assesses the candidate, supplies the evidence and remains accountable for its submission."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/after-fca-approval-motor-dealers",
+      "label": "Allocate the dealership’s ongoing tasks"
+    },
+    {
+      "href": "/fca-application-documents-motor-dealers",
+      "label": "Prepare application evidence"
+    },
+    {
+      "href": "/articles/scope-of-dealer-application-help",
+      "label": "Check what administrative assistance covers"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

@@ -1,0 +1,110 @@
+{
+  "guide-design": {
+    "observedAt": "2026-11-25T20:24:42.528Z",
+    "runs": 30,
+    "html": {
+      "/consumer-duty-motor-dealers": "238527a8edfe6b2ab9fa0e154d532f4256ed481fc9dc5a92149284e9d922369a",
+      "/do-motor-dealers-need-fca-authorisation": "fc0b56062a582c2bae0f6c1c7a405bf2f0aa3dc5b1efb66518d7b9269cb35018",
+      "/what-is-ccr009": "fa741c648ce3566c3e57b207f5a74afbc5fe06c533a997d7fa8f7cf2ee6b2cf3"
+    },
+    "assets": {
+      "/build/analytics-disabled.c1fb845076ddb00b.js": "c1fb845076ddb00bbcce58282708ec3d9dbe535bb76df0a2785f4cb876812c62",
+      "/build/campaign.74795516ef4613e7.css": "74795516ef4613e76dc4d41276fe05065e1563c7fd7944738883072326cd78d4",
+      "/build/campaign.c902a6fab7578b5e.js": "c902a6fab7578b5e28428339f9bb7f602298e66c8f361568c6b34dd67b1de61f",
+      "/build/guide-enhancements.7e7023f68d562cfc.js": "7e7023f68d562cfcf6030f75504e28466e3b068e298d878dee3ccf2855c9c5eb",
+      "/build/guide-original-offers.568ead562513c96d.css": "568ead562513c96d3ba4783a87f0cac8b8794eaa6a56f20d157571435095c695",
+      "/build/guide-premium.52280d40e146c18b.css": "52280d40e146c18bca0075b768b468af1a4b65aea78a733c67768872a0b358b6",
+      "/build/main.c6438c5da6cbcf56.js": "c6438c5da6cbcf568ce2c3ba561b49de54f16796805b28a3cf1e96a650306947",
+      "/build/redesign.5a14386ac5502513.css": "5a14386ac55025132b4551abd710d5d06a8bd48b4025397282edd7d7c7444c18",
+      "/build/site.c961a671577ec71b.css": "c961a671577ec71b015ac947fbf4531ca136ce05ae9faaa244de9cb4c1249481",
+      "/build/site.d6a65510a89345e1.js": "d6a65510a89345e1ef4e88559f4fef88aeacb8216a4a4aa5e3b069ef92962a9c",
+      "/build/styles.7fd3bdac33087f79.css": "7fd3bdac33087f797ffada909dd5e32817b6b1873195c9ea89a861ca526a1ba3",
+      "/build/tailwind.dba5dbdf58173db2.css": "dba5dbdf58173db203a602b74307e76d22a5ea4938286caa3bd9a7706fd233e9",
+      "/fonts/bricolage-grotesque-latin-wght-normal.woff2": "a97804dc9fbe5fc972a08018c5eda4dab7ef2346f64c57e61419d05e6de4ea1c",
+      "/fonts/figtree-latin-wght-normal.woff2": "4ba7d3d096695818fe0686be4f1e82c6b05134e18a22260336130335027462dd",
+      "/fonts/instrument-serif-latin-400-italic.woff2": "5a51946dfffa82972bc98745359c46761515641fda557c25116459a9f83da4a7",
+      "/images/logo1resized.png": "7f793c918b45e561c015b0dad17dac997d74aca94e48916a64e5de83c0104a51"
+    }
+  },
+  "guide-navigation-animations": {
+    "observedAt": "2026-11-25T20:27:47.589Z",
+    "runs": 30,
+    "html": {
+      "/consumer-duty-motor-dealers": "238527a8edfe6b2ab9fa0e154d532f4256ed481fc9dc5a92149284e9d922369a",
+      "/do-motor-dealers-need-fca-authorisation": "fc0b56062a582c2bae0f6c1c7a405bf2f0aa3dc5b1efb66518d7b9269cb35018",
+      "/what-is-ccr009": "fa741c648ce3566c3e57b207f5a74afbc5fe06c533a997d7fa8f7cf2ee6b2cf3"
+    },
+    "assets": {
+      "/build/analytics-disabled.c1fb845076ddb00b.js": "c1fb845076ddb00bbcce58282708ec3d9dbe535bb76df0a2785f4cb876812c62",
+      "/build/campaign.74795516ef4613e7.css": "74795516ef4613e76dc4d41276fe05065e1563c7fd7944738883072326cd78d4",
+      "/build/campaign.c902a6fab7578b5e.js": "c902a6fab7578b5e28428339f9bb7f602298e66c8f361568c6b34dd67b1de61f",
+      "/build/guide-enhancements.7e7023f68d562cfc.js": "7e7023f68d562cfcf6030f75504e28466e3b068e298d878dee3ccf2855c9c5eb",
+      "/build/guide-original-offers.568ead562513c96d.css": "568ead562513c96d3ba4783a87f0cac8b8794eaa6a56f20d157571435095c695",
+      "/build/guide-premium.52280d40e146c18b.css": "52280d40e146c18bca0075b768b468af1a4b65aea78a733c67768872a0b358b6",
+      "/build/main.c6438c5da6cbcf56.js": "c6438c5da6cbcf568ce2c3ba561b49de54f16796805b28a3cf1e96a650306947",
+      "/build/redesign.5a14386ac5502513.css": "5a14386ac55025132b4551abd710d5d06a8bd48b4025397282edd7d7c7444c18",
+      "/build/site.c961a671577ec71b.css": "c961a671577ec71b015ac947fbf4531ca136ce05ae9faaa244de9cb4c1249481",
+      "/build/site.d6a65510a89345e1.js": "d6a65510a89345e1ef4e88559f4fef88aeacb8216a4a4aa5e3b069ef92962a9c",
+      "/build/styles.7fd3bdac33087f79.css": "7fd3bdac33087f797ffada909dd5e32817b6b1873195c9ea89a861ca526a1ba3",
+      "/build/tailwind.dba5dbdf58173db2.css": "dba5dbdf58173db203a602b74307e76d22a5ea4938286caa3bd9a7706fd233e9",
+      "/fonts/bricolage-grotesque-latin-wght-normal.woff2": "a97804dc9fbe5fc972a08018c5eda4dab7ef2346f64c57e61419d05e6de4ea1c",
+      "/fonts/figtree-latin-wght-normal.woff2": "4ba7d3d096695818fe0686be4f1e82c6b05134e18a22260336130335027462dd",
+      "/fonts/instrument-serif-latin-400-italic.woff2": "5a51946dfffa82972bc98745359c46761515641fda557c25116459a9f83da4a7",
+      "/images/logo1resized.png": "7f793c918b45e561c015b0dad17dac997d74aca94e48916a64e5de83c0104a51"
+    }
+  },
+  "guide-improvements-2026-11": {
+    "observedAt": "2026-11-25T20:30:50.208Z",
+    "runs": 30,
+    "html": {
+      "/consumer-duty-motor-dealers": "238527a8edfe6b2ab9fa0e154d532f4256ed481fc9dc5a92149284e9d922369a",
+      "/do-motor-dealers-need-fca-authorisation": "fc0b56062a582c2bae0f6c1c7a405bf2f0aa3dc5b1efb66518d7b9269cb35018",
+      "/what-is-ccr009": "fa741c648ce3566c3e57b207f5a74afbc5fe06c533a997d7fa8f7cf2ee6b2cf3"
+    },
+    "assets": {
+      "/build/analytics-disabled.c1fb845076ddb00b.js": "c1fb845076ddb00bbcce58282708ec3d9dbe535bb76df0a2785f4cb876812c62",
+      "/build/campaign.74795516ef4613e7.css": "74795516ef4613e76dc4d41276fe05065e1563c7fd7944738883072326cd78d4",
+      "/build/campaign.c902a6fab7578b5e.js": "c902a6fab7578b5e28428339f9bb7f602298e66c8f361568c6b34dd67b1de61f",
+      "/build/guide-enhancements.7e7023f68d562cfc.js": "7e7023f68d562cfcf6030f75504e28466e3b068e298d878dee3ccf2855c9c5eb",
+      "/build/guide-original-offers.568ead562513c96d.css": "568ead562513c96d3ba4783a87f0cac8b8794eaa6a56f20d157571435095c695",
+      "/build/guide-premium.52280d40e146c18b.css": "52280d40e146c18bca0075b768b468af1a4b65aea78a733c67768872a0b358b6",
+      "/build/main.c6438c5da6cbcf56.js": "c6438c5da6cbcf568ce2c3ba561b49de54f16796805b28a3cf1e96a650306947",
+      "/build/redesign.5a14386ac5502513.css": "5a14386ac55025132b4551abd710d5d06a8bd48b4025397282edd7d7c7444c18",
+      "/build/site.c961a671577ec71b.css": "c961a671577ec71b015ac947fbf4531ca136ce05ae9faaa244de9cb4c1249481",
+      "/build/site.d6a65510a89345e1.js": "d6a65510a89345e1ef4e88559f4fef88aeacb8216a4a4aa5e3b069ef92962a9c",
+      "/build/styles.7fd3bdac33087f79.css": "7fd3bdac33087f797ffada909dd5e32817b6b1873195c9ea89a861ca526a1ba3",
+      "/build/tailwind.dba5dbdf58173db2.css": "dba5dbdf58173db203a602b74307e76d22a5ea4938286caa3bd9a7706fd233e9",
+      "/fonts/bricolage-grotesque-latin-wght-normal.woff2": "a97804dc9fbe5fc972a08018c5eda4dab7ef2346f64c57e61419d05e6de4ea1c",
+      "/fonts/figtree-latin-wght-normal.woff2": "4ba7d3d096695818fe0686be4f1e82c6b05134e18a22260336130335027462dd",
+      "/fonts/instrument-serif-latin-400-italic.woff2": "5a51946dfffa82972bc98745359c46761515641fda557c25116459a9f83da4a7",
+      "/images/logo1resized.png": "7f793c918b45e561c015b0dad17dac997d74aca94e48916a64e5de83c0104a51"
+    }
+  },
+  "guide-seo-followup": {
+    "observedAt": "2026-11-25T18:55:39.284Z",
+    "runs": 30,
+    "html": {
+      "/ccr009-reporting-checklist-motor-dealers": "01d98ffe604c7708c16884790471bb43f996e78ae67613921456d7a8d840add6",
+      "/consumer-duty-motor-dealers": "238527a8edfe6b2ab9fa0e154d532f4256ed481fc9dc5a92149284e9d922369a",
+      "/limited-permission-fca-authorisation-motor-dealers": "c3cb21f817515cd8141f767eb8a4879989b98cdb9e28fef9c37fd07c2c363ed9"
+    },
+    "assets": {
+      "/build/analytics-disabled.c1fb845076ddb00b.js": "c1fb845076ddb00bbcce58282708ec3d9dbe535bb76df0a2785f4cb876812c62",
+      "/build/campaign.74795516ef4613e7.css": "74795516ef4613e76dc4d41276fe05065e1563c7fd7944738883072326cd78d4",
+      "/build/campaign.c902a6fab7578b5e.js": "c902a6fab7578b5e28428339f9bb7f602298e66c8f361568c6b34dd67b1de61f",
+      "/build/guide-enhancements.7e7023f68d562cfc.js": "7e7023f68d562cfcf6030f75504e28466e3b068e298d878dee3ccf2855c9c5eb",
+      "/build/guide-original-offers.568ead562513c96d.css": "568ead562513c96d3ba4783a87f0cac8b8794eaa6a56f20d157571435095c695",
+      "/build/guide-premium.52280d40e146c18b.css": "52280d40e146c18bca0075b768b468af1a4b65aea78a733c67768872a0b358b6",
+      "/build/main.c6438c5da6cbcf56.js": "c6438c5da6cbcf568ce2c3ba561b49de54f16796805b28a3cf1e96a650306947",
+      "/build/redesign.5a14386ac5502513.css": "5a14386ac55025132b4551abd710d5d06a8bd48b4025397282edd7d7c7444c18",
+      "/build/site.c961a671577ec71b.css": "c961a671577ec71b015ac947fbf4531ca136ce05ae9faaa244de9cb4c1249481",
+      "/build/site.d6a65510a89345e1.js": "d6a65510a89345e1ef4e88559f4fef88aeacb8216a4a4aa5e3b069ef92962a9c",
+      "/build/styles.7fd3bdac33087f79.css": "7fd3bdac33087f797ffada909dd5e32817b6b1873195c9ea89a861ca526a1ba3",
+      "/build/tailwind.dba5dbdf58173db2.css": "dba5dbdf58173db203a602b74307e76d22a5ea4938286caa3bd9a7706fd233e9",
+      "/fonts/bricolage-grotesque-latin-wght-normal.woff2": "a97804dc9fbe5fc972a08018c5eda4dab7ef2346f64c57e61419d05e6de4ea1c",
+      "/fonts/figtree-latin-wght-normal.woff2": "4ba7d3d096695818fe0686be4f1e82c6b05134e18a22260336130335027462dd",
+      "/fonts/instrument-serif-latin-400-italic.woff2": "5a51946dfffa82972bc98745359c46761515641fda557c25116459a9f83da4a7",
+      "/images/logo1resized.png": "7f793c918b45e561c015b0dad17dac997d74aca94e48916a64e5de83c0104a51"
+    }
+  }
+}

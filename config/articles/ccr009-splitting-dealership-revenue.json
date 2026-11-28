@@ -1,0 +1,114 @@
+{
+  "group": "reporting",
+  "title": "Vehicle sales, finance commission and add-ons: splitting dealership revenue for CCR009",
+  "metaTitle": "Separating vehicle sales, commission and extras for CCR009",
+  "description": "Identify vehicle sale proceeds, credit broking income and add-ons for CCR009. Use the dealer invoice, agreement, statement and FCA workbook.",
+  "opening": "For CCR009’s credit broking revenue, include the income earned from the regulated credit broking activity. Keep the vehicle sale and separately classified add-ons outside that figure unless the amount genuinely represents broking remuneration. Report relevant add-on types in their own questions, which distinguish goods or services included in finance from those sold separately.",
+  "sections": [
+    {
+      "id": "receipt",
+      "title": "What was the dealership paid for?",
+      "paragraphs": [
+        "One customer sale can generate cash from a lender, an invoice for a car, a separate customer fee, commission from a broker and payment for a service product. The starting question for revenue is what the money represents. The identity of the person sending it to the bank is useful evidence, but a lender paying the invoice price of a car does not turn the price of the car into income from introducing the customer.",
+        "The General tab of the [FCA’s CCR009 workbook](https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx) sets out fields 402A–C for the reporting firm's own revenue from credit broking, debt adjusting or counselling, and credit information services. Its example distinguishes the price received for the product from the commission received for broking. For [appointed representative activity](/articles/ccr009-appointed-representative-or-principal#fields) the form provides separate lines where applicable. Use the [official CCR009 field instructions](https://handbook.fca.org.uk/handbook/sup16/sup16s153) for the actual legal person and activity.",
+        "For the Credit Broking relationship table, fields 126AA–FA ask about total broking revenue and the following fields distinguish commission, customer fees and other income. Separate [outgoing merchant fees or commission](/articles/ccr009-paid-leads-introducer-costs#cash) from income. The [commission and clawback guide](/articles/ccr009-commission-clawbacks-revenue) works through a net remittance. The [broker introduction guide](/articles/ccr009-through-a-finance-broker) helps identify which partner actually paid the dealer. Do not use a nominal account named “finance income” without examining what staff have posted to it."
+      ]
+    },
+    {
+      "id": "example",
+      "title": "A vehicle invoice with a warranty and a separate commission",
+      "paragraphs": [
+        "Consider a fictional sale. The vehicle price is £14,000; the customer separately buys a service product for £300; the finance broker pays the dealer £180 for the introduction. Under those stated facts, the £180 is broking remuneration. Neither the £14,000 vehicle price nor the £300 service price becomes credit broking revenue because the customer arranged finance. Verify the nature of the product, who supplied it and whether its price was included in the finance agreement.",
+        "Now suppose the customer also pays [a separately identified dealer fee for arranging credit](/articles/charging-a-customer-credit-broking-fee). That creates a distinct amount to assess under the applicable broking income and customer fee questions. A charge for vehicle delivery is a different transaction. The label “admin fee” on an invoice is insufficient to distinguish the two. Check the actual service and agreement, the amount disclosed to the customer and the record in the sales ledger. Seek proper advice on charging and disclosure if the contractual position is unclear.",
+        "If the broker pays £180 but later recovers £50 on an earlier deal, the bank could show £130. The remittance still needs a £180 line for the current deal and a separate £50 adjustment linked to the earlier agreement. Determine the appropriate treatment for the relevant period and field. Reconcile the gross bank settlement, gross vehicle proceeds, add-on and commission with [the accounts-to-CCR009 bridge](/articles/reconciling-ccr009-with-statutory-accounts) before recording a total."
+      ]
+    },
+    {
+      "id": "extras",
+      "title": "Which add-on questions are separate from revenue?",
+      "paragraphs": [
+        "Credit Broking fields 123A and 124A address extras or add-ons supporting the main goods or service. The former concerns extras not included as part of the credit or hire agreement, and the latter concerns extras included as part of the agreement. The options distinguish a regulated insurance product covering goods or parts, a non-regulated warranty or service product supplied by the firm, and one supplied by a third party, as well as the applicable “none” response. Check the [FCA workbook definitions](https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx) and the actual branch of the return.",
+        "Put the signed sales invoice alongside the credit or hire agreement. If a service product appears on a vehicle invoice, establish whether it was in the financed amount or paid separately. Confirm whether the dealer supplied the product or acted for somebody else and whether the product is insurance. A marketing label such as “protection pack” may cover different things. If the issue involves GAP insurance, the [guide to the scope of an insurance appointment](/articles/gap-insurance-appointment-and-credit-authorisation) shows why the dealership's separate insurance role matters. If a colleague is revising how extras are described on the forecourt as well as reconciling the return, [compare ongoing documentation support with return preparation](/services). Give the two tasks separate owners.",
+        "The add-on questions collect information about the products and how they are sold. Selecting an option does not prescribe that the entire price of the extra is credit broking income. Conversely, a separately earned fee for introducing finance still needs consideration even where the dealership supplies only the vehicle. Retain both classifications so the reviewer can see what the dealer earned from which activity."
+      ]
+    },
+    {
+      "id": "bridge",
+      "title": "How to build the working split",
+      "paragraphs": [
+        "Create a row for each economic component of a transaction, not one figure per invoice. Start with a sample containing a cash deposit, lender payment and a supplier invoice. Attach each amount to the relevant source and reconcile the components to the bank and ledger before deciding which CCR009 question uses it."
+      ],
+      "table": {
+        "caption": "Component-level checks for a motor dealer sale",
+        "columns": [
+          "Component",
+          "Evidence and reporting question"
+        ],
+        "rows": [
+          [
+            "Vehicle price and deposit",
+            "Sales invoice and bank receipt. Identify trading proceeds and avoid treating the financed part as broking revenue."
+          ],
+          [
+            "[Broker or lender commission](/articles/dealer-commission-paid-through-a-broker#chain)",
+            "Partner statement and agreement reference. Identify payer, gross amount, period and revenue type."
+          ],
+          [
+            "[Fee charged to the customer](/articles/charging-a-customer-credit-broking-fee#fee)",
+            "Customer agreement and invoice description. Establish whether it is for broking or a distinct service."
+          ],
+          [
+            "Insurance, warranty or service extra",
+            "Product terms, supplier and finance agreement. Identify the appropriate add-on response and separate the commercial income."
+          ],
+          [
+            "[Fee paid to a partner](/articles/ccr009-paid-leads-introducer-costs#invoice)",
+            "Outgoing invoice or deduction and its contractual basis. Check the outgoing field instead of adding it to revenue."
+          ],
+          [
+            "[Clawback or credit note](/articles/ccr009-commission-clawbacks-revenue#gross)",
+            "Link to original transaction and reason; retain as an identifiable adjustment."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "review",
+      "title": "Check a mixed invoice before approving the total",
+      "paragraphs": [
+        "Reconcile total dealership turnover to the relevant regulated activity schedule, using the [CCR009 source report checklist](/ccr009-reporting-checklist-motor-dealers). The [guide to marketplace fees and purchased leads](/articles/ccr009-paid-leads-introducer-costs) explains how an outgoing supplier cost can be mistaken for remuneration. If the business settles finance on a trade-in, treat that separately under the [part-exchange settlement guide](/articles/ccr009-part-exchange-debt-adjusting). Where the general ledger includes another group company, [separate the reporting firms](/articles/ccr009-for-dealer-groups#figures) before investigating any remaining difference.",
+        "Choose one transaction where all figures were easy, then one where a service pack, commission reversal or broker payment obscured the answer. Have the reviewer [trace each result from deal to statement to the draft return](/ccr009-reporting-checklist-motor-dealers#guide-section-2). Keep questions and source evidence alongside the final version. [009 Compliance's CCR009 assistance](/ccr009-return-assistance-motor-dealers) can organise and reconcile the paperwork; the business confirms what it supplied and how it was paid."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do we report the gross amount financed as our credit broking income?",
+      "answer": "No. The principal advanced to buy the vehicle is different from the fee, commission or other income the dealer receives for broking."
+    },
+    {
+      "question": "Does a financed warranty automatically form part of broking revenue?",
+      "answer": "No. Establish what the product and payment represent. The add-on questions separately ask whether relevant extras are included in the credit or hire agreement."
+    },
+    {
+      "question": "What if our DMS puts all dealer fees into one nominal code?",
+      "answer": "Reconcile the individual invoice and agreement lines. Split broking fees from vehicle or service charges using actual evidence, then record why each amount belongs in the chosen category."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/reconciling-ccr009-with-statutory-accounts",
+      "label": "Build an accounts-to-return bridge"
+    },
+    {
+      "href": "/articles/ccr009-commission-clawbacks-revenue",
+      "label": "Handle a mixed partner settlement"
+    },
+    {
+      "href": "/what-information-is-needed-for-ccr009",
+      "label": "Check what information CCR009 asks for"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

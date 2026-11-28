@@ -1,0 +1,85 @@
+{
+  "id": "A102",
+  "captured": "2026-11-25T21:03:35.017773+00:00",
+  "contentEvidence": "evidence/A102/147c1c682c831db6-131f94b7ab0c.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Ask the previous compliance firm for the submitted returns and receipts, calculations and source files behind them, outstanding FCA correspondence, and a dated list of duties and account permissions to transfer.",
+      "technicalSha256": "4d7ad6374d069f5946114b042b6c3128480ae263db2bf5a2eaa90ed6c73e6e08",
+      "top": 441,
+      "bottom": 525,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#request",
+          "targets": 1
+        },
+        {
+          "href": "#sources",
+          "targets": 1
+        },
+        {
+          "href": "#access",
+          "targets": 1
+        },
+        {
+          "href": "#test",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 17,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Ask the previous compliance firm for the submitted returns and receipts, calculations and source files behind them, outstanding FCA correspondence, and a dated list of duties and account permissions to transfer.",
+      "technicalSha256": "4d7ad6374d069f5946114b042b6c3128480ae263db2bf5a2eaa90ed6c73e6e08",
+      "top": 410,
+      "bottom": 595,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#request",
+          "targets": 1
+        },
+        {
+          "href": "#sources",
+          "targets": 1
+        },
+        {
+          "href": "#access",
+          "targets": 1
+        },
+        {
+          "href": "#test",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 17,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ]
+}

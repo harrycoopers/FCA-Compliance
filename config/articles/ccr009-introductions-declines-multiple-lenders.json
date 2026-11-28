@@ -1,0 +1,102 @@
+{
+  "group": "reporting",
+  "title": "What counts as an \"introduction\" on CCR009 when customers are declined or sent to several lenders?",
+  "metaTitle": "Counting CCR009 introductions, declines and repeat proposals",
+  "description": "Count introductions and people for CCR009 using declined proposals, two-lender cases and portal duplicates. See what evidence the dealer needs.",
+  "opening": "Count a genuine introduction even if the customer is declined. For motor credit, CCR009 asks both about introductions made and, elsewhere, the number of individuals introduced. Keep separate identifiers for the customer, the event and the partner so that sending one customer to two lenders is recorded correctly for each field.",
+  "sections": [
+    {
+      "id": "unit",
+      "title": "Which CCR009 field are you answering?",
+      "paragraphs": [
+        "Open the Credit Broking tab in the [FCA’s CCR009 data elements workbook](https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx). Section 1.3.2, fields 114A–W, asks about the firm’s own introductions for motor vehicle credit agreements. The guidance includes introductions to prospective lenders whatever the outcome, and excludes activity by appointed representatives from the firm's own line. Classify the event in the applicable product column. Do not use only completed hire-purchase deals as the source.",
+        "Section 1.6.1, fields 126AF–FF, uses a different unit: individuals introduced regardless of outcome, within the applicable relationship column. Preserve the person reference so the same person is counted once in a particular individuals column even when two genuine introductions fall into that column. Different relationship columns or [counterparty-specific questions](/articles/ccr009-through-a-finance-broker#top-partners) have their own populations. A total of the top partner rows is not automatically a unique-person count across the full set. Give each of these measures a separate entry in the [working data dictionary](/what-information-is-needed-for-ccr009#guide-section-2).",
+        "The [CCR009 completion guidance](https://handbook.fca.org.uk/handbook/sup16/sup16s153) and the [credit broking flow diagram](https://www.fca.org.uk/publication/consumer-credit-information/ccr009-credit-broking-data-flow-diagram.pdf) help identify the questions you actually see. A finance agreement through a broker, direct contact with two lenders and giving someone a generic finance leaflet are different facts. Record what your dealership did and to whom. A broker subsequently sending a case to its panel is not evidence that the dealer itself made each onward introduction."
+      ]
+    },
+    {
+      "id": "example",
+      "title": "One customer, two lenders, one completed sale",
+      "paragraphs": [
+        "Illustrative example. A dealership sends Alex’s application for vehicle hire purchase directly to Lender A on Monday. A declines it. With the appropriate customer arrangements, the dealership sends a separate proposal to unrelated Lender B on Tuesday. B approves and the vehicle is sold. The DMS sales ledger shows one sale, the portal history shows two genuine introductions and the customer key identifies one individual.",
+        "For this example, retain two events for the relevant motor credit introduction column. Both count despite the first decline. For an individuals count covering introductions to unrelated lenders, Alex is one individual in that relationship column. In a counterparty-specific question, Alex may appear once for Lender A and once for Lender B. Use the form's instructions for the relevant table; adding those two people counts together and calling the result two different customers would be misleading.",
+        "Change one detail. If Lender A merely sends a fresh status after requesting proof of address, that update does not establish a new introduction by the dealer. If the original message was a speculative customer enquiry that never reached a lender or broker, do not turn it into a completed introduction simply because a salesperson created a local DMS entry. The [dealer records recovery guide](/articles/rebuild-missing-ccr009-records) explains how to establish what actually left the business. For a dealer appointing a broker for the first time, [check the onboarding and responsibilities to discuss](/motor-finance-for-dealerships#finance-process) before relying on its portal for case history."
+      ]
+    },
+    {
+      "id": "join",
+      "title": "Build the working file from proposal history",
+      "paragraphs": [
+        "Pull the full-year application or proposal reports, including declined, withdrawn and completed cases, from each broker and lender. Export the DMS enquiry table as well as the sold-vehicle ledger. Use the [CCR009 source report checklist](/ccr009-reporting-checklist-motor-dealers) to record which sites, dates and legal entities each report covers. For shared group systems, verify the legal introducer of a case before attributing it to your firm.",
+        "Build one events table and one derived people count. At event level store date released, customer reference, product, dealer firm, actual recipient and recipient reference. Add enough information to distinguish an amendment from a genuinely separate onward route. When the dealership moved from an appointment to its own permission, [split the two reporting capacities](/articles/first-ccr009-after-appointed-representative) before deduplicating customer references. At people level use a consistent internal customer key. The same person may appear under a different partner reference or an abbreviated name in the DMS. Investigate ambiguous matches without distributing customer data outside the agreed secure process."
+      ],
+      "table": {
+        "caption": "Questions for the person signing off the counts",
+        "columns": [
+          "Finding",
+          "Check before entering a figure"
+        ],
+        "rows": [
+          [
+            "Decline absent from DMS sales",
+            "Locate the outgoing introduction and partner response; a lost sale can still be reportable."
+          ],
+          [
+            "Duplicate partner statuses",
+            "Trace to the event ID. One event can generate several timestamps and status messages."
+          ],
+          [
+            "One applicant and two lenders",
+            "Keep both introduction events and preserve the single individual within each applicable people count."
+          ],
+          [
+            "[Broker sends the application onwards](/articles/ccr009-through-a-finance-broker#recipient)",
+            "Check the dealer’s actual recipient and the form branch. Do not assume every panel lender was introduced to directly by the dealer."
+          ],
+          [
+            "[Activity carried on by an AR](/articles/ccr009-appointed-representative-or-principal#fields)",
+            "Use the relevant principal/AR instructions and avoid duplicating it in the firm’s own line."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "declines",
+      "title": "What does the separate declines question ask?",
+      "paragraphs": [
+        "CCR009 field 158A asks whether the firm introduces individuals declined by a lender or owner to another partner outside its standard panel. It is a question about the dealer’s practice. It does not instruct the firm to remove declines from an unrelated count. Check the exact wording in the [FCA workbook](https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx) and ask the sales manager what really happens to declined cases. If a lender’s published total still differs, use the [dealer, broker and lender comparison](/articles/ccr009-cross-checks-with-lender-data#example) to identify which party counted which event.",
+        "A useful final reconciliation compares sold vehicles, completed funded agreements, introductions and individuals. Differences are expected where a customer is declined, makes more than one application or buys for cash. Explain the differences in words and retain the working numbers. If records are incomplete, use the [CCR009 information guide](/what-information-is-needed-for-ccr009) and [common reporting mistakes](/common-ccr009-reporting-mistakes) to identify further evidence. [009 Compliance’s return assistance](/ccr009-return-assistance-motor-dealers) can organise a draft, while the firm approves the figures and the way each field was counted."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does a decline count even if the dealership earns nothing?",
+      "answer": "Yes, where the field asks for introductions regardless of outcome and an introduction actually occurred. Commission and completed agreements answer different questions."
+    },
+    {
+      "question": "Should every lender status update count as another introduction?",
+      "answer": "No. Trace updates back to the underlying event. A request for a document or change of status on one proposal does not itself establish a new introduction."
+    },
+    {
+      "question": "Can we calculate introductions from the annual count of cars sold on finance?",
+      "answer": "No. Start with the proposal and referral trail because sold vehicles omit unsuccessful introductions and cannot identify repeated approaches for the same person."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/rebuild-missing-ccr009-records",
+      "label": "Reconstruct incomplete partner records"
+    },
+    {
+      "href": "/ccr009-reporting-checklist-motor-dealers",
+      "label": "Identify the DMS, portal and bank reports"
+    },
+    {
+      "href": "/articles/ccr009-accountant-specialist-or-in-house",
+      "label": "Choose who prepares and reviews CCR009"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

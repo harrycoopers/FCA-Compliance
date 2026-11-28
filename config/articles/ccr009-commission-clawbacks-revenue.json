@@ -1,0 +1,106 @@
+{
+  "group": "reporting",
+  "title": "Commission received, paid out or clawed back: getting CCR009 revenue right",
+  "metaTitle": "CCR009 commission, merchant fees and clawbacks",
+  "description": "Reconcile earned commission, fees paid, reversals and bank receipts against the CCR009 revenue fields using a worked dealer settlement.",
+  "opening": "For CCR009, separate commission earned, other credit-broking income and commission or merchant fees paid. A net bank deposit can contain all three. Match each clawback to its original transaction and period, then apply the definition of the specific field before deciding the reportable figure.",
+  "sections": [
+    {
+      "id": "field",
+      "title": "Which revenue question is on screen?",
+      "paragraphs": [
+        "In section 1.6.1 of the [FCA’s CCR009 workbook](https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx), fields 126AA–FA concern total credit broking revenue. The related fields distinguish commission earned, [fees from individuals](/articles/charging-a-customer-credit-broking-fee#fee) and other revenue as subtotals. Fields 126AE–FE separately ask about commission or merchant fees paid to credit brokers, lenders, owners or vendors for the firm’s credit broking activities. Revenue components already included in a total should not be counted again when reconciling it.",
+        "A later set of questions is organised by how the dealership is remunerated. Section 1.8 uses 159A to identify arrangements and 160A–W for the firm’s own revenue by channel, such as a [flat fee](/articles/flat-or-percentage-dealer-commission#arithmetic) for an introduction, payment on a successful agreement or a percentage of transaction value. Principal reporting for an appointed representative has separate lines. Compare the [Handbook’s prescribed CCR009 data item](https://handbook.fca.org.uk/handbook/sup16/sup16s152) with the actual screen. A question framed around who paid is not identical to one framed around what generated the payment.",
+        "The General tab’s 402A–C concerns revenue from the firm's own regulated credit activities. A customer can pay for a vehicle while a finance partner pays a separate introduction commission. The cash price of the vehicle does not become broking revenue because the lender settled it. Use the [CCR009 versus CCR007 guide](/ccr009-vs-ccr007) before transferring an accounts figure or a fee-tariff proxy between two returns. For the mixed invoice, use [the field-by-field split between vehicle turnover, finance and add-ons](/articles/ccr009-splitting-dealership-revenue)."
+      ]
+    },
+    {
+      "id": "gross",
+      "title": "Reconstruct a net payment before assigning its components",
+      "paragraphs": [
+        "Take a statement and match it to the bank ledger using the actual payer and payment reference. Extract each originating agreement, gross commission, adjustment, customer fee if relevant, merchant charge and remittance date. Keep evidence for the description and the original transaction when the line is negative. A partner may label both an adjustment to remuneration and a separate fee as a “deduction”.",
+        "In this illustrative example, a broker confirms £500 of commission for a current proposal and deducts a £75 reversal on an earlier deal; the dealer receives £425. The bank proves that £425 arrived. The statement establishes a new £500 commission and a distinct £75 adjustment. Neither treating £425 alone as every revenue answer nor entering £75 automatically as a merchant fee is justified. Check which field, underlying period and contractual treatment apply. If another £20 was a separately invoiced introduction charge paid to a qualifying broker, document that fact separately too. Where these adjustments recur, [see which monthly records 009 can help collect](/ccr009-return-assistance-motor-dealers#mi-title) before deciding who will chase the remittances.",
+        "If a previous reporting period is involved, [check the correction route if the original figure was wrong](/articles/correcting-a-submitted-ccr009) and keep its filed return, the dated adjustment and the partner’s explanation. A later withdrawal, a correction to an original error and a genuine current-period expense are different events. The published field descriptions do not supply a universal sign-and-period rule for every contractual clawback. Where they do not settle the case, seek an explanation from the partner and guidance on the reporting treatment from the FCA; record the basis used. Never create a negative commission line simply to make the form agree with one bank credit."
+      ]
+    },
+    {
+      "id": "file",
+      "title": "A ledger the second reader can follow",
+      "paragraphs": [
+        "Use one row per component rather than one per monthly payment. The [source report checklist](/ccr009-reporting-checklist-motor-dealers) identifies the partner statements, proposal exports and bank detail that support this. Keep a small reconciliation for each lender or broker, with unclear items flagged instead of hidden in a rounding difference."
+      ],
+      "table": {
+        "caption": "Minimum working columns for a mixed remittance",
+        "columns": [
+          "Column",
+          "Why it helps"
+        ],
+        "rows": [
+          [
+            "Firm, partner and payer",
+            "[Separate dealer legal entities](/articles/ccr009-for-dealer-groups#map) and distinguish the broker paying the dealer from the underlying lender."
+          ],
+          [
+            "Original agreement and event",
+            "Links a clawback or adjustment to the original introduction and its reporting period."
+          ],
+          [
+            "Gross income and reason",
+            "Explains what the partner paid for, including separate commission, customer fees or other income where relevant."
+          ],
+          [
+            "[Outgoing payment or reversal](/articles/ccr009-paid-leads-introducer-costs#cash)",
+            "Preserves the distinction between a charge paid for broking activity and a cancellation of earlier remuneration."
+          ],
+          [
+            "[Settled bank amount and date](/articles/reconciling-ccr009-with-statutory-accounts#counterparty)",
+            "Allows several statement lines to reconcile to a single credit or debit."
+          ],
+          [
+            "CCR009 field and sign-off",
+            "Shows which question uses the line, who resolved exceptions and which source confirms the treatment."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "review",
+      "title": "What if two totals disagree?",
+      "paragraphs": [
+        "First compare like dates and legal persons. A lender report may record the contract date while your bank report records payment days later. A [broker statement](/articles/ccr009-through-a-finance-broker#records) may cover a different number of sites. If it spans legal entities, [separate each reporting firm’s records](/articles/ccr009-for-dealer-groups) before reconciling it. Ask whether the finance partner’s export includes VAT, adjustments carried forward or rows already included on another report. A difference has to be explained even if it is small. If the official return has already been queried, build the [bridge from the submitted figure to the source](/articles/responding-to-ccr009-queries#bridge) before replying.",
+        "Next test one paid deal and one clawback end to end. Trace the source through the [internal worksheet, category subtotal and amount entered](/ccr009-reporting-checklist-motor-dealers#guide-section-2) on the actual return. For a missing partner statement, the [dealership recovery guide](/articles/rebuild-missing-ccr009-records) explains how to request substitute evidence and avoid counting a broker-paid deal twice. If the uncertainty is about the agreement, use the [dealer agreement checklist](/articles/dealer-broker-and-lender-agreement-checklist) to find the terms governing payment and recovery.",
+        "Before submitting, save the source file, calculations, questions raised and answers received. Use the [CCR009 preparer and reviewer comparison](/articles/ccr009-accountant-specialist-or-in-house) to decide who can assemble the evidence and who will approve it. [009’s administrative return assistance](/ccr009-return-assistance-motor-dealers) can help reconcile records, while the dealership remains responsible for the completed return."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is every clawback commission paid to the lender?",
+      "answer": "No. A reversal of previously credited remuneration may be different from a commission or merchant fee paid for broking. Identify the adjustment and check the relevant CCR009 field."
+    },
+    {
+      "question": "Can we enter total bank credits as CCR009 commission earned?",
+      "answer": "Only if the underlying records establish that the total matches the specific field. Mixed settlements, vehicle proceeds, timing differences and adjustments need to be separated."
+    },
+    {
+      "question": "Should the finance commission and the whole vehicle sale both be included as credit broking revenue?",
+      "answer": "No. Separate the vehicle sale from remuneration for the regulated broking activity, using the applicable FCA revenue definition."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/ccr009-reporting-checklist-motor-dealers",
+      "label": "Identify the finance and bank reports required"
+    },
+    {
+      "href": "/articles/rebuild-missing-ccr009-records",
+      "label": "Rebuild missing lender-by-lender figures"
+    },
+    {
+      "href": "/ccr009-vs-ccr007",
+      "label": "Compare CCR009 and CCR007 income questions"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

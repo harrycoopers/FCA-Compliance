@@ -1,0 +1,29 @@
+{
+  "title": "FCA CCR009 data elements",
+  "url": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+  "reviewed": "2026-11-25",
+  "httpStatus": 200,
+  "httpLastModifiedGMT": "2025-08-12T08:32:02Z",
+  "xlsxCoreLastModified": "2025-07-31T13:34:57",
+  "editionIdentifiers": "The dates above identify the downloaded file. Effective dates for obligations were checked in the Handbook separately.",
+  "bytes": 246083,
+  "sha256": "7c2c5ceb8a77c2cc6c74950c179afedb260e806c90d3c6b7b6c492542017764a",
+  "method": "The independent verification agent downloaded the listed URL, opened the original workbook with openpyxl, located rows by the printed field code in the relevant tab, and read their field labels, response options and guidance alongside the local rendered page. Article-specific findings and sources are in review-ledger.json.",
+  "sheetsRead": {
+    "Credit Broking": {
+      "113A": "Motor finance products and their definitions",
+      "114A-W, 115A-W, 116A-W": "Own credit introductions, AR credit introductions and own consumer hire introductions",
+      "123A, 124A": "Extra products outside and inside the agreement",
+      "125A, 126AA-FA to 126AF-FF": "Counterparty type, total income, income components, fees paid and number of individuals introduced",
+      "128–132, 138–142, 148–152, 158A": "Provider relationships and off-panel cases",
+      "159A, 160A-W, 161A-W, 165A": "Channels, remuneration and purchasing leads",
+      "170A–176A": "Staff, full-time equivalents and incentive questions"
+    },
+    "Debt adjusting and or Debt coun": {
+      "201A, 269A–272A": "Settlements within the sole-purpose branch, relationship, count and value of settlements"
+    },
+    "General": {
+      "401, 402A-C, 403A-C": "Marketing channels, own and AR regulated revenue"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "A125",
+  "captured": "2026-11-25T20:56:10.151279+00:00",
+  "contentEvidence": "evidence/A125/7fe5aea68cc3a598-59955bf05dca.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "There is no single CCR009 box for everything a dealer calls a lead.",
+      "technicalSha256": "ea62005591c6688e7c15ee915153a3998409c3c43c340abc0004c017cb20f7fa",
+      "top": 441,
+      "bottom": 464,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#invoice",
+          "targets": 1
+        },
+        {
+          "href": "#cash",
+          "targets": 1
+        },
+        {
+          "href": "#marketing",
+          "targets": 1
+        },
+        {
+          "href": "#evidence",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 14,
+      "visibleTables": []
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "There is no single CCR009 box for everything a dealer calls a lead.",
+      "technicalSha256": "ea62005591c6688e7c15ee915153a3998409c3c43c340abc0004c017cb20f7fa",
+      "top": 410,
+      "bottom": 457,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#invoice",
+          "targets": 1
+        },
+        {
+          "href": "#cash",
+          "targets": 1
+        },
+        {
+          "href": "#marketing",
+          "targets": 1
+        },
+        {
+          "href": "#evidence",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 14,
+      "visibleTables": []
+    }
+  ]
+}

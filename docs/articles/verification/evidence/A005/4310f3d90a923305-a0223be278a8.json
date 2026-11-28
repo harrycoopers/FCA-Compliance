@@ -1,0 +1,411 @@
+{
+  "stableID": "A005",
+  "captured": "2026-11-25T18:17:25.219162+00:00",
+  "route": "/articles/scope-of-dealer-application-help",
+  "sourceSha256": "4310f3d90a923305f940c95c74f6035d793e112c0d484007383e542adaf25201",
+  "renderedSha256": "a0223be278a8bb020136f054bb66e9c36f73b529263a90eef93d7c54f25482af",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 56,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "What should FCA application help include for a motor dealer, and what costs extra?"
+    ],
+    "opening": "FCA application help should deliver an agreed set of tasks, such as collecting evidence, tracking missing documents and preparing drafts for the dealership to check. Extras depend on the engagement: establish whether later FCA questions, document revisions, legal advice and ongoing support are included. The FCA’s own application fee is separate from the price of commercial assistance.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "FCA Application Help for Dealers: Scope and Extras",
+    "description": "Compare what a dealer application provider will deliver, who signs off the work and which fees, follow-ups or specialist questions need a separate agreement.",
+    "canonical": [
+      "https://009compliance.com/articles/scope-of-dealer-application-help"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+        "anchor": "FCA’s supporting material page",
+        "context": "scope",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "application documents guide",
+        "context": "scope",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+        "anchor": "downloadable tracker",
+        "context": "scope",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply/fees",
+        "anchor": "FCA application fee",
+        "context": "extras",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-cost-car-dealers",
+        "anchor": "dealer guide to authorisation costs",
+        "context": "extras",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009 Compliance Ltd’s application service",
+        "context": "extras",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://009compliance.com/pricing",
+        "anchor": "the current pricing",
+        "context": "extras",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://009compliance.com/terms",
+        "anchor": "the engagement terms",
+        "context": "extras",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/motor-finance-for-dealerships",
+        "anchor": "motor finance service",
+        "context": "extras",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA’s applicant guidance",
+        "context": "handover",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/fca-application-diy-or-paid-help",
+        "anchor": "preparing the application internally with buying help",
+        "context": "handover",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/fca-compliance-software-or-support",
+        "anchor": "ongoing human support and software",
+        "context": "handover",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/contact?topic=authorisation#book-meeting",
+        "anchor": "application support conversation",
+        "context": "handover",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/articles/fca-application-diy-or-paid-help",
+        "anchor": "DIY or paid application help",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-cost-car-dealers",
+        "anchor": "What FCA authorisation actually costs",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "Application documents to assemble",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Should all providers include replies to the FCA?",
+        "Only the written engagement can tell you what is included. Identify the type and number of replies covered, who prepares them and who at the dealership approves them."
+      ],
+      [
+        "Will the provider pay our official FCA fee?",
+        "Ask how payment is organised and identify the official fee separately. Never assume a commercial quote includes a regulatory fee because it says application help is included."
+      ],
+      [
+        "What should persuade us to delay signing?",
+        "Delay if the agreement leaves a material cost, responsibility or handover unresolved. Get a firm written answer or choose a narrower engagement you can understand."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 11
+        },
+        "total": 11,
+        "per1000": 12.53
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 1
+        },
+        "total": 1,
+        "per1000": 1.14
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 1,
+          "motor-finance": 0
+        },
+        "total": 1,
+        "per1000": 1.14
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "What should FCA application help include for a motor dealer, and what costs extra": 1
+        },
+        "total": 1,
+        "per1000": 1.14
+      },
+      "application help": {
+        "matches": {
+          "application help": 3,
+          "application assistance": 0
+        },
+        "total": 3,
+        "per1000": 3.42
+      },
+      "scope": {
+        "matches": {
+          "scope": 3
+        },
+        "total": 3,
+        "per1000": 3.42
+      },
+      "quote": {
+        "matches": {
+          "quote": 3,
+          "quotes": 0
+        },
+        "total": 3,
+        "per1000": 3.42
+      }
+    },
+    "metrics": {
+      "words": 878,
+      "bodyLinks": 13,
+      "uniqueDestinations": 13,
+      "ownedPracticalHelp": 2,
+      "otherOwned": 8,
+      "external": 3,
+      "relatedGuidesArticles": 4,
+      "serviceOrContactPricing": 4,
+      "hosts": {
+        "www.fca.org.uk": 3,
+        "009compliance.com": 10
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "application help",
+      "primary": 3,
+      "brand": 1
+    },
+    "currentBreadcrumb": "What should FCA application help include for a motor dealer, and what costs extra?",
+    "breadcrumbGroup": "/articles#authorisation"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/fca-application-diy-or-paid-help",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/fca-application-diy-or-paid-help",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/fca-compliance-software-or-support",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/fca-compliance-software-or-support",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/contact?topic=authorisation#book-meeting",
+      "status": 200,
+      "finalURL": "https://009compliance.com/contact?topic=authorisation",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "status": 200,
+      "finalURL": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-cost-car-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-cost-car-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/motor-finance-for-dealerships",
+      "status": 200,
+      "finalURL": "https://009compliance.com/motor-finance-for-dealerships",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/pricing",
+      "status": 200,
+      "finalURL": "https://009compliance.com/pricing",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/terms",
+      "status": 200,
+      "finalURL": "https://009compliance.com/terms",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/apply",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/apply",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/apply/fees",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/apply/fees",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

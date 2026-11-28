@@ -1,0 +1,52 @@
+{
+  "https://www.ford.co.uk/content/dam/guxeu/uk/documents/brochures/commercial-vehicle-finance/BTO-Ford_Credit_CVF.pdf": {
+    "target": "https://www.ford.co.uk/content/dam/guxeu/uk/documents/brochures/commercial-vehicle-finance/BTO-Ford_Credit_CVF.pdf",
+    "date": "2026-11-25T18:40:32.745898+00:00",
+    "status": 200,
+    "finalURL": "https://www.ford.co.uk/content/dam/guxeu/uk/documents/brochures/commercial-vehicle-finance/BTO-Ford_Credit_CVF.pdf",
+    "client": "Playwright APIRequestContext with browser user agent; checked PDF magic bytes",
+    "bytes": 1055515,
+    "type": "application/pdf",
+    "sha256": "ea6374eb26b9ce3737df565983659a053ee426a7ea91106131b50efcaa41395d"
+  },
+  "https://009compliance.com/after-fca-approval-motor-dealers": {
+    "target": "https://009compliance.com/after-fca-approval-motor-dealers",
+    "date": "2026-11-25T19:46:19.959724+00:00",
+    "status": 200,
+    "finalURL": "http://127.0.0.1:4187/after-fca-approval-motor-dealers",
+    "client": "Direct loopback GET after preview watcher restart",
+    "fragmentFound": true
+  },
+  "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist": {
+    "target": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+    "date": "2026-11-25T19:46:19.974252+00:00",
+    "status": 200,
+    "finalURL": "http://127.0.0.1:4187/articles/dealer-broker-and-lender-agreement-checklist",
+    "client": "Direct loopback GET after preview watcher restart",
+    "fragmentFound": true
+  },
+  "https://009compliance.com/articles/disclosing-dealer-finance-complaints": {
+    "target": "https://009compliance.com/articles/disclosing-dealer-finance-complaints",
+    "date": "2026-11-25T19:46:19.985783+00:00",
+    "status": 200,
+    "finalURL": "http://127.0.0.1:4187/articles/disclosing-dealer-finance-complaints",
+    "client": "Direct loopback GET after preview watcher restart",
+    "fragmentFound": true
+  },
+  "https://009compliance.com/articles/finance-broker-panel-or-direct-lenders": {
+    "target": "https://009compliance.com/articles/finance-broker-panel-or-direct-lenders",
+    "date": "2026-11-25T19:46:20.014869+00:00",
+    "status": 200,
+    "finalURL": "http://127.0.0.1:4187/articles/finance-broker-panel-or-direct-lenders",
+    "client": "Direct loopback GET after preview watcher restart",
+    "fragmentFound": true
+  },
+  "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation": {
+    "target": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+    "date": "2026-11-25T19:46:20.025882+00:00",
+    "status": 200,
+    "finalURL": "http://127.0.0.1:4187/articles/first-dealer-finance-transaction-after-authorisation",
+    "client": "Direct loopback GET after preview watcher restart",
+    "fragmentFound": true
+  }
+}

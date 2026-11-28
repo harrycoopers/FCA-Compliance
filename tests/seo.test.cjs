@@ -23,7 +23,7 @@ Module._load = function(id, parent) {
 };
 const app = require('../server');
 Module._load = load;
-const pages = require('../config/seo-pages.json');
+const pages = require('../utils/public-pages');
 const { guideText } = require('../utils/guide-editorial');
 const manifest = require('../config/asset-manifest.json');
 let server, base;
@@ -72,6 +72,9 @@ test('all public pages have unique metadata, canonical URLs, valid schema, conte
     assert.match(response.headers.get('set-cookie') || '', /HttpOnly/, 'CSRF session is protected: ' + url);
     assert.equal(response.headers.get('x-robots-tag'), null, url);
     const html = await response.text();
+    if (url !== '/ai-info') {
+      assert.doesNotMatch(html, /<a\b[^>]*\bhref=["'](?:https:\/\/009compliance\.com)?\/ai-info(?:[/?#'"])/i, url);
+    }
     const title = html.match(/<title>(.*?)<\/title>/s)[1];
     const description = html.match(/<meta name="description" content="([^"]*)"/)[1];
     assert(!titles.has(title), 'duplicate title: ' + url); titles.add(title);
@@ -115,6 +118,21 @@ test('offer metadata follows the configured amounts, fee year and price visibili
       const pricing = await read('/pricing');
       const cost = await read('/fca-authorisation-cost-car-dealers');
       assert.equal(service.name.includes('£115'), visible);
+      const serviceHtml = await (await get('/fca-authorisation-motor-dealers')).text();
+      const heading = serviceHtml.match(/<h1\b[^>]*>(.*?)<\/h1>/s)[1].replace(/<[^>]+>/g, '');
+      if (visible) {
+        assert.equal(heading, 'FCA Authorisation Motor Dealers | Get Started For £115');
+        assert.equal(service.name, heading);
+        assert(serviceHtml.includes('<meta property="og:title" content="' + heading + '">'));
+        assert(serviceHtml.includes('<meta name="twitter:title" content="' + heading + '">'));
+      } else {
+        assert(!heading.includes('£'));
+      }
+      const reference = await (await get('/ai-info')).text();
+      const subscription = reference.match(/<section aria-labelledby="subscription-title">([\s\S]*?)<\/section>/)[1];
+      assert.equal(subscription.includes('£115 to start, followed by £120 a month'), visible);
+      assert.equal(subscription.includes('The current campaign runs through'), now < '2026-12-26');
+      if (!visible) assert(!subscription.includes('£'));
       for (const meta of [service, pricing]) {
         for (const term of ['£115', '£120/month', '9-month']) assert.equal(meta.description.includes(term), visible);
         if (!visible) assert(!meta.description.includes('£'));
@@ -153,6 +171,8 @@ test('robots, sitemap, private pages, 404 and removed diagnostics', async () => 
   assert.equal((sitemap.match(/<loc>/g) || []).length, Object.keys(pages).length);
   assert.equal((sitemap.match(/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/g) || []).length, Object.keys(pages).length); assert(!sitemap.includes('/login'));
   for (const url of Object.keys(pages)) assert(sitemap.includes('<loc>https://009compliance.com' + url + '</loc>'));
+  const llms = await (await get('/llms.txt')).text();
+  assert.equal((llms.match(/\(https:\/\/009compliance\.com\/ai-info\)/g) || []).length, 1);
   for (const url of ['/login', '/register', '/forgot-password']) {
     const r = await get(url), html = await r.text(); assert.equal(r.status, 200); assert.match(r.headers.get('x-robots-tag'), /noindex/); assert(html.includes('content="noindex,follow"')); assert(!html.includes('rel="canonical"'));
   }
@@ -175,6 +195,37 @@ test('no shadowed GET routes and repaired payments anchor', async () => {
   const fca = await (await get('/fca-authorisation-motor-dealers')).text();
   assert(fca.includes(manifest['/js/christmas-arrival.js']));
   assert(fca.includes(manifest['/js/campaign.js']));
+});
+
+test('published articles have a hub, individual canonicals and an isolated link boundary', async () => {
+  const articles = require('../utils/articles');
+  const published = Object.keys(articles.published);
+  const origin = 'https://009compliance.com';
+  const hub = await (await get('/articles')).text();
+  const sitemap = await (await get('/sitemap.xml')).text();
+  const listed = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
+  assert.deepEqual(listed.filter(url => url.startsWith(origin + '/articles')).sort(),
+    ['/articles', ...published].map(route => origin + route).sort());
+  for (const route of published) {
+    assert(hub.includes('href="' + route + '"'), route);
+    const response = await get(route), html = await response.text();
+    assert.equal(response.status, 200, route);
+    assert(html.includes('rel="canonical" href="' + origin + route + '"'), route);
+    const schemas = schemasFrom(html);
+    assert.equal(schemas.find(item => item['@type'] === 'Article').author['@type'], 'Organization');
+    const crumb = schemas.find(item => item['@type'] === 'BreadcrumbList').itemListElement;
+    assert.equal(crumb.at(-1).item, origin + route);
+    assert.equal(crumb.at(-1).name, articles.published[route].title);
+    assert(html.includes('aria-current="page">' + require('ejs').escapeXML(crumb.at(-1).name) + '</li>'), route);
+    assert.equal(schemas.find(item => item['@type'] === 'FAQPage').mainEntity.length, articles.published[route].faqs.length);
+  }
+  for (const route of Object.keys(require('../config/seo-pages.json'))) {
+    const html = await (await get(route)).text();
+    assert.doesNotMatch(html, /<a\b[^>]*href="(?:https:\/\/009compliance\.com)?\/articles(?:[/?#"])/i, route);
+  }
+  const unavailable = await get('/articles/unpublished-example');
+  assert.equal(unavailable.status, 404);
+  assert.match(unavailable.headers.get('x-robots-tag'), /noindex/);
 });
 test('text responses support gzip without publicly caching personalised HTML', async () => {
   const response = await new Promise((resolve, reject) => require('node:http').get(base + '/fca-authorisation-motor-dealers', { headers: { 'Accept-Encoding': 'gzip' } }, result => { result.resume(); resolve(result); }).on('error', reject));
@@ -288,6 +339,28 @@ test('guide revisions match the source evidence and preserve all unlisted educat
   const original = require('../docs/guide-improvements-2026-11/content-before.json');
   const baseline = require('../docs/release-final-2026-11/content-before.json');
   const current = require('../config/guide-content.json');
+  const programme = require('../docs/articles/batches/mapped-guide-revisions.json');
+  const beforeProgramme = structuredClone(current);
+  const digest = value => require('node:crypto').createHash('sha256').update(JSON.stringify(value)).digest('hex');
+  const mapped = require('../docs/articles/batches/mapped-guides-plan.json').guides;
+  assert.deepEqual(Object.keys(programme.guides).sort(), Object.keys(mapped).map(slug => '/' + slug).sort());
+  const decisions = require('../docs/articles/batches/decision-guide-revisions.json');
+  for (const stage of [decisions, programme]) {
+    for (const [route, evidence] of Object.entries(stage.guides)) {
+      assert.equal(beforeProgramme[route].modified, stage.checked);
+      assert.equal(beforeProgramme[route].organisationByline, true);
+      assert(evidence.sources.length && evidence.sources.every(url => beforeProgramme[route].sources.some(s => s.href === url)));
+      // Replay each approved set of changes backwards to check the previous stage.
+      for (const change of [...evidence.changes].reverse()) {
+        const parent = change.path.slice(0, -1).reduce((value, key) => value[key], beforeProgramme[route]);
+        const key = change.path.at(-1);
+        assert.equal(digest(parent[key]), change.reviewedAfter, route + ' changed since review: ' + change.path.join('.'));
+        if (Object.hasOwn(change, 'before')) parent[key] = change.before;
+        else if (Array.isArray(parent)) parent.splice(key, 1);
+        else delete parent[key];
+      }
+    }
+  }
   const first = require('../docs/guide-improvements-2026-11/content-evidence.json').changes;
   const second = require('../docs/release-final-2026-11/content-evidence.json').changes;
   const batchBefore = require('../docs/guide-batch-a-2026-11/content-before.json');
@@ -299,7 +372,7 @@ test('guide revisions match the source evidence and preserve all unlisted educat
     modified: (url, records, guide) => assert.equal(guide.modified, records.some(c => !['seoTitle', 'description'].includes(c.section)) ? 'RELEASE_DATE' : baseline[url].modified, 'modified only for revised guides: ' + url) });
   // Batch A (guide audit, 21 November 2026): every changed field has a quoted primary source; the
   // previous release's date tokens are frozen; modified moves only for visible text changes.
-  compareStage(batchBefore, current, third, { checked: '2026-11-21', hosts: ['fca.org.uk', 'legislation.gov.uk'], skipDescription: false, ignoredTop: ['modified', 'published', 'seoTitle', 'description', 'directorySummary'],
+  compareStage(batchBefore, beforeProgramme, third, { checked: '2026-11-21', hosts: ['fca.org.uk', 'legislation.gov.uk'], skipDescription: false, ignoredTop: ['modified', 'published', 'seoTitle', 'description', 'directorySummary'],
     modified: (url, records, guide) => assert.equal(guide.modified, records.some(c => !['seoTitle', 'description'].includes(c.section)) ? 'RELEASE_DATE' : (batchBefore[url].modified === 'RELEASE_DATE' ? '2026-11-21' : batchBefore[url].modified), 'modified only for visible revisions: ' + url) });
   for (const change of third) for (const source of change.sources) assert(source.quote && source.quote.length > 20, 'quoted source: ' + change.guide + ' ' + change.section);
   for (const [url, guide] of Object.entries(current)) assert.equal(guide.published, batchBefore[url].published === null ? '2026-06-01' : '2026-11-21', 'published date: ' + url);
@@ -308,7 +381,7 @@ test('guide revisions match the source evidence and preserve all unlisted educat
     assert(record, 'new guide has evidence: ' + url);
     assert.deepEqual(record.after, batchBefore[url], 'new guide matches evidence: ' + url);
     assert.equal(batchBefore[url].published, 'RELEASE_DATE'); assert.equal(batchBefore[url].modified, 'RELEASE_DATE');
-    for (const source of current[url].sources) assert(['fca.org.uk', 'legislation.gov.uk', 'gov.uk'].some(h => new URL(source.href).hostname.endsWith(h)), url + ' primary source: ' + source.href);
+    for (const source of beforeProgramme[url].sources) assert(['fca.org.uk', 'legislation.gov.uk', 'gov.uk'].some(h => new URL(source.href).hostname.endsWith(h)), url + ' primary source: ' + source.href);
     assert(current[url].sections.length >= 4 && current[url].sections.length <= 6, url + ' 4–6 sections');
     assert(current[url].faqs.length >= 3 && current[url].faqs.length <= 5, url + ' 3–5 FAQs');
     assert(current[url].sections.some(s => /^Fictional example/.test(s.title)), url + ' labelled fictional example');
@@ -448,31 +521,44 @@ test('every FCA guide gates the complete offer on confirmed pricing in every cam
 test('unfilled identity fields stay private and assigned authors resolve to their About profile', async () => {
   const config = require('../config/site-identity.json');
   const saved = structuredClone(config);
-  const guide = '/what-is-ccr009';
+  const organisationGuide = '/what-is-ccr009';
+  const unassignedGuide = '/what-information-is-needed-for-ccr009';
+  const assignedGuide = '/who-needs-to-submit-ccr009';
+  const articleAuthor = html => schemasFrom(html).find(node => node['@type'] === 'Article').author;
   try {
     config.team = { 'profile-test': { name: '{{AUTHOR_NAME}}', jobTitle: '{{AUTHOR_ROLE}}', linkedIn: '{{LINKEDIN}}' } };
-    config.guideAuthors = { [guide]: 'profile-test' };
+    config.defaultGuideAuthor = null;
+    config.guideAuthors = { [assignedGuide]: 'profile-test', [organisationGuide]: 'profile-test' };
     config.companyLinkedIn = '{{COMPANY_LINKEDIN}}';
     config.googleBusinessProfile = null;
     const about = await (await get('/about')).text();
-    const article = await (await get(guide)).text();
-    for (const html of [about, article]) {
-      assert(!html.includes('{{') && !html.includes('class="guide-byline"') && !html.includes('id="team-title"'));
+    const incomplete = await (await get(assignedGuide)).text();
+    const unassigned = await (await get(unassignedGuide)).text();
+    const organisation = await (await get(organisationGuide)).text();
+    for (const html of [about, incomplete, unassigned, organisation]) {
+      assert(!html.includes('{{') && !html.includes('id="team-title"'));
       assert(!schemasFrom(html).some(node => node['@type'] === 'Person'));
       assert.deepEqual(schemasFrom(html).find(node => node['@type'] === 'Organization').sameAs,
         ['https://find-and-update.company-information.service.gov.uk/company/16910484']);
     }
-    assert.equal(schemasFrom(article).find(node => node['@type'] === 'Article').author['@type'], 'Organization');
+    for (const html of [about, incomplete, unassigned]) assert(!html.includes('class="guide-byline"'));
+    for (const html of [incomplete, unassigned, organisation]) assert.equal(articleAuthor(html)['@type'], 'Organization');
+    assert(organisation.includes('<p class="guide-byline">By 009 Compliance</p>'));
     config.team['profile-test'].name = 'Test fixture';
-    const assigned = await (await get(guide)).text();
+    const assigned = await (await get(assignedGuide)).text();
+    const stillOrganisational = await (await get(organisationGuide)).text();
     const profile = await (await get('/about')).text();
-    assert(assigned.includes('class="guide-byline"') && profile.includes('id="profile-test"'));
+    assert(profile.includes('id="profile-test"'));
     const person = schemasFrom(profile).find(node => node['@type'] === 'Person');
-    const author = schemasFrom(assigned).find(node => node['@type'] === 'Article').author;
+    const author = articleAuthor(assigned);
+    assert(assigned.includes('<p class="guide-byline">Written by <a href="' + person.url + '">Test fixture</a></p>'));
+    assert.equal(author['@type'], 'Person');
     assert.equal(author['@id'], person['@id']);
     assert.equal(author.jobTitle, undefined);
     assert.equal(author.sameAs, undefined);
-    assert(!assigned.includes('{{') && !profile.includes('{{'));
+    assert(stillOrganisational.includes('<p class="guide-byline">By 009 Compliance</p>'));
+    assert.equal(articleAuthor(stillOrganisational)['@id'], articleAuthor(organisation)['@id']);
+    assert(!assigned.includes('{{') && !profile.includes('{{') && !stillOrganisational.includes('{{'));
   } finally {
     Object.assign(config, saved);
   }

@@ -1,0 +1,123 @@
+{
+  "group": "finance",
+  "title": "Finance quoting software: pay for it yourself or take the lender-funded version?",
+  "metaTitle": "Dealer-paid or lender-funded finance quoting software?",
+  "description": "Compare lender-funded and paid quoting packages by panel choice, website integration, control, data access and total cost for a UK dealership.",
+  "opening": "Choose lender-funded quoting software if its supported panel, products and customer journey match the dealership. Consider paying for a configurable platform when a different panel or workflow provides enough value to justify the written price. A free calculator and an integrated proposal route can solve different problems.",
+  "sections": [
+    {
+      "id": "purpose",
+      "title": "What job should the quoting system do?",
+      "paragraphs": [
+        "List the tasks in a real sale. A salesperson may need an internal illustration for a customer comparing vehicles, a monthly price on a marketplace, a website calculator, a way to submit a proposal to a lender, or a tool for handing the customer to a broker. Some systems combine these. Others calculate a figure or send an enquiry and stop there. A dealership buying the wrong tool can still need a separate portal for every active deal. If the missing job is actually preparing documents or chasing evidence, [compare what software and a support service each deliver](/articles/fca-compliance-software-or-support).",
+        "Write down the partners and products the business actually uses. Distinguish prospective lenders from live agreements, and identify whether you need hire purchase, personal contract purchase, consumer hire or another product. The [product classification guide](/articles/ccr009-product-classification) illustrates why products shown as monthly payments can involve different ownership terms. A quote is useful only if staff can identify which product and provider produced it.",
+        "Follow a customer's journey across the dealer management system, listing site, website, showroom and proposal portal. Does one system retain the reference and assumptions across all stages or must staff re-enter customer details? Who owns the approved illustration when terms change? Who turns off a lender that stops accepting business? The [dealer website guide](/website-compliance-motor-dealers) helps inventory the places where a stale figure could remain live."
+      ]
+    },
+    {
+      "id": "examples",
+      "title": "What do lender-funded and paid mean in practice?",
+      "paragraphs": [
+        "[iVendi's dealer solutions page](https://www.ivendi.com/dealer-solutions) offers a concrete comparison. Its free Core Package is funded by participating lenders and uses a pre-selected panel. It describes platform features including quoting, calculators and submissions. The paid Custom Package offers a dealer-selected lender panel. The comparison identifies a difference in panel control. It does not disclose a numerical custom price on the cited page or establish which lenders will appoint your business.",
+        "A different model appears in [Santander Consumer Finance's dealer digital guide](https://dealer.santanderconsumer.co.uk/wp-content/uploads/Santander-Consumer-Finance-Digital-Guide.pdf). It describes free prebuilt digital tools for supporting dealers, including a finance calculator and an online application journey, with other integration choices described separately. Ask about access, the applicable products and current terms. This is a specific lender's offer to its supporting dealers, rather than a blanket offer of a multi-lender system.",
+        "Keep three costs separate. The first is what the software supplier invoices. The second is the commercial effect of using the participating lenders or an agreed panel, including whether appropriate customer options are available. The third is the dealer’s cost of implementation, maintenance and staff training. A zero invoice may make sense even if a manual step remains. A paid system can be uneconomic even if its features are excellent, particularly where staff use one product a few times a year.",
+        "For a small forecourt, compare the [low-volume eligibility decision](/articles/low-volume-dealer-lender-eligibility) with the [broker panel and direct lender comparison](/articles/finance-broker-panel-or-direct-lenders). If a broker handles all detailed finance conversations, a full showroom proposal system might duplicate its work. If staff rekey data for several direct lenders and routinely lose the [proposal history](/articles/rebuild-missing-ccr009-records#activity), integration could solve a measurable problem."
+      ]
+    },
+    {
+      "id": "demo",
+      "title": "Run the same demonstration with each supplier",
+      "paragraphs": [
+        "Give each supplier the same fictional examples. A demonstrator choosing its best-looking case tells you little about your stock or the customer needing extra support. Ask to see the workflow on the device staff use and the mobile view buyers see. Keep real customer data out of a general demonstration.",
+        "First test an ordinary dealer-owned used car, then a vehicle at the edge of a lender’s terms and then a case where no suitable quote is available. Change the deposit and term. Ask the demonstrator to identify the provider, show what happens to the totals and explain what a salesperson should say. Check whether the customer can see the quote is conditional and whether staff can establish when the figures were produced.",
+        "Then remove a lender in the test setting. Does it disappear from the website and staff screens? Can someone still send an old saved quote? Does reopening it accidentally create a duplicate proposal? Who can disable a finance feed outside ordinary hours? These are decisions about control and support. Ask about user permissions, approval of changes and audit records. If Autotrader is a live channel, [check which provider supplies the monthly finance price there](/articles/monthly-finance-prices-on-autotrader) as part of the same test."
+      ],
+      "table": {
+        "caption": "Like-for-like quoting software demonstration",
+        "columns": [
+          "Test",
+          "Evidence to obtain"
+        ],
+        "rows": [
+          [
+            "Panel and product control",
+            "Named live lenders, products, restrictions, who changes settings and how a new agreement becomes available."
+          ],
+          [
+            "Customer journey",
+            "[What customers see on mobile](/articles/remote-dealer-finance-applications#form) and in the showroom; where disclosure, handover and help appear."
+          ],
+          [
+            "Transaction history",
+            "Dated quote, assumptions, adjustments, provider, staff identity and evidence available after expiry."
+          ],
+          [
+            "Integration and repair",
+            "Stock feed compatibility, update timing, outage behaviour and who fixes a [wrong public illustration](/articles/monthly-finance-prices-on-autotrader#changes)."
+          ],
+          [
+            "Commercial terms",
+            "Written price or funding basis, setup, training, minimum term and supplier charges."
+          ],
+          [
+            "Exit and data",
+            "Record ownership, export format, access after cancellation and the [treatment of open applications](/articles/switch-finance-broker-live-deals#cases)."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "costs",
+      "title": "Work out whether a paid configuration saves enough time",
+      "paragraphs": [
+        "Suppose a fictional dealer compares a fixed-panel option with a paid configurable package and runs 16 eligible quotation sessions each month. Staff estimate that the paid system would save five minutes of double entry each time. That is 80 minutes, or one hour and 20 minutes, of staff time per month before checking whether the saving occurs. Multiply by your actual loaded hourly cost. Compare that with the written subscription and setup charges over the proposed period.",
+        "Now test the panel change. If one active lender serving part of the dealer’s customer base is absent from the funded version, what would staff do? They might use a separate approved portal, hand the customer to a broker under an existing agreement, or have no suitable route. Measure the time and implications of the actual alternative. Avoid assigning imaginary commission to every quote the platform could generate. Many quotes do not lead to an agreement.",
+        "A quiet month makes fixed costs more visible. A busy month can expose the opposite weakness, with manual entry keeping customers waiting or causing staff to miss an expiry. Try both against your real recent workload. Mark which figures are observed and which are estimates. If the supplier says a different panel will improve acceptance, ask which vehicles, customer circumstances and active relationships support that specific claim. Customer approval remains the lender's decision. Keep the supplier’s software charge separate from any [009 administrative support fee](/pricing#service-prices) when comparing two packages.",
+        "The [dealer agreement checklist](/articles/dealer-broker-and-lender-agreement-checklist) helps identify conditions beyond software price. Ask who funds the tool, whether there are usage conditions and how conflicts or changes in lender preference are addressed. The [FCA’s commission communication guidance](https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission) explains why the dealer should know what customers actually receive. Funding a technology platform does not by itself explain every commercial relationship or customer-facing disclosure."
+      ]
+    },
+    {
+      "id": "sign",
+      "title": "Agree an acceptance test before switching on",
+      "paragraphs": [
+        "Get a written configuration for the dealer's legal entity and actual channels. Record the approved lenders, products and pricing source, who signs off changes, who monitors the feed and the fallback if the platform stops working. Agree how to retain evidence from the old system and what to do with proposals already open. Keep a change log a sales manager can retrieve. If you will lose access to old quotes, [test the export with a real customer file](/articles/dealer-lender-compliance-audit#pack) before accepting the replacement.",
+        "Public finance quotes may be financial promotions. Assess the displayed information against the real product and the [FCA consumer credit promotion rules](https://handbook.fca.org.uk/handbook/conc3/conc3s5). A supplier building the calculator does not settle the dealer’s role when it is used on the site or on a marketplace. The [Consumer Duty guide for dealers](/consumer-duty-motor-dealers) identifies customer understanding and support issues worth testing before rollout. When a quote tool arrives with a new broker relationship, [confirm the scope of the onboarding discussion](/motor-finance-for-dealerships#finance-process) before giving staff a go-live date.",
+        "Once the system is live, sample a quote, follow the permitted handover and check the retained record. Confirm staff can distinguish a calculation from an application, a lender decision and a payout. The [first transaction guide](/articles/first-dealer-finance-transaction-after-authorisation) sets those stages out. Where the underlying need is a finance partner rather than a tool, [009’s motor finance service](/motor-finance-for-dealerships) explains the actual introduction support available."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does the free iVendi package let us choose any lender?",
+      "answer": "Its published free Core offer uses a pre-selected panel. Its paid Custom offer describes a dealer-selected panel. Check actual lender participation and the contract."
+    },
+    {
+      "question": "How much does a paid custom quoting package cost?",
+      "answer": "Obtain a written quote for your configuration. The comparison page cited here identifies paid status without publishing a numerical custom price."
+    },
+    {
+      "question": "Can we use a lender’s free calculator without a dealer relationship?",
+      "answer": "Check the lender’s eligibility and terms. Santander’s digital guide describes free tools for supporting dealers."
+    },
+    {
+      "question": "Does a quoting tool approve the customer?",
+      "answer": "No. A quote, proposal and lender credit decision are distinct stages. Test and explain the process the provider actually uses."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/finance-broker-panel-or-direct-lenders",
+      "label": "Check whether the panel suits your customers"
+    },
+    {
+      "href": "/website-compliance-motor-dealers",
+      "label": "Review the public finance journey"
+    },
+    {
+      "href": "/articles/dealer-broker-and-lender-agreement-checklist",
+      "label": "Check the terms supporting the software"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

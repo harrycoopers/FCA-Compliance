@@ -1,0 +1,219 @@
+{
+  "checked": "2026-11-28",
+  "guides": {
+    "/after-fca-approval-motor-dealers": {
+      "topics": [
+        "A056"
+      ],
+      "sources": [
+        "https://www.fca.org.uk/firms/authorisation/apply",
+        "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+        "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers"
+      ],
+      "changes": [
+        {
+          "path": [
+            "answer"
+          ],
+          "before": "A limited-permission dealer needs someone to own the permission, staff conduct, customer records, complaints and the reporting calendar after approval. Use the FCA decision letter to identify scope and dates, then decide which administration you can delegate and who in the dealership will check it.",
+          "reviewedAfter": "5dcdba1556ff7799d7365f21f87bb5a293388270c9e6e8d874d64a4de6ebf467"
+        },
+        {
+          "path": [
+            "sections",
+            4,
+            "paragraphs",
+            0
+          ],
+          "before": "Use actual names where the table says owner or preparer. The following division of work is an example for a small dealer. One person may hold several roles, especially in a sole-trader business. Keep an alternative contact or recoverable record so a change of staff does not take the firm’s reporting access or evidence with it.",
+          "reviewedAfter": "8c3aeb6e9f7e47aebdaf24eb45d6b66934e455bba169301efe0e14068c5605a6"
+        },
+        {
+          "path": [
+            "updateSummary"
+          ],
+          "before": "Ongoing ownership and support decisions added on 25 November 2026.",
+          "reviewedAfter": "70900679f628bbe1655d5a6df229409136ecf7557034a5ce8c8b9f37d98ff4fc"
+        },
+        {
+          "path": [
+            "modified"
+          ],
+          "before": "2026-11-25",
+          "reviewedAfter": "350603843ffc2a648366b7011bab3debb0f35467d2cf72804d553d51807e5110"
+        }
+      ]
+    },
+    "/van-commercial-vehicle-dealers-fca-permissions": {
+      "topics": [
+        "A076"
+      ],
+      "sources": [
+        "https://www.legislation.gov.uk/uksi/2001/544/article/36A",
+        "https://www.legislation.gov.uk/uksi/2001/544/article/60B",
+        "https://www.legislation.gov.uk/uksi/2001/544/article/60C",
+        "https://www.legislation.gov.uk/uksi/2001/544/article/60L",
+        "https://www.legislation.gov.uk/uksi/2001/544/article/60O",
+        "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers"
+      ],
+      "changes": [
+        {
+          "path": [
+            "answer"
+          ],
+          "before": "Often, yes. Finance for a sole trader, a partnership of two or three partners (not all of them companies) or another unincorporated body can still be regulated consumer credit, so introducing those customers to finance needs FCA credit broking permission. Finance for a limited company is outside these rules, and some business agreements over £25,000 are exempt, although introducing them can still be credit broking. For either borrower, check a manufacturer finance house or a specialist commercial broker against the actual vehicle, customer and agreement.",
+          "reviewedAfter": "6d3cf3c22712380952f7140ac5f0f2ee47bec86227676f02852c28201eef1bb8"
+        },
+        {
+          "path": [
+            "openingSource"
+          ],
+          "reviewedAfter": "b4e3d1ab30a2a4857ff2dcd174c40cee96a0e9d428ad8499749086295038937a"
+        },
+        {
+          "path": [
+            "sections",
+            5,
+            "paragraphs",
+            1
+          ],
+          "before": "A manufacturer finance house is one possible route. Ford’s commercial vehicle finance brochure describes Ford Credit purchase plans for private individuals and business customers, and Ford Lease products for business customers. Ask the provider about the precise van, borrower, dealer channel and ownership requirement. A description of a Ford product does not establish access for a dealer selling other brands or through a different channel.",
+          "reviewedAfter": "a59e85b95ff49ec68549414049a51d5eefd708f795b47754a0bd17c29ab3cefa"
+        },
+        {
+          "path": [
+            "sections",
+            5,
+            "paragraphs",
+            2
+          ],
+          "before": "A specialist broker can route a proposal to a lender willing to consider it. Meridian Finance describes arranging commercial vehicle finance for sole traders, partnerships and limited companies and lists different types of agreement. Ask the broker who would actually be the lender or owner under the proposed contract and, where regulated credit is involved, how each firm’s permission and role fit. The broker’s willingness to receive a business enquiry is separate from approval of that customer.",
+          "reviewedAfter": "81c2379236fb388dae05cd12bc391c579790486fd2d3d5c9893a1a8cdb2cf34e"
+        },
+        {
+          "path": [
+            "sections",
+            5,
+            "sources"
+          ],
+          "before": [
+            {
+              "id": "fordBrochure",
+              "label": "Ford: commercial vehicle finance guide and customer types",
+              "href": "https://www.ford.co.uk/content/dam/guxeu/uk/documents/brochures/commercial-vehicle-finance/BTO-Ford_Credit_CVF.pdf"
+            },
+            {
+              "id": "meridian",
+              "label": "Meridian Finance: commercial vehicle finance for different borrower types",
+              "href": "https://www.meridian-finance.co.uk/commercial-vehicle-finance"
+            },
+            {
+              "id": "rao60C",
+              "label": "legislation.gov.uk: Regulated Activities Order art. 60C — exempt credit agreements",
+              "href": "https://www.legislation.gov.uk/uksi/2001/544/article/60C"
+            },
+            {
+              "id": "rao36A",
+              "label": "legislation.gov.uk: Regulated Activities Order art. 36A — credit broking",
+              "href": "https://www.legislation.gov.uk/uksi/2001/544/article/36A"
+            }
+          ],
+          "reviewedAfter": "ed108a8536ccf26618c41ef706f63ea5e135654ecdd674ee518b26d63b175f7f"
+        },
+        {
+          "path": [
+            "sources"
+          ],
+          "before": [
+            {
+              "id": "cca189",
+              "label": "legislation.gov.uk: Consumer Credit Act 1974 s.189 — definitions",
+              "href": "https://www.legislation.gov.uk/ukpga/1974/39/section/189"
+            },
+            {
+              "id": "rao60L",
+              "label": "legislation.gov.uk: Regulated Activities Order art. 60L — relevant recipient of credit",
+              "href": "https://www.legislation.gov.uk/uksi/2001/544/article/60L"
+            },
+            {
+              "id": "rao60B",
+              "label": "legislation.gov.uk: Regulated Activities Order art. 60B — regulated credit agreements",
+              "href": "https://www.legislation.gov.uk/uksi/2001/544/article/60B"
+            },
+            {
+              "id": "rao60C",
+              "label": "legislation.gov.uk: Regulated Activities Order art. 60C — exempt credit agreements",
+              "href": "https://www.legislation.gov.uk/uksi/2001/544/article/60C"
+            },
+            {
+              "id": "perg27",
+              "label": "FCA Handbook: PERG 2.7 — exempt agreements and business purposes",
+              "href": "https://handbook.fca.org.uk/handbook/perg2/perg2s7"
+            },
+            {
+              "id": "rao60O",
+              "label": "legislation.gov.uk: Regulated Activities Order art. 60O — exempt consumer hire",
+              "href": "https://www.legislation.gov.uk/uksi/2001/544/article/60O"
+            },
+            {
+              "id": "rao36A",
+              "label": "legislation.gov.uk: Regulated Activities Order art. 36A — credit broking",
+              "href": "https://www.legislation.gov.uk/uksi/2001/544/article/36A"
+            },
+            {
+              "id": "conc45",
+              "label": "FCA Handbook: CONC 4.5 — commissions",
+              "href": "https://handbook.fca.org.uk/handbook/conc4/conc4s5"
+            },
+            {
+              "id": "motor",
+              "label": "FCA: permissions and applications for motor dealers",
+              "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers"
+            },
+            {
+              "id": "fordBrochure",
+              "label": "Ford: commercial vehicle finance guide and customer types",
+              "href": "https://www.ford.co.uk/content/dam/guxeu/uk/documents/brochures/commercial-vehicle-finance/BTO-Ford_Credit_CVF.pdf"
+            },
+            {
+              "id": "meridian",
+              "label": "Meridian Finance: commercial vehicle finance for different borrower types",
+              "href": "https://www.meridian-finance.co.uk/commercial-vehicle-finance"
+            }
+          ],
+          "reviewedAfter": "e74fde6f512d56131ec564a998b7eb04c4f3c42be856f38c7881d2227d8beeb0"
+        },
+        {
+          "path": [
+            "faqs",
+            0,
+            "answer"
+          ],
+          "before": "It depends on the businesses. Sole traders, partnerships of two or three partners (not all of them companies) and some unincorporated bodies are covered by consumer credit rules; limited companies are not.",
+          "reviewedAfter": "5b51dca279075f277c387582f1ea5cb1594dde37d0db77c4c3dfd6eafec3e468"
+        },
+        {
+          "path": [
+            "faqs",
+            3
+          ],
+          "reviewedAfter": "b4f5539764464a9abac30943b4c8ae08f356c88f37fde5976dc4df591ab095f6"
+        },
+        {
+          "path": [
+            "updateSummary"
+          ],
+          "before": "Added attributable examples of manufacturer finance and a commercial broker, and questions to ask before introducing a customer, checked 25 November 2026.",
+          "reviewedAfter": "3bd1d81d9229709bb4eb041026e96db579c77f285385df3802ad26011af50d7c"
+        },
+        {
+          "path": [
+            "modified"
+          ],
+          "before": "2026-11-25",
+          "reviewedAfter": "350603843ffc2a648366b7011bab3debb0f35467d2cf72804d553d51807e5110"
+        }
+      ]
+    }
+  }
+}

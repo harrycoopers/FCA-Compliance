@@ -1,0 +1,99 @@
+{
+  "captured": "2026-11-25T18:10:35.474Z",
+  "label": "hub-007",
+  "browser": "145.0.7632.6",
+  "cpu": "AMD Ryzen 7 7800X3D 8-Core Processor           ",
+  "platform": "win32 10.0.26300",
+  "conditions": "5 cold contexts per variant; 390×844, DPR 1, 4× CPU, 150ms, 1.6Mbps down/750kbps up, external traffic blocked, identical local gzip replay, 3s at top. Baseline and current alternate when both exist.",
+  "reference": "scripts/guide-improvements-performance.cjs",
+  "summaries": {
+    "current": {
+      "fcpMs": 1028,
+      "lcpMs": 1144,
+      "cls": 0,
+      "blockingMs": 44,
+      "requests": 15,
+      "htmlBytes": 5601,
+      "encodedBytes": 180622,
+      "articleLinks": 7,
+      "domElements": 345
+    }
+  },
+  "runs": [
+    {
+      "variant": "current",
+      "repeat": 1,
+      "lcpMs": 1144,
+      "cls": 0,
+      "blockingMs": 40,
+      "fcpMs": 1040,
+      "requests": 15,
+      "htmlBytes": 5601,
+      "encodedBytes": 180622,
+      "overflow": false,
+      "articleLinks": 7,
+      "domElements": 345,
+      "errors": []
+    },
+    {
+      "variant": "current",
+      "repeat": 2,
+      "lcpMs": 1144,
+      "cls": 0,
+      "blockingMs": 47,
+      "fcpMs": 1036,
+      "requests": 15,
+      "htmlBytes": 5601,
+      "encodedBytes": 180622,
+      "overflow": false,
+      "articleLinks": 7,
+      "domElements": 345,
+      "errors": []
+    },
+    {
+      "variant": "current",
+      "repeat": 3,
+      "lcpMs": 1144,
+      "cls": 0,
+      "blockingMs": 52,
+      "fcpMs": 1028,
+      "requests": 15,
+      "htmlBytes": 5601,
+      "encodedBytes": 180622,
+      "overflow": false,
+      "articleLinks": 7,
+      "domElements": 345,
+      "errors": []
+    },
+    {
+      "variant": "current",
+      "repeat": 4,
+      "lcpMs": 1132,
+      "cls": 0,
+      "blockingMs": 44,
+      "fcpMs": 1024,
+      "requests": 15,
+      "htmlBytes": 5601,
+      "encodedBytes": 180622,
+      "overflow": false,
+      "articleLinks": 7,
+      "domElements": 345,
+      "errors": []
+    },
+    {
+      "variant": "current",
+      "repeat": 5,
+      "lcpMs": 1120,
+      "cls": 0,
+      "blockingMs": 44,
+      "fcpMs": 1016,
+      "requests": 15,
+      "htmlBytes": 5601,
+      "encodedBytes": 180622,
+      "overflow": false,
+      "articleLinks": 7,
+      "domElements": 345,
+      "errors": []
+    }
+  ]
+}

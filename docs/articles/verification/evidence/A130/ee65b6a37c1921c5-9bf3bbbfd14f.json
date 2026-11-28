@@ -1,0 +1,386 @@
+{
+  "stableID": "A130",
+  "captured": "2026-11-25T18:48:57.798329+00:00",
+  "route": "/articles/ccr009-cross-checks-with-lender-data",
+  "sourceSha256": "ee65b6a37c1921c5536843848c79634e4a5248cd80196402b1c4853529787fd1",
+  "renderedSha256": "9bf3bbbfd14fcce7343ecc27391c934270be8b434c02df63e711caf5dbdb9bf2",
+  "visibleText": "H1 Will the FCA compare your CCR009 with your lenders' data?\n\nP Yes, the FCA says it will use CCR009 data alongside Product Sales Data and other sources to supervise consumer credit. It has not published a rule saying that every dealer’s individual entries will be matched to each lender field by field, or a tolerance for differences. Report what your own fields require and keep a reconciliation you can explain.\n\nH2 What has the FCA actually said?\n\nP Paragraph 1.2 of FCA Policy Statement PS25/3 explains that the new consumer credit returns will be used with Product Sales Data (PSD) and sources such as the Financial Lives Survey. The aim is to improve the FCA’s understanding of consumer experience and supervision. The FCA’s consumer credit reporting page describes PSD as detailed information about individual credit agreements, subject to its own reporting requirements.\n\nP CCR009 asks relevant ancillary credit firms about their actual activities and relationships. Some sections ask for introductions regardless of outcome, others for income or named counterparties. Lender data about agreements entered into and a dealer’s aggregate credit introductions therefore need not have the same numerical totals. The CCR009 field guidance defines what each answer means. A regulator using different sources together is not evidence of a published one-to-one comparison procedure.\n\nP For a dealer, the sensible decision is to understand its own figures and explain differences with a partner's evidence. There is no published safe margin in the cited sources enabling a dealership to round away unexplained discrepancies. Equally, there is no basis here for a claim that one different figure automatically triggers enforcement. Keep the work proportionate to the actual reporting question and business model.\n\nH2 One dealer, a broker and a lender see different events\n\nP Imagine the dealer introduces three different people to Broker B. One withdraws before B sends the case on, a second is declined and one eventually signs an agreement with Lender L. The dealer has three introductions to the broker, subject to the field definitions. The lender may have one completed agreement in the resulting sales records. Neither party can establish the other's exact reporting figure by counting the rows in its own completed-sales export.\n\nP Now add a commission payment due to the dealer. B pays after the funded agreement completes. If the dealer’s bank receipt falls in a later month than the introduction, a date-filtered comparison can show activity with no payment in one month and a payment with no new activity in the next. The guide to reporting through a broker explains how to distinguish recipient, ultimate funder and payer. The commission and clawback guide explains the further differences that arise when adjustments are netted.\n\nP Do a like-for-like comparison before escalating. Use the same legal entity, partner, reporting dates, product, outcome and unit of measure. Then investigate whatever remains unexplained. The introduction counting guide illustrates why one individual sent to two lenders can produce multiple event records without becoming two people.\n\nH2 What would a useful internal comparison contain?\n\nP Request a partner report that specifies what is included, not just a yearly total. Preserve the dealer-level reference and ask whether the export covers accepted applications, all submissions or only funded agreements. Identify whether a broker is describing its whole panel rather than your particular dealership. Read the broker agreement checklist for the contract terms that govern access to reporting records.\n\nP Record the FCA field alongside the source report and the adjustments needed to produce the dealership's answer. Keep a list of unknowns distinct from reasons already verified. “Different systems” alone is not an explanation for a discrepancy; “the lender export excludes three cases the broker received and declined before referral” identifies a difference that can be tested.\n\nCAPTION CHECKS BEFORE SAYING TWO NUMBERS DISAGREE\n\nTH Possible difference\n\nTH Evidence to compare\n\nTH Legal person or site\n\nTD Firm reference and dealer account; check whether a group-level report spans several companies.\n\nTH Unit of measure\n\nTD Introductions, individuals, concluded agreements or payments; match the field definition.\n\nTH Timing\n\nTD Introduction date, payout date, reversal date and specified reporting period.\n\nTH Recipient\n\nTD Direct lender, broker or consumer hire owner; distinguish the actual recipient from the ultimate provider.\n\nTH Revenue\n\nTD Gross commission, customer fees, merchant fees and later adjustments; identify the payer and the amount actually requested.\n\nH2 How would we answer a query from the FCA?\n\nP Pull the filed return and exact field first. Use the official CCR009 data elements workbook to identify the reporting unit, then reproduce the calculation from the retained source records. Where a correction is needed, establish the proper amendment route with the FCA. Keep the original and revised figures, explanation, dates and correspondence. If the original figure was supportable, explain the difference with a small anonymised reconciliation and offer the relevant underlying evidence through the appropriate secure channel.\n\nP The CCR009 source checklist and missing records recovery guide can help before a query arrives, particularly when a partner relationship is ending. Use 009 Compliance’s administrative reporting assistance if the job is collecting documents or building a repeatable working file. The objective is an accurate dealer return that can be explained whether or not anyone asks for a comparison.\n\nH2 Frequently asked questions\n\nH3 Does the FCA publish a lender-by-lender matching tolerance?\n\nP The cited FCA publications do not specify a dealer matching tolerance. Investigate and document unexplained differences rather than relying on a guessed percentage.\n\nH3 Should we force our introductions to equal the lender’s funded contracts?\n\nP No. An introduction and a completed agreement are different units. Use the applicable CCR009 definition and reconcile any meaningful difference.\n\nH3 Does using a broker prevent the FCA using lender information alongside CCR009?\n\nP No. The FCA describes using multiple data sources. Your own return must still accurately describe the broker relationship and activity that the fields request.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 79,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Will the FCA compare your CCR009 with your lenders' data?"
+    ],
+    "opening": "Yes, the FCA says it will use CCR009 data alongside Product Sales Data and other sources to supervise consumer credit. It has not published a rule saying that every dealer’s individual entries will be matched to each lender field by field, or a tolerance for differences. Report what your own fields require and keep a reconciliation you can explain.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Will the FCA compare CCR009 with lenders’ data?",
+    "description": "Understand what the FCA says about using CCR009 and Product Sales Data together, and how to reconcile differences without inventing an FCA matching rule.",
+    "canonical": [
+      "https://009compliance.com/articles/ccr009-cross-checks-with-lender-data"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/publication/policy/ps25-3.pdf",
+        "anchor": "FCA Policy Statement PS25/3",
+        "context": "published",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/regulatory-reporting/consumer-credit-reporting",
+        "anchor": "FCA’s consumer credit reporting page",
+        "context": "published",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+        "anchor": "CCR009 field guidance",
+        "context": "published",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+        "anchor": "guide to reporting through a broker",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+        "anchor": "commission and clawback guide",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+        "anchor": "introduction counting guide",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+        "anchor": "broker agreement checklist",
+        "context": "check",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+        "anchor": "official CCR009 data elements workbook",
+        "context": "fca-query",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "CCR009 source checklist",
+        "context": "fca-query",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+        "anchor": "missing records recovery guide",
+        "context": "fca-query",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+        "anchor": "009 Compliance’s administrative reporting assistance",
+        "context": "fca-query",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+        "anchor": "Map broker and lender relationships",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+        "anchor": "Compare individual and event counts",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "Compile an evidence trail for CCR009",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Does the FCA publish a lender-by-lender matching tolerance?",
+        "The cited FCA publications do not specify a dealer matching tolerance. Investigate and document unexplained differences rather than relying on a guessed percentage."
+      ],
+      [
+        "Should we force our introductions to equal the lender’s funded contracts?",
+        "No. An introduction and a completed agreement are different units. Use the applicable CCR009 definition and reconcile any meaningful difference."
+      ],
+      [
+        "Does using a broker prevent the FCA using lender information alongside CCR009?",
+        "No. The FCA describes using multiple data sources. Your own return must still accurately describe the broker relationship and activity that the fields request."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 13
+        },
+        "total": 13,
+        "per1000": 13.76
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 8
+        },
+        "total": 8,
+        "per1000": 8.47
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 1
+        },
+        "total": 1,
+        "per1000": 1.06
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Will the FCA compare your CCR009 with your lenders' data": 1
+        },
+        "total": 1,
+        "per1000": 1.06
+      },
+      "lender": {
+        "matches": {
+          "lender": 11
+        },
+        "total": 11,
+        "per1000": 11.64
+      },
+      "lenders": {
+        "matches": {
+          "lenders": 2
+        },
+        "total": 2,
+        "per1000": 2.12
+      },
+      "Product Sales Data": {
+        "matches": {
+          "Product Sales Data": 2
+        },
+        "total": 2,
+        "per1000": 2.12
+      },
+      "PSD": {
+        "matches": {
+          "PSD": 2
+        },
+        "total": 2,
+        "per1000": 2.12
+      }
+    },
+    "metrics": {
+      "words": 945,
+      "bodyLinks": 11,
+      "uniqueDestinations": 11,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 6,
+      "external": 4,
+      "relatedGuidesArticles": 6,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 3,
+        "handbook.fca.org.uk": 1,
+        "009compliance.com": 7
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "CCR009",
+      "primary": 8,
+      "brand": 1
+    },
+    "currentBreadcrumb": "Will the FCA compare your CCR009 with your lenders' data?",
+    "breadcrumbGroup": "/articles#reporting"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/regulatory-reporting/consumer-credit-reporting",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/regulatory-reporting/consumer-credit-reporting",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/policy/ps25-3.pdf",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/policy/ps25-3.pdf",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

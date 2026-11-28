@@ -1,0 +1,109 @@
+{
+  "group": "authorisation",
+  "title": "Should finance and insurance sit in a separate company? Structuring a dealership for FCA authorisation",
+  "metaTitle": "Should a dealer separate its finance and insurance business?",
+  "description": "Compare one dealer company, an insurance appointment and a separate entity. Check who sells, introduces, supervises and handles complaints.",
+  "opening": "Keep finance and insurance in the existing dealership if its permissions or appointments cover both and the same team can supervise the sale. Consider a separate company when it will run a distinct operation, such as specialist insurance staff supporting several sites. Check which company owns the stock, speaks to the customer and answers a complaint before paying to restructure.",
+  "sections": [
+    {
+      "id": "existing",
+      "title": "Compare the routes available to the company you already have",
+      "paragraphs": [
+        "Follow one customer buying a car on finance and considering an insurance product. Which company owns the vehicle, employs the salesperson and submits the credit proposal? Who provides information about the policy, arranges it and earns any distribution payment? Compare the answers with the [Financial Services Register](https://register.fca.org.uk/), contracts and customer documents. When preparing the new company’s pack, use the [tracker’s consistency check](/downloads/fca-application-document-tracker.xlsx) to compare the legal name across the plan and supporting papers. A group emblem and one showroom email address can conceal a genuine change of firm halfway through the conversation.",
+        "For a company directly authorised for insurance distribution that wants to add credit broking, [the FCA’s credit broker guidance](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers) explains that existing non-credit authorisation means full permission for that firm. It may be able to add the required credit activity by variation. Work through the [insurance-authorised dealer example](/articles/credit-permission-after-insurance-authorisation) before assuming that owning the cars always makes limited permission available.",
+        "A different starting point is a dealer holding only qualifying limited credit permission. The [FCA insurance sellers guidance](https://www.fca.org.uk/firms/authorisation/process/insurance-sellers) describes when the firm may also distribute insurance under a principal’s appointment and explains why a full credit permission firm cannot use that route. Our [GAP appointment example](/articles/gap-insurance-appointment-and-credit-authorisation) shows the checks for the actual product and principal. A broker or insurer offering a commercial contract has not necessarily agreed to act as regulatory principal."
+      ]
+    },
+    {
+      "id": "reasons",
+      "title": "What would a separate company actually change?",
+      "paragraphs": [
+        "A distinct company may make sense if it has its own business, management, partner appointments and staff with clear duties. It might employ specialist distribution staff across several sites. It could also create extra handovers, duplicated controls and a customer unclear about which firm to contact. Test the proposed design against the [general prohibition](https://www.legislation.gov.uk/ukpga/2000/8/section/19) and the [FCA’s guidance on genuine trading names](https://www.fca.org.uk/firms/firm-details/trading-names). A group company cannot use another company’s status just because both have the same owner.",
+        "Pay particular attention to the supplier condition. If Stock Ltd owns the vehicles but Finance Ltd introduces customers, Finance Ltd cannot describe the stock as its own simply because it is a group asset. The [FCA motor dealer table](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) distinguishes suppliers, non-owners and providers of [vehicle sourcing](/articles/vehicle-sourcing-credit-permission#activity) services. The product range offered by the provider and what staff do about [part-exchange finance](/articles/part-exchange-settlement-permissions) may change the permissions analysis. Trace the facts before estimating any savings.",
+        "Compare an insurance specialist within the existing company with one in a new company. In both designs, the person speaking to a customer needs a clear scope, access to the right records, product training and a route for reporting errors. In the new structure the handover also needs to identify the new legal entity to the customer. If the same employee switches capacity, decide exactly when that happens, who supervises the activity and whose record shows it."
+      ]
+    },
+    {
+      "id": "test",
+      "title": "Stress-test the structure with ordinary showroom questions",
+      "paragraphs": [
+        "Imagine a customer who emails the dealership three months after delivery. They say the finance and insurance were presented as one package and they want someone to explain the insurance commission and cancellation terms. Can reception identify the customer’s two agreements, [forward the enquiry to the appropriate people](/articles/dealer-lender-compliance-responsibilities#complaints) and keep the customer informed without sending them between businesses? A proposed split that only works when its designer personally answers every email needs more work.",
+        "Take another example. A [website calculator collects details](/articles/remote-dealer-finance-applications#form) before the customer chooses an insurance option. Is the first transfer to a lender, broker or insurance distributor? Which company’s status and contact details appear on the mobile screen? Who changes the page if the insurance appointment changes? Use the [dealer website checklist](/website-compliance-motor-dealers) to compare the advert with the proposal forms and the live showroom explanation.",
+        "Ask the finance provider and insurance principal to review the exact legal entities and proposed journey in writing. Have them identify the people authorised to use each portal, the disclosures they require and the point at which a proposal is accepted. The [dealer agreement checklist](/articles/dealer-broker-and-lender-agreement-checklist) helps identify questions about termination, data, commission, document retention and incomplete cases without assuming the two contracts have the same terms."
+      ],
+      "table": {
+        "caption": "Evidence to compare before instructing a restructure",
+        "columns": [
+          "Decision",
+          "Single company",
+          "Separate companies"
+        ],
+        "rows": [
+          [
+            "Scope",
+            "Identify the firm’s current permissions and appointments.",
+            "Identify each firm’s own permission, appointment or basis."
+          ],
+          [
+            "Customer handover",
+            "Distinguish products and providers within one firm.",
+            "Show the change of firm, capacity and contact at the right point."
+          ],
+          [
+            "Records",
+            "Allocate product records and checks within the firm.",
+            "Agree who holds the evidence and who may obtain it."
+          ],
+          [
+            "Resilience",
+            "Name a deputy for each important activity.",
+            "[Test cover and complaints routing across both companies](/articles/adequate-resources-small-dealer#evidence)."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cost",
+      "title": "Set out the cost, accountability and launch order",
+      "paragraphs": [
+        "Compare the one-off work to establish contracts and controls with the recurring work of maintaining them. Include management time, accounts, software access, provider checks, [regulatory reporting](/how-to-prepare-for-ccr009-return#guide-section-4) and complaint handling for each relevant firm. The [dealer’s first-year authorisation worksheet](/fca-authorisation-cost-car-dealers) can help scope a possible new applicant, but do not double an official fee or assume a particular annual invoice without checking the firm and activities. If both companies would buy support, [compare the reporting and ongoing administration services](/services) against the tasks each company still owns.",
+        "If an investor will join the new company, [check their voting rights and controller evidence](/articles/dealer-investors-and-fca-application) when drawing up its ownership chart. For a dealer group compare the [legal entity and branch analysis](/articles/fca-authorisation-for-dealer-groups) with the actual ownership chart. Put the [application documents](/fca-application-documents-motor-dealers), partner approvals and [staff training](/articles/reviewing-dealer-compliance-documents#test) on a timetable. Specify what each company is entitled to do before and after any required decision and disable an unapproved customer route in the meantime.",
+        "Have a regulatory specialist assess ambiguous boundaries and a solicitor or accountant consider company, tax and employment consequences. [009’s administrative application support](/fca-authorisation-motor-dealers) can organise verified information and supporting records. Decide on structure with the people able to assess the complete arrangement, including how a customer will get help when something goes wrong."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does a separate company qualify automatically for limited permission?",
+      "answer": "No. Assess the company’s own activities, including whether it supplies the vehicles, and any other permissions it holds or needs."
+    },
+    {
+      "question": "Could the existing company handle both instead?",
+      "answer": "Possibly. Check whether it needs full permission for directly regulated activities or qualifies for an insurance appointment alongside limited credit permission. The exact activity and the principal’s written appointment matter."
+    },
+    {
+      "question": "Can the two companies use one website?",
+      "answer": "A shared website needs to make the relevant legal entity, role and customer journey clear. Test where each firm’s identity changes and whose approval covers each promotion."
+    },
+    {
+      "question": "Who should advise on which arrangement to adopt?",
+      "answer": "Use specialists competent in the regulatory, corporate and tax issues of your proposed structure. A service providing clerical help can assemble evidence for the arrangement you choose."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/fca-authorisation-for-dealer-groups",
+      "label": "Map the permissions in a dealer group"
+    },
+    {
+      "href": "/articles/credit-permission-after-insurance-authorisation",
+      "label": "Add credit to an insurance-authorised firm"
+    },
+    {
+      "href": "/articles/gap-insurance-appointment-and-credit-authorisation",
+      "label": "Check a GAP insurance appointment"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

@@ -1,0 +1,101 @@
+{
+  "group": "reporting",
+  "title": "No finance deals this year: do we still submit CCR009?",
+  "metaTitle": "Must a dealer with no finance deals still file CCR009?",
+  "description": "Check permission, scheduled returns, declined introductions and credit-related income before treating a year without funded car sales as a nil return.",
+  "opening": "Yes, if the dealership holds an in-scope permission and CCR009 is due for the firm, a year with no completed finance deals does not remove the filing requirement. Check what actually happened: introductions can count even when declined, and income, staff or marketing answers may still be required.",
+  "sections": [
+    {
+      "id": "scope",
+      "title": "What makes CCR009 due?",
+      "paragraphs": [
+        "The [FCA’s CCR009 guidance](https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009) covers firms with permission for credit broking, debt adjusting, debt counselling or providing credit information services. It says limited-permission firms holding relevant permissions submit CCR009 alongside a reduced CCR007 where applicable. The reporting form tailors questions to activities and the business model. Start with the authorised legal entity and the actual data item in its [RegData schedule](https://www.fca.org.uk/firms/regdata).",
+        "Ask whether “no finance” means no new funded agreement, no application sent, no credit activity of any kind, [cessation part way through the year](/articles/cancel-or-retain-unused-fca-permission#last-deal) or simply no commission received in the bank. Those answers describe different facts. Check for online, telephone, broker and salesperson referrals and part-exchange settlements as well as completed showroom deals. The [who must submit guide](/who-needs-to-submit-ccr009) and [debt-adjusting section for settlements](/articles/ccr009-part-exchange-debt-adjusting) can help establish the relevant route.",
+        "If a director says “we stopped in June”, record what stopped and when. Did the dealer continue to advertise a finance option, refer leads, collect commissions from earlier cases or settle debts on trade-ins? Has the FCA granted a cancellation or variation, and on what effective date? The [final returns when cancelling permission](/articles/final-returns-when-cancelling-permission) guide explains why an intention to stop, an application and a completed permission change have different consequences."
+      ]
+    },
+    {
+      "id": "zeros",
+      "title": "Which answers can still be non-zero?",
+      "paragraphs": [
+        "The [official CCR009 data-element workbook](https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx) shows that motor-vehicle credit question 114A–W counts introductions by the reporting firm to prospective lenders regardless of outcome, excluding its [appointed representatives’ activity](/articles/ccr009-appointed-representative-or-principal#fields). A declined proposal can therefore count even if no financed car left the forecourt. A person asking whether finance is available is not automatically an introduction to a prospective lender. Use the actual handover, partner reference and field definition. The [introduction-count guide](/articles/ccr009-introductions-declines-multiple-lenders) explains the distinction from counting individuals in a different field.",
+        "General fields 402A–C ask for revenue received from the firm’s relevant regulated credit activities, excluding its appointed representatives’ activity where applicable. The guidance expressly allows zero where no income was derived from the permissions held. Vehicle-sale proceeds alone do not become credit-broking revenue. A payment from a partner in the period, even if the underlying case started earlier, merits a check against the exact field and period. The [revenue split guide](/articles/ccr009-splitting-dealership-revenue) and [clawback working example](/articles/ccr009-commission-clawbacks-revenue) show why a nil monthly bank balance can be misleading.",
+        "General questions can also ask about [marketing channels](/articles/ccr009-paid-leads-introducer-costs#marketing) or trade body membership. An applicable yes/no or multiple-choice answer is not interchangeable with entering a numerical zero. Review the displayed question, options and evidence and complete the applicable branch. If a field is hidden or inapplicable, do not invent activity just to produce a complete-looking spreadsheet. [Permitted default values](/articles/ccr009-permitted-default-values) are confined to the documented circumstances."
+      ],
+      "table": {
+        "caption": "What “no finance sales” might conceal",
+        "columns": [
+          "What the dealer recalls",
+          "Check against",
+          "What may follow"
+        ],
+        "rows": [
+          [
+            "No lender paid for a vehicle",
+            "Proposal and lender logs",
+            "An actual [declined or abandoned introduction](/articles/ccr009-introductions-declines-multiple-lenders#example) can still count"
+          ],
+          [
+            "No new proposals this month",
+            "[Commission statements and prior cases](/articles/ccr009-commission-clawbacks-revenue#gross)",
+            "Income or adjustments may relate to earlier business"
+          ],
+          [
+            "No commission received",
+            "Proposal log and vehicle-sale records",
+            "Introductions and commercial turnover answer different questions"
+          ],
+          [
+            "[Finance stopped earlier in the year](/articles/final-returns-when-cancelling-permission#dates)",
+            "Permission dates, RegData and part-exchange records",
+            "An assigned return or another activity may remain"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "test",
+      "title": "How should a dealer substantiate a quiet year?",
+      "paragraphs": [
+        "Reconcile the full period. Search the DMS for all proposals and statuses, ask relevant finance partners for a statement or activity export and check the sales ledger, bank and commission remittances. Include cancelled or reversed deals and any new partner the accountant may not recognise. Keep lightly redacted or controlled source evidence as appropriate and record the date range and system searched. [The record checklist](/ccr009-reporting-checklist-motor-dealers) shows which columns make the retrospective check repeatable.",
+        "For a genuinely inactive firm, an empty export can support one conclusion if it covers the right dates, trading sites and activities. Save the filter definition and extract date. A list filtered to “paid out” will always conceal declined cases. Test it against the [broker portal](/articles/ccr009-through-a-finance-broker#records) or an independent activity report and record any gap. Where historic files are missing, [rebuild the source records](/articles/rebuild-missing-ccr009-records) rather than relying entirely on memory. Record the period covered by each export on the [final readiness checklist](/ccr009-reporting-checklist-motor-dealers#guide-section-1), including the ones that produced no rows.",
+        "For example, a dealer sells 38 vehicles for cash and has no funded hire-purchase agreement. Staff nevertheless transmitted two individuals’ applications to prospective lenders, both declined. The two transmissions can be relevant introductions for the applicable motor credit field, while vehicle-sale revenue has its own treatment and credit-broking revenue might still be zero if no commission, customer fee or other income was received. Confirm each fact separately. A different dealer with cash-only sales, no introductions, but commission received in January from a December case may reach different answers.",
+        "File the checked return using a user with the right permissions and save submission evidence. If the dealer cannot see the item it reasonably expects, use the [RegData access checks](/articles/regdata-access-after-principal-user-leaves) and contact the FCA rather than treating a missing tile as clearance. If the firm no longer intends to use its authority, consider [whether to keep or cancel the permission](/articles/cancel-or-retain-unused-fca-permission). [009’s administrative return assistance](/ccr009-return-assistance-motor-dealers) can help organise evidence for a genuinely quiet period."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does a failed proposal count if the customer never bought the car?",
+      "answer": "It can count if the customer was actually introduced to a prospective lender under the relevant CCR009 field. A mere enquiry without that introduction is different."
+    },
+    {
+      "question": "Can every figure be set to zero if we received no commission?",
+      "answer": "No. Revenue, introductions, activities, marketing and other questions have different definitions. Use zero only for a field where the true value is zero."
+    },
+    {
+      "question": "Do we still check CCR007 as well?",
+      "answer": "Yes, if it appears on the firm’s applicable reporting schedule. The FCA describes a reduced CCR007 for relevant limited-permission firms, and its income rules need their own check."
+    },
+    {
+      "question": "Can a missing RegData tile prove we owe no return?",
+      "answer": "No. Check the firm, permission, reporting window and user rights, and ask the FCA about an unresolved mismatch. Retain its response."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/ccr009-introductions-declines-multiple-lenders",
+      "label": "Check what counts as an introduction"
+    },
+    {
+      "href": "/articles/ccr009-permitted-default-values",
+      "label": "Find when a default value is allowed"
+    },
+    {
+      "href": "/articles/final-returns-when-cancelling-permission",
+      "label": "Check final returns after stopping finance"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

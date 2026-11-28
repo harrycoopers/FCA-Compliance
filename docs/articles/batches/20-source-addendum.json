@@ -1,0 +1,40 @@
+{
+  "checked": "2026-11-25",
+  "reason": "Sources checked while writing and during independent review; the original planning terms remain recorded in each group plan.",
+  "articles": {
+    "A093": [
+      {
+        "url": "https://www.fca.org.uk/publication/documents/motor-finance-retained-scheme-rules.pdf",
+        "finding": "Tribunal Appendix 1 pp. 1–2 retains both scheme cohorts’ first/second-step information requests, including the one-month and further 14-day response rules in 2.25, .27 and .28."
+      }
+    ],
+    "A094": [
+      {
+        "url": "https://www.fca.org.uk/publication/policy/ps26-3-technical-annex-2.pdf",
+        "finding": "Paragraph 70 and footnote 9 distinguish possible contractual indemnities from economic modelling assumptions."
+      }
+    ],
+    "A126": [
+      {
+        "url": "https://api-handbook.fca.org.uk/files/instrument/SYSC-SUP/FCA%202026/26-2026-05-29.pdf",
+        "finding": "FCA 2026/26, effective 29 May 2026, p15: field 171A allows all payment arrangements that apply. The linked XLSX retains older single-selection guidance."
+      }
+    ],
+    "A115": [
+      {
+        "url": "https://handbook.fca.org.uk/handbook/sup16/sup16s152",
+        "finding": "Current Annex 38C, version shown 29 May 2026, names 28 March 2025 for the specific insufficient-data first-period instruction. Original signed FCA 2025/17 in PS25/3 Annex D uses 7 May 2025. The May 2026 instrument does not amend that date expressly."
+      }
+    ],
+    "A119": [
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2001/544/article/60L",
+        "finding": "Actual relevant-recipient-of-credit definition; article 3 cross-refers to article 60L."
+      },
+      {
+        "url": "https://www.legislation.gov.uk/uksi/2001/544/article/60O",
+        "finding": "Consumer hire exemption where applicable, distinct from business credit in article 60C."
+      }
+    ]
+  }
+}

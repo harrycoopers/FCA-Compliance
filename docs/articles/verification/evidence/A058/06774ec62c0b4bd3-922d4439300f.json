@@ -1,0 +1,481 @@
+{
+  "stableID": "A058",
+  "captured": "2026-11-25T19:37:39.542862+00:00",
+  "route": "/articles/dealer-fca-register-entry-check",
+  "sourceSha256": "06774ec62c0b4bd3679dae3af14bab222fb8246cccbd783e8f9e2a2fb274ea0c",
+  "renderedSha256": "922d4439300f7a7183783abb659c9f2bc5f8785600d4b0013b61388e2aa58e91",
+  "visibleText": "H1 Checking our own FCA register entry: what should a dealer confirm before lenders do?\n\nP Check that the FCA Register identifies the right legal person, current status, activities and limitations, and that the trading names and contact details a lender will see are accurate. If you are an appointed representative, check the principal and appointment as well. Compare the public entry with your actual business and permission documents.\n\nH2 Start with the firm reference number and legal person\n\nP Open the Financial Services Register from the FCA’s own website and search the firm reference number as well as the dealer’s current legal name. The FCA Register guide explains that its record includes firms that are or were authorised. A search result containing an old company or former sole trader does not establish that the business now selling cars has the same permission. Open the full record and check the status and effective dates.\n\nP Compare the legal name and company number with the vehicle invoice, Companies House record where applicable, lender agreement, bank account and disclosure on the dealer website. The trading style on the building may be entirely genuine while the company on a finance proposal is wrong. If the firm recently incorporated, used a previous company’s name or bought a dealership, check the legal history before asking a lender to amend its records.\n\nP Take a dated copy of the relevant public entry and current permission notice for the onboarding file. Treat the copy as a record of the check at that point. Reopen the live source if a pending change later takes effect. The lender onboarding evidence guide explains why a provider may request several additional documents despite finding the firm on the Register.\n\nH2 Read what the firm is allowed to do, including limits\n\nP Check the activities and any limitations or requirements against what staff actually do. A dealer authorised to introduce customers for credit may also take a part exchange with outstanding finance, arrange hire or provide its own credit. The FCA dealer activity matrix and credit broking guide show why the word authorised on the first screen does not answer every scope question. Read the detailed permission and compare it with the transaction proposed.\n\nP For example, a partner asks whether the dealer can help a customer settle finance on a part exchange. A screenshot showing “credit broking” does not establish the scope of any debt adjusting or counselling permission. Review the settlement decision guide and the exact limitation. If the planned activity is missing, consider a variation of permission. A request to correct a spelling or address cannot add a regulated activity.\n\nP If the dealer is an appointed representative, check that the principal shown is the one responsible for the activity in question, that the appointment is effective, and the written agreement permits the proposed work. The FCA’s Register guidance on representatives recommends checking scope with the principal. Compare the introducer and wider AR roles. A firm showing an active insurance appointment does not automatically have a credit appointment with that principal.\n\nH2 Test the entry the way a careful customer or lender would\n\nP Try the name from a current online advert and the shortened brand used in sales emails. Check any listed website, correspondence and complaints contacts, business address and names actually used by the firm. Read the FCA’s trading name guidance. A legitimate trading name is one the firm really uses for its own business; it cannot cover another company’s regulated work. Check whether old details could expose a customer to a clone or lead them to a defunct outlet.\n\nP Look up relevant individual entries when a lender asks who is responsible for management. Identify the exact function, firm and date and distinguish approved senior managers from other directory records. If the listed function holder has left, follow the SMF29 handover guidance rather than leaving the outgoing person named until a replacement starts. The public view is only one part of dealing with the underlying change.\n\nP Test a handoff with a colleague. Give them a real sales disclosure and ask them to identify the authorised person, contact it and explain why the planned proposal fits. If they need the owner to translate several company names or two contradictory contact numbers, resolve the mismatch before sending the onboarding file.\n\nCAPTION MINIMUM CHECKS BEFORE SENDING AN FRN TO A LENDER\n\nTH Check\n\nTH Compare against\n\nTH Legal entity and status\n\nTD Company records, permission notice and effective date.\n\nTH Activities and restrictions\n\nTD The exact finance, hire or settlement work proposed.\n\nTH Trading names and contacts\n\nTD Current adverts, disclosure, website and complaints route.\n\nTH Principal or relevant individuals\n\nTD Written appointments, actual people and effective dates.\n\nH2 What if the entry is old, incomplete or simply wrong?\n\nP Use the FCA’s firm information guidance to identify the correct Connect update or other action for the detail. Keep the submitted change and reference. If the issue concerns a representative, coordinate with the responsible principal. If the FCA has correctly recorded an old limited activity but the dealership now wants to do more, that is a scope change to resolve before carrying on the new work.\n\nP Tell the lender what the discrepancy is, the legal position and what evidence you can supply. A pending change request is not evidence the FCA already approved a new permission. Check the practical first-transaction sequence and hold any affected activity until authority and partner acceptance are in place.\n\nP Use the dealer website checklist to correct matching public disclosures and the ongoing responsibilities guide to assign future checks following a move, ownership change, staff departure or revised appointment. 009’s application assistance can help organise evidence if the discrepancy points to an application the firm needs to make.\n\nH2 Frequently asked questions\n\nH3 Is an FRN proof that all our proposed finance activity is covered?\n\nP No. Check current status, activities, restrictions, legal person and any appointment. The reference identifies the firm and does not describe the whole scope.\n\nH3 Can we use a sister company’s FRN because the same directors run both?\n\nP No. Identify the legal entity actually doing the regulated work and its own valid route.\n\nH3 What if only the trading name is out of date?\n\nP Use the appropriate firm details process, check the name is genuinely used by that authorised firm and retain the update reference.\n\nH3 Can a lender decline us even after the Register details check out?\n\nP Yes. The provider makes a separate commercial onboarding decision and can request evidence beyond regulatory status.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 119,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Checking our own FCA register entry: what should a dealer confirm before lenders do?"
+    ],
+    "opening": "Check that the FCA Register identifies the right legal person, current status, activities and limitations, and that the trading names and contact details a lender will see are accurate. If you are an appointed representative, check the principal and appointment as well. Compare the public entry with your actual business and permission documents.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "What dealers should check on their FCA Register entry",
+    "description": "Verify the dealer’s identity, current status, permitted activities, trading names and any principal before a lender checks the file.",
+    "canonical": [
+      "https://009compliance.com/articles/dealer-fca-register-entry-check"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://register.fca.org.uk/",
+        "anchor": "Financial Services Register",
+        "context": "identity",
+        "host": "register.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/financial-services-register",
+        "anchor": "FCA Register guide",
+        "context": "identity",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-application-previous-trading-name",
+        "anchor": "previous company’s name",
+        "context": "identity",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/documents-to-join-a-lender-panel",
+        "anchor": "lender onboarding evidence guide",
+        "context": "identity",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA dealer activity matrix",
+        "context": "scope",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/credit-broking-permission-motor-dealers",
+        "anchor": "credit broking guide",
+        "context": "scope",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+        "anchor": "settlement decision guide",
+        "context": "scope",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-variation-of-permission",
+        "anchor": "variation of permission",
+        "context": "scope",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/financial-services-register",
+        "anchor": "Register guidance on representatives",
+        "context": "scope",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/introducer-or-full-appointed-representative",
+        "anchor": "introducer and wider AR roles",
+        "context": "scope",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/firm-details/trading-names",
+        "anchor": "trading name guidance",
+        "context": "details",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/replace-smf29-at-a-dealership",
+        "anchor": "SMF29 handover guidance",
+        "context": "details",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/firm-information",
+        "anchor": "FCA’s firm information guidance",
+        "context": "correction",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+        "anchor": "the practical first-transaction sequence",
+        "context": "correction",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "dealer website checklist",
+        "context": "correction",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "anchor": "ongoing responsibilities guide",
+        "context": "correction",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009’s application assistance",
+        "context": "correction",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/articles/documents-to-join-a-lender-panel",
+        "anchor": "Prepare a lender’s onboarding pack",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-variation-of-permission",
+        "anchor": "Add or change regulatory scope",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "anchor": "Keep post-authorisation tasks current",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Is an FRN proof that all our proposed finance activity is covered?",
+        "No. Check current status, activities, restrictions, legal person and any appointment. The reference identifies the firm and does not describe the whole scope."
+      ],
+      [
+        "Can we use a sister company’s FRN because the same directors run both?",
+        "No. Identify the legal entity actually doing the regulated work and its own valid route."
+      ],
+      [
+        "What if only the trading name is out of date?",
+        "Use the appropriate firm details process, check the name is genuinely used by that authorised firm and retain the update reference."
+      ],
+      [
+        "Can a lender decline us even after the Register details check out?",
+        "Yes. The provider makes a separate commercial onboarding decision and can request evidence beyond regulatory status."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 10
+        },
+        "total": 10,
+        "per1000": 9.42
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Checking our own FCA register entry: what should a dealer confirm before lenders do": 1
+        },
+        "total": 1,
+        "per1000": 0.94
+      },
+      "Register": {
+        "matches": {
+          "Register": 7
+        },
+        "total": 7,
+        "per1000": 6.59
+      },
+      "firm reference number": {
+        "matches": {
+          "firm reference number": 2
+        },
+        "total": 2,
+        "per1000": 1.88
+      },
+      "permission": {
+        "matches": {
+          "permission": 8
+        },
+        "total": 8,
+        "per1000": 7.53
+      },
+      "trading name": {
+        "matches": {
+          "trading name": 3
+        },
+        "total": 3,
+        "per1000": 2.82
+      }
+    },
+    "metrics": {
+      "words": 1062,
+      "bodyLinks": 17,
+      "uniqueDestinations": 16,
+      "ownedPracticalHelp": 0,
+      "otherOwned": 11,
+      "external": 6,
+      "relatedGuidesArticles": 10,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "register.fca.org.uk": 1,
+        "www.fca.org.uk": 5,
+        "009compliance.com": 11
+      },
+      "faqs": 4,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "Register",
+      "primary": 7,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Checking our own FCA register entry: what should a dealer confirm before lenders do?",
+    "breadcrumbGroup": "/articles#authorisation"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-application-previous-trading-name",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-application-previous-trading-name",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-variation-of-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-variation-of-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/documents-to-join-a-lender-panel",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/documents-to-join-a-lender-panel",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/introducer-or-full-appointed-representative",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/introducer-or-full-appointed-representative",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/replace-smf29-at-a-dealership",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/replace-smf29-at-a-dealership",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/website-compliance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/website-compliance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://register.fca.org.uk/",
+      "status": 200,
+      "finalURL": "https://register.fca.org.uk/s/",
+      "redirects": [
+        301
+      ],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/financial-services-register",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/financial-services-register",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/firm-details/trading-names",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/firm-details/trading-names",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/firm-information",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/firm-information",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

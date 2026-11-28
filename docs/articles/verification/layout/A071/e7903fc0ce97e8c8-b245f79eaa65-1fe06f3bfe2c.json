@@ -1,0 +1,81 @@
+{
+  "id": "A071",
+  "captured": "2026-11-28T00:05:22.540480+00:00",
+  "contentEvidence": "evidence/A071/e7903fc0ce97e8c8-b245f79eaa65.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Yes.",
+      "technicalSha256": "1fe06f3bfe2c40be6765ef51edaba96625f8f7aa9a66cfdc95b6a2acfc129222",
+      "top": 441,
+      "bottom": 464,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#count",
+          "targets": 1
+        },
+        {
+          "href": "#providers",
+          "targets": 1
+        },
+        {
+          "href": "#example",
+          "targets": 1
+        },
+        {
+          "href": "#ask",
+          "targets": 1
+        },
+        {
+          "href": "#route",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 20,
+      "visibleTables": []
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Yes.",
+      "technicalSha256": "1fe06f3bfe2c40be6765ef51edaba96625f8f7aa9a66cfdc95b6a2acfc129222",
+      "top": 386,
+      "bottom": 406,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#count",
+          "targets": 1
+        },
+        {
+          "href": "#providers",
+          "targets": 1
+        },
+        {
+          "href": "#example",
+          "targets": 1
+        },
+        {
+          "href": "#ask",
+          "targets": 1
+        },
+        {
+          "href": "#route",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 20,
+      "visibleTables": []
+    }
+  ]
+}

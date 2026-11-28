@@ -196,7 +196,7 @@ app.locals.stopBackgroundTasks = async () => { await bookings.stop(); sessionSto
 // Local variables for templates + SEO defaults
 app.use((req, res, next) => {
   res.locals.currentUser = req.session.user;
-  res.locals.sensitivePage = Boolean(req.session.user) || !Object.hasOwn(require('./config/seo-pages.json'),req.path) || /(?:token|code|password|email)/i.test(Object.keys(req.query).join(' '));
+  res.locals.sensitivePage = Boolean(req.session.user) || !Object.hasOwn(require('./utils/public-pages'),req.path) || /(?:token|code|password|email)/i.test(Object.keys(req.query).join(' '));
   if (res.locals.sensitivePage) res.set('Cache-Control','no-store');
   res.locals.success = (req.session.flash?.success ? req.flash('success') : []);
   res.locals.error = (req.session.flash?.error ? req.flash('error') : []);
@@ -291,10 +291,6 @@ if (!BOOKING_URL) {
 // Routes
 
 // Sales-page metadata. Price claims appear only while a price is actually on offer.
-function priceTag() {
-  const c = campaign.state();
-  return c.showPrice ? `£${offer.startPayment} to Get Started, Then £${offer.monthlyPayment}/Month` : 'Book a 15-Minute Call';
-}
 function priceSentence() {
   const c = campaign.state();
   if (!c.showPrice) return 'Book a 15-minute call to discuss current pricing.';
@@ -355,6 +351,12 @@ accounts.mount(app);
 
 // About page
 app.get('/guides', (req, res) => res.render('guides'));
+app.get('/ai-info', (req, res) => res.render('ai_info'));
+const articles = require('./utils/articles');
+app.get(articles.hub, (req, res) => res.render('articles', { articles }));
+for (const article of Object.values(articles.published)) {
+  app.get(article.url, (req, res) => res.render('article', { article, articles }));
+}
 // Guides defined only in config/guide-content.json; utils/seo.js renders them with views/seo_guide.ejs.
 for (const route of ['/fca-authorisation-cost-car-dealers', '/how-to-apply-fca-limited-permission-car-dealers',
   '/fca-application-refused-motor-dealers', '/how-to-offer-car-finance-dealers', '/what-is-ccr007',
@@ -3266,10 +3268,8 @@ app.get('/fca-authorisation-motor-dealers', (req, res) => {
   res.render('fca_authorisation_motor_dealers', {
     salesPage: true,
     inPageMeeting: true,
-    pageTitle: `FCA Authorisation for Motor Dealers | ${priceTag()} | 009 Compliance`,
     pageDescription: `FCA authorisation assistance for motor dealers: application organisation, supporting documents and help with FCA information requests. ${priceSentence()}`,
     robots: 'index,follow',
-    ogTitle: 'FCA authorisation assistance for motor dealers | 009 Compliance',
     ogDescription: `Spread the cost of your FCA authorisation assistance, with reporting and compliance support continuing after approval. ${priceSentence()}`,
     ogType: 'website',
     ogImage: 'https://009compliance.com/images/logo1resized.png',

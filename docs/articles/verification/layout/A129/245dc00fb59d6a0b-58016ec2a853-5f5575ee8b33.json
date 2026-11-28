@@ -1,0 +1,93 @@
+{
+  "id": "A129",
+  "captured": "2026-11-25T20:56:10.184357+00:00",
+  "contentEvidence": "evidence/A129/245dc00fb59d6a0b-58016ec2a853.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Use a zero or other specified response on CCR009 only where it accurately answers the field or the field’s own instructions expressly prescribe it.",
+      "technicalSha256": "5f5575ee8b33008ba000199e2b4e57f6095f74852bf36f23f89b56641b1f6acf",
+      "top": 381,
+      "bottom": 435,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#form",
+          "targets": 1
+        },
+        {
+          "href": "#real-zero",
+          "targets": 1
+        },
+        {
+          "href": "#missing",
+          "targets": 1
+        },
+        {
+          "href": "#sign-off",
+          "targets": 1
+        },
+        {
+          "href": "#handover",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 16,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Use a zero or other specified response on CCR009 only where it accurately answers the field or the field’s own instructions expressly prescribe it.",
+      "technicalSha256": "5f5575ee8b33008ba000199e2b4e57f6095f74852bf36f23f89b56641b1f6acf",
+      "top": 342,
+      "bottom": 472,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#form",
+          "targets": 1
+        },
+        {
+          "href": "#real-zero",
+          "targets": 1
+        },
+        {
+          "href": "#missing",
+          "targets": 1
+        },
+        {
+          "href": "#sign-off",
+          "targets": 1
+        },
+        {
+          "href": "#handover",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 16,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ]
+}

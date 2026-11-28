@@ -1,0 +1,80 @@
+{
+  "group": "authorisation",
+  "title": "Lending our own money to customers: what changes in a dealer's FCA application",
+  "metaTitle": "Lending your own money at a dealership: FCA application",
+  "description": "Identify the dealer as lender, test exemptions, scope the permission and prepare evidence on affordability, funding, servicing and arrears.",
+  "opening": "Keep a third-party lender if your dealership needs the cash to replace stock or has nobody to assess borrowers and service repayments. Consider lending your own money only if you can fund and manage the outstanding agreements. Check the actual agreement for an exemption or the necessary lending permission before offering it.",
+  "sections": [
+    {
+      "id": "who",
+      "title": "Identify the lender and what happens after the sale",
+      "paragraphs": [
+        "Obtain the proposed agreement, sales invoice and customer payment instructions. Who makes the credit available? [Who is named as creditor](/articles/dealer-lender-compliance-responsibilities#stages)? Who receives repayments, decides on arrears and has the right to exercise the lender’s rights? [Article 60B of the Regulated Activities Order](https://www.legislation.gov.uk/uksi/2001/544/article/60B) deals with entering a regulated credit agreement as lender and exercising or having the right to exercise lender rights and duties. It is the agreement and the work that matter, not whether a staff member calls the arrangement “dealer finance”.",
+        "In a normal brokered deal a third-party lender makes a credit decision and enters the agreement. In the model considered here, your company provides the credit. Buying a vehicle using the dealer’s normal stock facility does not itself establish that the dealership is the customer’s lender. Conversely, arranging for a third party to collect monthly payments on the dealership’s behalf does not necessarily move the lending role away from it. Record the contracts and cash flows before allocating permission.",
+        "If two companies are involved, identify each separately. The [dealer group guide](/articles/fca-authorisation-for-dealer-groups) helps map the roles, and the [credit broking guide](/credit-broking-permission-motor-dealers) covers the steps performed by a separate introducer. Put the original provider of credit, the party servicing the account and any buyer of the receivable on separate lines where they differ."
+      ]
+    },
+    {
+      "id": "category",
+      "title": "Which agreement and which permission?",
+      "paragraphs": [
+        "Look first at the [FCA’s instalment exemption criteria](https://www.fca.org.uk/firms/authorisation/apply/exemptions-exclusions) and [dealer interest-free examples](/articles/dealer-interest-free-instalments). Certain supplier-provided fixed-sum agreements with no interest or charge and no more than twelve instalments within twelve months can qualify if the other conditions hold. Hire purchase and conditional sale are outside that particular exemption. If another firm finances the customer’s goods or the financing entity buys them through a pre-arranged model, the July 2026 deferred payment credit changes need attention.",
+        "For regulated lending, the [FCA’s motor dealer guidance](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) gives a narrow limited-permission test. The dealer must supply the vehicles, its lending must always be free of interest and charges, and it must never be hire purchase or conditional sale. Charging interest, charging for the credit, or selling under HP takes a dealer outside that described route. Check the exact permissions against the [FCA lender and hirer application page](https://www.fca.org.uk/firms/authorisation/consumer-credit-lenders-hirers). If an existing firm’s permission is too narrow, use the [variation of permission process](https://www.fca.org.uk/firms/variation-permission) before launching.",
+        "For example, consider two proposals for the same stock-owning dealership. One is a qualifying six-month exempt balance on a cash sale. The other is a two-year interest-bearing credit agreement in the dealership’s name. The second proposal places customer credit risk and ongoing lending work inside the business. It needs its own assessment of regulated scope even though the car, customer and showroom are identical. A longer interest-free proposal needs a third analysis. Length and price can change different parts of the answer. For a proposed Shariah-compliant product, [check who buys and resells the vehicle](/articles/offering-halal-car-finance#two-roles) before describing the dealer as lender."
+      ]
+    },
+    {
+      "id": "fund",
+      "title": "Can the dealership fund the book as well as its stock?",
+      "paragraphs": [
+        "[Build evidence of the dealership’s financial resources](/articles/adequate-resources-small-dealer). Prepare a cash-flow forecast showing money paid for stock, the deposit, monthly repayments, operating costs and a plausible level of delayed or missed payment. Track outstanding balances separately from stock value and from the turnover on vehicle sales. Ask how the business will replace vehicles while cash is tied up and how it will support customers if a staff member leaves. The FCA asks for a regulatory business plan and evidence of financial resources in its [applicant supporting material](https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance).",
+        "As an illustration, four customers each owe £3,600 after their purchases. The business has £14,400 outstanding before considering expected collections or costs. If two customers pay later than budgeted, consider the timing effect on cash available for stock purchases, payroll and customer support. Compare scenarios using the dealership’s own figures. A positive vehicle margin cannot pay tomorrow’s supplier if the cash will arrive over the following year. Keep using an external lender if a delay of that size would interrupt stock buying or if nobody can manage missed payments. Consider lending from the dealership only if there is cash available for both jobs and a competent person can look after customers after the sale. If the figures rule out lending from stock money and you need a new partner, [see how a broker introduction for the dealership works](/motor-finance-for-dealerships#finance-process).",
+        "Write down the decision authority for lending, underwriting exceptions and arrears. If the salesperson is paid to sell the vehicle and also decides whether a customer can afford credit, explain how the firm will [challenge a poor decision](/consumer-duty-motor-dealers#guide-section-3). Include training, sample reviews, escalation and controls on changing an approved rate or term. Compare these operational commitments with [using a direct lender or a broker panel](/articles/finance-broker-panel-or-direct-lenders)."
+      ]
+    },
+    {
+      "id": "customer",
+      "title": "Build the customer process beyond the handover",
+      "paragraphs": [
+        "The [FCA motor dealer application guidance](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) expects a firm offering its own finance to explain why lending is not exempt, how relevant charges represent [fair value](/consumer-duty-motor-dealers#guide-section-1), and how it will meet its creditworthiness obligations. The [FCA creditworthiness rules in CONC 5](https://handbook.fca.org.uk/handbook/conc5) address both the lender’s credit risk and the customer’s ability to make repayments where applicable. Show which information you obtain and how contradictory or incomplete information affects the decision.",
+        "Walk through an ordinary repayment and a missed one. Who contacts the customer, considers financial difficulty, agrees an appropriate response and records why? Read the applicable [arrears and default rules in CONC 7](https://handbook.fca.org.uk/handbook/conc7). Explain the route from a first missed payment to a complaint and when staff must escalate. Have a [specialist review the agreement](/articles/choosing-fca-application-advisers#alternatives), notices and any enforcement or repossession process rather than adapting a third-party lender’s documents.",
+        "Put one complete example in the [dealer application evidence pack](/fca-application-documents-motor-dealers), including information shown before agreement, a lending decision, customer records, a servicing example and a difficult case. Prepare a clear description of third-party providers and how you monitor them. The [Consumer Duty checklist](/consumer-duty-motor-dealers) can help the dealership test the customer’s understanding without implying that a policy file alone proves good outcomes.",
+        "For help organising the administrative parts of an application, check [009’s application assistance](/fca-authorisation-motor-dealers). Obtain specialist legal and regulatory input on lending agreements and policies. The responsibility and decision to lend can outlast the sale and any relationship with a clerical provider."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does using dealership funds always require lending permission?",
+      "answer": "No. A genuinely exempt agreement does not require lending permission for that agreement. Assess the terms and any other activity the dealership carries on."
+    },
+    {
+      "question": "Can our existing credit broker approval cover lending?",
+      "answer": "Broking permission alone does not authorise regulated lending. Check whether the firm also holds the specific lending activity it needs."
+    },
+    {
+      "question": "What if the repayment plan is free but lasts more than twelve months?",
+      "answer": "That fails the duration condition of the common fixed-sum instalment exemption. Assess whether it is regulated and whether the dealership meets the narrower limited-permission lending test."
+    },
+    {
+      "question": "Can a collection company take over all our regulatory responsibility?",
+      "answer": "No. Outsourcing collections alone does not transfer all the dealership’s responsibility. Identify who remains the lender, who exercises its rights and what oversight the dealer must retain."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/dealer-interest-free-instalments",
+      "label": "Test an interest-free instalment proposal"
+    },
+    {
+      "href": "/articles/finance-broker-panel-or-direct-lenders",
+      "label": "Compare using a third-party provider"
+    },
+    {
+      "href": "/fca-application-documents-motor-dealers",
+      "label": "Organise the dealer’s application evidence"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

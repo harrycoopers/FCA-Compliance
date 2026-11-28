@@ -1,0 +1,136 @@
+{
+  "batch": "02",
+  "checked": "2026-11-25",
+  "sources": [
+    {
+      "url": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "date": "15 November 2023",
+      "application": "Checked 25 November 2026. Tables distinguish supplier, non-owner, sourcing service, settling outstanding finance and leasing own vehicles; guidance on permissions, not an approval for an individual firm."
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+      "application": "Current consumer credit broker authorisation route; distinguishes full and limited permission and obligations linked to actual activities."
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/variation-permission",
+      "application": "Existing authorised firms must check their permission covers new regulated activity and obtain any required variation before starting it."
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/ccr007-consumer-credit-data",
+      "application": "Secondary broking tied to goods or non-financial services a firm supplies as its main business, subject to conditions; used for the workshop distinction only."
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1974/39/section/15",
+      "application": "Consumer hire involves bailment of goods for hire to an individual, outside hire purchase, capable of continuing more than three months. Check exemptions separately."
+    }
+  ],
+  "articles": {
+    "sale-or-return-dealer-credit-permission": {
+      "id": "A030",
+      "primary": "sale or return",
+      "question": "We don't own the cars we sell: which FCA permission does a sale-or-return dealer need?",
+      "supporting": {
+        "sale or return": [
+          "sale or return",
+          "sale-or-return"
+        ],
+        "ownership": [
+          "ownership",
+          "owns",
+          "own"
+        ],
+        "full permission": [
+          "full permission"
+        ]
+      }
+    },
+    "vehicle-sourcing-credit-permission": {
+      "id": "A031",
+      "primary": "vehicle sourcing",
+      "question": "Vehicle sourcing or car broking business: can we still apply for limited permission?",
+      "supporting": {
+        "vehicle sourcing": [
+          "vehicle sourcing",
+          "vehicle-sourcing"
+        ],
+        "sourcing fee": [
+          "sourcing fee",
+          "sourcing fees"
+        ],
+        "revenue": [
+          "revenue"
+        ]
+      }
+    },
+    "broking-personal-loans-alongside-hp-pcp": {
+      "id": "A032",
+      "primary": "personal loan",
+      "question": "We introduce customers to personal loans as well as HP and PCP: does that mean full permission?",
+      "supporting": {
+        "personal loan": [
+          "personal loan",
+          "personal loans"
+        ],
+        "HP": [
+          "HP"
+        ],
+        "PCP": [
+          "PCP"
+        ]
+      }
+    },
+    "part-exchange-settlement-permissions": {
+      "id": "A033",
+      "primary": "settlement",
+      "question": "Settling finance on part exchanges: do we need debt adjusting and debt counselling permission?",
+      "supporting": {
+        "settlement": [
+          "settlement",
+          "settlements"
+        ],
+        "debt adjusting": [
+          "debt adjusting"
+        ],
+        "debt counselling": [
+          "debt counselling"
+        ]
+      }
+    },
+    "finance-for-repairs-and-servicing": {
+      "id": "A034",
+      "primary": "repair",
+      "question": "Offering finance on servicing, repairs or tyres: does it change our dealership's FCA permission?",
+      "supporting": {
+        "repair": [
+          "repair",
+          "repairs"
+        ],
+        "workshop": [
+          "workshop",
+          "workshops"
+        ],
+        "credit broking": [
+          "credit broking"
+        ]
+      }
+    },
+    "long-term-dealer-consumer-hire": {
+      "id": "A037",
+      "primary": "consumer hire",
+      "question": "Hiring or leasing our own vehicles for more than three months: adding consumer hire to the application",
+      "supporting": {
+        "consumer hire": [
+          "consumer hire"
+        ],
+        "hire agreement": [
+          "hire agreement",
+          "hire agreements"
+        ],
+        "three months": [
+          "three months",
+          "3 months"
+        ]
+      }
+    }
+  }
+}

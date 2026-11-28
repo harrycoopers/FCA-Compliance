@@ -1,0 +1,74 @@
+{
+  "group": "authorisation",
+  "title": "Hiring or leasing our own vehicles for more than three months: adding consumer hire to the application",
+  "metaTitle": "Hiring Out Dealer-Owned Vehicles: Consumer Hire Permission",
+  "description": "Check the length, parties and terms of a vehicle hire agreement before introducing long-term rental or leasing at your dealership.",
+  "opening": "If you hire your own vehicles to individuals under agreements capable of lasting more than three months, check for consumer hire permission before offering the arrangement. The FCA identifies limited-permission consumer hire as the likely activity for an own-stock motor dealer unless it holds full permission for another activity. Introducing a customer to another owner is a different role.",
+  "sections": [
+    {
+      "id": "agreement",
+      "title": "Look at how long the agreement can run",
+      "paragraphs": [
+        "Read the duration and renewal clauses together. [Section 15 of the Consumer Credit Act 1974](https://www.legislation.gov.uk/ukpga/1974/39/section/15) defines consumer hire by reference to hiring goods to an individual under an agreement capable of continuing for more than three months. It excludes hire purchase from that definition. Whether a particular agreement is regulated also depends on the relevant statutory provisions and exemptions.",
+        "Do not classify an agreement simply by counting how long the last customer kept the car. A short starting period and an option to continue may give a different result from a genuinely fixed short hire. A fixed period described as three months deserves a different analysis from “three months or more” if continued hire is possible. Where staff routinely extend agreements, show the written terms and the actual extension process to a qualified reviewer.",
+        "Identify whether the customer ever obtains ownership and on what terms. A rental label on the website is not enough to classify an agreement containing an option or obligation to buy. Keep the signed form, the [end-of-term options](/articles/ccr009-product-classification#matrix) and an explanation of charges in the review file."
+      ]
+    },
+    {
+      "id": "parties",
+      "title": "Are you the owner or introducing the hirer?",
+      "paragraphs": [
+        "Draw the contractual chain. Your dealership might own the vehicle, receive payments and hire it to the customer. Alternatively, it might simply [introduce the customer to a leasing company](/articles/adding-personal-contract-hire) which owns and hires the vehicle. In the first case check the activities of the owner. In the second, assess the introduction and the broking permission needed for that role.",
+        "The [FCA’s motor dealer permissions guide](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) expressly lists the hire or lease of vehicles a dealer owns for periods longer than three months. It identifies limited-permission consumer hire for that example unless the firm holds full permission for another activity. The guide to [dealer limited permission](/limited-permission-fca-authorisation-motor-dealers) helps you prepare questions where your business is already authorised for another activity.",
+        "If [a separate company in the group owns the vehicle](/articles/fca-authorisation-for-dealer-groups), repeat the exercise using the legal names on the invoice and hire agreement. One company collecting money on behalf of another can obscure the relationship in the bank records. Check which firm actually makes the agreement and which one introduces the customer. A single dealership website might be describing more than one regulated role."
+      ]
+    },
+    {
+      "id": "example",
+      "title": "Example: extending a courtesy-car arrangement",
+      "paragraphs": [
+        "Suppose a workshop wants to let a customer keep a vehicle while specialist parts are delayed. An ordinary short courtesy arrangement is the wrong starting point for assuming a paid rolling hire is covered. Obtain the actual proposed contract, hire price, maximum duration, renewal mechanism and use of the vehicle. Establish whether the customer is an individual and whether an applicable exemption can be evidenced.",
+        "Now compare this with a proposal to place several vehicles on longer contracts for consumers. Who checks applications? Who holds title? Who collects payments, handles early termination or recovers the vehicle? Who deals with a disputed charge or a request for help? Work through a routine handover and an early return. The answers help distinguish a new activity from a small change to an existing sales process. For a mixed leisure forecourt, [compare a dealer-owned motorhome with a caravan sold on consignment](/articles/caravan-motorhome-finance-authorisation#sample) before using the same hire or broking script.",
+        "For a commercial van customer, identify the contracting party and purpose of the agreement rather than assuming that a van is always outside regulation. The [guide to finance for vans and commercial vehicles](/van-commercial-vehicle-dealers-fca-permissions) is a starting point for that enquiry. Seek specialist advice about the actual agreement and any proposed exemption."
+      ]
+    },
+    {
+      "id": "prepare",
+      "title": "Before marketing long-term hire",
+      "paragraphs": [
+        "Check the dealership’s own [register entry](/articles/dealer-fca-register-entry-check#identity) and the exact activities and limitations in its permission. An existing permission for credit broking does not by itself identify consumer hire as an owner activity. The FCA’s [variation guidance](https://www.fca.org.uk/firms/variation-permission) explains how to apply to change an existing permission. Confirm the required position before entering into a regulated agreement. Use the [variation-of-permission evidence list](/articles/dealer-variation-of-permission) if the firm proposes a new owner activity.",
+        "Prepare the new terms, sample customer explanation, staff responsibilities and the procedure for handling an early return. Add them to your [application evidence list](/fca-application-documents-motor-dealers). If [009’s application assistance](/fca-authorisation-motor-dealers) is helping to collect the material, identify the separate legal questions for your adviser and confirm who will approve the version used by staff. The final decision should be based on the actual business and contracts. A [document tracker](/downloads/fca-application-document-tracker.xlsx) can record the owner agreement and the specimen early-return communication separately, so a finance introduction script is not mistaken for the firm’s own hire terms."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What if most customers return the car within a month?",
+      "answer": "Check what the agreement is capable of allowing, including continuation and extension provisions. Typical return dates alone do not settle the statutory definition."
+    },
+    {
+      "question": "Does credit broking permission cover the dealership as owner?",
+      "answer": "Do a separate check for consumer hire. Introducing a customer to another firm and entering into a hire agreement as owner are different roles."
+    },
+    {
+      "question": "Does a van used for work automatically fall outside consumer hire rules?",
+      "answer": "No. Establish who the hirer is, the agreement terms and whether a specific exemption applies. Ask for advice if the legal basis is unclear."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/limited-permission-fca-authorisation-motor-dealers",
+      "label": "Limited permission and dealership activities"
+    },
+    {
+      "href": "/van-commercial-vehicle-dealers-fca-permissions",
+      "label": "Commercial vehicle finance and permission"
+    },
+    {
+      "href": "/fca-application-documents-motor-dealers",
+      "label": "Preparing the dealer application evidence"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

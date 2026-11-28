@@ -1,0 +1,85 @@
+{
+  "id": "A045",
+  "captured": "2026-11-25T19:26:49.771373+00:00",
+  "contentEvidence": "evidence/A045/e3ec4e1d2a542557-711dcbb68853.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "A new dealership applying for authorisation uses Standard Connect.",
+      "technicalSha256": "64107a9ba2b84a8cd4441869c601956284eb601bad7fe15a350ecbf7306001c6",
+      "top": 441,
+      "bottom": 464,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#account",
+          "targets": 1
+        },
+        {
+          "href": "#permissions",
+          "targets": 1
+        },
+        {
+          "href": "#stuck",
+          "targets": 1
+        },
+        {
+          "href": "#receipt",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 16,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "A new dealership applying for authorisation uses Standard Connect.",
+      "technicalSha256": "64107a9ba2b84a8cd4441869c601956284eb601bad7fe15a350ecbf7306001c6",
+      "top": 429,
+      "bottom": 504,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#account",
+          "targets": 1
+        },
+        {
+          "href": "#permissions",
+          "targets": 1
+        },
+        {
+          "href": "#stuck",
+          "targets": 1
+        },
+        {
+          "href": "#receipt",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 16,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ]
+}

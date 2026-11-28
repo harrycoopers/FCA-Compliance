@@ -1,0 +1,105 @@
+{
+  "group": "finance",
+  "title": "A lender paused lending to dealers: building a back-up finance panel",
+  "metaTitle": "How to build a back-up lender panel for your dealership",
+  "description": "Protect live finance applications during a lender pause and test whether a second panel actually covers your vehicles, customers and handover needs.",
+  "opening": "Use an existing route for cases the paused lender confirms it will honour. For new enquiries, add a back-up only if it reaches an active lender that covers the gap. If two brokers would send the same vehicles to the same paused funder, keep customers informed and wait or look for a genuinely separate route.",
+  "sections": [
+    {
+      "id": "affected",
+      "title": "Which customers need a call today?",
+      "paragraphs": [
+        "Obtain the funding partner’s written instruction. A pause might affect new dealer applications, new customer proposals, particular products, new documents on approved proposals, or all payouts. Ask for the effective date and time, pipeline contact, existing-offer expiry, outstanding-document treatment and arrangements for complaints. The lender’s exact words matter more than a rumour about another forecourt.",
+        "Download the current live-proposal list and allocate every entry to an owner. Record agreement stage, any customer decision already made, booked collection, vehicle deposit, finance conditions and next update. Ask each partner to confirm which cases remain valid. A finance acceptance, signed documents and cleared payment are different events. The [dealer guide to lender payout timing](/articles/dealer-finance-payout-timing) explains why each needs its own check.",
+        "If an approved proposal is still being honoured, tell the customer what remains to happen and when you will call back. If the status is unresolved, describe the uncertainty. Keep finance, vehicle reservation and any cash purchase discussion separate. A customer should be able to decide whether to consider another route once the original offer and any new expectations have been explained. For detailed changeover handling, use the [live-deal register when switching a finance broker](/articles/switch-finance-broker-live-deals)."
+      ]
+    },
+    {
+      "id": "gap",
+      "title": "Would a second broker actually provide another lending route?",
+      "paragraphs": [
+        "List completed, declined and abandoned enquiries from a recent period, with the vehicles, credit amounts, products and lenders actually involved. An introduction to a broker and a funded agreement with a lender are different rows in this exercise. Ask a prospective broker which lender it could approach for the example, whether that lender is currently open to this dealership, and what happens if an application is already at the same lender through another firm. Avoid giving identifying customer information for a hypothetical eligibility discussion.",
+        "Ask which lender panel each broker can actually access for the stock and customers in your sample. Draw the supply chain for each route. Two broker names connected to the same sole lender for a vehicle type leave a single point of failure. Conversely, one direct lender for a mainstream product and a broker with a separately available specialist route may address materially different needs. The [broker panel versus direct agreement comparison](/articles/finance-broker-panel-or-direct-lenders) explains the different staffing burden. Use the [broker selection questions](/articles/selecting-a-dealer-finance-broker) to verify the new partner can support the gap regularly, including when its account manager is away.",
+        "Ask about vehicle age at agreement end, mileage, commercial vehicle or leisure use, product and amount bands, customer circumstances, evidence requirements and how policy changes reach the dealership. These checks are questions for the provider. Its acceptance of one previous customer does not establish eligibility for another. Where the gap concerns a particular type of buyer, read the [specialist finance referral process](/articles/dealer-specialist-finance-poor-credit) before describing the option at the desk. For a forecourt that also sells motorhomes, [check the leisure-vehicle ownership and finance arrangements](/articles/caravan-motorhome-finance-authorisation) before presenting that stock to a replacement panel."
+      ],
+      "table": {
+        "caption": "Illustrative coverage check before applying",
+        "columns": [
+          "Observed interruption",
+          "Question to test",
+          "Evidence to keep"
+        ],
+        "rows": [
+          [
+            "One lender paused new business; approved cases remain open",
+            "Does each signed or approved case have a valid way to complete?",
+            "Written exceptions, proposal references and end dates"
+          ],
+          [
+            "Two broker panels name the same funder for [older vans](/van-commercial-vehicle-dealers-fca-permissions#van-finance-providers)",
+            "Is a different lender currently open to our vehicle and business model?",
+            "Named current route and [sample vehicle criteria](/articles/selecting-a-dealer-finance-broker#coverage)"
+          ],
+          [
+            "The alternative accepts proposals but requires [new dealer onboarding](/articles/documents-to-join-a-lender-panel#warehouse)",
+            "Who authorises go-live and when can staff use the portal?",
+            "Signed terms, activation notice, training and test results"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "readiness",
+      "title": "What must the alternative lender or broker check?",
+      "paragraphs": [
+        "Ask for the current onboarding pack, the authorised [contracting entity](/articles/dealer-broker-and-lender-agreement-checklist#parties), stock and forecourt criteria, permitted sales channels, references and complaint-routing expectations. Providers can run different checks. [AutoMoney Trust’s published partner process](https://www.automoneytrust.co.uk/apply-centre/partner-with-automoney-trust/) and [Marsh Finance’s published onboarding stages](https://www.marshfinance.com/partner-faq-hub) illustrate why an enquiry form is only the start. Prepare the [usual dealer onboarding evidence](/articles/documents-to-join-a-lender-panel) and identify what this particular provider still needs. If the dealership [previously lost panel access](/articles/previous-lender-panel-removal), disclose the facts requested and record its response. Check how the new provider will review actual sales after onboarding. The [lender audit preparation guide](/articles/dealer-lender-compliance-audit) sets out the evidence a dealer can retain from the first case.",
+        "Read existing terms on first refusal, exclusivity, duplicate proposals, exit, returned commissions and data. Check whether an application rejected by one partner can be introduced elsewhere, and by whom. The [first-refusal clause guide](/articles/dealer-first-refusal-lender-clause) gives examples of questions to take to the partner. If contract terms are ambiguous or a pause may involve a breach, obtain specialist advice before assuming the agreement has ended.",
+        "Test a representative scenario in the manner the lender permits. Do not send a real individual to multiple lenders purely to see which one will accept. Confirm who explains the product, collects information, provides the relevant [commission explanation](/articles/dealer-lender-commission-disclosure#audit), sends the documents and deals with a decline. Verify any additional credit-search consequences with the proposed provider and explain the customer’s actual next step. [The dealer and lender responsibility map](/articles/dealer-lender-compliance-responsibilities) helps assign these tasks.",
+        "Update advertising, software and the sales script before the route takes a live enquiry. A funded tool may include only the paused panel. The [quoting software comparison](/articles/dealer-funded-or-lender-funded-quoting) shows which questions to ask about another lender’s products. Use the [FCA’s dealer-specific commission communication guidance](https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission) to review what the new relationship means for customers and how staff can explain it."
+      ]
+    },
+    {
+      "id": "worked",
+      "title": "Worked example: eight open proposals on Friday afternoon",
+      "paragraphs": [
+        "Suppose a lender confirms it will stop accepting new proposals at noon, continue two named signed cases and review remaining pipeline individually. There are eight open records. Two match the confirmation. Three customers hold conditional approvals; two gave information but staff have not sent it; one lender decline remains on the desk. Put all eight into the register, with customer and lender references kept in the dealership’s authorised system.",
+        "The two confirmed cases can progress only on the lender’s stated terms. For the three conditional approvals, ask for individual instructions and avoid booking collection against an unanswered email. Call the two people whose details have not left the dealership before offering an alternative. For the declined case, understand the original response and ask whether another appropriate route genuinely exists. Staff should be able to say what has or has not been sent without guessing from a portal colour.",
+        "At close of business the dealer may have two cases continuing, three awaiting a lender instruction and three awaiting a customer decision. These figures describe the illustration; moving every name straight to a different portal would conceal those distinctions. On Monday the owner reviews outstanding replies, any new funding dates, customer decisions and whether the contingency contact actually answered. [Motor finance for dealerships](/motor-finance-for-dealerships) explains 009’s introduction service if the business wants to explore an additional route and compare its scope with direct onboarding. Bring the paused lender’s written instructions to a [broker-support call about replacement capacity](/contact?topic=finance#book-meeting). Keep individual customer details out of the booking form."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do we need a minimum number of lenders?",
+      "answer": "There is no universal number that makes a back-up panel effective. Identify the missing coverage and whether a genuinely separate available route can support it with the staff you have."
+    },
+    {
+      "question": "Can we transfer all applications to the new partner?",
+      "answer": "Only consider a new submission after checking the existing case, contract, customer instructions and the new provider’s process. A second application can duplicate an existing proposal or trigger another check."
+    },
+    {
+      "question": "Does a lender pause cancel existing finance approvals?",
+      "answer": "The lender’s written instructions and the terms of each approval decide its status. Confirm the individual case before arranging collection or discarding the existing route."
+    },
+    {
+      "question": "Can a small dealer keep a back-up lender without sending regular deals?",
+      "answer": "That depends on the provider’s continuing dealer criteria and signed terms. Ask how it monitors dormant accounts, how reactivation works and whether low activity changes access."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/finance-broker-panel-or-direct-lenders",
+      "label": "Compare a broker panel with direct lenders"
+    },
+    {
+      "href": "/articles/documents-to-join-a-lender-panel",
+      "label": "Prepare dealer panel onboarding records"
+    },
+    {
+      "href": "/articles/switch-finance-broker-live-deals",
+      "label": "Protect open proposals during a broker switch"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

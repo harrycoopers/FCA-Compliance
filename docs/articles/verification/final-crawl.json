@@ -1,0 +1,32 @@
+{
+  "checked_utc": "2026-11-25T20:41:11.145114+00:00",
+  "base": "http://127.0.0.1:4187",
+  "sitemap_urls": 160,
+  "registered_articles": 119,
+  "public_pages_checked": 160,
+  "utility_routes": [
+    "/login",
+    "/register",
+    "/forgot-password",
+    "/verify-email-notice"
+  ],
+  "unpublished_urls_checked": [
+    "/articles/benchmark-dealer-finance-penetration"
+  ],
+  "robots_agents_checked": [
+    "Googlebot",
+    "bingbot",
+    "*"
+  ],
+  "internal_link_placements": 19699,
+  "unique_destinations_including_fragments": 1175,
+  "redirected_targets": {
+    "/verify-email-notice": "/login"
+  },
+  "missing_sitemap": [],
+  "unexpected_sitemap": [],
+  "duplicate_sitemap": [],
+  "links_into_articles_from_outside": [],
+  "articles_missing_from_hub": [],
+  "failures": []
+}

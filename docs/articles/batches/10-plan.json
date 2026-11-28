@@ -1,0 +1,185 @@
+{
+  "batch": "10",
+  "checked": "2026-11-25",
+  "sources": [
+    {
+      "url": "https://www.fca.org.uk/firms/senior-managers-certification-regime/categorisation-solo-regulated-firms",
+      "application": "Solo-regulated firm classifications and sole trader exception",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/senior-management-functions/prepare-apply",
+      "application": "Application preparation including checks and cover",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/senior-management-functions/how-apply",
+      "application": "Application form, Statement of Responsibilities",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/sup10c/sup10cs38",
+      "application": "SUP 10C.3A temporary and unforeseen replacement, effective 24 Apr 2026",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/sup10c/sup10cs14",
+      "application": "Changes to manager and cessation notifications",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2000/8/section/19",
+      "application": "General prohibition applies to each person",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2000/8/schedule/6",
+      "application": "Thresholds including location; UK/insurance cases",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/cond2/cond2s2",
+      "application": "Head office facts and effective direction",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2000/8/schedule/6A",
+      "application": "Annulment following specified Schedule 6A procedure",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/firm-details/trading-names",
+      "application": "Trading names, genuine use and registration updated 30 June 2026",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.gov.uk/guidance/director-information-hub-restrictions-on-reusing-an-insolvent-company-name",
+      "application": "Insolvent predecessor conditional name restrictions",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/principals-appointed-representatives/become",
+      "application": "Separate principal appointment and legal person",
+      "date": "Reviewed 25 November 2026"
+    }
+  ],
+  "articles": {
+    "replace-smf29-at-a-dealership": {
+      "id": "A018",
+      "primary": "SMF29",
+      "question": "Our approved person is leaving: how do we replace the SMF29 holder without putting our permission at risk?",
+      "supporting": {
+        "SMF29": [
+          "SMF29"
+        ],
+        "approved person": [
+          "approved person"
+        ],
+        "12-week rule": [
+          "12-week rule"
+        ],
+        "senior manager": [
+          "senior manager"
+        ],
+        "FCA": [
+          "FCA"
+        ]
+      }
+    },
+    "fca-authorisation-for-dealer-groups": {
+      "id": "A025",
+      "primary": "dealer group",
+      "question": "One FCA authorisation or several? Applying for a dealer group with more than one company",
+      "supporting": {
+        "dealer group": [
+          "dealer group"
+        ],
+        "group company": [
+          "group company"
+        ],
+        "legal entity": [
+          "legal entity"
+        ],
+        "FCA authorisation": [
+          "FCA authorisation"
+        ]
+      }
+    },
+    "separate-dealership-finance-and-insurance-company": {
+      "id": "A026",
+      "primary": "separate company",
+      "question": "Should finance and insurance sit in a separate company? Structuring a dealership for FCA authorisation",
+      "supporting": {
+        "separate company": [
+          "separate company"
+        ],
+        "credit broking": [
+          "credit broking"
+        ],
+        "insurance distribution": [
+          "insurance distribution"
+        ],
+        "FCA authorisation": [
+          "FCA authorisation"
+        ]
+      }
+    },
+    "dealer-application-previous-trading-name": {
+      "id": "A027",
+      "primary": "trading name",
+      "question": "Trading under a name a previous company used: why it can derail an FCA application",
+      "supporting": {
+        "trading name": [
+          "trading name"
+        ],
+        "company name": [
+          "company name"
+        ],
+        "FCA Register": [
+          "FCA Register"
+        ],
+        "previous company": [
+          "previous company"
+        ]
+      }
+    },
+    "reapplying-after-missed-returns": {
+      "id": "A028",
+      "primary": "permission",
+      "question": "Our previous firm lost its FCA permission over missed returns: can we apply again?",
+      "supporting": {
+        "permission": [
+          "permission"
+        ],
+        "missed returns": [
+          "missed returns"
+        ],
+        "annulment": [
+          "annulment"
+        ],
+        "application": [
+          "application"
+        ]
+      }
+    },
+    "overseas-director-uk-dealer-fca-application": {
+      "id": "A029",
+      "primary": "head office",
+      "question": "Director based overseas: can our dealership still meet the FCA's UK location conditions?",
+      "supporting": {
+        "head office": [
+          "head office"
+        ],
+        "registered office": [
+          "registered office"
+        ],
+        "overseas director": [
+          "overseas director"
+        ],
+        "UK": [
+          "UK"
+        ]
+      }
+    }
+  }
+}

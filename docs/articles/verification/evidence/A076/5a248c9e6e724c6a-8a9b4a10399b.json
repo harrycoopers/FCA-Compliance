@@ -1,0 +1,763 @@
+{
+  "stableID": "A076",
+  "captured": "2026-11-25T18:41:12.207062+00:00",
+  "route": "/van-commercial-vehicle-dealers-fca-permissions",
+  "sourceSha256": "5a248c9e6e724c6afcc7b56454ac6a3f1f2d98250974ef3d8c0d7a5d8058c74f",
+  "renderedSha256": "8a9b4a10399b0fed1542abf844a7f988f954d28b91ad094e5a4bc89d4e4fdbbe",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 70,
+  "status": 200,
+  "checks": {
+    "links": [
+      {
+        "href": "https://009compliance.com/do-motor-dealers-need-fca-authorisation",
+        "anchor": "Do Car Dealers Need FCA Authorisation to Offer Finance?",
+        "context": "opening",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/ukpga/1974/39/section/189",
+        "anchor": "legislation.gov.uk: Consumer Credit Act 1974 s.189: definitions",
+        "context": "guide-section-1",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/uksi/2001/544/article/60L",
+        "anchor": "legislation.gov.uk: Regulated Activities Order art. 60L: relevant recipient of credit",
+        "context": "guide-section-1",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/uksi/2001/544/article/60B",
+        "anchor": "legislation.gov.uk: Regulated Activities Order art. 60B: regulated credit agreements",
+        "context": "guide-section-1",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/uksi/2001/544/article/60C",
+        "anchor": "legislation.gov.uk: Regulated Activities Order art. 60C: exempt credit agreements",
+        "context": "guide-section-2",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/perg2/perg2s7",
+        "anchor": "FCA Handbook: PERG 2.7: exempt agreements and business purposes",
+        "context": "guide-section-2",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/uksi/2001/544/article/60O",
+        "anchor": "legislation.gov.uk: Regulated Activities Order art. 60O: exempt consumer hire",
+        "context": "guide-section-2",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/credit-broking-permission-motor-dealers",
+        "anchor": "Read the credit broking permission guide",
+        "context": "guide-section-3",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/uksi/2001/544/article/36A",
+        "anchor": "legislation.gov.uk: Regulated Activities Order art. 36A: credit broking",
+        "context": "guide-section-3",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/conc4/conc4s5",
+        "anchor": "FCA Handbook: CONC 4.5: commissions",
+        "context": "guide-section-3",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/do-motor-dealers-need-fca-authorisation",
+        "anchor": "Check whether you need authorisation",
+        "context": "guide-section-4",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "anchor": "Compare limited and full permission",
+        "context": "guide-section-4",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/perg2/perg2s7",
+        "anchor": "FCA Handbook: PERG 2.7: exempt agreements and business purposes",
+        "context": "guide-section-4",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA: permissions and applications for motor dealers",
+        "context": "guide-section-4",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/uksi/2001/544/article/60C",
+        "anchor": "legislation.gov.uk: Regulated Activities Order art. 60C: exempt credit agreements",
+        "context": "guide-section-5",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/uksi/2001/544/article/36A",
+        "anchor": "legislation.gov.uk: Regulated Activities Order art. 36A: credit broking",
+        "context": "guide-section-5",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/ukpga/1974/39/section/189",
+        "anchor": "legislation.gov.uk: Consumer Credit Act 1974 s.189: definitions",
+        "context": "guide-section-5",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/motor-finance-for-dealerships",
+        "anchor": "How 009’s dealership finance introduction service works",
+        "context": "van-finance-providers",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://www.ford.co.uk/content/dam/guxeu/uk/documents/brochures/commercial-vehicle-finance/BTO-Ford_Credit_CVF.pdf",
+        "anchor": "Ford: commercial vehicle finance guide and customer types",
+        "context": "van-finance-providers",
+        "host": "www.ford.co.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.meridian-finance.co.uk/commercial-vehicle-finance",
+        "anchor": "Meridian Finance: commercial vehicle finance for different borrower types",
+        "context": "van-finance-providers",
+        "host": "www.meridian-finance.co.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/uksi/2001/544/article/60C",
+        "anchor": "legislation.gov.uk: Regulated Activities Order art. 60C: exempt credit agreements",
+        "context": "van-finance-providers",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/uksi/2001/544/article/36A",
+        "anchor": "legislation.gov.uk: Regulated Activities Order art. 36A: credit broking",
+        "context": "van-finance-providers",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/ukpga/1974/39/section/189",
+        "anchor": "legislation.gov.uk: Consumer Credit Act 1974 s.189: definitions",
+        "context": "guide-sources",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/uksi/2001/544/article/60L",
+        "anchor": "legislation.gov.uk: Regulated Activities Order art. 60L: relevant recipient of credit",
+        "context": "guide-sources",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/uksi/2001/544/article/60B",
+        "anchor": "legislation.gov.uk: Regulated Activities Order art. 60B: regulated credit agreements",
+        "context": "guide-sources",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/uksi/2001/544/article/60C",
+        "anchor": "legislation.gov.uk: Regulated Activities Order art. 60C: exempt credit agreements",
+        "context": "guide-sources",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/perg2/perg2s7",
+        "anchor": "FCA Handbook: PERG 2.7: exempt agreements and business purposes",
+        "context": "guide-sources",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/uksi/2001/544/article/60O",
+        "anchor": "legislation.gov.uk: Regulated Activities Order art. 60O: exempt consumer hire",
+        "context": "guide-sources",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/uksi/2001/544/article/36A",
+        "anchor": "legislation.gov.uk: Regulated Activities Order art. 36A: credit broking",
+        "context": "guide-sources",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/conc4/conc4s5",
+        "anchor": "FCA Handbook: CONC 4.5: commissions",
+        "context": "guide-sources",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA: permissions and applications for motor dealers",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.ford.co.uk/content/dam/guxeu/uk/documents/brochures/commercial-vehicle-finance/BTO-Ford_Credit_CVF.pdf",
+        "anchor": "Ford: commercial vehicle finance guide and customer types",
+        "context": "guide-sources",
+        "host": "www.ford.co.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.meridian-finance.co.uk/commercial-vehicle-finance",
+        "anchor": "Meridian Finance: commercial vehicle finance for different borrower types",
+        "context": "guide-sources",
+        "host": "www.meridian-finance.co.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/do-motor-dealers-need-fca-authorisation",
+        "anchor": "Do Car Dealers Need FCA Authorisation to Offer Finance?",
+        "context": "opening"
+      },
+      {
+        "href": "https://009compliance.com/credit-broking-permission-motor-dealers",
+        "anchor": "Credit Broking Permission for Car and Motor Dealers",
+        "context": "opening"
+      },
+      {
+        "href": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "anchor": "Limited Permission FCA Authorisation for Motor Dealers",
+        "context": "opening"
+      }
+    ],
+    "faqs": [
+      [
+        "Do van dealers need FCA authorisation if they only sell to businesses?",
+        "It depends on the businesses. Sole traders, partnerships of two or three partners (not all of them companies) and some unincorporated bodies are covered by consumer credit rules; limited companies are not."
+      ],
+      [
+        "Is van finance for business use always exempt?",
+        "No. The business exemption covers credit over £25,000 used wholly or predominantly for business. Below £25,000, the business exemption applies only to green deal plans."
+      ],
+      [
+        "If the finance agreement is exempt, do we still need credit broking permission?",
+        "Possibly. Introducing an individual or relevant recipient of credit to an agreement that would be regulated but for the business exemption is still credit broking."
+      ]
+    ],
+    "h1": [
+      "Do Van and Commercial Vehicle Dealers Need FCA Permission?"
+    ],
+    "byline": "By 009 Compliance",
+    "opening": "Often, yes. Finance for a sole trader, a partnership of two or three partners (not all of them companies) or another unincorporated body can still be regulated consumer credit, so introducing those customers to finance needs FCA credit broking permission. Finance for a limited company is outside these rules, and some business agreements over £25,000 are exempt, although introducing them can still be credit broking. For either borrower, check a manufacturer finance house or a specialist commercial broker against the actual vehicle, customer and agreement.",
+    "date": "2026-11-25",
+    "title": "Van Dealers: When Business Finance Needs the FCA",
+    "description": "Selling vans to sole traders or small partnerships? Finance up to £25,000 is often still regulated. See which customers count and the permission you need.",
+    "canonical": [
+      "https://009compliance.com/van-commercial-vehicle-dealers-fca-permissions"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "currentBreadcrumb": "Do Van and Commercial Vehicle Dealers Need FCA Permission?",
+    "breadcrumbGroup": null,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://009compliance.com/#organization",
+        "name": "009 Compliance",
+        "legalName": "009 Compliance Ltd",
+        "url": "https://009compliance.com",
+        "logo": "https://009compliance.com/images/logo1resized.png",
+        "description": "Administrative assistance for UK motor dealers with FCA authorisation, regulatory reporting and ongoing compliance.",
+        "foundingDate": "2025-12-15",
+        "areaServed": {
+          "@type": "Country",
+          "name": "GB"
+        },
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "Companies House company number",
+          "value": "16910484"
+        },
+        "sameAs": [
+          "https://find-and-update.company-information.service.gov.uk/company/16910484"
+        ],
+        "email": "info@009compliance.com",
+        "telephone": "03300432377",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Hilton Jones Hollinwood Business Centre, Albert Street",
+          "addressLocality": "Oldham",
+          "postalCode": "OL8 3QL",
+          "addressCountry": "GB"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "@id": "https://009compliance.com/van-commercial-vehicle-dealers-fca-permissions#article",
+        "headline": "Do Van and Commercial Vehicle Dealers Need FCA Permission?",
+        "description": "Selling vans to sole traders or small partnerships? Finance up to £25,000 is often still regulated. See which customers count and the permission you need.",
+        "author": {
+          "@type": "Organization",
+          "@id": "https://009compliance.com/#organization",
+          "name": "009 Compliance"
+        },
+        "image": "https://009compliance.com/images/logo1resized.png",
+        "datePublished": "2026-11-21",
+        "dateModified": "2026-11-25",
+        "mainEntityOfPage": {
+          "@id": "https://009compliance.com/van-commercial-vehicle-dealers-fca-permissions#webpage"
+        },
+        "inLanguage": "en-GB",
+        "publisher": {
+          "@id": "https://009compliance.com/#organization"
+        },
+        "citation": [
+          "https://www.legislation.gov.uk/ukpga/1974/39/section/189",
+          "https://www.legislation.gov.uk/uksi/2001/544/article/60L",
+          "https://www.legislation.gov.uk/uksi/2001/544/article/60B",
+          "https://www.legislation.gov.uk/uksi/2001/544/article/60C",
+          "https://handbook.fca.org.uk/handbook/perg2/perg2s7",
+          "https://www.legislation.gov.uk/uksi/2001/544/article/60O",
+          "https://www.legislation.gov.uk/uksi/2001/544/article/36A",
+          "https://handbook.fca.org.uk/handbook/conc4/conc4s5",
+          "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+          "https://www.ford.co.uk/content/dam/guxeu/uk/documents/brochures/commercial-vehicle-finance/BTO-Ford_Credit_CVF.pdf",
+          "https://www.meridian-finance.co.uk/commercial-vehicle-finance"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do van dealers need FCA authorisation if they only sell to businesses?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on the businesses. Sole traders, partnerships of two or three partners (not all of them companies) and some unincorporated bodies are covered by consumer credit rules; limited companies are not."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is van finance for business use always exempt?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The business exemption covers credit over £25,000 used wholly or predominantly for business. Below £25,000, the business exemption applies only to green deal plans."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "If the finance agreement is exempt, do we still need credit broking permission?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Possibly. Introducing an individual or relevant recipient of credit to an agreement that would be regulated but for the business exemption is still credit broking."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://009compliance.com/van-commercial-vehicle-dealers-fca-permissions#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://009compliance.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Motor dealer guides",
+            "item": "https://009compliance.com/guides"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Do Van and Commercial Vehicle Dealers Need FCA Permission?",
+            "item": "https://009compliance.com/van-commercial-vehicle-dealers-fca-permissions"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://009compliance.com/van-commercial-vehicle-dealers-fca-permissions#webpage",
+        "url": "https://009compliance.com/van-commercial-vehicle-dealers-fca-permissions",
+        "name": "Van Dealers: When Business Finance Needs the FCA",
+        "description": "Selling vans to sole traders or small partnerships? Finance up to £25,000 is often still regulated. See which customers count and the permission you need.",
+        "inLanguage": "en-GB",
+        "isPartOf": {
+          "@id": "https://009compliance.com/#website"
+        },
+        "publisher": {
+          "@id": "https://009compliance.com/#organization"
+        }
+      }
+    ],
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "insideArticles": [],
+    "readMoreHeading": "Read more",
+    "sourceCount": 11,
+    "xRobotsTag": null,
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 12
+        },
+        "total": 12,
+        "per1000": 8.75
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 2,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 2,
+        "per1000": 1.46
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 1
+        },
+        "total": 1,
+        "per1000": 0.73
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Selling vans to sole traders and small firms: regulated finance or business finance, and who provides each": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "van finance": {
+        "matches": {
+          "van finance": 2
+        },
+        "total": 2,
+        "per1000": 1.46
+      },
+      "credit broking": {
+        "matches": {
+          "credit broking": 13
+        },
+        "total": 13,
+        "per1000": 9.48
+      },
+      "sole trader": {
+        "matches": {
+          "sole trader": 6
+        },
+        "total": 6,
+        "per1000": 4.37
+      },
+      "sole traders": {
+        "matches": {
+          "sole traders": 3
+        },
+        "total": 3,
+        "per1000": 2.19
+      },
+      "limited company": {
+        "matches": {
+          "limited company": 4
+        },
+        "total": 4,
+        "per1000": 2.92
+      },
+      "limited companies": {
+        "matches": {
+          "limited companies": 2
+        },
+        "total": 2,
+        "per1000": 1.46
+      }
+    },
+    "metrics": {
+      "words": 1372,
+      "bodyLinks": 33,
+      "uniqueDestinations": 15,
+      "ownedPracticalHelp": 0,
+      "otherOwned": 5,
+      "external": 28,
+      "relatedGuidesArticles": 4,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "009compliance.com": 5,
+        "www.legislation.gov.uk": 17,
+        "handbook.fca.org.uk": 5,
+        "www.fca.org.uk": 2,
+        "www.ford.co.uk": 2,
+        "www.meridian-finance.co.uk": 2
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "van finance",
+      "primary": 2,
+      "brand": 1
+    }
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 2,
+    "contents": 8,
+    "templatePromotion": 11,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/do-motor-dealers-need-fca-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/do-motor-dealers-need-fca-authorisation",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/motor-finance-for-dealerships",
+      "status": 200,
+      "finalURL": "https://009compliance.com/motor-finance-for-dealerships",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/conc4/conc4s5",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/conc4/conc4s5",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/perg2/perg2s7",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/perg2/perg2s7",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.ford.co.uk/content/dam/guxeu/uk/documents/brochures/commercial-vehicle-finance/BTO-Ford_Credit_CVF.pdf",
+      "error": "HTTPSConnectionPool(host='www.ford.co.uk', port=443): Read timed out. (read timeout=18)"
+    },
+    {
+      "target": "https://www.legislation.gov.uk/ukpga/1974/39/section/189",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/ukpga/1974/39/section/189",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/uksi/2001/544/article/36A",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/uksi/2001/544/article/36A",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/uksi/2001/544/article/60B",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/uksi/2001/544/article/60B",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/uksi/2001/544/article/60C",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/uksi/2001/544/article/60C",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/uksi/2001/544/article/60L",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/uksi/2001/544/article/60L",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/uksi/2001/544/article/60O",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/uksi/2001/544/article/60O",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.meridian-finance.co.uk/commercial-vehicle-finance",
+      "status": 200,
+      "finalURL": "https://www.meridian-finance.co.uk/commercial-vehicle-finance",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ],
+  "visibleText": "H1 Do Van and Commercial Vehicle Dealers Need FCA Permission?\n\nP Often, yes. Finance for a sole trader, a partnership of two or three partners (not all of them companies) or another unincorporated body can still be regulated consumer credit, so introducing those customers to finance needs FCA credit broking permission. Finance for a limited company is outside these rules, and some business agreements over £25,000 are exempt, although introducing them can still be credit broking. For either borrower, check a manufacturer finance house or a specialist commercial broker against the actual vehicle, customer and agreement.\n\nLI If you need the general car dealer position instead, see Do Car Dealers Need FCA Authorisation to Offer Finance?.\n\nH2 Which business customers are covered\n\nCAPTION Which business customers are covered\n\nTH Customer\n\nTH Can consumer credit rules apply?\n\nTH Private individual\n\nTD Yes.\n\nTH Sole trader\n\nTD Yes. A sole trader borrows as an individual.\n\nTH Partnership of two or three partners, not all of them companies\n\nTD Yes. The Consumer Credit Act includes these partnerships in “individual”.\n\nTH Unincorporated body, such as a club or association, not made up entirely of companies\n\nTD Yes. It is also included in “individual”.\n\nTH Partnership of four or more partners, or one made up entirely of companies\n\nTD No. It falls outside the definition.\n\nTH Limited company\n\nTD No. A company is neither an individual nor a relevant recipient of credit.\n\nP Official sources: legislation.gov.uk: Consumer Credit Act 1974 s.189: definitions · legislation.gov.uk: Regulated Activities Order art. 60L: relevant recipient of credit · legislation.gov.uk: Regulated Activities Order art. 60B: regulated credit agreements\n\nH2 The business-purpose exemptions\n\nP Credit over £25,000 is exempt where the agreement is entered into wholly or predominantly for the borrower’s business. Below that level, the business exemption applies only to green deal plans, so most van finance of £25,000 or less to a sole trader or small partnership remains regulated.\n\nP A business-purpose declaration by the borrower that complies with CONC App 1.4 creates a presumption, but it does not apply if the lender, or anyone acting for it, knows or has reasonable cause to suspect the agreement is not for business purposes. Hire agreements have a similar exemption where the hirer must pay more than £25,000 wholly or predominantly for business purposes.\n\nP Official sources: legislation.gov.uk: Regulated Activities Order art. 60C: exempt credit agreements · FCA Handbook: PERG 2.7: exempt agreements and business purposes · legislation.gov.uk: Regulated Activities Order art. 60O: exempt consumer hire\n\nH2 Exempt agreements can still involve credit broking\n\nP Credit broking includes introducing an individual or relevant recipient of credit to a lender for an agreement that would be regulated but for the business exemption. A dealer introducing a sole trader to exempt business finance over £25,000 is still carrying on credit broking.\n\nP Some CONC rules also apply to those introductions, including the commission disclosure rules in CONC 4.5.3R and 4.5.4R.\n\nLI Read the credit broking permission guide\n\nP Official sources: legislation.gov.uk: Regulated Activities Order art. 36A: credit broking · FCA Handbook: CONC 4.5: commissions\n\nH2 Plan around your customer mix\n\nP Plan permissions around the regulated introductions you will make, not the vehicle type. A dealership selling vans to private buyers, sole traders and companies needs a process that identifies which rules apply to each customer.\n\nLI Record the customer’s legal form before discussing finance.\n\nLI For a partnership, count the partners and check whether any are companies.\n\nLI Do not rely on a business-purpose declaration if you know or suspect the vehicle is mainly for personal use.\n\nLI Check whether you need authorisation\n\nLI Compare limited and full permission\n\nP Official sources: FCA Handbook: PERG 2.7: exempt agreements and business purposes · FCA: permissions and applications for motor dealers\n\nH2 Fictional example: three van customers\n\nP Fictional example. Example Commercials Ltd sells used vans. A sole trader finances an £18,000 van for the business: the agreement is regulated, because below £25,000 the business exemption applies only to green deal plans.\n\nP A three-partner electrical firm finances £32,000 of vans wholly for the business and signs a compliant declaration: the agreement may be exempt, but the dealer’s introduction is still credit broking. A limited company’s finance is outside the consumer credit rules.\n\nP Official sources: legislation.gov.uk: Regulated Activities Order art. 60C: exempt credit agreements · legislation.gov.uk: Regulated Activities Order art. 36A: credit broking · legislation.gov.uk: Consumer Credit Act 1974 s.189: definitions\n\nH2 Who can provide finance for each customer?\n\nP Start with the borrower and agreement. A self-employed plumber buying a van in their own name and a director signing for their limited company are different legal customers. Confirm the amount of credit, purpose, entity signing and whether the customer wants ownership or use of the vehicle. Apply the classification and exemptions above to those facts before choosing the finance route. A commercial logo on a quote does not decide whether the agreement or introduction is regulated.\n\nP A manufacturer finance house is one possible route. Ford’s commercial vehicle finance brochure describes Ford Credit purchase plans for private individuals and business customers, and Ford Lease products for business customers. Ask the provider about the precise van, borrower, dealer channel and ownership requirement. A description of a Ford product does not establish access for a dealer selling other brands or through a different channel.\n\nP A specialist broker can route a proposal to a lender willing to consider it. Meridian Finance describes arranging commercial vehicle finance for sole traders, partnerships and limited companies and lists different types of agreement. Ask the broker who would actually be the lender or owner under the proposed contract and, where regulated credit is involved, how each firm’s permission and role fit. The broker’s willingness to receive a business enquiry is separate from approval of that customer.\n\nP A useful referral note states who is buying, whether the borrower acts personally or through a company, the actual use, credit amount and whether a personal guarantee has been mentioned. Send the details through the agreed secure route. If the partner cannot tell you which contracts it will consider for that borrower, check before advertising availability or promising monthly terms.\n\nLI How 009’s dealership finance introduction service works\n\nP Official sources: Ford: commercial vehicle finance guide and customer types · Meridian Finance: commercial vehicle finance for different borrower types · legislation.gov.uk: Regulated Activities Order art. 60C: exempt credit agreements · legislation.gov.uk: Regulated Activities Order art. 36A: credit broking\n\nH2 Frequently asked questions\n\nSUMMARY Do van dealers need FCA authorisation if they only sell to businesses?\n\nP It depends on the businesses. Sole traders, partnerships of two or three partners (not all of them companies) and some unincorporated bodies are covered by consumer credit rules; limited companies are not.\n\nSUMMARY Is van finance for business use always exempt?\n\nP No. The business exemption covers credit over £25,000 used wholly or predominantly for business. Below £25,000, the business exemption applies only to green deal plans.\n\nSUMMARY If the finance agreement is exempt, do we still need credit broking permission?\n\nP Possibly. Introducing an individual or relevant recipient of credit to an agreement that would be regulated but for the business exemption is still credit broking.\n\nH2 Sources and scope\n\nP The original regulatory explanations were checked on 21 November 2026. Added attributable examples of manufacturer finance and a commercial broker, and questions to ask before introducing a customer, checked 25 November 2026. Suggested checklists and fictional examples are identified separately. Requirements depend on the firm and activity; check the current rules and your firm’s actual permissions and schedule.\n\nLI legislation.gov.uk: Consumer Credit Act 1974 s.189: definitions\n\nLI legislation.gov.uk: Regulated Activities Order art. 60L: relevant recipient of credit\n\nLI legislation.gov.uk: Regulated Activities Order art. 60B: regulated credit agreements\n\nLI legislation.gov.uk: Regulated Activities Order art. 60C: exempt credit agreements\n\nLI FCA Handbook: PERG 2.7: exempt agreements and business purposes\n\nLI legislation.gov.uk: Regulated Activities Order art. 60O: exempt consumer hire\n\nLI legislation.gov.uk: Regulated Activities Order art. 36A: credit broking\n\nLI FCA Handbook: CONC 4.5: commissions\n\nLI FCA: permissions and applications for motor dealers\n\nLI Ford: commercial vehicle finance guide and customer types\n\nLI Meridian Finance: commercial vehicle finance for different borrower types\n\nP 009 Compliance provides administrative assistance, not legal or regulatory advice. The applicant or authorised firm remains responsible for its information, activities and obligations. The FCA makes authorisation decisions."
+}

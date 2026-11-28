@@ -34,7 +34,7 @@ const median=values=>values.slice().sort((a,b)=>a-b)[Math.floor(values.length/2)
   await new Promise(r=>server.listen(0,'127.0.0.1',r));
   const base='http://127.0.0.1:'+server.address().port;
   const browser=await chromium.launch({headless:true});
-  const result={observedAt:new Date().toISOString(),baseline:'Original pre-task rendered-before.json.gz, unchanged original fingerprinted assets',conditions:{browser:browser.version(),os:os.platform()+' '+os.release(),cpu:os.cpus()[0].model,viewport:'390 x 844; device scale factor 1',cpuSlowdown:4,latencyMs:150,downloadBitsPerSecond:1600000,uploadBitsPerSecond:750000,cache:'disabled; new browser context each run',runsPerVariant:5,order:'alternating before/after each repeat',delivery:'same local HTTP replay server, gzip HTML/CSS/JS, original/final HTML and matching fingerprinted assets; external traffic blocked',timing:'3 seconds after load at top; 1.5 seconds after scrolling calendar into view',limitations:'Lab simulation, not field Core Web Vitals, not Lighthouse score. No production TTFB/CDN or third-party latency. Long-task blocking is an observation-window sum, not Lighthouse TBT; no INP claim.'},runs:[],summary:[]};
+  const result={observedAt:new Date().toISOString(),baseline:'Original pre-task rendered-before.json.gz, unchanged original fingerprinted assets',conditions:{browser:browser.version(),os:os.platform()+' '+os.release(),cpu:os.cpus()[0].model,viewport:'390 x 844; device scale factor 1',cpuSlowdown:4,latencyMs:150,downloadBitsPerSecond:1600000,uploadBitsPerSecond:750000,cache:'disabled; new browser context each run',runsPerVariant:5,order:'alternating before/after each repeat',delivery:'same local HTTP replay server, gzip HTML/CSS/JS, original/final HTML and matching fingerprinted assets; external traffic blocked',timing:'3 seconds after load at top, then 1.5 seconds after scrolling the calendar into view if present. Calendar-only measurements are null on layouts without it.',limitations:'Lab simulation, not field Core Web Vitals, not Lighthouse score. No production TTFB/CDN or third-party latency. Long-task blocking is an observation-window sum, not Lighthouse TBT; no INP claim.'},runs:[],summary:[]};
   try {
     for(const route of routes) for(let repeat=1;repeat<=5;repeat++) for(const variant of repeat%2 ? ['before','after']:['after','before']) {
       const context=await browser.newContext({viewport:{width:390,height:844},deviceScaleFactor:1,isMobile:true,reducedMotion:'no-preference'});
@@ -55,16 +55,21 @@ const median=values=>values.slice().sort((a,b)=>a-b)[Math.floor(values.length/2)
       await page.goto(base+route+'?variant='+variant,{waitUntil:'load'});
       await page.waitForTimeout(3000);
       const top=await page.evaluate(()=>({...window.lab,fcp:performance.getEntriesByName('first-contentful-paint')[0]?.startTime||null,resources:performance.getEntriesByType('resource').map(r=>({name:new URL(r.name).pathname,encodedBodySize:r.encodedBodySize,transferSize:r.transferSize})),navigation:performance.getEntriesByType('navigation')[0].toJSON()}));
-      await page.locator('.afc-art').scrollIntoViewIfNeeded();await page.waitForTimeout(1500);
-      const end=await page.evaluate(()=>({...window.lab,overflow:document.documentElement.scrollWidth>innerWidth,calendarRunning:document.querySelector('.afc-panel').classList.contains('afc-on')}));
+      const calendar = page.locator('.afc-art');
+      const calendarPresent = (await calendar.count()) > 0;
+      if (calendarPresent) await calendar.scrollIntoViewIfNeeded();
+      await page.waitForTimeout(1500);
+      const end=await page.evaluate(()=>({...window.lab,overflow:document.documentElement.scrollWidth>innerWidth,calendarRunning:document.querySelector('.afc-panel')?.classList.contains('afc-on') ?? null}));
       const run={route,variant,repeat,fcpMs:top.fcp,lcpMs:top.lcp,cls:end.cls,blockingMs:top.longTasks.reduce((a,d)=>a+Math.max(0,d-50),0),calendarBlockingMs:end.longTasks.slice(top.longTasks.length).reduce((a,d)=>a+Math.max(0,d-50),0),requests:top.resources.length+1,encodedBytes:top.resources.reduce((a,r)=>a+r.encodedBodySize,top.navigation.encodedBodySize),htmlBytes:top.navigation.encodedBodySize,resources:top.resources,overflow:end.overflow,calendarRunning:end.calendarRunning,errors};
+      if (!calendarPresent) run.calendarBlockingMs = null;
       result.runs.push(run);await context.close();
       console.log(JSON.stringify({route,variant,repeat,FCP:Math.round(run.fcpMs),LCP:Math.round(run.lcpMs),CLS:run.cls,bytes:run.encodedBytes,errors}));
     }
     for(const route of routes)for(const variant of ['before','after']) {
       const runs=result.runs.filter(r=>r.route===route&&r.variant===variant),row={route,variant};
       for(const key of ['fcpMs','lcpMs','cls','blockingMs','calendarBlockingMs','requests','encodedBytes']) {
-        const values=runs.map(r=>r[key]);row[key]={median:median(values),min:Math.min(...values),max:Math.max(...values)};
+        const values = runs.map(r => r[key]).filter(Number.isFinite);
+        row[key] = values.length ? {median:median(values),min:Math.min(...values),max:Math.max(...values)} : null;
       }
       result.summary.push(row);
     }

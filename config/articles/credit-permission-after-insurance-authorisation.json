@@ -1,0 +1,75 @@
+{
+  "group": "authorisation",
+  "title": "Already FCA authorised for insurance: why limited permission may not be open to your dealership",
+  "metaTitle": "Adding credit broking to an insurance-authorised dealer",
+  "description": "Understand why direct insurance permission changes the credit permission route, and how to apply when your dealership wants to add motor finance.",
+  "opening": "If your dealership is already directly authorised for insurance distribution, the FCA says the same legal entity remains a full-permission firm when it adds consumer credit activities. Check whether your existing permission already covers the proposed credit broking and apply for the appropriate variation before starting any additional regulated activity.",
+  "sections": [
+    {
+      "id": "check",
+      "title": "Is the dealership directly authorised or appointed?",
+      "paragraphs": [
+        "Find the Financial Services [Register entry](/articles/dealer-fca-register-entry-check#identity) and latest decision letter for the legal entity that will introduce finance. Check whether that entity holds a Part 4A permission for insurance distribution itself or sells insurance as an appointed representative (AR) of a principal. Both can be described informally as “FCA registered for insurance”, but they do not put the dealer in the same starting position.",
+        "The FCA's [consumer credit broker application guide](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers) says that a firm already authorised for non-consumer-credit activity, such as insurance broking, remains a full-permission firm whatever consumer credit activity it carries on. An insurance-appointed representative does not acquire its principal's direct permission. Record which entity holds which authority before making an application or asking a finance partner for access.",
+        "An easy mistake occurs in a dealer group with a shared trading name. A [sister company may hold the insurance permission](/articles/separate-dealership-finance-and-insurance-company#test) while the stock-owning company wants to introduce credit. Put each company number, firm reference number and customer-facing activity on a separate line. A statement about what “the group” already has cannot establish that the applicant is authorised. The [Financial Services Register](https://register.fca.org.uk/) is a useful independent check alongside the actual letters and agreements. The [group legal-entity exercise](/articles/fca-authorisation-for-dealer-groups) can identify the actual insurance holder and proposed finance introducer."
+      ]
+    },
+    {
+      "id": "activities",
+      "title": "Does selling our own stock still matter?",
+      "paragraphs": [
+        "Yes. Selling vehicles the firm owns remains relevant to the particular credit activities and permissions it needs. What changes here is the availability of the limited-permission category for the already directly insurance-authorised firm. The [FCA’s motor dealer matrix](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) distinguishes own-stock introductions, other arrangements, and helping customers settle part-exchange finance. Read the dealer examples together with the rule for a firm holding a non-credit permission.",
+        "Take a fictional directly insurance-authorised dealership introducing only buyers of its own cars to a hire-purchase lender. The fact pattern might point a new credit-only applicant towards limited-permission secondary credit broking. This dealer must begin with its existing non-credit authorisation instead. It must still describe the introductions it makes and avoid asking for unrelated regulated activities merely because it uses the full-permission route.",
+        "For a mixed model, identify which company owns [sourced vehicles](/articles/vehicle-sourcing-credit-permission#activity), where customers are introduced and who handles the settling of finance on cars taken in exchange. Use the [sale-or-return permission guide](/articles/sale-or-return-dealer-credit-permission) for stock owned by others and the [part-exchange settlement check](/articles/part-exchange-settlement-permissions) for the extra steps staff actually take. Capture promotional, telephone and online routes as well as conversations in the showroom."
+      ]
+    },
+    {
+      "id": "variation",
+      "title": "What goes into the variation decision?",
+      "paragraphs": [
+        "Compare the planned activities line by line with the firm's existing scope. If the firm already holds an appropriate permission without a relevant restriction, confirm that before submitting another application. If it needs more, follow the [FCA’s variation of permission process](https://www.fca.org.uk/firms/variation-permission). Identify any limitations that also need attention. Buying a lender system or signing a dealer agreement cannot make a missing permission effective.",
+        "Make the differences visible to the case officer. A customer coming to buy a GAP policy under your existing business model may now speak to the dealer about vehicle finance, be introduced to a lender and ask [how the dealer earns commission](/articles/dealer-lender-commission-disclosure#audit). Describe who handles the finance discussion, how that differs from the insurance conversation and what happens if the dealer receives a [complaint about both](/articles/dealer-lender-compliance-responsibilities#complaints). Map the existing and proposed journeys in the [dealer variation of permission guide](/articles/dealer-variation-of-permission) before drafting revised staff scripts.",
+        "Compare the [credit broker supporting material](https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance) with the [dealer application documents guide](/fca-application-documents-motor-dealers). An existing set of insurance procedures is useful evidence about the firm; it should still be adapted to the credit journey. Show what changed, who approved it, what staff training is planned and how the dealership will check its first live cases. Record the changes that must wait for FCA approval and those that can be prepared internally now. In the [downloadable application document tracker](/downloads/fca-application-document-tracker.xlsx), give each revised policy an owner and record where the current credit version is saved."
+      ]
+    },
+    {
+      "id": "example",
+      "title": "What should sales staff do while the firm waits?",
+      "paragraphs": [
+        "Give staff a short instruction identifying the activity already covered, the work still awaiting permission and the person to ask when uncertain. If the website is being redesigned to include finance, make sure unpublished forms and test screens cannot send real customers to a partner prematurely. The [website checks for motor dealers](/website-compliance-motor-dealers) can help you inventory the parts of the journey to activate later.",
+        "Once the decision arrives, confirm the effective date, legal entity and exact credit scope. Check the agreement with the intended partner and retain an approved copy of the customer script. The [post-authorisation guide](/after-fca-approval-motor-dealers) covers the handover from application work to ongoing ownership. A [partner’s own onboarding](/articles/documents-to-join-a-lender-panel#providers) is a separate decision, even for a firm with an established insurance record. If your insurance partner has no vehicle-credit arrangement for the dealer, [explore a separate motor-finance broker relationship](/motor-finance-for-dealerships#finance-process) using the credit activities on your decision letter.",
+        "If the dealer instead holds limited credit permission and proposes a separate insurance appointment, that is the reverse question. The [GAP and credit-authorisation comparison](/articles/gap-insurance-appointment-and-credit-authorisation) explains why that narrower combination has its own checks. 009 Compliance can provide [administrative and clerical assistance](/fca-authorisation-motor-dealers) with the evidence; the FCA determines the permission."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can we create a second limited-permission status for the same insurance-authorised company?",
+      "answer": "The FCA says a firm directly authorised for non-credit activities stays a full-permission firm when adding consumer credit. Check the required scope or variation for that legal person."
+    },
+    {
+      "question": "Does being an insurance appointed representative mean we are directly authorised for insurance?",
+      "answer": "No. An appointment under a principal is different from holding your own permission. Check the written appointment and the actual register entry."
+    },
+    {
+      "question": "Does full permission allow every type of credit activity?",
+      "answer": "No. The dealer must have the specific regulated activities it carries on within its permission, including any applicable limitations or requirements."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/credit-broking-permission-motor-dealers",
+      "label": "Identify the actual credit broking activities"
+    },
+    {
+      "href": "/articles/gap-insurance-appointment-and-credit-authorisation",
+      "label": "Compare the reverse credit-plus-insurance arrangement"
+    },
+    {
+      "href": "/fca-application-documents-motor-dealers",
+      "label": "Prepare the evidence for an FCA application"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

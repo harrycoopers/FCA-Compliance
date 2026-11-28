@@ -1,0 +1,251 @@
+{
+  "batch": "18",
+  "checked": "2026-11-25",
+  "sources": [
+    {
+      "url": "https://auxiga.co.uk/services/dealer-oversight-services/",
+      "application": "Audit provider’s stated scope",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://www.marshfinance.com/blog/due-diligence-car-finance",
+      "application": "Lender-owned checks and ongoing oversight",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://auxiga.co.uk/motor-finance-lenders-moving-away-from-manual-broker-oversight/",
+      "application": "Named Oodle intermediary oversight example",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/publication/corporate/diagnostic-report-motor-finance-march-2026.pdf",
+      "application": "Historical study sample, paragraphs 5.40–5.45",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "application": "Current CCR009 permission, schedule and preparation guidance",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "application": "Question-specific data definitions; file core modified 31 July 2025, HTTP Last-Modified 12 August 2025",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/ccr007-consumer-credit-data",
+      "application": "Separate CCR007 and tariff data",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/regdata",
+      "application": "Authorised users, schedule and submitted returns",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/publication/policy/ps22-5.pdf",
+      "application": "FCA’s use-it-or-lose-it expedited power; formal stages",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2000/8/schedule/6A",
+      "application": "Statutory notification and deadline mechanics",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/sup16/sup16s3",
+      "application": "SUP 16.3.14R late complete return; 2026 instrument",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "/pricing",
+      "application": "009 commercial scope: one-off quote; offer.js separately states continuing fee, no VAT/notice assumption",
+      "date": "Checked 25 November 2026"
+    }
+  ],
+  "articles": {
+    "dealer-lender-compliance-audit": {
+      "id": "A096",
+      "primary": "lender audit",
+      "question": "Lender compliance audits: what lenders check at a dealership, and how to prepare",
+      "supporting": {
+        "lender audit": [
+          "lender audit",
+          "lender audits"
+        ],
+        "audit": [
+          "audit",
+          "audits"
+        ],
+        "file": [
+          "file",
+          "files"
+        ],
+        "commission": [
+          "commission",
+          "commissions"
+        ]
+      }
+    },
+    "cost-of-ccr009-return-help": {
+      "id": "A099",
+      "primary": "CCR009",
+      "question": "How much does help with a CCR009 return cost a small dealer?",
+      "supporting": {
+        "CCR009": [
+          "CCR009"
+        ],
+        "return": [
+          "return",
+          "returns"
+        ],
+        "reporting": [
+          "reporting"
+        ],
+        "record": [
+          "record",
+          "records"
+        ],
+        "fee": [
+          "fee",
+          "fees"
+        ],
+        "cost": [
+          "cost",
+          "costs"
+        ],
+        "quote": [
+          "quote",
+          "quotes"
+        ]
+      }
+    },
+    "ccr009-monthly-or-year-end-records": {
+      "id": "A101",
+      "primary": "CCR009",
+      "question": "Monthly finance records or a year-end scramble: three ways to prepare CCR009",
+      "supporting": {
+        "CCR009": [
+          "CCR009"
+        ],
+        "return": [
+          "return",
+          "returns"
+        ],
+        "reporting": [
+          "reporting"
+        ],
+        "record": [
+          "record",
+          "records"
+        ],
+        "monthly": [
+          "monthly"
+        ],
+        "year-end": [
+          "year-end",
+          "year end"
+        ],
+        "reconciliation": [
+          "reconciliation",
+          "reconciliations"
+        ]
+      }
+    },
+    "dealer-reporting-provider-handover": {
+      "id": "A102",
+      "primary": "handover",
+      "question": "Taking over FCA reporting from a previous compliance firm: what records to ask for",
+      "supporting": {
+        "CCR009": [
+          "CCR009"
+        ],
+        "return": [
+          "return",
+          "returns"
+        ],
+        "reporting": [
+          "reporting"
+        ],
+        "record": [
+          "record",
+          "records"
+        ],
+        "handover": [
+          "handover",
+          "handovers"
+        ],
+        "RegData": [
+          "RegData"
+        ],
+        "provider": [
+          "provider",
+          "providers"
+        ]
+      }
+    },
+    "overdue-ccr009-and-ccr007": {
+      "id": "A104",
+      "primary": "CCR009",
+      "question": "Behind on CCR009 and CCR007: how to catch up before the FCA moves to cancel your permission",
+      "supporting": {
+        "CCR009": [
+          "CCR009"
+        ],
+        "return": [
+          "return",
+          "returns"
+        ],
+        "reporting": [
+          "reporting"
+        ],
+        "record": [
+          "record",
+          "records"
+        ],
+        "CCR007": [
+          "CCR007"
+        ],
+        "overdue": [
+          "overdue"
+        ],
+        "RegData": [
+          "RegData"
+        ]
+      }
+    },
+    "fca-unsubmitted-return-notice": {
+      "id": "A105",
+      "primary": "notice",
+      "question": "An FCA notice about unsubmitted returns: what happens next, and how fast to act",
+      "supporting": {
+        "CCR009": [
+          "CCR009"
+        ],
+        "return": [
+          "return",
+          "returns"
+        ],
+        "reporting": [
+          "reporting"
+        ],
+        "record": [
+          "record",
+          "records"
+        ],
+        "notice": [
+          "notice",
+          "notices"
+        ],
+        "reminder": [
+          "reminder",
+          "reminders"
+        ],
+        "permission": [
+          "permission",
+          "permissions"
+        ]
+      }
+    }
+  }
+}

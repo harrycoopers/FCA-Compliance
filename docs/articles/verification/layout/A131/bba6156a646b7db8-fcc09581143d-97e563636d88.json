@@ -1,0 +1,93 @@
+{
+  "id": "A131",
+  "captured": "2026-11-25T18:52:25.931804+00:00",
+  "contentEvidence": "evidence/A131/bba6156a646b7db8-fcc09581143d.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Reconcile CCR009 to the accounts with a working schedule, because the return can use a different period, scope and definition of revenue from the statutory accounts.",
+      "technicalSha256": "97e563636d8824f682d8a074400cedf0f0684bca3175c5c650b771834bef8485",
+      "top": 381,
+      "bottom": 435,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#scope",
+          "targets": 1
+        },
+        {
+          "href": "#calendar",
+          "targets": 1
+        },
+        {
+          "href": "#counterparty",
+          "targets": 1
+        },
+        {
+          "href": "#worksheet",
+          "targets": 1
+        },
+        {
+          "href": "#queries",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 16,
+      "visibleTables": [
+        {
+          "rows": 8,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Reconcile CCR009 to the accounts with a working schedule, because the return can use a different period, scope and definition of revenue from the statutory accounts.",
+      "technicalSha256": "97e563636d8824f682d8a074400cedf0f0684bca3175c5c650b771834bef8485",
+      "top": 342,
+      "bottom": 472,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#scope",
+          "targets": 1
+        },
+        {
+          "href": "#calendar",
+          "targets": 1
+        },
+        {
+          "href": "#counterparty",
+          "targets": 1
+        },
+        {
+          "href": "#worksheet",
+          "targets": 1
+        },
+        {
+          "href": "#queries",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 16,
+      "visibleTables": [
+        {
+          "rows": 8,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ]
+}

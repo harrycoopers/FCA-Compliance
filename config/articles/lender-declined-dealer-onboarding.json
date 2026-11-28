@@ -1,0 +1,104 @@
+{
+  "group": "finance",
+  "title": "A lender turned down our dealer application: what are the alternatives?",
+  "metaTitle": "A lender declined our dealer application. What next?",
+  "description": "Identify why a lender declined the dealership, correct the evidence and compare reapplication with another lender, a broker or a pause.",
+  "opening": "First find out whether the lender declined the dealership itself, a particular vehicle or a customer’s application. If the dealer failed onboarding, correct verifiable errors or missing evidence, then consider another direct lender or a broker that accepts the actual business model. Do not reroute real customer applications until the replacement relationship is agreed and active.",
+  "sections": [
+    {
+      "id": "diagnose",
+      "title": "Which decision did the lender make?",
+      "paragraphs": [
+        "Ask for the reference, legal entity, decision date and stage reached. A dealer account may be awaiting a document, outside a lender’s appetite, temporarily suspended or declined following review. None of those is the same as an existing dealer submitting a single customer who did not pass the lender’s assessment. The practical next step differs.",
+        "Where the dealer itself was declined, ask whether the provider can identify the category of concern and whether it will revisit a completed evidence pack. The provider may not disclose all its internal criteria. Record what it actually confirms, anything that can be corrected and whether a fresh application is needed later. Keep the original decision and correspondence. If another partner subsequently asks about prior panel decisions, an accurate dated record is better than a recollection that the lender “just didn’t like our stock”. If an old panel removal is behind the refusal, [reconstruct the removal and the dealer’s response](/articles/previous-lender-panel-removal) before approaching a new partner.",
+        "If the refusal was for a vehicle, check the actual age, mileage, value, stock ownership and contractual eligibility against that provider’s criteria. If it was for a customer, follow the partner agreement, the customer’s instructions and the firm’s process for any further introduction. The [CCR009 introduction counting guide](/articles/ccr009-introductions-declines-multiple-lenders) illustrates why passing the same customer to more than one partner can create separate events and records. A customer decline is not evidence that the forecourt needs to replace its entire finance panel."
+      ]
+    },
+    {
+      "id": "repair",
+      "title": "Which problems can the dealer put right?",
+      "paragraphs": [
+        "Check facts first. Match the applicant’s registered name and authority to its [Financial Services Register entry](https://register.fca.org.uk/). Compare the lender application, website and vehicle invoices. An old trading name or mismatch between a sole trader and a company can explain why a reviewer asks for more evidence. Correct inaccurate data and supply proof of the right legal entity; do not backdate trading history or conceal a change in ownership. The [sole trader to company transition guide](/articles/sole-trader-to-company-fca-permission) sets out why those two trading histories need explaining. Where the disagreement is about the name shown on an old account, [match the trading name to its legal owner](/articles/dealer-application-previous-trading-name#identity) before reapplying.",
+        "For a documentation gap, request the exact items and acceptable source. The [lender panel evidence checklist](/articles/documents-to-join-a-lender-panel) separates regulatory details, trading history, accreditation, stock, customer process and payout setup. Put dates and owners beside missing items. A current policy is stronger evidence when someone can show its use on an actual sale or complaint rather than simply attaching a template.",
+        "Criteria can also make an application a poor fit even when the records are complete. [AutoMoney Trust’s published criteria](https://www.automoneytrust.co.uk/apply-centre/partner-with-automoney-trust/) include two years of active trading; [Marsh Finance describes over twelve months](https://www.marshfinance.com/partner-faq-hub) at its dealer first stage. A dealer that falls short of one provider’s published condition cannot resolve that by relabelling the predecessor company’s history. It can ask whether other genuine evidence is relevant, approach a different provider, or revisit the relationship once it meets the condition. When volume is the issue, [check how lenders describe occasional dealer finance business](/articles/low-volume-dealer-lender-eligibility). State both annual vehicle sales and completed finance deals when asking the next partner."
+      ]
+    },
+    {
+      "id": "options",
+      "title": "What are the realistic alternatives?",
+      "paragraphs": [
+        "A new lender may suit a dealership that can support direct onboarding, contractual reporting and direct conversations. A broker can offer a different route through its own arrangements and may handle more of the customer journey, subject to the actual contract. A dealer can also pause the affected finance route while correcting the business model. Compare these choices against a representative customer and vehicle, not just the speed of the next application."
+      ],
+      "table": {
+        "caption": "Choose the route that actually resolves the original problem",
+        "columns": [
+          "Next route",
+          "When it can help",
+          "What to verify"
+        ],
+        "rows": [
+          [
+            "Clarify or reapply to the same provider",
+            "A specific evidence error or process gap can be corrected.",
+            "Will it reconsider, what is required and who owns the review?"
+          ],
+          [
+            "[Approach a different direct lender](/articles/finance-broker-panel-or-direct-lenders#coverage)",
+            "The first provider’s own stock, trading or customer criteria do not fit.",
+            "Written eligibility, cost, onboarding and the dealer’s capacity to manage another agreement."
+          ],
+          [
+            "[Work with a finance broker](/motor-finance-for-dealerships#finance-process)",
+            "The dealer needs access or a different handover model and can operate within the arrangement.",
+            "Who receives customer details, panel reach, remuneration, complaints and which relationship is live."
+          ],
+          [
+            "[Pause finance introductions](/articles/cancel-or-retain-unused-fca-permission#choices)",
+            "The actual regulatory authority or customer process has an unresolved problem.",
+            "Which activity must stop, how to support existing cases, owner and restart conditions."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "choose",
+      "title": "Do not replace a refusal with the same problem elsewhere",
+      "paragraphs": [
+        "Consider a fictional dealer whose legal entity changed from a sole trader to a limited company last year. The first lender found it hard to reconcile two years of sales figures with a newer company registration. Moving immediately to a broker without explaining the transition could reproduce the same mismatch. Prepare the dated trading history, clarify which entity owns the stock and obtain evidence of the new company's regulatory and commercial position before approaching another provider.",
+        "A different fictional dealer is authorised, has a complete pack, but sells a vehicle segment the lender does not support. An alternative specialist might be a better commercial fit. Ask for written product and stock scope without promising any particular customer approval. Use the [broker panel versus direct lenders comparison](/articles/finance-broker-panel-or-direct-lenders) and [dealer agreement review](/articles/dealer-broker-and-lender-agreement-checklist) to compare options. Consider who will answer customers, manage documentation and identify an unsuitable quotation.",
+        "If the dealer's regulatory scope is the issue, check the [FCA motor dealer matrix](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) and [credit broking permission guide](/credit-broking-permission-motor-dealers). An additional lender agreement cannot give the dealership a missing permission. Where commission or handover information is changing, review the [dealer’s website](/website-compliance-motor-dealers) before sending real enquiries to the new partner. If the remaining choice is between correcting the permission position and finding a new partner, [compare 009’s application and motor-finance services](/services).",
+        "Once the replacement accepts the business, use the [first transaction checklist](/articles/first-dealer-finance-transaction-after-authorisation) to make sure staff, systems and customer communications are ready. [009 Compliance's motor finance service](/motor-finance-for-dealerships) can introduce a dealership within the published service scope. The lender or broker retains its own onboarding decision, and any consumer application is assessed separately. With the reason for refusal in writing, [discuss whether a different broker route fits](/contact?topic=finance#book-meeting); distinguish a dealer-onboarding refusal from a declined customer application."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does one lender refusing our dealer application mean the FCA will cancel our permission?",
+      "answer": "A commercial onboarding decision does not itself determine the firm’s FCA permission. Investigate its basis and address any separate regulatory concern on the facts."
+    },
+    {
+      "question": "Will a broker guarantee access to the lender that declined us?",
+      "answer": "No. Ask the broker which route it can genuinely offer and whether the ultimate lender must also accept the dealership or proposal."
+    },
+    {
+      "question": "Should we reapply straight away?",
+      "answer": "Reapply when the provider allows it and the evidence or circumstances address the original issue. Otherwise identify a more suitable route or wait until a genuine eligibility condition is met."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/documents-to-join-a-lender-panel",
+      "label": "Check the evidence a prospective partner asks for"
+    },
+    {
+      "href": "/articles/finance-broker-panel-or-direct-lenders",
+      "label": "Compare a broker route with direct agreements"
+    },
+    {
+      "href": "/articles/first-dealer-finance-transaction-after-authorisation",
+      "label": "Prepare the first properly authorised transaction"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

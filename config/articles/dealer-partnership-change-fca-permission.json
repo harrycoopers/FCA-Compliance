@@ -1,0 +1,89 @@
+{
+  "group": "authorisation",
+  "title": "Partnership dealerships: what happens to FCA permission when a partner joins or leaves?",
+  "metaTitle": "Partnership changes and a motor dealer’s FCA permission",
+  "description": "Check continuity, legal structure, control and senior roles when a dealer partner joins, leaves or hands the business to one remaining owner.",
+  "opening": "A membership change in an authorised ordinary partnership does not itself end its authorisation. If the partnership dissolves, the legal structure changes or an individual takes over, check the statutory succession conditions and the FCA notification or application route before treating the old permission as continuing.",
+  "sections": [
+    {
+      "id": "membership",
+      "title": "Is the existing authorised partnership continuing?",
+      "paragraphs": [
+        "Read the decision letter and the partnership agreement side by side. Establish who is named as the firm, who the partners are today and who they will be after the proposed date. Record whether the same business will continue trading, or whether assets and finance activity are moving to a new legal person. A limited liability partnership (LLP) is a different structure from an ordinary partnership. Its initials make a real difference when consulting the FCA table.",
+        "[Section 32 of the Financial Services and Markets Act 2000](https://www.legislation.gov.uk/ukpga/2000/8/section/32) says that an authorised partnership within its scope carries on the activities in the firm's name and a change in its membership does not affect its authorisation. It also contains a separate rule for a dissolved firm. A successor individual or firm must succeed to the whole or substantially the whole of the former business for that continuation provision to apply. It should never be inferred from taking over a few vehicles or using the old name.",
+        "A practical starting point is to prepare [two short organisational diagrams](/articles/fca-authorisation-for-dealer-groups). Include who owns the stock, signs customer documents, controls money and gives instructions to staff. Use the [register](https://register.fca.org.uk/) to confirm the current regulatory identity and the [FCA change-of-legal-status matrix](https://www.fca.org.uk/firms/change-legal-status) to identify the proposed structure. If the documents cannot establish what will continue, take legal advice on the partnership and discuss the proposed route with the FCA before setting a start date."
+      ]
+    },
+    {
+      "id": "scenarios",
+      "title": "Three changes that can look alike on the forecourt",
+      "paragraphs": [
+        "In an ordinary partnership with three partners, one may retire while the other two keep running the same business. Section 32 addresses the membership point, but it does not settle whether the firm must update individual roles, controllers, access and contacts. If the departing partner alone received case officer correspondence or checked the complaints log, allocate those jobs before the retirement date.",
+        "In a two-partner business, one partner may leave the other to continue as a sole trader. The [FCA legal-status table](https://www.fca.org.uk/firms/change-legal-status) marks partnership to sole trader as a notification route and directs the firm to use its firm notification form for this particular change. Check the actual succession facts against section 32, including what business transfers. Do not generalise that exception to the opposite direction: the FCA table marks a sole trader converting to a partnership as requiring a new application.",
+        "If the partners [incorporate an LLP or private limited company](/articles/incorporate-before-dealer-fca-application#when), the table marks ordinary partnership to either of those structures as a new authorisation application. The FCA guidance describes the Deed Poll, customer arrangements and old permission cancellation that accompany the application route. Agree the precise dates with the regulator and finance partners. “We still have the same partners” cannot by itself authorise a company to introduce customers."
+      ]
+    },
+    {
+      "id": "people",
+      "title": "Which individual changes require separate attention?",
+      "paragraphs": [
+        "List who leaves or [gains voting rights](/articles/dealer-investors-and-fca-application#maps), who becomes responsible for senior functions, and who can submit or view the firm’s regulatory information. Check whether the new or departing person is a controller and whether an approval or notification is required. The [FCA's control thresholds](https://www.fca.org.uk/firms/change-control/control-thresholds-bands) vary with the type of authorised firm. Its [limited credit application notes](https://www.fca.org.uk/publication/forms/limited-consumer-credit-firm-notes.pdf) also discuss how voting power and partnership terms matter. A partner described as silent may still exercise significant influence.",
+        "Read any amended partnership agreement for rights beyond simple profit percentages. Who can block funding, make appointments or change the business model? A new owner may take over a [senior management function](/articles/replace-smf29-at-a-dealership) that previously belonged to another partner. Seek the appropriate approvals where needed. Keep the distinction between changing ownership, allocating an approved function and nominating someone to administer a portal: completing one does not achieve all three.",
+        "Check outstanding returns and notices around the handover date. Retrieve the firm’s case references and confirm who can access the [CCR009 and CCR007 reporting records](/ccr009-vs-ccr007). Keep named responsibility for [historic complaints](/articles/disclosing-dealer-finance-complaints#register) and commission adjustments. A departing partner’s personal inbox should not be the only place a successor can find a lender instruction. If the retiring partner controls the account, [transfer the RegData Principal User role](/articles/regdata-access-after-principal-user-leaves) while the current user is available. Where the departing partner compiled the figures each month, agree who takes their reporting log and whether [help organising the monthly CCR009 records](/ccr009-return-assistance-motor-dealers#mi-title) is needed for the handover."
+      ]
+    },
+    {
+      "id": "working-file",
+      "title": "Build a handover the remaining partner can use",
+      "paragraphs": [
+        "The following working file helps distinguish regulatory actions from commercial updates. Use dates confirmed by the parties. Where you intend to rely on succession, keep the evidence that identifies the business transferred and the advice or correspondence explaining the treatment. Tell lenders the [legal identity of the dealer](/articles/dealer-fca-register-entry-check#identity) they will receive introductions from once the change takes effect.",
+        "For the first week after a departure, write one line each for the bank signatory, person receiving commission, portal user able to submit the return and person who can [answer an old customer’s complaint](/articles/dealer-lender-compliance-responsibilities#complaints). Against each put the existing person, successor, effective date and evidence that access actually works. Use the [application document tracker](/downloads/fca-application-document-tracker.xlsx) if a new application is needed. For an investor joining without taking a sales role, inspect the [actual ownership and voting rights](/articles/dealer-investors-and-fca-application) separately from the handover of staff duties."
+      ],
+      "items": [
+        "Signed change, dissolution or transfer documents and the effective date.",
+        "Before-and-after ownership, voting rights, trading names and operating responsibilities.",
+        "Decision letter, register entry, application or notification receipt, and named FCA contact if one has been assigned.",
+        "List of customer contracts, live proposals, complaints, partner agreements, financial records and owners.",
+        "Staff instruction for any period in which a new legal entity cannot yet carry on a regulated activity.",
+        "Post-change check of the first introduction, public disclosures, partner statements and reporting access."
+      ]
+    },
+    {
+      "id": "bring-together",
+      "title": "Who can assist?",
+      "paragraphs": [
+        "An accountant or solicitor can help identify the legal and financial effect of a partnership change. The [application evidence guide](/fca-application-documents-motor-dealers) can help a dealer starting a new application establish which records need replacing or updating. [009 Compliance’s administrative and clerical service](/fca-authorisation-motor-dealers) can organise the material once the dealership has established its route. The FCA decides any application that is required."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does every incoming partner need a new firm authorisation?",
+      "answer": "No. Membership changes alone do not end an authorised ordinary partnership’s permission. Assess the individual’s control, role and any separate notification or approval requirements."
+    },
+    {
+      "question": "Does the last remaining partner automatically inherit permission for any business?",
+      "answer": "No. Check whether the statutory succession conditions are met and follow the FCA notification route for an ordinary partnership becoming a sole trader."
+    },
+    {
+      "question": "Is changing a partnership into an LLP just a notification?",
+      "answer": "The FCA table marks an ordinary partnership becoming an LLP as requiring a new authorisation application. Plan the transition before the LLP starts regulated work."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/sole-trader-to-company-fca-permission",
+      "label": "Understand the new-entity application process"
+    },
+    {
+      "href": "/fca-application-documents-motor-dealers",
+      "label": "Check evidence for a changed business structure"
+    },
+    {
+      "href": "/after-fca-approval-motor-dealers",
+      "label": "Keep controls and reporting in working order"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

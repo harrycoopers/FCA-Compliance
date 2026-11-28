@@ -1,0 +1,462 @@
+{
+  "stableID": "A023",
+  "captured": "2026-11-25T20:57:02.629503+00:00",
+  "route": "/articles/family-dealership-succession-and-permission",
+  "sourceSha256": "f0528da969582c5c6f0a25d1c5ba21bc53ab67f0c485030887804f38b716820d",
+  "renderedSha256": "9c248e6d9f7b4051de962c87eadf083a56da86b10866d4f62a881bce91620e7c",
+  "visibleText": "H1 Handing the dealership to a son or daughter: does our FCA permission go with it?\n\nP FCA permission does not pass to a son or daughter simply because they take over the dealership. If the same authorised company continues, assess changes to control and senior roles. If the next generation will trade through a different legal person, establish that person’s authority before it introduces finance.\n\nH2 What is actually being handed over?\n\nP A parent may say they are handing over the keys while meaning one of three different things. Their daughter could manage the showroom without buying shares. She could receive shares in the existing authorised company. Or she could buy the stock through a new company and keep the old name. The premises, customer base and surname stay familiar in every case, but the regulatory questions differ.\n\nP Write the legal names on a single sheet. Include today's stock owner, vehicle seller, finance introducer and commission recipient. Repeat for the day after the proposed handover. Match the old and new names to the Financial Services Register, relevant decision letters and lender agreements. For a sole trader, write the individual’s name, not just the business name on the sign. A successor individual is a different person even when the trading style stays the same.\n\nP The FCA’s change-of-legal-status guidance shows which changes of structure require an application and which follow a notification route. GOV.UK’s comparison of company and sole-trader structures helps explain why children cannot simply use a parent's individual permission through a new company. An authorised ordinary partnership has its own succession provisions and should be checked on its facts.\n\nH2 What if the children receive shares in the same company?\n\nP Map the proposed change in control. Identify the target’s existing ownership and voting structure and the proposed position after each gift, transfer or acquisition. A gift is still capable of changing control. The FCA's change in control guidance specifically gives an example of shares passing to a family member and notes that holdings can be aggregated where people act together. Small individual percentages do not settle the question by themselves.\n\nP Check the control threshold for the type of firm, including the single 33% threshold for limited-permission consumer credit firms, plus rights, influence and indirect interests. Record who will decide borrowing, appoint staff, change the customer journey and select finance partners. A parent retaining unusual voting rights may matter even when the next generation owns most of the economic interest. Seek specialist advice on applying the tests and whether approval is needed before the transfer.\n\nP Where there is a qualifying acquisition of control, the FCA notification process requires prior approval and identifies the information each proposed controller must supply. Plan the transaction date around the applicable conditions. A box on an internal succession plan marked “shares to transfer at year end” is not approval, and registering the transfer first may put the transaction in the wrong order.\n\nH2 What if ownership stays the same but the parent retires?\n\nP If the outgoing parent holds SMF29, plan how the dealership will replace the approved person. Write down what the retiring person currently does. Who runs the regulated activity, reviews staff conduct, receives complaints and deals with the FCA? Check the actual approved or senior management role and whether the successor needs approval before performing it. The FCA's senior management and approved-person information provides the starting point. A familial relationship and a director appointment do not supply approval for a regulated function.\n\nP Give the incoming manager access properly. Set up authorised users for portals, confirm who owns the complaints inbox and make sure the next return deadline is visible. Avoid keeping the business running through a retired parent's personal login. The after-approval ownership guide can help build a practical handover schedule and the CCR009 reporting checklist helps where the departing owner handled regulatory reporting.\n\nP Consider a fictional company in which a daughter has managed the sales team for years. She may know how to quote every product but have never handled a complaint, FCA request or failed lender payout. Walk through those three files together before retirement. Record which decisions she may make now, which depend on new approval, and who covers the gap.\n\nH2 How do we keep the first week clear for customers?\n\nP Choose one live deal and one historic customer complaint. For the deal, identify which legal person will sell and introduce, which partner has accepted it, the correct account and the customer disclosure. For the complaint, identify the legal person involved at the time and the continuing contact. If the next generation has formed a new company, confirm what it may actually do and how earlier customers will be supported.\n\nP Ask the finance partner to confirm its arrangements in writing; the broker and lender agreement checklist covers contractual consent, records and cases in progress. Use the dealer website checks to update public disclosures when they genuinely change. If a new company will take over a parent's sole-trader activity, the new company application guide explains why the change cannot be achieved by renaming an account.\n\nP A sensible handover file contains the legal structure, regulatory decisions, partner contacts, roles, access, unresolved cases and dated staff instructions. If the family needs help collating a new application, 009’s dealer application service provides administrative and clerical assistance. Advice on gifts, company law, inheritance or disputed control should come from an appropriately qualified professional who can review the family’s actual documents.\n\nH2 Frequently asked questions\n\nH3 Does a gift of shares to my child count as an acquisition?\n\nP It can change control. Assess the target, share and voting rights, significant influence and any family holdings acting together before completing the gift.\n\nH3 Can my child trade under my individual firm reference number?\n\nP A family relationship does not transfer an individual permission. Establish the lawful authority for the person or company that will carry on the regulated work.\n\nH3 Can the existing company keep its permission when a director retires?\n\nP A management change alone does not create a new legal company, but the firm must assess the effect on control, approved roles and its ability to operate within its permission.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 160,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Handing the dealership to a son or daughter: does our FCA permission go with it?"
+    ],
+    "opening": "FCA permission does not pass to a son or daughter simply because they take over the dealership. If the same authorised company continues, assess changes to control and senior roles. If the next generation will trade through a different legal person, establish that person’s authority before it introduces finance.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Does FCA permission pass to a son or daughter?",
+    "description": "Plan a family dealership handover. Separate changes to management, share ownership, partner agreements and the permission used on the forecourt.",
+    "canonical": [
+      "https://009compliance.com/articles/family-dealership-succession-and-permission"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://register.fca.org.uk/",
+        "anchor": "Financial Services Register",
+        "context": "handover",
+        "host": "register.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/change-legal-status",
+        "anchor": "FCA’s change-of-legal-status guidance",
+        "context": "handover",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.gov.uk/set-up-business",
+        "anchor": "GOV.UK’s comparison of company and sole-trader structures",
+        "context": "handover",
+        "host": "www.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/buying-an-authorised-dealership",
+        "anchor": "Map the proposed change in control",
+        "context": "shares",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/change-control",
+        "anchor": "change in control guidance",
+        "context": "shares",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/change-control/control-thresholds-bands",
+        "anchor": "control threshold for the type of firm",
+        "context": "shares",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/change-control/submit-notification",
+        "anchor": "FCA notification process",
+        "context": "shares",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/replace-smf29-at-a-dealership",
+        "anchor": "plan how the dealership will replace the approved person",
+        "context": "management",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/approved-persons",
+        "anchor": "FCA's senior management and approved-person information",
+        "context": "management",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "anchor": "after-approval ownership guide",
+        "context": "management",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "CCR009 reporting checklist",
+        "context": "management",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+        "anchor": "broker and lender agreement checklist",
+        "context": "first-sale",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "dealer website checks",
+        "context": "first-sale",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/sole-trader-to-company-fca-permission",
+        "anchor": "new company application guide",
+        "context": "first-sale",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009’s dealer application service",
+        "context": "first-sale",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/articles/buying-an-authorised-dealership",
+        "anchor": "Assess a change in control",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-partnership-change-fca-permission",
+        "anchor": "What happens when a partner retires",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "anchor": "Hand over ongoing controls and reporting",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Does a gift of shares to my child count as an acquisition?",
+        "It can change control. Assess the target, share and voting rights, significant influence and any family holdings acting together before completing the gift."
+      ],
+      [
+        "Can my child trade under my individual firm reference number?",
+        "A family relationship does not transfer an individual permission. Establish the lawful authority for the person or company that will carry on the regulated work."
+      ],
+      [
+        "Can the existing company keep its permission when a director retires?",
+        "A management change alone does not create a new legal company, but the firm must assess the effect on control, approved roles and its ability to operate within its permission."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 8
+        },
+        "total": 8,
+        "per1000": 7.88
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 1
+        },
+        "total": 1,
+        "per1000": 0.99
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 1
+        },
+        "total": 1,
+        "per1000": 0.99
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Handing the dealership to a son or daughter: does our FCA permission go with it": 1
+        },
+        "total": 1,
+        "per1000": 0.99
+      },
+      "permission": {
+        "matches": {
+          "permission": 7,
+          "permissions": 0
+        },
+        "total": 7,
+        "per1000": 6.9
+      },
+      "succession": {
+        "matches": {
+          "succession": 2
+        },
+        "total": 2,
+        "per1000": 1.97
+      },
+      "control": {
+        "matches": {
+          "control": 9
+        },
+        "total": 9,
+        "per1000": 8.87
+      },
+      "family": {
+        "matches": {
+          "family": 5,
+          "families": 0
+        },
+        "total": 5,
+        "per1000": 4.93
+      }
+    },
+    "metrics": {
+      "words": 1015,
+      "bodyLinks": 15,
+      "uniqueDestinations": 15,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 7,
+      "external": 7,
+      "relatedGuidesArticles": 7,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "register.fca.org.uk": 1,
+        "www.fca.org.uk": 5,
+        "www.gov.uk": 1,
+        "009compliance.com": 8
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "permission",
+      "primary": 7,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Handing the dealership to a son or daughter: does our FCA permission go with it?",
+    "breadcrumbGroup": "/articles#authorisation"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/buying-an-authorised-dealership",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/buying-an-authorised-dealership",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-partnership-change-fca-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-partnership-change-fca-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/replace-smf29-at-a-dealership",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/replace-smf29-at-a-dealership",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/sole-trader-to-company-fca-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/sole-trader-to-company-fca-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/website-compliance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/website-compliance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://register.fca.org.uk/",
+      "status": 200,
+      "finalURL": "https://register.fca.org.uk/s/",
+      "redirects": [
+        301
+      ],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/approved-persons",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/approved-persons",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/change-control",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/change-control",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/change-control/control-thresholds-bands",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/change-control/control-thresholds-bands",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/change-control/submit-notification",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/change-control/submit-notification",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/change-legal-status",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/change-legal-status",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.gov.uk/set-up-business",
+      "status": 200,
+      "finalURL": "https://www.gov.uk/set-up-business",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

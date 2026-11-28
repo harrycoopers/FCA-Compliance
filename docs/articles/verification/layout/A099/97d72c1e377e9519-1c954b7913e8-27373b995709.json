@@ -1,0 +1,85 @@
+{
+  "id": "A099",
+  "captured": "2026-11-25T20:10:36.793901+00:00",
+  "contentEvidence": "evidence/A099/97d72c1e377e9519-1c954b7913e8.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "A small dealer needs a written quote for one-off CCR009 help.",
+      "technicalSha256": "27373b995709e1e461d9ca7ee1e62c17d470486b9994f783c07236cae56724bf",
+      "top": 441,
+      "bottom": 464,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#fee",
+          "targets": 1
+        },
+        {
+          "href": "#scope",
+          "targets": 1
+        },
+        {
+          "href": "#compare",
+          "targets": 1
+        },
+        {
+          "href": "#brief",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 13,
+      "visibleTables": [
+        {
+          "rows": 4,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "A small dealer needs a written quote for one-off CCR009 help.",
+      "technicalSha256": "27373b995709e1e461d9ca7ee1e62c17d470486b9994f783c07236cae56724bf",
+      "top": 376,
+      "bottom": 423,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#fee",
+          "targets": 1
+        },
+        {
+          "href": "#scope",
+          "targets": 1
+        },
+        {
+          "href": "#compare",
+          "targets": 1
+        },
+        {
+          "href": "#brief",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 13,
+      "visibleTables": [
+        {
+          "rows": 4,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ]
+}

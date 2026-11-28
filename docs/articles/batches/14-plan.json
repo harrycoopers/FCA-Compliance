@@ -1,0 +1,167 @@
+{
+  "batch": "14",
+  "checked": "2026-11-25",
+  "sources": [
+    {
+      "url": "https://www.fca.org.uk/firms/firm-information",
+      "application": "FCA Connect firm details and annual attestation",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/sup16/sup16s29",
+      "application": "SUP 16.10 verification timing and scope",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/sup15/sup15s5",
+      "application": "SUP 15.5 advance notices, relevant site and names",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/authorisation/cancel",
+      "application": "FCA voluntary cancellation and ongoing obligations",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/sup6/sup6s4",
+      "application": "SUP 6.4 cancellation information and wind down",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/financial-services-register",
+      "application": "FCA Register functions and limits",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/prin2a/prin2as8",
+      "application": "Duty governing body report and decision, current rule",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/publication/policy/ps22-5.pdf",
+      "application": "Schedule 6A expedited procedure and stages",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/fees/how-we-calculate-annual-fees",
+      "application": "Annual fee year and effective cancellation conditions",
+      "date": "Reviewed 25 November 2026"
+    }
+  ],
+  "articles": {
+    "dealer-fca-register-entry-check": {
+      "id": "A058",
+      "primary": "Register",
+      "question": "Checking our own FCA register entry: what should a dealer confirm before lenders do?",
+      "supporting": {
+        "Register": [
+          "Register"
+        ],
+        "firm reference number": [
+          "firm reference number"
+        ],
+        "permission": [
+          "permission"
+        ],
+        "trading name": [
+          "trading name"
+        ]
+      }
+    },
+    "cancel-or-retain-unused-fca-permission": {
+      "id": "A059",
+      "primary": "cancellation",
+      "question": "Stopped offering finance: should we cancel our FCA permission or keep paying for it?",
+      "supporting": {
+        "cancellation": [
+          "cancellation"
+        ],
+        "permission": [
+          "permission"
+        ],
+        "run-off": [
+          "run-off"
+        ],
+        "regulated activity": [
+          "regulated activity"
+        ]
+      }
+    },
+    "reviewing-dealer-compliance-documents": {
+      "id": "A060",
+      "primary": "review",
+      "question": "Authorised years ago and nobody has looked at our documents since: when should a dealer review them?",
+      "supporting": {
+        "review": [
+          "review"
+        ],
+        "Consumer Duty": [
+          "Consumer Duty"
+        ],
+        "policy": [
+          "policy"
+        ],
+        "customer outcomes": [
+          "customer outcomes"
+        ]
+      }
+    },
+    "report-new-dealer-site-or-trading-name": {
+      "id": "A061",
+      "primary": "trading name",
+      "question": "Adding a new site or trading name after authorisation: what to tell the FCA",
+      "supporting": {
+        "trading name": [
+          "trading name"
+        ],
+        "new site": [
+          "new site"
+        ],
+        "principal place of business": [
+          "principal place of business"
+        ],
+        "Connect": [
+          "Connect"
+        ]
+      }
+    },
+    "dealer-firm-details-attestation": {
+      "id": "A107",
+      "primary": "firm details",
+      "question": "Firm Details Attestation: what it is, and what happens if a dealer misses it",
+      "supporting": {
+        "firm details": [
+          "firm details"
+        ],
+        "attestation": [
+          "attestation"
+        ],
+        "Connect": [
+          "Connect"
+        ],
+        "annual review": [
+          "annual review"
+        ]
+      }
+    },
+    "final-returns-when-cancelling-permission": {
+      "id": "A118",
+      "primary": "final returns",
+      "question": "Cancelling FCA permission: are final returns still due?",
+      "supporting": {
+        "final returns": [
+          "final returns"
+        ],
+        "cancellation": [
+          "cancellation"
+        ],
+        "RegData": [
+          "RegData"
+        ],
+        "CCR009": [
+          "CCR009"
+        ]
+      }
+    }
+  }
+}

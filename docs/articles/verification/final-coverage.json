@@ -1,0 +1,63 @@
+{
+  "checkedUtc": "2026-11-25T20:32:19.168719+00:00",
+  "finalMode": true,
+  "sourceCount": 134,
+  "firstSixPreserved": true,
+  "categories": {
+    "1. FCA authorisation application assistance (1–61)": 61,
+    "2. Motor finance for dealerships (62–97)": 36,
+    "3. CCR009 return assistance (98–134)": 37
+  },
+  "reviewedStandalone": 119,
+  "reviewedExistingGuides": 8,
+  "uniqueRenderedPages": 127,
+  "supplementaryGuideRoutes": [
+    "/what-is-ccr009"
+  ],
+  "acceptedDistinctPages": 127,
+  "mappedCount": 14,
+  "answeredMappings": 14,
+  "holds": {
+    "A097": "No current, reproducible UK independent-forecourt peer distribution was available with financed retail units, all comparable retail unit sales, sample construction, period and dealership size/mix. Single-company filings, postcode or vehicle listing data, surveys of credit users and national lending totals cannot give that comparison."
+  },
+  "unfinishedStandalone": [],
+  "externalDestinationsChecked": 188,
+  "transientExternalChecks": [
+    {
+      "page": "A046",
+      "url": "https://handbook.fca.org.uk/handbook/cond2/cond2s4",
+      "statusAtCapture": 429,
+      "captureDate": "2026-11-25",
+      "sameDaySuccessEvidence": "evidence/A046/0ab69f306b2ec7dd-fa85e7fba18c.json"
+    },
+    {
+      "page": "A046",
+      "url": "https://handbook.fca.org.uk/handbook/cond2/cond2s5",
+      "statusAtCapture": 429,
+      "captureDate": "2026-11-25",
+      "sameDaySuccessEvidence": "evidence/A049/ee783dfb97252dac-5eb290ed1da2.json"
+    },
+    {
+      "page": "A133",
+      "url": "https://handbook.fca.org.uk/handbook/sup16/sup16s152",
+      "statusAtCapture": 429,
+      "captureDate": "2026-11-25",
+      "sameDaySuccessEvidence": "evidence/G001/e1f250635bfdbb0e-cb1b0705daa0.json"
+    },
+    {
+      "page": "A133",
+      "url": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+      "statusAtCapture": 429,
+      "captureDate": "2026-11-25",
+      "sameDaySuccessEvidence": "evidence/G001/e1f250635bfdbb0e-cb1b0705daa0.json"
+    },
+    {
+      "page": "A076",
+      "url": "https://www.ford.co.uk/content/dam/guxeu/uk/documents/brochures/commercial-vehicle-finance/BTO-Ford_Credit_CVF.pdf",
+      "statusAtCapture": null,
+      "captureDate": "2026-11-25",
+      "sameDaySuccessEvidence": "target-rechecks.json"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,113 @@
+{
+  "group": "finance",
+  "title": "Commission disclosure: does the lender's form cover us, or do we need our own wording?",
+  "metaTitle": "Does the lender’s commission form cover our dealership?",
+  "description": "Check whether the lender’s wording covers the dealer’s remuneration and sales journey, correct gaps and verify that customers understand the disclosure.",
+  "opening": "A lender’s form can form part of the dealer’s commission disclosure if it accurately covers the dealer’s arrangement, reaches the customer prominently and in good time, and supports understanding. A separate dealer document is not automatically required. Use additional or corrected wording where the lender’s material leaves a gap, and agree who gives it and how that is evidenced.",
+  "sections": [
+    {
+      "id": "rule",
+      "title": "What does the credit broker need to communicate?",
+      "paragraphs": [
+        "Under [CONC 4.5.3R and 4.5.3AR](https://handbook.fca.org.uk/handbook/conc4/conc4s5), a credit broker must disclose the existence and nature of relevant commission, fees or other remuneration where the existence or amount could actually or potentially affect its impartiality or materially affect the customer’s decision. Where that disclosure is required, it must also explain how the existence and nature of the arrangement may affect the amounts the customer pays. The disclosure must be prominent and in good time before the customer enters the agreement. Give the explanation of how the remuneration may affect amounts payable at the same time as, and with equal prominence to, the existence and nature disclosure. Check both on the rendered lender form.",
+        "If the customer asks, [CONC 4.5.4R](https://handbook.fca.org.uk/handbook/conc4/conc4s5) requires disclosure in good time of the amount, or the likely amount if the precise sum is unknown. Distinguish the broker’s own remuneration, who pays it, what changes it and whether it is actually known at that stage. A generic statement that commission “may be payable” can be inaccurate where the dealer knows an amount will be paid on every funded agreement under its written terms.",
+        "The FCA’s [5 January 2026 guidance on communicating commission](https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission) directly addresses lenders and brokers working together. It says to consider what customers receive from both parties, including conflicting or materially different explanations. Where a broker uses lender-produced material, it should give the lender feedback about unclear communications. There is no universal form whose presence automatically proves that each customer received the right information."
+      ]
+    },
+    {
+      "id": "audit",
+      "title": "Test the lender form against four questions",
+      "paragraphs": [
+        "First, does it identify the correct firms and role? A dealer selling vehicles under one trading name, receiving commission through a separate finance broker and placing business with different lenders should check which company the form calls “the broker”. If the form describes only the intermediary’s remuneration, a customer may still know nothing about what the dealer receives. The [broker-paid commission example](/articles/dealer-commission-paid-through-a-broker) explains why the bank payer can differ from the lender. If different branches use different versions, [check 009’s scope for periodic documentation reviews](/motor-dealer-compliance#included) before deciding how much of the audit to delegate.",
+        "Second, does it reflect the real amount or basis at the relevant time? Compare the wording with the current dealer agreement, commission schedule and the type of product sold. If the basis is a fixed percentage of the advance on this product, avoid presenting five mutually exclusive possibilities and leaving the buyer to guess. For a different arrangement, such as a flat fee with a separate volume-related incentive, obtain the actual terms. Use the [flat versus percentage examples](/articles/flat-or-percentage-dealer-commission) to identify meaningful differences.",
+        "Third, when does it arrive? A disclosure appearing only inside a signed agreement at the end may be too late to influence an earlier choice. Fourth, how is it presented on each channel? Review font size, location, adjacent headings and whether staff can give a useful verbal explanation. The FCA’s guidance highlights documents, prominent explanations and conversations as possible approaches; the dealer must choose an approach that works in its actual journey."
+      ],
+      "table": {
+        "caption": "A four-part check for any lender form",
+        "columns": [
+          "Ask",
+          "Compare with"
+        ],
+        "rows": [
+          [
+            "Who is remunerated?",
+            "[Legal parties, dealer agreement and any finance broker](/articles/dealer-commission-paid-through-a-broker#chain)."
+          ],
+          [
+            "How does it work?",
+            "Current schedule and the actual eligible product."
+          ],
+          [
+            "When does the customer see it?",
+            "Phone script, [online screens](/articles/remote-dealer-finance-applications#information) and signature sequence."
+          ],
+          [
+            "Is it understood?",
+            "Customer questions, [accessible formats](/consumer-duty-motor-dealers#guide-section-4), observations and review findings."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "example",
+      "title": "When is extra dealer wording justified?",
+      "paragraphs": [
+        "Consider a fictional dealer paid a fixed amount by a broker for each completed agreement. The lender’s form says only “we may pay the broker a commission” and uses the broker’s brand. The dealer’s phone introduction implies it receives nothing. Decide which payment goes to which firm and what the customer needs to understand. Correct the misleading phone statement and agree specific wording covering the dealer arrangement at a useful point. Adding another generic PDF while the incorrect script remains would leave the same problem.",
+        "Now consider a dealer using a current lender document that accurately describes the dealer’s particular [flat payment](/articles/flat-or-percentage-dealer-commission#arithmetic), relationship and relevant effect on customer costs. Staff provide it early, explain it, can answer a request for the actual amount and check the customer understands. The dealer may decide that issuing a nearly identical second document adds confusion. Record the reasoning and keep a version and delivery trail for the material used.",
+        "A third dealer may deal with several providers, with different commercial terms and [first-refusal restrictions](/articles/dealer-first-refusal-lender-clause). One paragraph cannot truthfully describe every sale if pricing, relationships or remuneration change with the provider. Build an approved route selection based on actual agreements, visible to staff and customers. Decide who must authorise wording updates when commission terms change."
+      ]
+    },
+    {
+      "id": "test",
+      "title": "Follow an actual customer from the advert to agreement",
+      "paragraphs": [
+        "Select a representative showroom case and a telephone or [remote application](/articles/remote-dealer-finance-applications). Start at the earliest finance message. What expectation does it create about choice, impartiality and costs? Then follow the documents and conversations in order. Ask the customer-facing team to show when a customer could ask for the amount, who would calculate it and how the answer is retained. Test a customer who needs a spoken explanation or more time. For a monthly-price listing, [trace the advert through to the application](/articles/monthly-finance-prices-on-autotrader#launch) to see whether the same explanation reaches the customer.",
+        "Compare the lender’s version with what the [dealer or broker actually says](/articles/dealer-or-broker-finance-conversations). Save the exact version and date, the applicable product, when and how it was provided, and any later correction or request. A signature acknowledges an action, but may not demonstrate that the customer understood an unexpected commission arrangement. Use the [Consumer Duty guide](/consumer-duty-motor-dealers) to decide what proportionate evidence could show understanding without creating meaningless tick boxes.",
+        "Where staff receive repeated questions, log the wording that caused confusion and share it with the lender. Identify the temporary clarification agreed for current sales and how old copies get removed. Examining feedback from actual deals is more useful than treating a one-off sign-off as permanent. Use the [document review guide](/articles/reviewing-dealer-compliance-documents) to link product or contract changes to the customer-facing version."
+      ]
+    },
+    {
+      "id": "historical",
+      "title": "What if we discover older forms were incomplete?",
+      "paragraphs": [
+        "Preserve the [contract, customer documents and communications](/articles/dealer-records-motor-finance-redress#sources) that actually applied at the time. Document which products or dates may be affected and obtain appropriate advice about customer impact, complaints or remediation. A new disclosure can improve future sales but cannot retrospectively show what a historic customer understood. The [historical complaints disclosure guide](/articles/disclosing-dealer-finance-complaints) separates allegations, evidence and outcomes.",
+        "If the concern involves the historic motor finance scheme, check its scope and [current partial suspension](https://www.fca.org.uk/news/statements/motor-finance-scheme-partially-suspended) separately. The January 2026 guidance on current sales and the historical rules address different questions. Do not promise compensation or tell a customer a claim has failed based solely on the existence of a signed form. Where a lender requests the old sale file, [check the redress evidence and response steps](/articles/dealer-records-motor-finance-redress) for that request. A dealer arranging periodic file reviews can [check which documentation and monitoring tasks 009 covers](/motor-dealer-compliance#included). Agree separately who handles any historic complaint.",
+        "Use the [dealer-lender responsibility map](/articles/dealer-lender-compliance-responsibilities) to agree who owns improvement, review and contact with the customer. [009’s motor finance service](/motor-finance-for-dealerships) describes broker support for dealerships. Disputed disclosures or remediation require a qualified assessment using the particular firm’s records and circumstances."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does the dealer always need a separate commission disclosure document?",
+      "answer": "No. What matters is that the applicable disclosure is complete, prominent, timely and understandable in the actual process. Add or change wording where the lender’s form falls short."
+    },
+    {
+      "question": "Can we say “may receive” when commission is certain if the deal completes?",
+      "answer": "Use the actual arrangement and conditions. Avoid wording that leaves the customer guessing whether a known commission will be paid."
+    },
+    {
+      "question": "What should we do if the customer asks for the amount?",
+      "answer": "Disclose the amount in good time under the applicable rule, or the likely amount where the precise amount is not known. Explain the actual arrangement clearly."
+    },
+    {
+      "question": "Is a signature enough to prove the customer understood?",
+      "answer": "A signature alone is limited evidence. Check the wording, timing, explanation, customer questions and whether the process supports understanding."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/dealer-commission-paid-through-a-broker",
+      "label": "Trace the dealer’s remuneration through a broker"
+    },
+    {
+      "href": "/articles/flat-or-percentage-dealer-commission",
+      "label": "Identify the actual commission basis"
+    },
+    {
+      "href": "/articles/dealer-lender-compliance-responsibilities",
+      "label": "Agree who delivers the disclosure"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

@@ -1,0 +1,74 @@
+{
+  "group": "authorisation",
+  "title": "Vehicle sourcing or car broking business: can we still apply for limited permission?",
+  "metaTitle": "Vehicle Sourcing and FCA Limited Permission for Dealers",
+  "description": "Test whether broking follows the sourcing service, where the revenue comes from and how your business handles settlements on part exchanges.",
+  "opening": "A vehicle sourcing business may qualify for limited permission if it introduces customers to finance only because it supplies the sourcing service and most of its revenue comes from sourcing rather than the credit introductions. Helping customers part exchange vehicles with outstanding finance changes the activities you need to consider.",
+  "sections": [
+    {
+      "id": "activity",
+      "title": "What did the customer first ask you to do?",
+      "paragraphs": [
+        "Follow a recent enquiry from the first email. Did the customer engage your business to locate a particular car and then ask about funding that purchase? Or did they come for finance and ask you to find a car afterwards? Keep the sourcing brief, fee agreement, vehicle search and introduction together. The sequence is more informative than describing the business as a “car broker”.",
+        "The [FCA’s guidance for motor dealers](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) includes a specific table for introductions connected to a service. It asks whether the firm would make the introductions without the vehicle sourcing work and whether most revenue comes from sourcing rather than the credit introduced. Work through the branch for your handling of existing vehicle finance. If the conditions in that branch are not met the table points to full permission. A page describing [motor dealer credit broking](/credit-broking-permission-motor-dealers) can help explain why introducing a customer is a separate activity."
+      ]
+    },
+    {
+      "id": "income",
+      "title": "Show where the revenue comes from",
+      "paragraphs": [
+        "Separate sourced-car fees from commission or other income from arranging credit. Choose a consistent period and keep the invoices or partner statements behind the figures. Check how bundled customer payments have been recorded. If a [fee is charged only when the customer takes finance](/articles/charging-a-customer-credit-broking-fee#before), explain that connection rather than treating the wording on the invoice as conclusive.",
+        "For a start-up, identify the [assumptions in the forecast](/articles/adequate-resources-small-dealer#cash), the planned fee for each service and how customers will reach the business. For an established business, put actual receipts beside the trade description and explain any recent change to the model. Do not assume that the number of vehicles sourced answers a test about revenue.",
+        "For example, ten invoices of £120 for locating vehicles produce £1,200 of sourcing income. Two finance commission receipts of £750 each add £1,500. In that illustrative period, sourcing accounts for £1,200 of the £2,700 from those two streams, despite the ten customers who used the sourcing service. Keep other relevant income visible and explain the period chosen. This is a way to test an assumption, not a legal classification from a single month. Use [the revenue split working paper](/articles/ccr009-splitting-dealership-revenue) to trace which part is sourcing and which comes from finance.",
+        "If [different businesses within a group](/articles/fca-authorisation-for-dealer-groups#entities) receive the fees, identify the legal entity applying and map its own flows. Use the [FCA application document guide](/fca-application-documents-motor-dealers) to organise the evidence you can actually produce."
+      ]
+    },
+    {
+      "id": "settlements",
+      "title": "What if the customer wants to part exchange an existing car?",
+      "paragraphs": [
+        "Under the FCA sourcing table, if the conditions concerning sourcing and revenue are met and you help customers part exchange vehicles with existing finance, the likely limited-permission activities include secondary credit broking and debt adjusting and debt counselling limited to vehicle-finance settlement. Without that help, the corresponding branch identifies secondary credit broking. Check the [actual FCA table](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) against the full workflow.",
+        "Try a handover in which the customer produces an outstanding finance statement. Who asks the original lender for the final figure? Who explains the settlement and arranges payment? Is the activity performed by your firm or by the supplying dealer? Record what the agreement says and what staff are trained to do. A clause giving a dealer responsibility is of little use if your own staff habitually take the call and agree the arrangements. Where the proposed work includes contacting the old lender, [map the settlement alongside the new vehicle introduction](/articles/part-exchange-settlement-permissions)."
+      ]
+    },
+    {
+      "id": "boundary",
+      "title": "Separate a sourcing service from a finance lead business",
+      "paragraphs": [
+        "Imagine two contacts. One pays you to locate a model within a budget, then requests finance for the car you found. The other has already chosen a vehicle from an unrelated seller and simply wants a loan. The second enquiry needs its own assessment. Count and document these enquiries instead of relying on the business model you intended to operate when you started. If the permission question is settled, [ask about broker onboarding for a sourcing business](/contact?topic=finance#book-meeting) with an example of who owns the car and who invoices the buyer.",
+        "Use [separate example journeys in the business plan](/fca-application-documents-motor-dealers#guide-section-2), including the case your firm would decline or pass to someone else without providing regulated services. Compare them with the [non-owner sale-or-return decision](/articles/sale-or-return-dealer-credit-permission) if your business also takes customer vehicles onto the pitch. A sourcing service for a buyer and an agreement to sell a third party’s vehicle can involve different FCA tests.",
+        "For [administrative application help from 009 Compliance](/fca-authorisation-motor-dealers), bring the evidence and identify any scope question requiring specialist advice. If considering a new line of business after authorisation, check the FCA’s [variation guidance](https://www.fca.org.uk/firms/variation-permission) before starting it. 009 can also [introduce the dealership to a finance broker](/motor-finance-for-dealerships). The broker sets its own onboarding and terms. An authorised dealer can use the [variation evidence checklist](/articles/dealer-variation-of-permission) to show the new activity separately."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is “car broker” enough to identify the right permission?",
+      "answer": "No. Explain the service provided, whether introductions depend on that service, where revenue comes from and what happens to outstanding finance on a part exchange."
+    },
+    {
+      "question": "Which figures should an established sourcing business prepare?",
+      "answer": "Prepare sourcing income and credit-introduction income for the same meaningful period, with underlying records. Identify the legal entity entitled to each amount and explain bundled payments."
+    },
+    {
+      "question": "What if I occasionally arrange finance without sourcing a vehicle?",
+      "answer": "Assess that activity separately before relying on the limited-permission sourcing route. The FCA specifically asks whether introductions would happen without the sourcing service."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/credit-broking-permission-motor-dealers",
+      "label": "Credit broking permission for dealers"
+    },
+    {
+      "href": "/limited-permission-fca-authorisation-motor-dealers",
+      "label": "Limited permission for motor dealers"
+    },
+    {
+      "href": "/how-to-apply-fca-limited-permission-car-dealers",
+      "label": "Applying for FCA limited permission"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

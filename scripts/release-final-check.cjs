@@ -27,7 +27,7 @@ Module._load = function (id, parent) {
 };
 const app = require('../server');
 Module._load = load;
-const pages = require('../config/seo-pages.json');
+const pages = require('../utils/public-pages');
 const guides = require('../config/guide-content.json');
 const release = require('../config/release');
 const campaign = require('../config/campaign');
@@ -117,7 +117,7 @@ const compactGuides = experience.offerGuides.filter(p => (experience.guides[p] |
     check('FAQPage JSON-LD matches the visible FAQs on every guide', faqIssues.length === 0, faqIssues.join(', ') || Object.keys(guides).length + ' guides');
     check('No 009 Compliance prices (' + ownPrices.map(p => '£' + p).join(', ') + ') in guide openings, FAQs or FAQ schema', priceIssues.length === 0, priceIssues.join(', ') || 'FCA fees and regulatory thresholds allowed');
     // A sentence that states a £ figure and mentions a fee is treated as an FCA fee figure.
-    const feeSentences = url => JSON.stringify(guides[url]).split(/[.":]/).filter(s => /£\s?\d/.test(s) && /fees?/i.test(s) && !ownPrice.test(s));
+    const feeSentences = url => JSON.stringify(guides[url]).split(/[.":]/).filter(s => /£\s?\d/.test(s) && /\bfees?\b/i.test(s) && !ownPrice.test(s));
     const feeNoteIssues = Object.keys(guides).filter(url => feeSentences(url).length && !/FCA (?:fees|guidance) checked <time/.test(html[url]));
     check('FCA fee figures carry an "FCA fees/guidance checked [date]" note with an FCA link', feeNoteIssues.length === 0, feeNoteIssues.join(', ') || 'cost guide, CCR007 guide');
 
@@ -255,7 +255,8 @@ const compactGuides = experience.offerGuides.filter(p => (experience.guides[p] |
     ['views', 'config', 'data', 'utils'].forEach(scan);
     for (const m of markers) if (!inventory.some(i => m.excerpt.startsWith(i.item.slice(0, 30)))) inventory.push({ file: '(rendered only)', item: m.excerpt, pages: [m.url] });
 
-    fs.writeFileSync(path.join(root, 'docs/release-final-2026-11/check-results.json'), JSON.stringify({ ran: new Date().toISOString(), results, inventory }, null, 2) + '\n');
+    const resultsPath = process.env.RELEASE_CHECK_OUTPUT || path.join(root, 'docs/release-final-2026-11/check-results.json');
+    fs.writeFileSync(resultsPath, JSON.stringify({ ran: new Date().toISOString(), results, inventory }, null, 2) + '\n');
     const failed = results.filter(r => !r.pass);
     console.log('\n| Check | Result | Detail |\n|---|---|---|');
     for (const r of results) console.log(`| ${r.name} | ${r.info ? 'INFO' : r.pass ? 'PASS' : 'FAIL'} | ${String(r.detail).replace(/\|/g, '/').slice(0, 400)} |`);

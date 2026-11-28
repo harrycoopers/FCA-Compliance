@@ -1,0 +1,432 @@
+{
+  "stableID": "A019",
+  "captured": "2026-11-25T20:57:02.622982+00:00",
+  "route": "/articles/incorporate-before-dealer-fca-application",
+  "sourceSha256": "531337c14a78a860eb95db0dcbbae69fa54e5db39792bfbbdb410a1d749860e3",
+  "renderedSha256": "f6a2b9cd130fd61a2356987562a98ab394f4967595ab0ba55f35bde10df4e436",
+  "visibleText": "H1 Applying as a sole trader car dealer: should we incorporate before we apply?\n\nP You can apply as a sole trader. If you already intend a limited company to own the stock, contract with lenders and introduce customers, forming that company before it applies can avoid preparing an application for the wrong legal person. Decide the trading structure with your accountant or solicitor as well as considering the FCA paperwork.\n\nH2 Who will actually offer finance?\n\nP Write the name that will appear on a vehicle invoice, a lender agreement, the customer introduction and the dealership’s bank account. If the proposed applicant is you as a sole trader, use your personal legal identity and distinguish any trading name. If a company will carry on the activity, record its incorporated name and number. The GOV.UK comparison of business structures explains the personal responsibility of a sole trader and the separate identity of a limited company.\n\nP A showroom sign can stay the same when the underlying business changes completely. A buyer looking at the sign cannot see whether the contract is with an individual or a company. For the Financial Conduct Authority (FCA), the identity of the applicant matters. Its limited credit permission form notes ask about the applicant's legal status. Its motor dealer activity guidance then asks what that firm actually does, including whether it owns the vehicles and how it introduces finance.\n\nP Draw a line from the proposed applicant to the stock, customer and finance partner. If a new company will only advertise vehicles held by the sole trader, that may create a different credit broking model from a company introducing purchasers of its own stock. Work through the sale-or-return and stock ownership examples before describing the company as a straightforward own-stock dealer.\n\nH2 When does it make sense to incorporate first?\n\nP A settled commercial plan is a better reason to incorporate now than a belief that the FCA prefers companies. For instance, two owners may have already agreed an investment into a new company, obtained premises in its name and started arranging lender agreements for that entity. Paying for an application from the sole trader first could produce a permission for someone who will never offer the finance. The FCA change-of-legal-status table specifically identifies a sole trader moving to a private limited company as requiring a new authorisation application.\n\nP For a sole trader intending to stay that way, incorporation creates a company to administer. GOV.UK describes the duties that go with setting up and running a company. Seek tax and legal advice on liabilities, accounts, contracts and ownership. Do not assume a change of structure makes an otherwise unsuitable credit activity eligible for limited permission. The limited-permission guide is the separate check for the planned finance work.\n\nP If a future change is only a possibility, calculate what waiting solves and what it costs. Put a date against the planned ownership decision, the expected first finance enquiry and the point at which contracts have to be signed. A first-year authorisation budget should include your own preparation time and optional purchased help as well as official charges. Spend the money against the structure you can justify.\n\nH2 What will look different in the application?\n\nP Prepare documents in the name of the actual applicant. An individual’s trading history may support the plan for a new company, but the distinction must be clear. Label personal experience, historic sole-trader accounts and forecasts for the new company separately. If the company will use funds or assets currently held personally, document how those resources become available. A bank printout in the proprietor’s name is evidence that needs explaining, not automatic company working capital.\n\nP Compare the FCA's credit broker supporting material with the dealer evidence checklist. Allocate missing items to the person who can obtain them. For the sole trader that may be the proprietor. For the company, identify the people who own or direct it and the actual person who runs the finance arrangements. Use the document tracker to record which legal entity each document describes and where any transfer or replacement agreement is still outstanding.\n\nH2 Use one test transaction before committing\n\nP Take a fictional vehicle you expect to sell during the first month. Who buys the car into stock? Who contracts with the customer? Who makes the introduction? Who receives commission? If the answers point to a different legal person from the one named in Connect, change the plan or explain and assess the actual arrangement before submission. If the answers all point to the same person, check the business can operate that way on the expected start date.\n\nP If you decide to apply as a sole trader and later incorporate the dealership, record the regulatory change as a separate project. The FCA legal-status guide addresses the old and new permissions and existing customers. Keep lenders informed of the entity they are onboarding. 009 Compliance’s administrative application assistance can help organise records for the route you choose. It does not decide the legal structure or approve the application.\n\nH2 Frequently asked questions\n\nH3 Does the FCA require a car dealer to be a limited company?\n\nP No. Its limited-permission application material allows a sole trader to apply. The proposed activity, applicant and readiness still need to be assessed.\n\nH3 Can the company use the sole trader’s permission after incorporation?\n\nP A sole trader to private limited company change requires a new authorisation application. Do not assume continuity for the new company.\n\nH3 Should we use the new company’s future name on all old accounts?\n\nP Keep the original legal identity on historic records. Explain what the old business demonstrates and show separately what resources and arrangements the applicant will have.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 160,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Applying as a sole trader car dealer: should we incorporate before we apply?"
+    ],
+    "opening": "You can apply as a sole trader. If you already intend a limited company to own the stock, contract with lenders and introduce customers, forming that company before it applies can avoid preparing an application for the wrong legal person. Decide the trading structure with your accountant or solicitor as well as considering the FCA paperwork.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Should a sole trader incorporate before applying to the FCA?",
+    "description": "Decide which legal person should apply for dealer credit permission before incorporating, and compare the cost of a later change with your trading plans.",
+    "canonical": [
+      "https://009compliance.com/articles/incorporate-before-dealer-fca-application"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.gov.uk/set-up-business",
+        "anchor": "GOV.UK comparison of business structures",
+        "context": "person",
+        "host": "www.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/forms/limited-consumer-credit-firm-notes.pdf",
+        "anchor": "limited credit permission form notes",
+        "context": "person",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "motor dealer activity guidance",
+        "context": "person",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+        "anchor": "sale-or-return and stock ownership examples",
+        "context": "person",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/change-legal-status",
+        "anchor": "FCA change-of-legal-status table",
+        "context": "when",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.gov.uk/limited-company-formation",
+        "anchor": "setting up and running a company",
+        "context": "when",
+        "host": "www.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "anchor": "limited-permission guide",
+        "context": "when",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-cost-car-dealers",
+        "anchor": "first-year authorisation budget",
+        "context": "when",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+        "anchor": "FCA's credit broker supporting material",
+        "context": "evidence",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "dealer evidence checklist",
+        "context": "evidence",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+        "anchor": "document tracker",
+        "context": "evidence",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/sole-trader-to-company-fca-permission",
+        "anchor": "later incorporate the dealership",
+        "context": "decision",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/change-legal-status",
+        "anchor": "FCA legal-status guide",
+        "context": "decision",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009 Compliance’s administrative application assistance",
+        "context": "decision",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/fca-authorisation-cost-car-dealers",
+        "anchor": "Budget for the first year of authorisation",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "Assemble evidence for the actual applicant",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+        "anchor": "Check which firm really owns the stock",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Does the FCA require a car dealer to be a limited company?",
+        "No. Its limited-permission application material allows a sole trader to apply. The proposed activity, applicant and readiness still need to be assessed."
+      ],
+      [
+        "Can the company use the sole trader’s permission after incorporation?",
+        "A sole trader to private limited company change requires a new authorisation application. Do not assume continuity for the new company."
+      ],
+      [
+        "Should we use the new company’s future name on all old accounts?",
+        "Keep the original legal identity on historic records. Explain what the old business demonstrates and show separately what resources and arrangements the applicant will have."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 7
+        },
+        "total": 7,
+        "per1000": 7.49
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 1,
+          "limited permissions": 0,
+          "limited-permission": 2
+        },
+        "total": 3,
+        "per1000": 3.21
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 1
+        },
+        "total": 1,
+        "per1000": 1.07
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Applying as a sole trader car dealer: should we incorporate before we apply": 1
+        },
+        "total": 1,
+        "per1000": 1.07
+      },
+      "sole trader": {
+        "matches": {
+          "sole trader": 13,
+          "sole traders": 0
+        },
+        "total": 13,
+        "per1000": 13.9
+      },
+      "company": {
+        "matches": {
+          "company": 22,
+          "companies": 1
+        },
+        "total": 23,
+        "per1000": 24.6
+      },
+      "incorporation": {
+        "matches": {
+          "incorporation": 2,
+          "incorporate": 4,
+          "incorporating": 0
+        },
+        "total": 6,
+        "per1000": 6.42
+      },
+      "application": {
+        "matches": {
+          "application": 8,
+          "applications": 0
+        },
+        "total": 8,
+        "per1000": 8.56
+      }
+    },
+    "metrics": {
+      "words": 935,
+      "bodyLinks": 14,
+      "uniqueDestinations": 13,
+      "ownedPracticalHelp": 2,
+      "otherOwned": 5,
+      "external": 7,
+      "relatedGuidesArticles": 5,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.gov.uk": 2,
+        "www.fca.org.uk": 5,
+        "009compliance.com": 7
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "sole trader",
+      "primary": 13,
+      "brand": 1
+    },
+    "currentBreadcrumb": "Applying as a sole trader car dealer: should we incorporate before we apply?",
+    "breadcrumbGroup": "/articles#authorisation"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/sole-trader-to-company-fca-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/sole-trader-to-company-fca-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "status": 200,
+      "finalURL": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-cost-car-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-cost-car-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/change-legal-status",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/change-legal-status",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/forms/limited-consumer-credit-firm-notes.pdf",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/forms/limited-consumer-credit-firm-notes.pdf",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.gov.uk/limited-company-formation",
+      "status": 200,
+      "finalURL": "https://www.gov.uk/limited-company-formation",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.gov.uk/set-up-business",
+      "status": 200,
+      "finalURL": "https://www.gov.uk/set-up-business",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

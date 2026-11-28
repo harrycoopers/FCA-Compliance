@@ -1,0 +1,177 @@
+{
+  "batch": "17",
+  "checked": "2026-11-25",
+  "sources": [
+    {
+      "url": "https://handbook.fca.org.uk/handbook/conc4/conc4s4",
+      "application": "Precontract fees, durable medium notice and confirmation, applicability incl domestic premises supplier exception",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1974/39/section/155",
+      "application": "Section 155 conditional right to recover excess of £5 if no relevant agreement within six months",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/prin2a/prin2as4",
+      "application": "Retail value obligations for distributors and manufacturers",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/conred5",
+      "application": "2014–2024 scheme evidence, Annex 1 and 5.1.7G redress without prejudice to contribution/indemnities",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/conred6",
+      "application": "2007–2014 scheme period",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/dispapp5/dispapp5s3",
+      "application": "Historical motor finance record retention",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/1978/47/section/1",
+      "application": "Liability for same damage; statutory contribution is separate from contractual indemnity",
+      "date": "Reviewed 25 November 2026"
+    }
+  ],
+  "articles": {
+    "charging-a-customer-credit-broking-fee": {
+      "id": "A090",
+      "primary": "broking fee",
+      "question": "Charging customers a fee for arranging finance: what the rules require and whether it pays",
+      "supporting": {
+        "broking fee": [
+          "broking fee",
+          "broking fees"
+        ],
+        "customer fee": [
+          "customer fee",
+          "customer fees"
+        ],
+        "credit broker": [
+          "credit broker",
+          "credit brokers"
+        ],
+        "refund": [
+          "refund",
+          "refunds"
+        ]
+      }
+    },
+    "dealer-commission-fair-value": {
+      "id": "A091",
+      "primary": "fair value",
+      "question": "Is our finance commission fair value under the Consumer Duty?",
+      "supporting": {
+        "fair value": [
+          "fair value"
+        ],
+        "commission": [
+          "commission",
+          "commissions"
+        ],
+        "distributor": [
+          "distributor",
+          "distributors"
+        ],
+        "Consumer Duty": [
+          "Consumer Duty"
+        ]
+      }
+    },
+    "switch-finance-broker-live-deals": {
+      "id": "A092",
+      "primary": "finance broker",
+      "question": "Switching finance broker: how to move without losing deals in progress",
+      "supporting": {
+        "finance broker": [
+          "finance broker",
+          "finance brokers"
+        ],
+        "pipeline": [
+          "pipeline",
+          "pipelines"
+        ],
+        "proposal": [
+          "proposal",
+          "proposals"
+        ],
+        "commission": [
+          "commission",
+          "commissions"
+        ]
+      }
+    },
+    "dealer-records-motor-finance-redress": {
+      "id": "A093",
+      "primary": "records",
+      "question": "Motor finance redress scheme: what lenders will ask our dealership for, and how to get ready",
+      "supporting": {
+        "records": [
+          "record",
+          "records"
+        ],
+        "redress": [
+          "redress"
+        ],
+        "commission": [
+          "commission",
+          "commissions"
+        ],
+        "lender": [
+          "lender",
+          "lenders"
+        ]
+      }
+    },
+    "dealer-indemnities-and-finance-redress": {
+      "id": "A094",
+      "primary": "indemnity",
+      "question": "Can a lender pass redress costs back to our dealership? What to check in your broker agreement",
+      "supporting": {
+        "indemnity": [
+          "indemnity",
+          "indemnities"
+        ],
+        "contribution": [
+          "contribution",
+          "contributions"
+        ],
+        "redress": [
+          "redress"
+        ],
+        "broker agreement": [
+          "broker agreement",
+          "broker agreements"
+        ]
+      }
+    },
+    "backup-dealer-lender-panel": {
+      "id": "A095",
+      "primary": "lender panel",
+      "question": "A lender paused lending to dealers: building a back-up finance panel",
+      "supporting": {
+        "lender panel": [
+          "lender panel",
+          "lender panels"
+        ],
+        "back-up": [
+          "back-up",
+          "backup"
+        ],
+        "lender": [
+          "lender",
+          "lenders"
+        ],
+        "finance broker": [
+          "finance broker",
+          "finance brokers"
+        ]
+      }
+    }
+  }
+}

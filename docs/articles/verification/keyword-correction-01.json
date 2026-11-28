@@ -1,0 +1,1426 @@
+{
+  "date": "2026-11-25T19:55:11.678737+00:00",
+  "comparison": "Reopened loopback pages and all body/read-more targets; immutable old evidence, exact prior literals, layout, content and decisions checked before rebinding.",
+  "pages": {
+    "A016": {
+      "prior": "evidence/A016/1a2007466929b373-c753be2008f2.json",
+      "current": "evidence/A016/1a2007466929b373-e44825e77dfd.json",
+      "terms": {
+        "limited permission": {
+          "before": {
+            "matches": {
+              "limited permission": 2,
+              "limited permissions": 0
+            },
+            "total": 2,
+            "per1000": 2.14
+          },
+          "after": {
+            "matches": {
+              "limited permission": 2,
+              "limited permissions": 0,
+              "limited-permission": 0
+            },
+            "total": 2,
+            "per1000": 2.14
+          }
+        }
+      },
+      "previousPrimary": 1,
+      "recountedPrimary": 1
+    },
+    "A017": {
+      "prior": "evidence/A017/a16cc52f5810c5ad-56545f1924d1.json",
+      "current": "evidence/A017/a16cc52f5810c5ad-9bda2d9a3b92.json",
+      "terms": {
+        "limited permission": {
+          "before": {
+            "matches": {
+              "limited permission": 1
+            },
+            "total": 1,
+            "per1000": 1.04
+          },
+          "after": {
+            "matches": {
+              "limited permission": 1,
+              "limited permissions": 0,
+              "limited-permission": 3
+            },
+            "total": 4,
+            "per1000": 4.18
+          }
+        }
+      },
+      "previousPrimary": 1,
+      "recountedPrimary": 1
+    },
+    "A121": {
+      "prior": "evidence/A121/260fa349210adda7-ee656ecd2fb0.json",
+      "current": "evidence/A121/260fa349210adda7-b1a8d296df9f.json",
+      "terms": {
+        "introduction": {
+          "before": {
+            "matches": {
+              "introduction": 11
+            },
+            "total": 11,
+            "per1000": 10.79
+          },
+          "after": {
+            "matches": {
+              "introduction": 11,
+              "introductions": 10
+            },
+            "total": 21,
+            "per1000": 20.61
+          }
+        }
+      },
+      "previousPrimary": 11,
+      "recountedPrimary": 21
+    },
+    "A122": {
+      "prior": "evidence/A122/c18b985bedbcf8c0-290341e831e6.json",
+      "current": "evidence/A122/c18b985bedbcf8c0-0187b34ccded.json",
+      "terms": {
+        "commission": {
+          "before": {
+            "matches": {
+              "commission": 15
+            },
+            "total": 15,
+            "per1000": 14.71
+          },
+          "after": {
+            "matches": {
+              "commission": 15,
+              "commissions": 0
+            },
+            "total": 15,
+            "per1000": 14.71
+          }
+        }
+      },
+      "previousPrimary": 15,
+      "recountedPrimary": 15
+    },
+    "A124": {
+      "prior": "evidence/A124/b6f1d4a3650a6398-8c088bda370f.json",
+      "current": "evidence/A124/b6f1d4a3650a6398-39b302ca1558.json",
+      "terms": {
+        "finance broker": {
+          "before": {
+            "matches": {
+              "finance broker": 2
+            },
+            "total": 2,
+            "per1000": 1.93
+          },
+          "after": {
+            "matches": {
+              "finance broker": 2,
+              "finance brokers": 0
+            },
+            "total": 2,
+            "per1000": 1.93
+          }
+        }
+      },
+      "previousPrimary": 2,
+      "recountedPrimary": 2
+    },
+    "A125": {
+      "prior": "evidence/A125/d6fb1c30e7428b7f-24cb735e49f9.json",
+      "current": "evidence/A125/d6fb1c30e7428b7f-c1049d47b101.json",
+      "terms": {
+        "lead": {
+          "before": {
+            "matches": {
+              "lead": 4
+            },
+            "total": 4,
+            "per1000": 4.0
+          },
+          "after": {
+            "matches": {
+              "lead": 4,
+              "leads": 1
+            },
+            "total": 5,
+            "per1000": 5.01
+          }
+        }
+      },
+      "previousPrimary": 4,
+      "recountedPrimary": 5
+    },
+    "A126": {
+      "prior": "evidence/A126/c82673bf1abe00c8-6fcb82b7bc51.json",
+      "current": "evidence/A126/c82673bf1abe00c8-fa1bcb48d7c0.json",
+      "terms": {
+        "commission": {
+          "before": {
+            "matches": {
+              "commission": 12
+            },
+            "total": 12,
+            "per1000": 11.31
+          },
+          "after": {
+            "matches": {
+              "commission": 12,
+              "commissions": 0
+            },
+            "total": 12,
+            "per1000": 11.31
+          }
+        }
+      },
+      "previousPrimary": 12,
+      "recountedPrimary": 12
+    },
+    "A127": {
+      "prior": "evidence/A127/0d4cf2a696b04002-31cf8789effe.json",
+      "current": "evidence/A127/0d4cf2a696b04002-11336357e878.json",
+      "terms": {
+        "settlement": {
+          "before": {
+            "matches": {
+              "settlement": 22
+            },
+            "total": 22,
+            "per1000": 20.43
+          },
+          "after": {
+            "matches": {
+              "settlement": 22,
+              "settlements": 4
+            },
+            "total": 26,
+            "per1000": 24.14
+          }
+        }
+      },
+      "previousPrimary": 22,
+      "recountedPrimary": 26
+    },
+    "A134": {
+      "prior": "evidence/A134/78e61e69709a5b3e-3df742c10ab2.json",
+      "current": "evidence/A134/78e61e69709a5b3e-784c20b6607b.json",
+      "terms": {
+        "complaint": {
+          "before": {
+            "matches": {
+              "complaint": 21
+            },
+            "total": 21,
+            "per1000": 17.56
+          },
+          "after": {
+            "matches": {
+              "complaint": 21,
+              "complaints": 17
+            },
+            "total": 38,
+            "per1000": 31.77
+          }
+        }
+      },
+      "previousPrimary": 21,
+      "recountedPrimary": 38
+    },
+    "A068": {
+      "prior": "evidence/A068/7ea1eb8030515a9f-f69b361007c3.json",
+      "current": "evidence/A068/7ea1eb8030515a9f-28fca3a7cd6f.json",
+      "terms": {
+        "finance partner": {
+          "before": {
+            "matches": {
+              "finance partner": 2
+            },
+            "total": 2,
+            "per1000": 1.86
+          },
+          "after": {
+            "matches": {
+              "finance partner": 2,
+              "finance partners": 0
+            },
+            "total": 2,
+            "per1000": 1.86
+          }
+        }
+      },
+      "previousPrimary": 2,
+      "recountedPrimary": 2
+    },
+    "A069": {
+      "prior": "evidence/A069/04e7b00e57fb42aa-789add429193.json",
+      "current": "evidence/A069/04e7b00e57fb42aa-3836e0f93c5d.json",
+      "terms": {
+        "lender panel": {
+          "before": {
+            "matches": {
+              "lender panel": 3
+            },
+            "total": 3,
+            "per1000": 2.38
+          },
+          "after": {
+            "matches": {
+              "lender panel": 3,
+              "lender panels": 0
+            },
+            "total": 3,
+            "per1000": 2.38
+          }
+        }
+      },
+      "previousPrimary": 3,
+      "recountedPrimary": 3
+    },
+    "A070": {
+      "prior": "evidence/A070/af6d78e62554ae94-f4d0b9fb5dd4.json",
+      "current": "evidence/A070/af6d78e62554ae94-4f7f0d469a5d.json",
+      "terms": {
+        "lender": {
+          "before": {
+            "matches": {
+              "lender": 18
+            },
+            "total": 18,
+            "per1000": 16.42
+          },
+          "after": {
+            "matches": {
+              "lender": 18,
+              "lenders": 1
+            },
+            "total": 19,
+            "per1000": 17.34
+          }
+        }
+      },
+      "previousPrimary": 18,
+      "recountedPrimary": 19
+    },
+    "A071": {
+      "prior": "evidence/A071/166daaa5e6903d7d-70bf8b512d7f.json",
+      "current": "evidence/A071/166daaa5e6903d7d-7f7d54b3517d.json",
+      "terms": {
+        "lender": {
+          "before": {
+            "matches": {
+              "lender": 7
+            },
+            "total": 7,
+            "per1000": 6.18
+          },
+          "after": {
+            "matches": {
+              "lender": 7,
+              "lenders": 3
+            },
+            "total": 10,
+            "per1000": 8.83
+          }
+        }
+      },
+      "previousPrimary": 7,
+      "recountedPrimary": 10
+    },
+    "A079": {
+      "prior": "evidence/A079/48e24c96056939f9-14d993a71169.json",
+      "current": "evidence/A079/48e24c96056939f9-d3acc3f594b4.json",
+      "terms": {
+        "lender panel": {
+          "before": {
+            "matches": {
+              "lender panel": 1
+            },
+            "total": 1,
+            "per1000": 0.69
+          },
+          "after": {
+            "matches": {
+              "lender panel": 1,
+              "lender panels": 0
+            },
+            "total": 1,
+            "per1000": 0.69
+          }
+        }
+      },
+      "previousPrimary": 3,
+      "recountedPrimary": 3
+    },
+    "A082": {
+      "prior": "evidence/A082/bd2052485fe7d86e-e03ad0af5992.json",
+      "current": "evidence/A082/bd2052485fe7d86e-361c61517073.json",
+      "terms": {
+        "payout": {
+          "before": {
+            "matches": {
+              "payout": 9
+            },
+            "total": 9,
+            "per1000": 7.08
+          },
+          "after": {
+            "matches": {
+              "payout": 9,
+              "payouts": 1
+            },
+            "total": 10,
+            "per1000": 7.87
+          }
+        }
+      },
+      "previousPrimary": 9,
+      "recountedPrimary": 10
+    },
+    "A072": {
+      "prior": "evidence/A072/7985e4dd374941e7-04da19914d39.json",
+      "current": "evidence/A072/7985e4dd374941e7-f0a0d3d2a070.json",
+      "terms": {
+        "motor finance": {
+          "before": {
+            "matches": {
+              "motor finance": 1
+            },
+            "total": 1,
+            "per1000": 0.75
+          },
+          "after": {
+            "matches": {
+              "motor finance": 1,
+              "motor-finance": 0
+            },
+            "total": 1,
+            "per1000": 0.75
+          }
+        },
+        "specialist lender": {
+          "before": {
+            "matches": {
+              "specialist lender": 4
+            },
+            "total": 4,
+            "per1000": 2.98
+          },
+          "after": {
+            "matches": {
+              "specialist lender": 4,
+              "specialist lenders": 1
+            },
+            "total": 5,
+            "per1000": 3.73
+          }
+        }
+      },
+      "previousPrimary": 4,
+      "recountedPrimary": 5
+    },
+    "A073": {
+      "prior": "evidence/A073/cf4a9cbfde41a34e-26fa02e78ebe.json",
+      "current": "evidence/A073/cf4a9cbfde41a34e-b31ce36babcb.json",
+      "terms": {
+        "finance broker": {
+          "before": {
+            "matches": {
+              "finance broker": 0
+            },
+            "total": 0,
+            "per1000": 0.0
+          },
+          "after": {
+            "matches": {
+              "finance broker": 0,
+              "finance brokers": 0
+            },
+            "total": 0,
+            "per1000": 0.0
+          }
+        },
+        "credit history": {
+          "before": {
+            "matches": {
+              "credit history": 5
+            },
+            "total": 5,
+            "per1000": 3.93
+          },
+          "after": {
+            "matches": {
+              "credit history": 5,
+              "credit histories": 0
+            },
+            "total": 5,
+            "per1000": 3.93
+          }
+        }
+      },
+      "previousPrimary": 5,
+      "recountedPrimary": 5
+    },
+    "A078": {
+      "prior": "evidence/A078/13ab0946d9579a17-341a596de2aa.json",
+      "current": "evidence/A078/13ab0946d9579a17-c8a2751aa8a4.json",
+      "terms": {
+        "lender panel": {
+          "before": {
+            "matches": {
+              "lender panel": 2
+            },
+            "total": 2,
+            "per1000": 1.39
+          },
+          "after": {
+            "matches": {
+              "lender panel": 2,
+              "lender panels": 0
+            },
+            "total": 2,
+            "per1000": 1.39
+          }
+        }
+      },
+      "previousPrimary": 0,
+      "recountedPrimary": 0
+    },
+    "A025": {
+      "prior": "evidence/A025/982b41c49ee68ae0-18329090d147.json",
+      "current": "evidence/A025/982b41c49ee68ae0-c7f8ae799130.json",
+      "terms": {
+        "FCA authorisation": {
+          "before": {
+            "matches": {
+              "FCA authorisation": 2
+            },
+            "total": 2,
+            "per1000": 1.7
+          },
+          "after": {
+            "matches": {
+              "FCA authorisation": 2,
+              "FCA authorisations": 0,
+              "FCA authorization": 0,
+              "FCA authorizations": 0
+            },
+            "total": 2,
+            "per1000": 1.7
+          }
+        },
+        "dealer group": {
+          "before": {
+            "matches": {
+              "dealer group": 5
+            },
+            "total": 5,
+            "per1000": 4.24
+          },
+          "after": {
+            "matches": {
+              "dealer group": 5,
+              "dealer groups": 0
+            },
+            "total": 5,
+            "per1000": 4.24
+          }
+        }
+      },
+      "previousPrimary": 5,
+      "recountedPrimary": 5
+    },
+    "A026": {
+      "prior": "evidence/A026/a5b7e0cb4a5db524-1d953edf3ec7.json",
+      "current": "evidence/A026/a5b7e0cb4a5db524-03e1df5a2f49.json",
+      "terms": {
+        "FCA authorisation": {
+          "before": {
+            "matches": {
+              "FCA authorisation": 1
+            },
+            "total": 1,
+            "per1000": 0.88
+          },
+          "after": {
+            "matches": {
+              "FCA authorisation": 1,
+              "FCA authorisations": 0,
+              "FCA authorization": 0,
+              "FCA authorizations": 0
+            },
+            "total": 1,
+            "per1000": 0.88
+          }
+        },
+        "separate company": {
+          "before": {
+            "matches": {
+              "separate company": 4
+            },
+            "total": 4,
+            "per1000": 3.53
+          },
+          "after": {
+            "matches": {
+              "separate company": 4,
+              "separate companies": 1
+            },
+            "total": 5,
+            "per1000": 4.41
+          }
+        }
+      },
+      "previousPrimary": 4,
+      "recountedPrimary": 5
+    },
+    "A027": {
+      "prior": "evidence/A027/245f23e3e9950f03-a06797a12f99.json",
+      "current": "evidence/A027/245f23e3e9950f03-9c2e8f13c04e.json",
+      "terms": {
+        "trading name": {
+          "before": {
+            "matches": {
+              "trading name": 5
+            },
+            "total": 5,
+            "per1000": 4.52
+          },
+          "after": {
+            "matches": {
+              "trading name": 5,
+              "trading names": 1
+            },
+            "total": 6,
+            "per1000": 5.42
+          }
+        }
+      },
+      "previousPrimary": 5,
+      "recountedPrimary": 6
+    },
+    "A028": {
+      "prior": "evidence/A028/6190484609efc935-08946794e30f.json",
+      "current": "evidence/A028/6190484609efc935-5f5f7e0c62da.json",
+      "terms": {
+        "permission": {
+          "before": {
+            "matches": {
+              "permission": 11
+            },
+            "total": 11,
+            "per1000": 9.59
+          },
+          "after": {
+            "matches": {
+              "permission": 11,
+              "permissions": 1
+            },
+            "total": 12,
+            "per1000": 10.46
+          }
+        }
+      },
+      "previousPrimary": 11,
+      "recountedPrimary": 12
+    },
+    "A029": {
+      "prior": "evidence/A029/2c50c721aba37974-e2a55e1f573f.json",
+      "current": "evidence/A029/2c50c721aba37974-442b9bcfe718.json",
+      "terms": {
+        "head office": {
+          "before": {
+            "matches": {
+              "head office": 7
+            },
+            "total": 7,
+            "per1000": 6.22
+          },
+          "after": {
+            "matches": {
+              "head office": 7,
+              "head offices": 0
+            },
+            "total": 7,
+            "per1000": 6.22
+          }
+        }
+      },
+      "previousPrimary": 7,
+      "recountedPrimary": 7
+    },
+    "A035": {
+      "prior": "evidence/A035/b88c28262c1dfc6e-f68b48054247.json",
+      "current": "evidence/A035/b88c28262c1dfc6e-c493cdf048e1.json",
+      "terms": {
+        "limited permission": {
+          "before": {
+            "matches": {
+              "limited permission": 4
+            },
+            "total": 4,
+            "per1000": 3.65
+          },
+          "after": {
+            "matches": {
+              "limited permission": 4,
+              "limited permissions": 0,
+              "limited-permission": 0
+            },
+            "total": 4,
+            "per1000": 3.65
+          }
+        },
+        "instalments": {
+          "before": {
+            "matches": {
+              "instalments": 7
+            },
+            "total": 7,
+            "per1000": 6.39
+          },
+          "after": {
+            "matches": {
+              "instalments": 7,
+              "instalment": 4,
+              "installment": 0,
+              "installments": 0
+            },
+            "total": 11,
+            "per1000": 10.05
+          }
+        }
+      },
+      "previousPrimary": 7,
+      "recountedPrimary": 11
+    },
+    "A039": {
+      "prior": "evidence/A039/b0fbc2a0aa95aa5b-73fdcdcce4a7.json",
+      "current": "evidence/A039/b0fbc2a0aa95aa5b-920c7c4804f6.json",
+      "terms": {
+        "motorcycle dealer": {
+          "before": {
+            "matches": {
+              "motorcycle dealer": 1
+            },
+            "total": 1,
+            "per1000": 0.9
+          },
+          "after": {
+            "matches": {
+              "motorcycle dealer": 1,
+              "motorcycle dealers": 1
+            },
+            "total": 2,
+            "per1000": 1.81
+          }
+        }
+      },
+      "previousPrimary": 1,
+      "recountedPrimary": 2
+    },
+    "A041": {
+      "prior": "evidence/A041/37f060137cb5afe7-6b518496d4ab.json",
+      "current": "evidence/A041/37f060137cb5afe7-5dc39f8c14a7.json",
+      "terms": {
+        "online dealer": {
+          "before": {
+            "matches": {
+              "online dealer": 3
+            },
+            "total": 3,
+            "per1000": 2.59
+          },
+          "after": {
+            "matches": {
+              "online dealer": 3,
+              "online dealers": 0
+            },
+            "total": 3,
+            "per1000": 2.59
+          }
+        }
+      },
+      "previousPrimary": 3,
+      "recountedPrimary": 3
+    },
+    "A042": {
+      "prior": "evidence/A042/b01e9c4e53d80e6e-8240deec9b73.json",
+      "current": "evidence/A042/b01e9c4e53d80e6e-fa55bbb863aa.json",
+      "terms": {
+        "variation of permission": {
+          "before": {
+            "matches": {
+              "variation of permission": 3
+            },
+            "total": 3,
+            "per1000": 2.8
+          },
+          "after": {
+            "matches": {
+              "variation of permission": 3,
+              "variations of permission": 0
+            },
+            "total": 3,
+            "per1000": 2.8
+          }
+        }
+      },
+      "previousPrimary": 3,
+      "recountedPrimary": 3
+    },
+    "A044": {
+      "prior": "evidence/A044/bd07cc954e954147-529a65de0553.json",
+      "current": "evidence/A044/bd07cc954e954147-402941b67b5a.json",
+      "terms": {
+        "application": {
+          "before": {
+            "matches": {
+              "application": 20
+            },
+            "total": 20,
+            "per1000": 18.48
+          },
+          "after": {
+            "matches": {
+              "application": 20,
+              "applications": 0
+            },
+            "total": 20,
+            "per1000": 18.48
+          }
+        }
+      },
+      "previousPrimary": 20,
+      "recountedPrimary": 20
+    },
+    "A047": {
+      "prior": "evidence/A047/ea25176c4d6b6f57-c4675d8a7d99.json",
+      "current": "evidence/A047/ea25176c4d6b6f57-6ad840dafa9f.json",
+      "terms": {
+        "application": {
+          "before": {
+            "matches": {
+              "application": 10
+            },
+            "total": 10,
+            "per1000": 8.99
+          },
+          "after": {
+            "matches": {
+              "application": 10,
+              "applications": 0
+            },
+            "total": 10,
+            "per1000": 8.99
+          }
+        }
+      },
+      "previousPrimary": 10,
+      "recountedPrimary": 10
+    },
+    "A048": {
+      "prior": "evidence/A048/63e75d4407704b62-cbbacbfbcc80.json",
+      "current": "evidence/A048/63e75d4407704b62-1bca100c9e3e.json",
+      "terms": {
+        "case officer": {
+          "before": {
+            "matches": {
+              "case officer": 6
+            },
+            "total": 6,
+            "per1000": 5.38
+          },
+          "after": {
+            "matches": {
+              "case officer": 6,
+              "case officers": 0
+            },
+            "total": 6,
+            "per1000": 5.38
+          }
+        }
+      },
+      "previousPrimary": 6,
+      "recountedPrimary": 6
+    },
+    "A049": {
+      "prior": "evidence/A049/ee783dfb97252dac-52b294fb516c.json",
+      "current": "evidence/A049/ee783dfb97252dac-5eb290ed1da2.json",
+      "terms": {
+        "resources": {
+          "before": {
+            "matches": {
+              "resources": 8
+            },
+            "total": 8,
+            "per1000": 7.13
+          },
+          "after": {
+            "matches": {
+              "resources": 8,
+              "resource": 3
+            },
+            "total": 11,
+            "per1000": 9.8
+          }
+        }
+      },
+      "previousPrimary": 8,
+      "recountedPrimary": 11
+    },
+    "A050": {
+      "prior": "evidence/A050/b1d767ebeb35121c-ab1088ab73b5.json",
+      "current": "evidence/A050/b1d767ebeb35121c-8909d748613f.json",
+      "terms": {
+        "CCJ": {
+          "before": {
+            "matches": {
+              "CCJ": 4
+            },
+            "total": 4,
+            "per1000": 3.67
+          },
+          "after": {
+            "matches": {
+              "CCJ": 4,
+              "CCJs": 0
+            },
+            "total": 4,
+            "per1000": 3.67
+          }
+        }
+      },
+      "previousPrimary": 4,
+      "recountedPrimary": 4
+    },
+    "A051": {
+      "prior": "evidence/A051/b7556ba4a1bee066-8e5cc50f0bb5.json",
+      "current": "evidence/A051/b7556ba4a1bee066-3852fb958857.json",
+      "terms": {
+        "criminal records check": {
+          "before": {
+            "matches": {
+              "criminal records check": 2
+            },
+            "total": 2,
+            "per1000": 1.68
+          },
+          "after": {
+            "matches": {
+              "criminal records check": 2,
+              "criminal records checks": 0,
+              "criminal record check": 0,
+              "criminal record checks": 1
+            },
+            "total": 3,
+            "per1000": 2.51
+          }
+        }
+      },
+      "previousPrimary": 2,
+      "recountedPrimary": 3
+    },
+    "A053": {
+      "prior": "evidence/A053/867bf2082150c730-35606b602351.json",
+      "current": "evidence/A053/867bf2082150c730-3a640b1a9ff2.json",
+      "terms": {
+        "lender panel": {
+          "before": {
+            "matches": {
+              "lender panel": 1
+            },
+            "total": 1,
+            "per1000": 0.95
+          },
+          "after": {
+            "matches": {
+              "lender panel": 1,
+              "lender panels": 0
+            },
+            "total": 1,
+            "per1000": 0.95
+          }
+        },
+        "panel removal": {
+          "before": {
+            "matches": {
+              "panel removal": 5
+            },
+            "total": 5,
+            "per1000": 4.74
+          },
+          "after": {
+            "matches": {
+              "panel removal": 5,
+              "panel removals": 0
+            },
+            "total": 5,
+            "per1000": 4.74
+          }
+        }
+      },
+      "previousPrimary": 5,
+      "recountedPrimary": 5
+    },
+    "A054": {
+      "prior": "evidence/A054/8fa3fcb98b5beb17-ccbd696c37b9.json",
+      "current": "evidence/A054/8fa3fcb98b5beb17-46fd58d0b8f0.json",
+      "terms": {
+        "complaints": {
+          "before": {
+            "matches": {
+              "complaints": 15
+            },
+            "total": 15,
+            "per1000": 12.71
+          },
+          "after": {
+            "matches": {
+              "complaints": 15,
+              "complaint": 10
+            },
+            "total": 25,
+            "per1000": 21.19
+          }
+        }
+      },
+      "previousPrimary": 15,
+      "recountedPrimary": 25
+    },
+    "A055": {
+      "prior": "evidence/A055/d3a1359c16d35e46-855bcc687c8d.json",
+      "current": "evidence/A055/d3a1359c16d35e46-3893a3c9c516.json",
+      "terms": {
+        "permission": {
+          "before": {
+            "matches": {
+              "permission": 7
+            },
+            "total": 7,
+            "per1000": 5.97
+          },
+          "after": {
+            "matches": {
+              "permission": 7,
+              "permissions": 2
+            },
+            "total": 9,
+            "per1000": 7.68
+          }
+        }
+      },
+      "previousPrimary": 7,
+      "recountedPrimary": 9
+    },
+    "A057": {
+      "prior": "evidence/A057/f886a50a0a90c6cc-11b16a2dc806.json",
+      "current": "evidence/A057/f886a50a0a90c6cc-be7115694f4b.json",
+      "terms": {
+        "finance promotion": {
+          "before": {
+            "matches": {
+              "finance promotion": 2
+            },
+            "total": 2,
+            "per1000": 1.77
+          },
+          "after": {
+            "matches": {
+              "finance promotion": 2,
+              "finance promotions": 0
+            },
+            "total": 2,
+            "per1000": 1.77
+          }
+        }
+      },
+      "previousPrimary": 2,
+      "recountedPrimary": 2
+    },
+    "A059": {
+      "prior": "evidence/A059/f3b72d47306efd61-97ee8c6264ff.json",
+      "current": "evidence/A059/f3b72d47306efd61-42232790e6db.json",
+      "terms": {
+        "cancellation": {
+          "before": {
+            "matches": {
+              "cancellation": 10
+            },
+            "total": 10,
+            "per1000": 9.26
+          },
+          "after": {
+            "matches": {
+              "cancellation": 10,
+              "cancellations": 0
+            },
+            "total": 10,
+            "per1000": 9.26
+          }
+        }
+      },
+      "previousPrimary": 10,
+      "recountedPrimary": 10
+    },
+    "A060": {
+      "prior": "evidence/A060/ecab06dd4574f228-038427af1cd1.json",
+      "current": "evidence/A060/ecab06dd4574f228-7b6ded5077d1.json",
+      "terms": {
+        "review": {
+          "before": {
+            "matches": {
+              "review": 19
+            },
+            "total": 19,
+            "per1000": 16.98
+          },
+          "after": {
+            "matches": {
+              "review": 19,
+              "reviews": 0
+            },
+            "total": 19,
+            "per1000": 16.98
+          }
+        }
+      },
+      "previousPrimary": 19,
+      "recountedPrimary": 19
+    },
+    "A061": {
+      "prior": "evidence/A061/11a9e95536724412-edc8e560ad9d.json",
+      "current": "evidence/A061/11a9e95536724412-4f82939f3f80.json",
+      "terms": {
+        "trading name": {
+          "before": {
+            "matches": {
+              "trading name": 9
+            },
+            "total": 9,
+            "per1000": 8.22
+          },
+          "after": {
+            "matches": {
+              "trading name": 9,
+              "trading names": 1
+            },
+            "total": 10,
+            "per1000": 9.13
+          }
+        }
+      },
+      "previousPrimary": 9,
+      "recountedPrimary": 10
+    },
+    "A118": {
+      "prior": "evidence/A118/0da46fd71f8b0104-d8d701940b64.json",
+      "current": "evidence/A118/0da46fd71f8b0104-b21e4b015d27.json",
+      "terms": {
+        "final returns": {
+          "before": {
+            "matches": {
+              "final returns": 1
+            },
+            "total": 1,
+            "per1000": 0.94
+          },
+          "after": {
+            "matches": {
+              "final returns": 1,
+              "final return": 0
+            },
+            "total": 1,
+            "per1000": 0.94
+          }
+        }
+      },
+      "previousPrimary": 1,
+      "recountedPrimary": 1
+    },
+    "A062": {
+      "prior": "evidence/A062/68fdb3064ee570c0-2091bc325253.json",
+      "current": "evidence/A062/68fdb3064ee570c0-599d7ec3e812.json",
+      "terms": {
+        "lender": {
+          "before": {
+            "matches": {
+              "lender": 23
+            },
+            "total": 23,
+            "per1000": 16.23
+          },
+          "after": {
+            "matches": {
+              "lender": 23,
+              "lenders": 2
+            },
+            "total": 25,
+            "per1000": 17.64
+          }
+        },
+        "dealer": {
+          "before": {
+            "matches": {
+              "dealer": 27
+            },
+            "total": 27,
+            "per1000": 19.05
+          },
+          "after": {
+            "matches": {
+              "dealer": 27,
+              "dealers": 0
+            },
+            "total": 27,
+            "per1000": 19.05
+          }
+        },
+        "credit broker": {
+          "before": {
+            "matches": {
+              "credit broker": 2
+            },
+            "total": 2,
+            "per1000": 1.41
+          },
+          "after": {
+            "matches": {
+              "credit broker": 2,
+              "credit brokers": 1
+            },
+            "total": 3,
+            "per1000": 2.12
+          }
+        },
+        "responsibility": {
+          "before": {
+            "matches": {
+              "responsibility": 4
+            },
+            "total": 4,
+            "per1000": 2.82
+          },
+          "after": {
+            "matches": {
+              "responsibility": 4,
+              "responsibilities": 3
+            },
+            "total": 7,
+            "per1000": 4.94
+          }
+        }
+      },
+      "previousPrimary": 23,
+      "recountedPrimary": 25
+    },
+    "A064": {
+      "prior": "evidence/A064/2d7a9ece5f514634-9ca036efc9d9.json",
+      "current": "evidence/A064/2d7a9ece5f514634-29b3fe0b3cf5.json",
+      "terms": {
+        "motor finance": {
+          "before": {
+            "matches": {
+              "motor finance": 3
+            },
+            "total": 3,
+            "per1000": 2.17
+          },
+          "after": {
+            "matches": {
+              "motor finance": 3,
+              "motor-finance": 0
+            },
+            "total": 3,
+            "per1000": 2.17
+          }
+        },
+        "finance broker": {
+          "before": {
+            "matches": {
+              "finance broker": 5
+            },
+            "total": 5,
+            "per1000": 3.62
+          },
+          "after": {
+            "matches": {
+              "finance broker": 5,
+              "finance brokers": 0
+            },
+            "total": 5,
+            "per1000": 3.62
+          }
+        },
+        "broker panel": {
+          "before": {
+            "matches": {
+              "broker panel": 1
+            },
+            "total": 1,
+            "per1000": 0.72
+          },
+          "after": {
+            "matches": {
+              "broker panel": 1,
+              "broker panels": 0
+            },
+            "total": 1,
+            "per1000": 0.72
+          }
+        },
+        "lender": {
+          "before": {
+            "matches": {
+              "lender": 13
+            },
+            "total": 13,
+            "per1000": 9.42
+          },
+          "after": {
+            "matches": {
+              "lender": 13,
+              "lenders": 6
+            },
+            "total": 19,
+            "per1000": 13.77
+          }
+        }
+      },
+      "previousPrimary": 5,
+      "recountedPrimary": 5
+    },
+    "A065": {
+      "prior": "evidence/A065/fbbdcbd706282c14-afe004cf665b.json",
+      "current": "evidence/A065/fbbdcbd706282c14-8978571c72e5.json",
+      "terms": {
+        "finance broker": {
+          "before": {
+            "matches": {
+              "finance broker": 1
+            },
+            "total": 1,
+            "per1000": 0.74
+          },
+          "after": {
+            "matches": {
+              "finance broker": 1,
+              "finance brokers": 0
+            },
+            "total": 1,
+            "per1000": 0.74
+          }
+        },
+        "provider": {
+          "before": {
+            "matches": {
+              "provider": 15
+            },
+            "total": 15,
+            "per1000": 11.14
+          },
+          "after": {
+            "matches": {
+              "provider": 15,
+              "providers": 1
+            },
+            "total": 16,
+            "per1000": 11.88
+          }
+        },
+        "principal": {
+          "before": {
+            "matches": {
+              "principal": 7
+            },
+            "total": 7,
+            "per1000": 5.2
+          },
+          "after": {
+            "matches": {
+              "principal": 7,
+              "principals": 0
+            },
+            "total": 7,
+            "per1000": 5.2
+          }
+        }
+      },
+      "previousPrimary": 15,
+      "recountedPrimary": 16
+    },
+    "A043": {
+      "prior": "evidence/A043/7e88077a572b9f3a-0c189231dad3.json",
+      "current": "evidence/A043/7e88077a572b9f3a-63d0b6ed5cf7.json",
+      "terms": {
+        "FCA authorisation": {
+          "before": {
+            "matches": {
+              "FCA authorisation": 0
+            },
+            "total": 0,
+            "per1000": 0.0
+          },
+          "after": {
+            "matches": {
+              "FCA authorisation": 0,
+              "FCA authorisations": 0,
+              "FCA authorization": 0,
+              "FCA authorizations": 0
+            },
+            "total": 0,
+            "per1000": 0.0
+          }
+        }
+      },
+      "previousPrimary": 0,
+      "recountedPrimary": 0
+    },
+    "A056": {
+      "prior": "evidence/A056/dacb5ab49dc9c6e4-894bcf7ab806.json",
+      "current": "evidence/A056/dacb5ab49dc9c6e4-8cb8d493216e.json",
+      "terms": {
+        "limited permission": {
+          "before": {
+            "matches": {
+              "limited permission": 1
+            },
+            "total": 1,
+            "per1000": 1.03
+          },
+          "after": {
+            "matches": {
+              "limited permission": 1,
+              "limited permissions": 0,
+              "limited-permission": 0
+            },
+            "total": 1,
+            "per1000": 1.03
+          }
+        },
+        "permission": {
+          "before": {
+            "matches": {
+              "permission": 4
+            },
+            "total": 4,
+            "per1000": 4.13
+          },
+          "after": {
+            "matches": {
+              "permission": 4,
+              "permissions": 3
+            },
+            "total": 7,
+            "per1000": 7.22
+          }
+        }
+      },
+      "previousPrimary": 4,
+      "recountedPrimary": 7
+    }
+  }
+}

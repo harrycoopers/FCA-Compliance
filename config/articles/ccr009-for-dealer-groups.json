@@ -1,0 +1,97 @@
+{
+  "group": "reporting",
+  "title": "Dealer groups and CCR009: one return per company, or one for the group?",
+  "metaTitle": "Does a dealer group file one CCR009 for all companies?",
+  "description": "Distinguish authorised companies, multiple sites and appointed representatives before deciding which firm reports each introduction and revenue figure.",
+  "opening": "Normally each separately authorised company holding an in-scope permission checks and submits its own CCR009. Several branches of one company feed that company’s return. Common shareholders or group accounts do not create one group filing; a principal with appointed representatives has specific instructions for including their activity.",
+  "sections": [
+    {
+      "id": "map",
+      "title": "Start with the regulated firms, not the forecourts",
+      "paragraphs": [
+        "List the legal persons in the group, company numbers where applicable, FCA firm reference numbers (FRNs), trading names, branches, appointments and relevant permission dates. Look up each firm on the [Financial Services Register](https://www.fca.org.uk/firms/financial-services-register) and record the live [RegData schedule](https://www.fca.org.uk/firms/regdata) for every relevant FRN. Identify who makes introductions, who contracts with lenders and where the proceeds are received. The same brand can appear on two companies’ websites. If a group is planning to add a newly incorporated applicant as well as preparing existing returns, [compare application assistance and reporting support](/services) by company.",
+        "[SUP 16.12.29CR, Note 12](https://handbook.fca.org.uk/handbook/sup16/sup16s41) applies CCR009 to a relevant ancillary credit firm. [SUP 16.3.25G](https://handbook.fca.org.uk/handbook/sup16/sup16s3) describes a single report where the chapter requires an item covering a group. It does not give every dealer group an election to submit one consolidated sales total. If the FCA has given a firm a specific direction or the schedule unexpectedly shows a different basis, preserve that evidence and clarify it with the regulator.",
+        "Three sites under one authorised company generally contribute that company’s activity to its applicable fields. Two separately authorised operating companies can share finance staff, a payroll system or a holding company and still have different obligations. A third company which owns property or supplies back-office services is not automatically a reporting dealer because it appears in consolidated accounts. Check what each company actually does and which permissions it holds. [The dealer group authorisation guide](/articles/fca-authorisation-for-dealer-groups) explains the entity distinction."
+      ],
+      "table": {
+        "caption": "Route three common group structures",
+        "columns": [
+          "Structure",
+          "Reporting starting point",
+          "Key evidence"
+        ],
+        "rows": [
+          [
+            "One authorised company, three branches",
+            "One reporting firm, combine that firm’s applicable branch data",
+            "Single FRN, branch identifiers and de-duplicated cases"
+          ],
+          [
+            "Two directly authorised operating companies",
+            "Check each firm’s own CCR009 item and period",
+            "Separate FRNs, lender contracts, case ownership and returns"
+          ],
+          [
+            "Authorised principal and an appointed trading company",
+            "Apply principal and AR field instructions",
+            "Appointment and dates, [own/AR flags](/articles/ccr009-appointed-representative-or-principal#fields) and principal reconciliation"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "principal",
+      "title": "When does the FCA require consolidated information?",
+      "paragraphs": [
+        "A principal with appointed representatives is a specific case. The introduction to [SUP 16 Annex 38C](https://handbook.fca.org.uk/handbook/sup16/sup16s152) requires consolidated principal and appointed representative data unless the individual field states otherwise. Some questions expressly split them. Motor-credit introductions made by the firm itself go into the relevant own fields 114A–W, with AR introductions in 115A–W. The [principal versus appointed representative guide](/articles/ccr009-appointed-representative-or-principal) explains how to tag activity before aggregating it.",
+        "A group company that is simply a sister company is not automatically an appointed representative. Verify appointment, permitted activity and effective dates through the relevant agreement and register. Equally, where the dealer introduces customers to a lender that happens to be in its group, the relationship question may identify an in-group lender. That describes the counterparty and does not itself transfer the filing to head office. The [official workbook](https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx) sets out question 125A on related lenders, brokers and owners.",
+        "If one group company owns vehicles but another undertakes the finance introduction, trace the actual customer journey. Who did the customer deal with? Which legal person’s terms were in force? Which company was identified to the broker or lender? Was an onward introduction made by a second regulated company in its own role? A group “one customer, one row” rule can erase actual activity in a second company, while copying one shared DMS row into both returns can double count it without evidence. Use [the introduction-count definitions](/articles/ccr009-introductions-declines-multiple-lenders) before allocating cases."
+      ]
+    },
+    {
+      "id": "figures",
+      "title": "Reconcile group systems without turning them into group answers",
+      "paragraphs": [
+        "Build a cross-reference with group transaction ID, reporting firm, FRN, customer or individual reference, date, event, product, finance partner, staff or branch, revenue owner and evidence. For a central bank account or shared service company, distinguish the entity receiving money as agent from the entity entitled to the revenue. Confirm unusual arrangements with the accountant and the actual agreement. [Broker-paid commission](/articles/dealer-commission-paid-through-a-broker) and [the CCR009 revenue split](/articles/ccr009-splitting-dealership-revenue) illustrate why the remitter name alone is insufficient. Where one group company sells vehicles and a sister company handles finance, [trace a customer through both legal entities](/articles/separate-dealership-finance-and-insurance-company) before dividing the export.",
+        "Tie entity-level figures back to group management totals using an explicit bridge. Show which companies, periods and revenue types are included and identify any intercompany charges or centrally received sums separately. The [CCR009 to statutory accounts reconciliation](/articles/reconciling-ccr009-with-statutory-accounts) can be performed for each firm before explaining the group-level difference. A balancing number inserted solely to make two different reporting bases agree is not evidence.",
+        "For example, a parent owns North Motors Ltd and South Motors Ltd, each with a direct permission. A shared CRM records 28 proposals. Eighteen were sent under North’s agreement and ten under South’s. Reconcile those totals to partner records. If one customer was separately introduced by both firms, establish the actual event and appropriate count for each field; do not remove it purely because the same individual appears in the central system. If a branch simply copied North’s record for administration, preserve the cross-reference and avoid counting a second introduction. For a single combined bank payment, use the [payer-to-ledger reconciliation](/articles/reconciling-ccr009-with-statutory-accounts#counterparty) to document the allocation.",
+        "Keep one signed-off pack per company and period, with a group oversight summary if management wants one. Check access for the intended submitter under each FRN. [The RegData access guide](/articles/regdata-access-after-principal-user-leaves) explains how a valid sign-in can still lack rights to a particular firm or item. Store each submission receipt against the corresponding FRN and period and investigate missing assignments promptly.",
+        "During acquisitions, incorporation or closure, the group chart can change mid-year. Preserve dated entity and partner records before systems are combined. [Buying an authorised dealership](/articles/buying-an-authorised-dealership), [incorporating a sole trader](/articles/sole-trader-to-company-fca-permission) and [final returns after cancellation](/articles/final-returns-when-cancelling-permission) identify different consequences. [009’s CCR009 assistance](/ccr009-return-assistance-motor-dealers) can help organise the evidence where the scope covers several firms, but the group should identify who approves each return. If shares or assets changed hands during the period, [allocate the open cases to the appropriate reporting firm](/articles/ccr009-after-dealer-ownership-change) before handing over the group totals."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the holding company submit one return because it signs group accounts?",
+      "answer": "Only where the applicable reporting requirement or specific FCA direction permits that basis. Common ownership or consolidated statutory accounts alone do not replace each relevant firm’s CCR009."
+    },
+    {
+      "question": "Do three forecourts mean three CCR009 returns?",
+      "answer": "No, if all three are branches of one authorised legal person. Combine that firm’s applicable branch records and check its schedule."
+    },
+    {
+      "question": "Should appointed representative activity always be added to the principal’s own line?",
+      "answer": "No. Annex 38C provides a consolidated starting point but individual fields can expressly require separate own and appointed-representative figures."
+    },
+    {
+      "question": "Can the same staff member submit for several authorised companies?",
+      "answer": "An individual can act for the firms for which they have the appropriate access and authority. Check the FRN, return, approval and submission receipt separately each time."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/fca-authorisation-for-dealer-groups",
+      "label": "Distinguish permissions across a dealer group"
+    },
+    {
+      "href": "/articles/ccr009-appointed-representative-or-principal",
+      "label": "Separate appointed activity from principal activity"
+    },
+    {
+      "href": "/articles/reconciling-ccr009-with-statutory-accounts",
+      "label": "Reconcile company returns to accounts"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

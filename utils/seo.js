@@ -2,7 +2,8 @@
 const { people, organization, identity } = require('./site-identity');
 const navigation = require('./guide-navigation');
 const { toSchema } = require('../data/faqs');
-const pages = require('../config/seo-pages.json');
+const pages = require('./public-pages');
+const articles = require('./articles');
 const guides = require('../config/guide-content.json');
 const { paragraphParts } = require('./guide-links');
 const { guideText } = require('./guide-editorial');
@@ -61,6 +62,10 @@ function templateSeo(req, res, next) {
       const metadata = pageMetadata(page, data.campaign.showPrice);
       data.pageTitle = metadata.title;
       data.pageDescription = metadata.description;
+      if (Object.hasOwn(articles.published, req.path)) {
+        data.pageSchema = articles.schema(articles.published[req.path], origin, data.organization);
+        data.ogType = 'article';
+      }
       if (req.path === '/about') {
         data.team = people(origin);
         data.pageSchema = data.team.map(person => ({ '@context': 'https://schema.org', ...person }));
@@ -104,7 +109,7 @@ function templateSeo(req, res, next) {
           downloads: Object.fromEntries(Object.entries(placement.downloads || {}).map(([sectionId, name]) => [sectionId, { name, ...downloads.files[name] }]))
         };
         const authorAnchor = Object.hasOwn(identity.guideAuthors, req.path) ? identity.guideAuthors[req.path] : identity.defaultGuideAuthor;
-        data.author = people(origin).find(person => person.url === origin + '/about#' + authorAnchor);
+        data.author = guide.organisationByline ? undefined : people(origin).find(person => person.url === origin + '/about#' + authorAnchor);
         data.guideFaqs = guide.faqs.map(faq => ({ question: guideText(faq.question), answer: guideText(faq.answer), feeNote: faq.feeNote ? (typeof faq.feeNote === 'object' ? faq.feeNote : guide.feeNote || null) : null }));
         data.pageSchema = [
           { '@context': 'https://schema.org', '@type': 'Article', '@id': origin + req.path + '#article',
@@ -180,6 +185,7 @@ function llms(req, res) {
   const link = path => '- [' + (guides[path]?.title || pages[path].title.split(' | ')[0]) + '](' + origin + path + ')';
   const services = Object.keys(pages).filter(path => pages[path].service);
   res.type('text/plain').send(['# 009 Compliance', '', '> ' + organization(origin).description,
+    '', '## Company reference', link('/ai-info'),
     '', '## Services', ...[...new Set(['/services', ...services, '/pricing'])].map(link),
     '', '## Guides', link(navigation.hub), link(navigation.overview),
     ...navigation.groups.flatMap(group => ['', '### ' + group.title, ...group.links.map(item => link(item.href))]), ''].join('\n'));

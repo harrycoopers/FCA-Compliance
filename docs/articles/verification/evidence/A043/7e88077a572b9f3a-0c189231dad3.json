@@ -1,0 +1,661 @@
+{
+  "stableID": "A043",
+  "captured": "2026-11-25T18:26:12.407084+00:00",
+  "route": "/why-fca-applications-get-delayed",
+  "sourceSha256": "7e88077a572b9f3a64679236e7a6569ba891530b77d2ef4a2ad29f2a75193a1c",
+  "renderedSha256": "0c189231dad3a33f2a6c829ad218c13698103e115868640bd39ef7ebcccd91e8",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 59,
+  "status": 200,
+  "checks": {
+    "links": [
+      {
+        "href": "https://009compliance.com/fca-application-refused-motor-dealers",
+        "anchor": "FCA Application Refused or Rejected: What Motor Dealers Can Do",
+        "context": "opening",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "anchor": "permission questions",
+        "context": "guide-section-1",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers",
+        "anchor": "the application steps",
+        "context": "guide-section-1",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA: applying for authorisation",
+        "context": "guide-section-1",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/forms/application-for-authorisation-full-consumer-credit-firm-notes.pdf",
+        "anchor": "FCA: consumer credit application notes: assessment periods",
+        "context": "guide-section-1",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/data/authorisations-operating-service-metrics-2026-27-q1.pdf",
+        "anchor": "FCA: 2026/27 Q1 authorisation operating targets",
+        "context": "guide-section-1",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/55V",
+        "anchor": "legislation.gov.uk: FSMA 2000 s.55V: determination of applications",
+        "context": "guide-section-1",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/data/fca-authorisations-operating-service-metrics-2026-27-q1",
+        "anchor": "FCA: 2026/27 Q1 published authorisations metrics and scope",
+        "context": "guide-section-1",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "Check the supporting document pack",
+        "context": "guide-section-2",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA: applying for authorisation",
+        "context": "guide-section-3",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA: applying for authorisation",
+        "context": "guide-section-4",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-refused-motor-dealers",
+        "anchor": "If the FCA has indicated refusal",
+        "context": "chase-an-application",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/connect",
+        "anchor": "FCA: track progress and allocation in Connect",
+        "context": "chase-an-application",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/connect/help",
+        "anchor": "FCA: contact the Connect support team",
+        "context": "chase-an-application",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA: applying for authorisation",
+        "context": "chase-an-application",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/55V",
+        "anchor": "legislation.gov.uk: FSMA 2000 s.55V: determination of applications",
+        "context": "chase-an-application",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA: applying for authorisation",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA: permissions and applications for motor dealers",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/forms/application-for-authorisation-full-consumer-credit-firm-notes.pdf",
+        "anchor": "FCA: consumer credit application notes: assessment periods",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/data/authorisations-operating-service-metrics-2026-27-q1.pdf",
+        "anchor": "FCA: 2026/27 Q1 authorisation operating targets",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/55V",
+        "anchor": "legislation.gov.uk: FSMA 2000 s.55V: determination of applications",
+        "context": "guide-sources",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/data/fca-authorisations-operating-service-metrics-2026-27-q1",
+        "anchor": "FCA: 2026/27 Q1 published authorisations metrics and scope",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/connect",
+        "anchor": "FCA: track progress and allocation in Connect",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/connect/help",
+        "anchor": "FCA: contact the Connect support team",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "FCA Application Documents for Motor Dealers: Preparation Checklist",
+        "context": "opening"
+      },
+      {
+        "href": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "anchor": "Limited Permission FCA Authorisation for Motor Dealers",
+        "context": "opening"
+      },
+      {
+        "href": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "anchor": "After FCA Approval: A Motor Dealer’s Next Steps",
+        "context": "opening"
+      }
+    ],
+    "faqs": [
+      [
+        "Is six to twelve months the average approval time?",
+        "No. Six and twelve months describe formal assessment periods, not an average approval time. The FCA separately publishes a 95% four-/ten-month operating target for complete/incomplete new Part 4A applications. Neither means that an individual firm is guaranteed approval."
+      ],
+      [
+        "Can 009 Compliance guarantee a faster decision?",
+        "No. We can assist with preparation and administration, but the FCA controls assessment and approval."
+      ],
+      [
+        "Should we submit before all required information is ready?",
+        "The FCA expects firms to be ready, willing and organised. Resolve required information and material uncertainties before submission rather than relying on later corrections."
+      ]
+    ],
+    "h1": [
+      "Why FCA Applications Get Delayed: A Motor Dealer Guide"
+    ],
+    "byline": "By 009 Compliance",
+    "opening": "The FCA targets four months for complete new firm applications and ten months for incomplete ones, with a 95% target. Its 2026/27 first-quarter median for closed credit and lending limited permission authorisation cases was 108 days. This is the closest published group, across businesses including dealers. Allow separately for preparation, and check Connect if a submitted case has gone quiet.",
+    "date": "2026-11-25",
+    "title": "How Long Does FCA Authorisation Take? Delays Explained",
+    "description": "The FCA must decide by the earlier of 6 months from a complete application or 12 months from an incomplete one. See what can delay a decision.",
+    "canonical": [
+      "https://009compliance.com/why-fca-applications-get-delayed"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "currentBreadcrumb": "Why FCA Applications Get Delayed: A Motor Dealer Guide",
+    "breadcrumbGroup": null,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://009compliance.com/#organization",
+        "name": "009 Compliance",
+        "legalName": "009 Compliance Ltd",
+        "url": "https://009compliance.com",
+        "logo": "https://009compliance.com/images/logo1resized.png",
+        "description": "Administrative assistance for UK motor dealers with FCA authorisation, regulatory reporting and ongoing compliance.",
+        "foundingDate": "2025-12-15",
+        "areaServed": {
+          "@type": "Country",
+          "name": "GB"
+        },
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "Companies House company number",
+          "value": "16910484"
+        },
+        "sameAs": [
+          "https://find-and-update.company-information.service.gov.uk/company/16910484"
+        ],
+        "email": "info@009compliance.com",
+        "telephone": "03300432377",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Hilton Jones Hollinwood Business Centre, Albert Street",
+          "addressLocality": "Oldham",
+          "postalCode": "OL8 3QL",
+          "addressCountry": "GB"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "@id": "https://009compliance.com/why-fca-applications-get-delayed#article",
+        "headline": "Why FCA Applications Get Delayed: A Motor Dealer Guide",
+        "description": "The FCA must decide by the earlier of 6 months from a complete application or 12 months from an incomplete one. See what can delay a decision.",
+        "author": {
+          "@type": "Organization",
+          "@id": "https://009compliance.com/#organization",
+          "name": "009 Compliance"
+        },
+        "image": "https://009compliance.com/images/logo1resized.png",
+        "datePublished": "2026-06-01",
+        "dateModified": "2026-11-25",
+        "mainEntityOfPage": {
+          "@id": "https://009compliance.com/why-fca-applications-get-delayed#webpage"
+        },
+        "inLanguage": "en-GB",
+        "publisher": {
+          "@id": "https://009compliance.com/#organization"
+        },
+        "citation": [
+          "https://www.fca.org.uk/firms/authorisation/apply",
+          "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+          "https://www.fca.org.uk/publication/forms/application-for-authorisation-full-consumer-credit-firm-notes.pdf",
+          "https://www.fca.org.uk/publication/data/authorisations-operating-service-metrics-2026-27-q1.pdf",
+          "https://www.legislation.gov.uk/ukpga/2000/8/section/55V",
+          "https://www.fca.org.uk/data/fca-authorisations-operating-service-metrics-2026-27-q1",
+          "https://www.fca.org.uk/firms/connect",
+          "https://www.fca.org.uk/firms/connect/help"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is six to twelve months the average approval time?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Six and twelve months describe formal assessment periods, not an average approval time. The FCA separately publishes a 95% four-/ten-month operating target for complete/incomplete new Part 4A applications. Neither means that an individual firm is guaranteed approval."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can 009 Compliance guarantee a faster decision?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. We can assist with preparation and administration, but the FCA controls assessment and approval."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Should we submit before all required information is ready?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The FCA expects firms to be ready, willing and organised. Resolve required information and material uncertainties before submission rather than relying on later corrections."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://009compliance.com/why-fca-applications-get-delayed#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://009compliance.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Motor dealer guides",
+            "item": "https://009compliance.com/guides"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Why FCA Applications Get Delayed: A Motor Dealer Guide",
+            "item": "https://009compliance.com/why-fca-applications-get-delayed"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://009compliance.com/why-fca-applications-get-delayed#webpage",
+        "url": "https://009compliance.com/why-fca-applications-get-delayed",
+        "name": "How Long Does FCA Authorisation Take? Delays Explained",
+        "description": "The FCA must decide by the earlier of 6 months from a complete application or 12 months from an incomplete one. See what can delay a decision.",
+        "inLanguage": "en-GB",
+        "isPartOf": {
+          "@id": "https://009compliance.com/#website"
+        },
+        "publisher": {
+          "@id": "https://009compliance.com/#organization"
+        }
+      }
+    ],
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "insideArticles": [],
+    "readMoreHeading": "Read more",
+    "sourceCount": 8,
+    "xRobotsTag": null,
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 39
+        },
+        "total": 39,
+        "per1000": 32.45
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 3,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 3,
+        "per1000": 2.5
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 2
+        },
+        "total": 2,
+        "per1000": 1.66
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "How long does FCA authorisation take for a car dealer now the FCA works to a four-month target": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "application": {
+        "matches": {
+          "application": 18
+        },
+        "total": 18,
+        "per1000": 14.98
+      },
+      "applications": {
+        "matches": {
+          "applications": 9
+        },
+        "total": 9,
+        "per1000": 7.49
+      },
+      "case officer": {
+        "matches": {
+          "case officer": 2
+        },
+        "total": 2,
+        "per1000": 1.66
+      },
+      "case officers": {
+        "matches": {
+          "case officers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "target": {
+        "matches": {
+          "target": 5
+        },
+        "total": 5,
+        "per1000": 4.16
+      },
+      "targets": {
+        "matches": {
+          "targets": 3
+        },
+        "total": 3,
+        "per1000": 2.5
+      }
+    },
+    "metrics": {
+      "words": 1202,
+      "bodyLinks": 24,
+      "uniqueDestinations": 12,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 4,
+      "external": 19,
+      "relatedGuidesArticles": 5,
+      "serviceOrContactPricing": 0,
+      "hosts": {
+        "009compliance.com": 5,
+        "www.fca.org.uk": 16,
+        "www.legislation.gov.uk": 3
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "FCA authorisation",
+      "primary": 0,
+      "brand": 2
+    }
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 2,
+    "contents": 7,
+    "templatePromotion": 11,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-refused-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-refused-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/data/fca-authorisations-operating-service-metrics-2026-27-q1",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/data/fca-authorisations-operating-service-metrics-2026-27-q1",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/apply",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/apply",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/connect",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/connect",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/connect/help",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/connect/help",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/data/authorisations-operating-service-metrics-2026-27-q1.pdf",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/data/authorisations-operating-service-metrics-2026-27-q1.pdf",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/forms/application-for-authorisation-full-consumer-credit-firm-notes.pdf",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/forms/application-for-authorisation-full-consumer-credit-firm-notes.pdf",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/ukpga/2000/8/section/55V",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/ukpga/2000/8/section/55V",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

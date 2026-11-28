@@ -1,0 +1,180 @@
+{
+  "batch": "07",
+  "checked": "2026-11-25",
+  "sources": [
+    {
+      "url": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "date": "1 October 2026 substantive update",
+      "application": "Reporting flexibilities relate to CCR002 and CCR007, plus responsibilities and schedule."
+    },
+    {
+      "url": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "date": "Annex version 27 June 2025 per the workbook header. XLSX metadata modified 31 July 2025; HTTP Last-Modified 12 August 2025.",
+      "application": "Field 113A product limits, 114 vs 116, 123/124 extras, 126, 402/403 and no generic motor complaint field."
+    },
+    {
+      "url": "https://www.fca.org.uk/publication/policy/ps25-3.pdf",
+      "date": "May 2025, paragraph 1.2",
+      "application": "Supervisory use alongside Product Sales Data and other sources; no public algorithm inferred."
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/ccr007-consumer-credit-data",
+      "application": "Question 4 includes credit-related complaints received, not only upheld ones."
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/regulatory-reporting/reporting-complaints",
+      "application": "COM001 in-scope firms and first Jan–June 2027 period."
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/disp1/disp1s11",
+      "application": "Limited-permission exception and role of CCR007."
+    },
+    {
+      "url": "https://www.fca.org.uk/news/statements/motor-finance-scheme-partially-suspended",
+      "application": "Redress is a separate issue from aggregate complaints reporting."
+    }
+  ],
+  "articles": {
+    "ccr009-product-classification": {
+      "id": "A128",
+      "primary": "CCR009",
+      "question": "PCP, HP or PCH: classifying introductions by product on CCR009",
+      "supporting": {
+        "CCR009": [
+          "CCR009"
+        ],
+        "PCP": [
+          "PCP"
+        ],
+        "HP": [
+          "HP"
+        ],
+        "PCH": [
+          "PCH"
+        ],
+        "consumer hire": [
+          "consumer hire"
+        ]
+      }
+    },
+    "ccr009-permitted-default-values": {
+      "id": "A129",
+      "primary": "CCR009",
+      "question": "When can a dealer use default values on CCR009?",
+      "supporting": {
+        "CCR009": [
+          "CCR009"
+        ],
+        "CCR002": [
+          "CCR002"
+        ],
+        "CCR007": [
+          "CCR007"
+        ],
+        "default": [
+          "default"
+        ],
+        "defaults": [
+          "defaults"
+        ],
+        "zero": [
+          "zero"
+        ]
+      }
+    },
+    "ccr009-cross-checks-with-lender-data": {
+      "id": "A130",
+      "primary": "CCR009",
+      "question": "Will the FCA compare your CCR009 with your lenders' data?",
+      "supporting": {
+        "CCR009": [
+          "CCR009"
+        ],
+        "lender": [
+          "lender"
+        ],
+        "lenders": [
+          "lenders"
+        ],
+        "Product Sales Data": [
+          "Product Sales Data"
+        ],
+        "PSD": [
+          "PSD"
+        ]
+      }
+    },
+    "reconciling-ccr009-with-statutory-accounts": {
+      "id": "A131",
+      "primary": "CCR009",
+      "question": "Reconciling CCR009 with your statutory accounts",
+      "supporting": {
+        "CCR009": [
+          "CCR009"
+        ],
+        "accounts": [
+          "accounts"
+        ],
+        "period": [
+          "period"
+        ],
+        "reconciliation": [
+          "reconciliation"
+        ],
+        "revenue": [
+          "revenue"
+        ]
+      }
+    },
+    "ccr009-splitting-dealership-revenue": {
+      "id": "A132",
+      "primary": "revenue",
+      "question": "Vehicle sales, finance commission and add-ons: splitting dealership revenue for CCR009",
+      "supporting": {
+        "revenue": [
+          "revenue"
+        ],
+        "CCR009": [
+          "CCR009"
+        ],
+        "commission": [
+          "commission"
+        ],
+        "commissions": [
+          "commissions"
+        ],
+        "add-on": [
+          "add-on"
+        ],
+        "add-ons": [
+          "add-ons"
+        ]
+      }
+    },
+    "which-return-for-dealer-finance-complaints": {
+      "id": "A134",
+      "primary": "complaint",
+      "question": "Finance complaints and commission claims: what a dealer reports to the FCA, and on which return",
+      "supporting": {
+        "complaint": [
+          "complaint"
+        ],
+        "complaints": [
+          "complaints"
+        ],
+        "CCR009": [
+          "CCR009"
+        ],
+        "CCR007": [
+          "CCR007"
+        ],
+        "COM001": [
+          "COM001"
+        ],
+        "commission": [
+          "commission"
+        ]
+      }
+    }
+  }
+}

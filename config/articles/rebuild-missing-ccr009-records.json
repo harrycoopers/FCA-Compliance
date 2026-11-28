@@ -1,0 +1,130 @@
+{
+  "group": "reporting",
+  "title": "No finance records kept this year: rebuilding the data for CCR009 from your DMS and bank statements",
+  "metaTitle": "How to Rebuild Missing CCR009 Records at a Dealership",
+  "description": "Recover proposal and commission evidence for CCR009, reconcile DMS and bank extracts, chase missing lender statements and document what remains unresolved.",
+  "opening": "Rebuild CCR009 from two separate trails: proposals sent to brokers or lenders, and money received or adjusted. Your dealer management system (DMS) and bank statements are starting points, but neither proves every introduction or what each payment represents. Obtain partner records, reconcile them to the dealership’s evidence and flag any figure you still cannot substantiate.",
+  "sections": [
+    {
+      "id": "scope",
+      "title": "Start with the right firm, period and questions",
+      "paragraphs": [
+        "Open your firm’s task in My FCA and read the questions relevant to the business. The [FCA’s CCR009 instructions](https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009) explain that the form adapts to the activities reported and uses a calendar-year basis. Check the actual period and due date shown for your firm. A set of [statutory accounts](/articles/reconciling-ccr009-with-statutory-accounts#calendar) prepared to a different date cannot be used as a complete CCR009 extract without further work.",
+        "Write down the legal entity, sites, trading names and finance relationships in use during that period. Include a broker the dealership stopped using halfway through the year. [If two companies share a DMS](/articles/ccr009-for-dealer-groups), identify the firm named on the transaction or agreement. One sales team may use one system while introducing customers through different legal entities.",
+        "Turn [the CCR009 reporting checklist](/ccr009-reporting-checklist-motor-dealers) into a recovery list. For each missing source record the question it could help answer, the dates requested, who can supply it and who will chase it. If you are unsure whether the return applies at all, start with [the guide to which firms submit CCR009](/who-needs-to-submit-ccr009). A partial dataset is easier to improve when everyone understands the boundaries.",
+        "Start new recovery requests with the partner named in the actual dealer agreement. Where a proposal travelled through an intermediary, use [the broker panel and direct lender comparison](/articles/finance-broker-panel-or-direct-lenders) to distinguish the party that received it from the lender that considered it. Review [the checklist of reporting and exit clauses](/articles/dealer-broker-and-lender-agreement-checklist) if the missing period predates a change of partner. This can save days of waiting for a lender that never held the dealer-level report."
+      ]
+    },
+    {
+      "id": "activity",
+      "title": "Recover more than the list of cars sold",
+      "paragraphs": [
+        "Export proposal records with dates and references from the DMS. If it only records a transaction after a car is sold, look for earlier evidence in the finance portal, proposal emails and broker reports. Ask each partner whether the export includes withdrawn, declined and incomplete cases. Record the meaning of its status fields. The term “closed” can describe a customer walking away as easily as a completed sale.",
+        "Check the Credit Broking tab of the [FCA’s CCR009 data elements workbook](https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx). In section 1.3.2, fields 114A–W concern the firm’s own introductions of individuals to prospective lenders for motor vehicle credit agreements, including unsuccessful introductions. The firm’s line excludes activity by its appointed representatives. Section 1.6.1, fields 126AF–FF, asks for the number of individuals introduced regardless of outcome. If the same individual was introduced to two prospective lenders, preserve both events and the person reference. Count the individual once in the applicable individuals field; check the introduction events against the relevant 114 columns. A second portal status on an existing proposal does not itself establish a second introduction.",
+        "Create a working line for each candidate event. Retain a local case reference, the date, the partner, the outcome recorded by that partner and a pointer to the source. If a case appears twice, check whether it is the same event copied into two systems or two separate events. Keep the evidence for the distinction. The [guide to CCR009 information requirements](/what-information-is-needed-for-ccr009) is a useful map when aligning records from several systems. Use the [declines and multiple-lender worked example](/articles/ccr009-introductions-declines-multiple-lenders) to decide how many events and how many people the evidence supports."
+      ]
+    },
+    {
+      "id": "money",
+      "title": "Match the bank to statements before calculating income",
+      "paragraphs": [
+        "Export bank transactions involving finance counterparties for the period. Mark references you recognise, then match each payment to its statement. Separate vehicle purchase money, finance commission, adjustments and any other items that happen to arrive from the same organisation. Do not label an entire bank receipt as commission simply because the payer is a lender.",
+        "Read the revenue and commission descriptions in the [official CCR009 workbook](https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx). A net settlement on the bank can combine several components. Keep both the original deal lines and later adjustments in the working file so that the person completing the particular field can apply the relevant definition. Check whether a payment received just after the period end refers to activity before it. Ask the bookkeeper to explain the timing and the accounting record instead of automatically moving the figure into either period. The [CCR009 commission and clawback example](/articles/ccr009-commission-clawbacks-revenue) shows how to separate an earlier reversal from a current receipt.",
+        "Where a broker pays you, identify the broker on the statement even if the customer ultimately signed with a lender. Keep the proposed lender, actual recipient of the introduction and payer as separate fields. Compare your notes with the [CCR009 and CCR007 comparison](/ccr009-vs-ccr007) before using the same number in another return. Similar labels can refer to different questions."
+      ]
+    },
+    {
+      "id": "missing",
+      "title": "What if a lender will not send a commission statement?",
+      "paragraphs": [
+        "Ask for the smallest available alternative first. Give the desk your dealer reference, the exact period, the type of report, payment dates and any existing statement references. Ask whether an archived portal export, remittance advice or deal-level transaction listing is available. If the relationship ended, contact the person responsible for closed dealer accounts. Retain both your request and the reply.",
+        "Prepare a reconciliation for each direct lender, with separate rows for payments from each broker. Put the agreement reference, contractual payer, statement or substitute evidence, gross commission, any dated adjustment and matched bank credit on the same row. Total confirmed and unresolved amounts separately for each payer. If a broker paid for business ultimately placed with a lender, cross-reference the lender on that row without counting the broker payment a second time. Send the outstanding line references to the actual payer and retain its response. Where the contractual recipient and eventual funder differ, [map the broker and lender to the appropriate reporting fields](/articles/ccr009-through-a-finance-broker). If portal access ended with a former broker, [check which records the exit agreement makes available](/articles/dealer-broker-and-lender-agreement-checklist#exit) before asking the bank for substitute evidence.",
+        "If the lender only supplies totals, try the dealership’s own remittance emails, postings in the commission ledger and deal files. A bank credit tied to a remittance and a dated partner reference may corroborate a specific amount. A bank credit with no explanation remains a gap. Record what you can support, what you requested and which part of the figure remains uncertain. The guide to [common CCR009 reporting mistakes](/common-ccr009-reporting-mistakes) covers the risk of relying on one incomplete source.",
+        "Agree an escalation date inside the business well before the [CCR009 deadline](/when-is-ccr009-due). If you cannot substantiate a required answer, contact the FCA through its published support routes for guidance on the particular field and timing. The [RegData help page](https://www.fca.org.uk/firms/regdata) explains where firms can find their schedule and reporting guidance. Do not assume an unreturned email changes the due date or makes a zero appropriate."
+      ]
+    },
+    {
+      "id": "example",
+      "title": "Worked example: one payout and three proposal records",
+      "paragraphs": [
+        "This illustrative example shows the reconciliation, rather than a completed regulatory return. The DMS lists one car as sold and shows a finance provider. The partner export contains three distinct proposal references for three different customers. One led to that sale, another was declined and the third was withdrawn. The bank has one receipt from the broker. None of those counts alone answers every CCR009 question.",
+        "Suppose the broker provides a statement showing commission of £240 on the completed agreement and a £40 recovery relating to an older deal. The bank credit is £200. Cross-reference the two statement lines to the £200 receipt, record the older deal separately and ask the reviewer to confirm how the relevant return field treats each component. The bank has now been explained without treating £200 as a universal revenue answer. These figures are invented solely to illustrate the arithmetic.",
+        "The three proposal references are evidence of activity, subject to checking what each represents. A withdrawn enquiry that was never sent to a prospective lender would need different treatment from a proposal actually introduced and later withdrawn. Use the underlying communications to establish the event; a status label on its own may be insufficient."
+      ],
+      "table": {
+        "caption": "A working reconciliation the next preparer can follow",
+        "columns": [
+          "Source",
+          "It supports",
+          "It leaves open"
+        ],
+        "rows": [
+          [
+            "DMS sale record",
+            "A specific retail sale and sale date.",
+            "Whether other introductions failed to become sales."
+          ],
+          [
+            "[Partner activity export](/ccr009-reporting-checklist-motor-dealers#export-crosswalk)",
+            "Proposal references, recorded outcomes and dates.",
+            "[Which status changes represent actual introductions](/articles/ccr009-introductions-declines-multiple-lenders#join)."
+          ],
+          [
+            "[Remittance and bank](/articles/ccr009-commission-clawbacks-revenue#gross)",
+            "How the statement components reconcile to the cash.",
+            "The correct field and reporting period for each component."
+          ],
+          [
+            "Exception log",
+            "What is unresolved, its owner and the next evidence request.",
+            "A final figure until the evidence is checked."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "review",
+      "title": "How do you know the reconstruction is good enough to review?",
+      "paragraphs": [
+        "Give the reviewer a summary of the systems searched, periods covered, partners who responded and exceptions still open. Choose a sample in both directions. Start with an introduction in the proposed CCR009 file and find its source. Then start with a partner statement line and find its treatment in the workbook. One direction helps catch entries lacking evidence; the other helps find evidence omitted from the file.",
+        "For an accountant or specialist, include the decisions they need to challenge. Flag a duplicated customer reference, an adjustment relating to a former partner or a gap in the portal’s date range. If you need help dividing the tasks, compare [CCR009 preparation in-house, with an accountant or with a specialist](/articles/ccr009-accountant-specialist-or-in-house). A second reader needs access to the reasoning as well as the final number. If the figures were already filed before a gap was discovered, follow the [notification and CCR009 correction process](/articles/correcting-a-submitted-ccr009) while investigating what the records support. If a quote includes recovering the history as well as preparing the return, [check 009’s published distinction between routine support and additional work](/pricing#payments).",
+        "Keep the list of changes to make for next year. Agree [who downloads the monthly activity report](/articles/ccr009-monthly-or-year-end-records), who collects commission statements and where the reviewed copies go. Use [the guide to preparing for CCR009](/how-to-prepare-for-ccr009-return) to put those handovers in the diary. If the immediate task is collecting evidence from several sources, [009 Compliance’s CCR009 assistance](/ccr009-return-assistance-motor-dealers) can help organise the paperwork to an agreed scope. Take the list of missing records to a [reporting preparation call](/contact?topic=ccr009#book-meeting).",
+        "Explain the finished file in words before putting it away. The [overview of the CCR009 return](/what-is-ccr009) can orient a manager who has not seen the workbook. If they are also preparing the limited-permission key data return, give them [the separate CCR007 guide](/what-is-ccr007) and identify which reconciled figures they can take forward for checking. Reuse the evidence while retaining a distinct decision about each return field."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I reconstruct all of CCR009 from the bank account?",
+      "answer": "No. The bank helps trace cash movements, but it cannot tell you how many finance introductions went nowhere or which activities took place. Request activity records as well as statements."
+    },
+    {
+      "question": "What if the DMS only shows completed deals?",
+      "answer": "Recover proposal-level information from broker or lender portals and the dealership’s own dated communications. Check what each export includes before using it to count introductions."
+    },
+    {
+      "question": "Can missing information be entered as zero?",
+      "answer": "Missing evidence does not establish a zero. Check the instructions for that exact field, pursue alternative evidence and ask the FCA about unresolved reporting questions."
+    },
+    {
+      "question": "Should I replace the original extracts with the cleaned-up version?",
+      "answer": "Keep the original extracts and a separate working version with references and an explanation of adjustments. A reviewer can then trace the reconstructed figure and repeat the check."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/what-information-is-needed-for-ccr009",
+      "label": "Information needed for CCR009"
+    },
+    {
+      "href": "/common-ccr009-reporting-mistakes",
+      "label": "Common CCR009 reporting mistakes"
+    },
+    {
+      "href": "/articles/ccr009-accountant-specialist-or-in-house",
+      "label": "Who should prepare your dealership’s CCR009?"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

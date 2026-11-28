@@ -1,0 +1,93 @@
+{
+  "id": "A090",
+  "captured": "2026-11-25T20:01:11.089916+00:00",
+  "contentEvidence": "evidence/A090/a15e12097cbb787b-1bb07c0b1c01.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "A dealership can charge a customer a credit broking fee only if its lawful arrangements permit it and it meets the rules on notice, customer confirmation, disclosure, agreement and refunds.",
+      "technicalSha256": "f2efb09c7795453079c6f8c2f9047c79e75466040d54524adcdd2ec5ccd09255",
+      "top": 441,
+      "bottom": 525,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#fee",
+          "targets": 1
+        },
+        {
+          "href": "#before",
+          "targets": 1
+        },
+        {
+          "href": "#refund",
+          "targets": 1
+        },
+        {
+          "href": "#value",
+          "targets": 1
+        },
+        {
+          "href": "#launch",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 20,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "A dealership can charge a customer a credit broking fee only if its lawful arrangements permit it and it meets the rules on notice, customer confirmation, disclosure, agreement and refunds.",
+      "technicalSha256": "f2efb09c7795453079c6f8c2f9047c79e75466040d54524adcdd2ec5ccd09255",
+      "top": 386,
+      "bottom": 544,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#fee",
+          "targets": 1
+        },
+        {
+          "href": "#before",
+          "targets": 1
+        },
+        {
+          "href": "#refund",
+          "targets": 1
+        },
+        {
+          "href": "#value",
+          "targets": 1
+        },
+        {
+          "href": "#launch",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 20,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ]
+}

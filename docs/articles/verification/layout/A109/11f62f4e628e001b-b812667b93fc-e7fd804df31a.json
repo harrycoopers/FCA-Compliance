@@ -1,0 +1,85 @@
+{
+  "id": "A109",
+  "captured": "2026-11-25T20:17:57.142453+00:00",
+  "contentEvidence": "evidence/A109/11f62f4e628e001b-b812667b93fc.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "If you discover, or have information reasonably suggesting, that a filed CCR009 was inaccurate, incomplete, false or misleading, notify the FCA immediately and arrange to correct the relevant data item in RegData.",
+      "technicalSha256": "e7fd804df31a2763ca760cd8cf98fb55e01cdf0c6cec5b16c5a879e5540bec88",
+      "top": 381,
+      "bottom": 466,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#notify",
+          "targets": 1
+        },
+        {
+          "href": "#request",
+          "targets": 1
+        },
+        {
+          "href": "#calculate",
+          "targets": 1
+        },
+        {
+          "href": "#finish",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 18,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "If you discover, or have information reasonably suggesting, that a filed CCR009 was inaccurate, incomplete, false or misleading, notify the FCA immediately and arrange to correct the relevant data item in RegData.",
+      "technicalSha256": "e7fd804df31a2763ca760cd8cf98fb55e01cdf0c6cec5b16c5a879e5540bec88",
+      "top": 376,
+      "bottom": 561,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#notify",
+          "targets": 1
+        },
+        {
+          "href": "#request",
+          "targets": 1
+        },
+        {
+          "href": "#calculate",
+          "targets": 1
+        },
+        {
+          "href": "#finish",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 18,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ]
+}

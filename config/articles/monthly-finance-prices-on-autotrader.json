@@ -1,0 +1,114 @@
+{
+  "group": "finance",
+  "title": "Showing monthly finance prices on Autotrader: what a dealer needs in place first",
+  "metaTitle": "Showing monthly finance prices on Autotrader dealer adverts",
+  "description": "Choose the correct Autotrader product, check lender terms and regulatory status, and test the monthly figure and representative example on the live advert.",
+  "opening": "Use Autotrader Dealer Finance for your own HP or PCP offer when the dealership has the required authority, lender agreement and someone to keep the figures accurate. Partner Finance can suit a retailer that wants the platform’s partner to handle finance, where available on its account. Check who receives the enquiry before choosing which monthly price appears.",
+  "sections": [
+    {
+      "id": "product",
+      "title": "Whose finance offer will the customer see?",
+      "paragraphs": [
+        "Open the advert on a phone and identify who is named in the finance section. Does it show the dealership’s chosen lender settings, or a partner-run calculator and a route to a third-party broker? Do not assume the finance display is yours merely because it appears next to your vehicle. Ask Autotrader to identify the product linked to your retailer account and the applicable terms.",
+        "The [Autotrader Dealer Finance terms](https://www.autotrader.co.uk/partners/retailer/terms-and-conditions/dealer-finance) describe monthly personal contract purchase (PCP) and hire purchase (HP) offers on full-page adverts and other areas the platform determines. The product is not for personal contract hire. Autotrader requires a lender agreement to be in place first and specifies relevant FCA authorisation or an appointed representative arrangement with an appropriately authorised firm. It also expects the advertiser to provide representative APRs and accurate offer information.",
+        "The separate [Autotrader Partner Finance terms](https://www.autotrader.co.uk/partners/retailer/terms-and-conditions/partner-finance) describe a monthly promotion and calculator through named external credit broker partners. Under sections 3.1–3.2, the platform automatically applies Partner Finance to qualifying adverts of retailers without relevant FCA authorisation or an appropriate appointment unless they cancel as provided in the terms. For an advertiser with the relevant authorisation or appointment, availability is at Autotrader’s discretion. Read the opt-out conditions for your retailer account. An unauthorised retailer encountering a partner promotion on its advert cannot infer that it personally may quote, advise or broker credit. Check the permitted handoff and keep your own response within scope.",
+        "If the account displays another trial or product name, read its own terms. Save a copy or version date. Product documentation can change; compare the terms in force with what appears on your customer’s screen rather than relying on an old onboarding presentation. Keep your own offer if you can maintain the current lender figures and support the enquiry. If you want the platform’s partner to handle the finance journey, confirm availability and the handover on your account. Where neither arrangement fits, use the applicable removal or opt-out process and check the live advert."
+      ]
+    },
+    {
+      "id": "authority",
+      "title": "Check the dealer, the lender agreement and the exact vehicle",
+      "paragraphs": [
+        "Confirm the legal entity, current permissions or appointment, relevant products and any limitations. Use the [Register entry checklist](/articles/dealer-fca-register-entry-check) and, where applicable, the [principal appointment comparison](/articles/introducer-or-full-appointed-representative). An application pending with the FCA does not satisfy the Dealer Finance authorisation condition. The [finance advertising while awaiting approval guide](/articles/advertising-finance-before-fca-authorisation) distinguishes promotion approval from the right to carry on the resulting work.",
+        "Read the lender’s commercial terms. Does the relationship cover this site, vehicle age, mileage, intended use and type of agreement? Has the provider accepted the dealership and issued current quoting terms? The [dealer onboarding guide](/articles/documents-to-join-a-lender-panel) can help locate the actual approval. The [funded software comparison](/articles/dealer-funded-or-lender-funded-quoting) explains why a calculator being available and a vehicle being eligible are separate questions.",
+        "For example, a shop may offer HP on its owned used cars and also advertise a vehicle on consignment. The lender may not finance customer-owned stock through that dealership. Suppress an ineligible illustration rather than leaving the customer to learn later that the advertised route never existed. The [non-owner permission guide](/articles/sale-or-return-dealer-credit-permission) covers the separate regulatory question. For hire, use the [PCH versus PCP guide](/articles/adding-personal-contract-hire) instead of putting hire terms into a product designed for PCP or HP."
+      ]
+    },
+    {
+      "id": "figures",
+      "title": "What must the finance example show?",
+      "paragraphs": [
+        "For a finance advert within its scope, [CONC 3.5.3R–3.5.5R](https://handbook.fca.org.uk/handbook/conc3/conc3s5) sets out when an interest rate or amount relating to the cost of credit triggers a representative example, what the example includes and how prominently the information must appear. Read the conditions and exceptions for the actual promotion, including how the rule treats a promotion relating only to 0% APR agreements. Do not treat a monthly repayment as a harmless vehicle price or assume adding only the letters APR meets every requirement.",
+        "For the applicable example, check the borrowing rate and whether fixed or variable, charge information, amount of credit, representative APR, duration, total amount payable, repayments and the cash price and advance payment where applicable. On a PCP, a large optional final payment can make two deals with similar monthly figures materially different. Show the approved offer based on the correct deposit, term, mileage and vehicle price. Keep the source quote, representative basis and version together.",
+        "Check the applicable prominence rules in [CONC 3.5](https://handbook.fca.org.uk/handbook/conc3/conc3s5), including separate representative APR triggers for certain indications or incentives. The example’s information has to appear together with the required prominence. A large monthly figure and essential details that are illegible on a phone deserve examination even if the lender’s PDF is correct. Ask the responsible approver to check the actual generated advert, not just the data template."
+      ],
+      "table": {
+        "caption": "Reconcile the listing against the approved quote",
+        "columns": [
+          "On the advert",
+          "Check against the actual offer"
+        ],
+        "rows": [
+          [
+            "Vehicle and product",
+            "Correct stock, cash price, [HP or PCP](/how-to-offer-car-finance-dealers#guide-section-1), and lender eligibility."
+          ],
+          [
+            "Repayments",
+            "Deposit, term, number of payments, final payment and total payable."
+          ],
+          [
+            "Cost and example",
+            "Current rate, APR, required fees, representative basis and prominence."
+          ],
+          [
+            "Next action",
+            "Correct legal firm, [permitted contact route](/articles/remote-dealer-finance-applications#journey) and current application destination."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "changes",
+      "title": "What if the dealer changes the vehicle price or a provider changes rates?",
+      "paragraphs": [
+        "Run a sample from dealer management system to Autotrader listing, including the figures on search pages or detail pages where the product appears. Change a test vehicle price or mark it withdrawn and establish how updates propagate. Who can remove an offer between system refreshes? Which telephone number can resolve a stuck quote when the forecourt is open? Keep screenshots and times when reporting a discrepancy to the platform or provider.",
+        "Imagine a dealer reduces the cash price on a Friday evening but a previously generated monthly quote still uses the old amount. The team should have a way to suspend the stale display, protect customers who saw it and establish which feed produced it. Keep the customer’s copy and original terms. Do not quietly replace the screenshot used to investigate the discrepancy. The [dealer website review guide](/website-compliance-motor-dealers) includes checks for repeated templates and partner widgets. Keep the corrected version with the [dated evidence kept for a lender file review](/articles/dealer-lender-compliance-audit#pack), including the time the feed was refreshed.",
+        "Read the [dealer-lender responsibilities map](/articles/dealer-lender-compliance-responsibilities) when allocating sign-off. The Autotrader Dealer Finance terms distinguish its display of supplied information from an advertiser’s obligation to supply correct data. Record how a complaint about the advert or handover will reach the right business and how the buyer will be kept informed."
+      ]
+    },
+    {
+      "id": "launch",
+      "title": "Test the customer journey before sending paid traffic",
+      "paragraphs": [
+        "Use a public preview or authorised test mode that will not send a real credit application. Open the advert on desktop and mobile, read the figure with the accompanying terms and follow the enquiry path far enough to identify the receiving business. Ask someone unfamiliar with the setup whether the finance offer comes from the dealer, broker or lender and whether they can tell what happens after clicking. If nobody has the job of checking live adverts, [check what ongoing documentation and review support covers](/motor-dealer-compliance#included) before assigning the task externally.",
+        "If the provider requires staff to handle a callback, agree whether the conversation is [dealer-led or broker-led](/articles/dealer-or-broker-finance-conversations). Confirm the staff member can answer ordinary questions about the vehicle without guessing at finance eligibility. The [Consumer Duty dealer guide](/consumer-duty-motor-dealers) provides checks for customer understanding and support.",
+        "Review the display after a change of legal entity, finance provider, rates, eligibility, trading status or promotion approval. [009’s motor finance service](/motor-finance-for-dealerships) can discuss broker support and the dealer’s proposed handover. Activation of an Autotrader product and the exact finance terms are matters for the platform and actual finance partner."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can we use the Dealer Finance product for personal contract hire?",
+      "answer": "No. The Dealer Finance terms describe HP and PCP offers and exclude PCH from that product."
+    },
+    {
+      "question": "Can a pending FCA application activate our own Dealer Finance display?",
+      "answer": "No. Autotrader specifies relevant authorisation or an appropriate appointed representative status plus an underlying lender agreement."
+    },
+    {
+      "question": "Does a Partner Finance calculator mean the dealership is the lender?",
+      "answer": "No. Check the Partner Finance terms and identify the broker, lender and dealer’s actual role in the customer journey."
+    },
+    {
+      "question": "What if the website quote differs from the lender’s quote?",
+      "answer": "Suspend or correct the affected offer through the responsible parties, retain the evidence and check the full customer journey before treating the display as reliable."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/advertising-finance-before-fca-authorisation",
+      "label": "Check the lawful basis for a finance promotion"
+    },
+    {
+      "href": "/articles/dealer-funded-or-lender-funded-quoting",
+      "label": "Check what a quoting tool provides"
+    },
+    {
+      "href": "/website-compliance-motor-dealers",
+      "label": "Review the rest of your dealer website"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

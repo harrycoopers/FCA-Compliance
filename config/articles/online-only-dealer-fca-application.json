@@ -1,0 +1,109 @@
+{
+  "group": "authorisation",
+  "title": "Online-only car dealers: what the FCA expects to see when there's no forecourt",
+  "metaTitle": "FCA applications for online-only car dealers",
+  "description": "Prepare a real mobile customer journey, stock evidence, lender handoffs and supervision for a dealer applying to broker finance without a forecourt.",
+  "opening": "An online-only dealership should show the FCA who owns the vehicles, who introduces customers to finance and how the digital journey works from advert to aftercare. The absence of a forecourt does not itself decide the permission. Prepare evidence of the actual business, its people, its UK operations and the controls a customer will encounter on screen.",
+  "sections": [
+    {
+      "id": "business",
+      "title": "Prove what the online dealership supplies",
+      "paragraphs": [
+        "Start with the legal entity, website, stock records and typical vehicle transaction. Does the applicant buy stock and sell it in its own name? Does it advertise private sellers’ cars on consignment? Or does it source vehicles after a customer asks? An online dealer can use any of those models. Explain which applies and who owns the vehicle when the customer seeks finance.",
+        "The [FCA’s motor dealer guidance](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) distinguishes the supplier of its own vehicles, a non-owner and a [vehicle sourcing](/articles/vehicle-sourcing-credit-permission#activity) service. Gather purchase and sales invoices, an anonymised sample order and the names of intended finance partners. A photograph of a car listed on your website may demonstrate marketing but tells the FCA little about ownership. Check the [sale-or-return decision](/articles/sale-or-return-dealer-credit-permission) if another business still owns the car, and assess any [part-exchange settlement work](/articles/part-exchange-settlement-permissions) the dealership will handle remotely.",
+        "Explain where the people, business records and management are based. A UK-registered office can receive post without operating the dealership. The [head office guide](/articles/overseas-director-uk-dealer-fca-application) distinguishes the registered office from the place of central management for a UK-incorporated credit-only firm. Record the actual operating model, whether staff work from home, a shared office or a vehicle preparation site."
+      ]
+    },
+    {
+      "id": "walkthrough",
+      "title": "Show the customer journey, including what happens off your website",
+      "paragraphs": [
+        "One applicant might advertise a vehicle, take the customer to a quoting tool, collect details and transfer the proposal to a broker. Another may simply provide an introductory link and let the partner handle the customer’s finance conversation. Both should label the firm, activity and point of transfer on a simple diagram. The [FCA credit broker application page](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers) and [dealer supporting evidence](https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance) help identify what belongs in a regulatory business plan.",
+        "Build a dated set of desktop and phone screenshots using fictional customer details. Include how the customer finds the advert, the vehicle price, what finance information appears, whose status is displayed, what they are asked to provide and what happens after submission. Include the partner page if you can obtain a permitted example. Identify which firm owns a widget or form and how it is approved. The [dealer website checks](/website-compliance-motor-dealers) are a practical starting point. For the live journey, [check how a remote finance application moves to the provider](/articles/remote-dealer-finance-applications) and where the evidence of customer instructions is kept. If the dealership needs someone to revisit those screens after launch, ask which pages and partner forms an [ongoing website regulatory review](/motor-dealer-compliance#included) would cover.",
+        "Walk the same journey with keyboard input and a small screen. Can the customer read material information before consenting to proceed? Can they find an alternative way to ask a question or use support? Does leaving the form take a customer back to the vehicle they were viewing? The [FCA’s work on digital design](https://www.fca.org.uk/publications/good-and-poor-practice/digital-design-customers-online-journeys) illustrates practical design checks. Treat its findings in context rather than assuming every suggested design feature is a mandatory field in a dealer application."
+      ]
+    },
+    {
+      "id": "handoff",
+      "title": "Test failures as well as successful applications",
+      "paragraphs": [
+        "Use a fictional customer who asks for a quote in the evening and receives automated messages from the online dealer and finance partner. Can the customer tell which firm sent each message and who will see their details? If they amend their email address, can staff trace the duplicate, prevent repeated submissions and see where the live proposal sits? The [agreement checklist](/articles/dealer-broker-and-lender-agreement-checklist) helps allocate responsibility between dealer, broker and lender. A dealer using several online brokers will also need [proposal references that tie the dealer’s log to each broker’s records](/articles/ccr009-through-a-finance-broker#records).",
+        "Test a web enquiry outside the firm’s scope. A buyer might ask for a [personal loan](/articles/broking-personal-loans-alongside-hp-pcp#product), want finance for a car supplied by someone else or ask staff to repair a credit file. Decide where the online flow stops and which person can answer. The [credit information services example](/articles/dealer-credit-information-services) helps distinguish an ordinary decline discussion from work on the customer’s behalf. Describe the fallback honestly if you have no partner for that customer.",
+        "Record how the next working day starts. Someone needs to check missed messages, errors, unassigned cases and complaints. The [FCA’s guide for smaller credit brokers](https://www.fca.org.uk/firms/regulatory-guide-credit-brokers) separates promotions, customer treatment, monitoring and complaints. The [dealer Consumer Duty guide](/consumer-duty-motor-dealers) gives ideas for checking how an actual customer understood a process, including where support channels were difficult to find."
+      ],
+      "table": {
+        "caption": "An evidence pack for one remote purchase",
+        "columns": [
+          "Stage",
+          "Evidence or test"
+        ],
+        "rows": [
+          [
+            "Vehicle advertised",
+            "Stock rights, [current advert, legal entity and promotion approval](/articles/advertising-finance-before-fca-authorisation#approve)."
+          ],
+          [
+            "Finance explained",
+            "Mobile screenshots, status, information and escalation contact."
+          ],
+          [
+            "Proposal handed off",
+            "Named recipient, permissions or contract, timestamp and confirmation."
+          ],
+          [
+            "Order changes or fails",
+            "Customer message, cancellation or correction route and duplicate control."
+          ],
+          [
+            "Customer asks for help later",
+            "Working contact, record retrieval and [named complaint owner](/articles/dealer-lender-compliance-responsibilities#complaints)."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ready",
+      "title": "Decide what must be ready before application and before launch",
+      "paragraphs": [
+        "Distinguish material showing what the audited journey will look like from a live finance promotion. Label prototype screenshots and sample forms. If the site is already live for vehicle sales, record which finance functions remain disabled and who may activate them after approval and [partner onboarding](/articles/documents-to-join-a-lender-panel#providers). An [application reference](/articles/dealer-fca-connect-access-and-submission#receipt) alone cannot authorise regulated introductions. The [FCA application readiness guide](https://www.fca.org.uk/firms/authorisation/apply) asks firms to demonstrate that they have prepared.",
+        "Use the [documents checklist](/fca-application-documents-motor-dealers) and [evidence tracker](/downloads/fca-application-document-tracker.xlsx) to link each screenshot to its process owner and review date. Keep a version of the partner’s approved wording so an updated widget or imported advert can be checked against it. Plan for a [provider taking its calculator offline](/articles/backup-dealer-lender-panel#worked) or changing eligibility. Give staff an alternative that leaves the customer informed without taking an unauthorised action.",
+        "Have someone outside the project read the essential pages on a phone and tell you, in their own words, who supplies the car, who arranges finance and how to get help. Record what they misunderstood and change the wording while the site is still under your control. Check the [first live transaction steps](/articles/first-dealer-finance-transaction-after-authorisation) before enabling a lender account.",
+        "If the application needs administrative support, [009 can help assemble dealer documents and information](/fca-authorisation-motor-dealers). The applicant still needs to understand the business and demonstrate its controls. The FCA determines the application, and the commercial partner decides whether to activate the finance facilities."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does an online dealer have to rent a forecourt to apply?",
+      "answer": "The dealer’s online model alone is not the permission test. Explain the actual premises, stock arrangements, management, staff and controls relevant to the applicant."
+    },
+    {
+      "question": "Can mock screenshots be used before the site takes live applications?",
+      "answer": "Yes, as evidence of the proposed journey when clearly identified as prototypes. Show how the final version will be checked before going live."
+    },
+    {
+      "question": "Is a finance provider’s hosted calculator enough evidence by itself?",
+      "answer": "No. Explain the dealer’s own advert, handover, approval process, support and controls as well as what the provider hosts."
+    },
+    {
+      "question": "What if a customer completes the sale without contacting a person?",
+      "answer": "Show how they still receive understandable information and can obtain timely support, make corrections or complain. Test the whole remote journey and document the result."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/website-compliance-motor-dealers",
+      "label": "Review the dealer’s website"
+    },
+    {
+      "href": "/articles/sale-or-return-dealer-credit-permission",
+      "label": "Check whether the dealer owns the stock"
+    },
+    {
+      "href": "/fca-application-documents-motor-dealers",
+      "label": "Assemble application documents"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

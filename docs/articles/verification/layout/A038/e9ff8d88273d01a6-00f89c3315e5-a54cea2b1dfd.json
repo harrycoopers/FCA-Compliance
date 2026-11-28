@@ -1,0 +1,85 @@
+{
+  "id": "A038",
+  "captured": "2026-11-25T19:20:37.868340+00:00",
+  "contentEvidence": "evidence/A038/e9ff8d88273d01a6-00f89c3315e5.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "An ordinary finance introduction does not by itself mean a motor dealer needs permission to provide credit information services.",
+      "technicalSha256": "a54cea2b1dfd090dbee794f3c72f61ebb287f4a4c8584087f359753a160cdac8",
+      "top": 381,
+      "bottom": 435,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#steps",
+          "targets": 1
+        },
+        {
+          "href": "#conversation",
+          "targets": 1
+        },
+        {
+          "href": "#boundary",
+          "targets": 1
+        },
+        {
+          "href": "#decision",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 12,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "An ordinary finance introduction does not by itself mean a motor dealer needs permission to provide credit information services.",
+      "technicalSha256": "a54cea2b1dfd090dbee794f3c72f61ebb287f4a4c8584087f359753a160cdac8",
+      "top": 395,
+      "bottom": 498,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#steps",
+          "targets": 1
+        },
+        {
+          "href": "#conversation",
+          "targets": 1
+        },
+        {
+          "href": "#boundary",
+          "targets": 1
+        },
+        {
+          "href": "#decision",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 12,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,464 @@
+{
+  "stableID": "A083",
+  "captured": "2026-11-25T18:12:04.081297+00:00",
+  "route": "/articles/dealer-broker-and-lender-agreement-checklist",
+  "sourceSha256": "5b39c3cecf00942b3d5d0b32c5a0d8177bba7a0a0ae5547ab6bdc10eacc443d0",
+  "renderedSha256": "c3ab7614d77dd1b2568ea22b6c63188e3d86279b48c7d0172037f8b4378d4d3c",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 50,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Broker and lender agreements: the clauses a dealer should check before signing"
+    ],
+    "opening": "Before signing a broker or lender agreement, check who can receive each referral, how commission can change or be reclaimed, who deals with the customer and what happens to open cases when the relationship ends. Ask for the schedules and operating instructions alongside the main agreement. A clause you cannot translate into a clear instruction for your salesperson needs clarification before signature.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Broker and Lender Agreements: A Dealer’s Signing Checklist",
+    "description": "Check referral restrictions, commission adjustments, records, complaints and exit arrangements before committing your dealership to a finance agreement.",
+    "canonical": [
+      "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA's motor dealer permissions page",
+        "context": "parties",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/credit-broking-permission-motor-dealers",
+        "anchor": "dealer’s credit broking permission",
+        "context": "parties",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/finance-broker-panel-or-direct-lenders",
+        "anchor": "a broker panel with direct lender agreements",
+        "context": "parties",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "anchor": "your checks after FCA approval",
+        "context": "parties",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/van-commercial-vehicle-dealers-fca-permissions",
+        "anchor": "guide to commercial vehicle finance",
+        "context": "parties",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/credit-broking-rules",
+        "anchor": "FCA’s credit broking rules summary",
+        "context": "referral",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "website’s finance pages",
+        "context": "referral",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission",
+        "anchor": "FCA’s commission communication guidance",
+        "context": "money",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/how-to-offer-car-finance-dealers",
+        "anchor": "the wider motor finance sales journey",
+        "context": "money",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/correspondence/consumer-duty-letter-credit-brokers.pdf",
+        "anchor": "FCA’s guidance for credit brokers on Consumer Duty",
+        "context": "handover",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/consumer-duty-motor-dealers",
+        "anchor": "dealership’s Consumer Duty process",
+        "context": "handover",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/what-information-is-needed-for-ccr009",
+        "anchor": "records needed for CCR009",
+        "context": "handover",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "CCR009 evidence checklist",
+        "context": "handover",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+        "anchor": "reconstruct a missing statement or proposal",
+        "context": "handover",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/motor-finance-for-dealerships",
+        "anchor": "009’s motor finance service",
+        "context": "sign",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://009compliance.com/contact?topic=finance#book-meeting",
+        "anchor": "Book a conversation about broker support",
+        "context": "sign",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/articles/finance-broker-panel-or-direct-lenders",
+        "anchor": "Broker panel or direct lender agreements",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/consumer-duty-motor-dealers",
+        "anchor": "Consumer Duty in a motor dealership",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "Review your dealership’s website compliance",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Is the commission schedule as important as the main agreement?",
+        "Yes. Read it alongside the main terms and check the version, calculation, timing, adjustments and process for change. Ask which document prevails if the wording conflicts."
+      ],
+      [
+        "Can we rely on assurances given during onboarding?",
+        "Ask for an important assurance to be recorded in the signed terms or an agreed amendment. A solicitor can advise on the effect of a particular assurance or clause."
+      ],
+      [
+        "What if we only introduce a handful of customers?",
+        "Check the agreement against that level of activity. Ask about minimum-volume terms, ongoing training and fixed administration, and compare the staff time with the value of the relationship."
+      ],
+      [
+        "What should we take to a legal review?",
+        "Take the main agreement, every incorporated schedule, the proposed customer journey and a list of examples the wording does not resolve. Flag any liability, exclusivity or exit provision the business cannot price or operate."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 5
+        },
+        "total": 5,
+        "per1000": 3.12
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 2
+        },
+        "total": 2,
+        "per1000": 1.25
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 2,
+          "motor-finance": 0
+        },
+        "total": 2,
+        "per1000": 1.25
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Broker and lender agreements: the clauses a dealer should check before signing": 1
+        },
+        "total": 1,
+        "per1000": 0.62
+      },
+      "agreement": {
+        "matches": {
+          "agreement": 18,
+          "agreements": 2
+        },
+        "total": 20,
+        "per1000": 12.49
+      },
+      "clause": {
+        "matches": {
+          "clause": 7,
+          "clauses": 2
+        },
+        "total": 9,
+        "per1000": 5.62
+      },
+      "commission": {
+        "matches": {
+          "commission": 10,
+          "commissions": 0
+        },
+        "total": 10,
+        "per1000": 6.25
+      }
+    },
+    "metrics": {
+      "words": 1601,
+      "bodyLinks": 16,
+      "uniqueDestinations": 16,
+      "ownedPracticalHelp": 2,
+      "otherOwned": 10,
+      "external": 4,
+      "relatedGuidesArticles": 10,
+      "serviceOrContactPricing": 2,
+      "hosts": {
+        "www.fca.org.uk": 4,
+        "009compliance.com": 12
+      },
+      "faqs": 4,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "agreement",
+      "primary": 20,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Broker and lender agreements: the clauses a dealer should check before signing",
+    "breadcrumbGroup": "/articles#finance"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 8,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/finance-broker-panel-or-direct-lenders",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/finance-broker-panel-or-direct-lenders",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/consumer-duty-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/consumer-duty-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/contact?topic=finance#book-meeting",
+      "status": 200,
+      "finalURL": "https://009compliance.com/contact?topic=finance",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/how-to-offer-car-finance-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/how-to-offer-car-finance-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/motor-finance-for-dealerships",
+      "status": 200,
+      "finalURL": "https://009compliance.com/motor-finance-for-dealerships",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/van-commercial-vehicle-dealers-fca-permissions",
+      "status": 200,
+      "finalURL": "https://009compliance.com/van-commercial-vehicle-dealers-fca-permissions",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/website-compliance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/website-compliance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/what-information-is-needed-for-ccr009",
+      "status": 200,
+      "finalURL": "https://009compliance.com/what-information-is-needed-for-ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/credit-broking-rules",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/credit-broking-rules",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/correspondence/consumer-duty-letter-credit-brokers.pdf",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/correspondence/consumer-duty-letter-credit-brokers.pdf",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

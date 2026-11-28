@@ -1,0 +1,74 @@
+{
+  "group": "authorisation",
+  "title": "Buying a dealership that's already FCA authorised: how change in control affects the deal",
+  "metaTitle": "Buying an FCA-authorised dealership and change in control",
+  "description": "Buying a dealer? Separate an asset purchase from a share sale, identify controllers and plan any FCA approval and partner onboarding before completion.",
+  "opening": "Buying shares in an authorised dealership can require prior FCA approval for acquiring or increasing control. Buying its stock, goodwill or premises does not transfer the seller’s permission to your company. Establish which legal person will make the first finance introduction after completion before you finalise the acquisition timetable.",
+  "sections": [
+    {
+      "id": "deal",
+      "title": "Are you buying shares or a trading business?",
+      "paragraphs": [
+        "Start with the draft heads of terms, the [seller’s register entry](/articles/dealer-fca-register-entry-check#identity) and the company that actually receives commission. A vehicle listing may use the name of a forecourt while the [finance introducer sits in another company](/articles/separate-dealership-finance-and-insurance-company#test). Identify the legal person whose shares or assets you are buying, its permissions and any limitations. The [Financial Services Register](https://register.fca.org.uk/) and the seller's decision letter should describe the intended target.",
+        "In a share purchase the target company normally remains the same legal person, although the people controlling it may change. That can place the buyer within the [FCA change in control regime](https://www.fca.org.uk/firms/change-control). In an asset purchase your own business may take the stock, staff or brand while the seller's authorised company stays behind. Check whether the buyer has its own authority for the activities it plans. A statement that the business comes with “an FCA licence” is insufficient in either case. Where the seller is an individual rather than a company, use the [sole trader to company changeover guide](/articles/sole-trader-to-company-fca-permission) to check the different starting point.",
+        "Do the same check for any appointed representative arrangement. The FCA lists AR firms among those outside the direct change in control regime described on its page, but the proposed change still needs to be checked with the principal and against its agreement. [Direct permission and an AR appointment](/articles/appointed-representative-or-direct-authorisation) give the buyer different responsibilities and commercial constraints. Never value the regulatory relationship before establishing which one the target has."
+      ]
+    },
+    {
+      "id": "controllers",
+      "title": "Which people and companies need to be identified?",
+      "paragraphs": [
+        "Draw the ownership chain before and after the acquisition, from buyer and target through any holding companies to the people who ultimately hold shares or votes. Include shareholder agreements, indirect holdings and rights to influence management. The FCA's [control thresholds and bands](https://www.fca.org.uk/firms/change-control/control-thresholds-bands) describe different categories, including a single 33% threshold for limited-permission consumer credit firms. The relevant legal test and influence or aggregated holdings can matter beyond a headline percentage.",
+        "The [FCA guidance on acquisitions and increases in control](https://www.fca.org.uk/publication/finalised-guidance/fg24-5.pdf) describes how to identify direct and indirect controllers, holdings of parties acting together, and significant influence. Ask the buyer’s legal adviser to apply the appropriate test to the target’s actual permission. A company with [direct insurance distribution alongside credit broking](/articles/credit-permission-after-insurance-authorisation#activities) may be in a different category from a limited-credit-only dealer. Keep a note of who was assessed and why. If there are investor vetoes or non-standard votes, [the dealer investor checklist](/articles/dealer-investors-and-fca-application) identifies documents to review.",
+        "An illustration: a new holding company is buying the shares of Example Motors Ltd. Two investors fund that company and a third receives voting rights under a separate agreement. A file containing only the holding company’s Companies House extract does not establish the entire control picture. Give the transaction adviser the full chain, financing terms and rights. Ask for a list of each person or entity required to notify."
+      ]
+    },
+    {
+      "id": "approval",
+      "title": "Build the regulatory condition into the transaction",
+      "paragraphs": [
+        "Where the regime applies, the FCA says approval must be obtained before control is acquired or increased. Its [notification instructions](https://www.fca.org.uk/firms/change-control/submit-notification) identify the section 178 notification for each proposed controller and the materials to prepare, including ownership charts, funding evidence, risks and conflicts. Obtain legal advice on the agreement and completion conditions so that voting or management rights do not take effect earlier than intended. Receipt of a notification is not regulatory approval to complete.",
+        "Use the seller’s actual history to prepare the plan. Check whether the dealership has open FCA correspondence, complaints, [missed reporting tasks](/articles/overdue-ccr009-and-ccr007#triage) or lender restrictions, and how it will continue meeting the applicable requirements after the deal. Ask who will manage finance on day one if the previous owner leaves. A signed sale contract will not transfer practical knowledge, portal access or authority to a new individual.",
+        "Give each condition its own owner. Separate the FCA decision, funding availability, [lender consent or onboarding](/articles/documents-to-join-a-lender-panel#providers), premises and stock transfer, key staff and customer file access. Commission statements or historic customer records can be business-critical even when the showroom is ready to trade. The [broker and lender agreement checklist](/articles/dealer-broker-and-lender-agreement-checklist) helps a buyer ask about change provisions and what happens to [deals in progress](/articles/switch-finance-broker-live-deals#cases)."
+      ]
+    },
+    {
+      "id": "completion",
+      "title": "Use one sale to test the proposed completion day",
+      "paragraphs": [
+        "Imagine a customer who reserved a vehicle yesterday and now wants finance. Which company owns the car? Which company is named as the introducer? Is the specific activity within its authority? Has the actual lender or broker agreed to accept the proposal and pay the right business? If any answer depends on an approval not yet in force, pause that part of the journey rather than putting the customer through the seller’s old login. Record the reporting firm for that handover as well. The [CCR009 ownership-change comparison](/articles/ccr009-after-dealer-ownership-change) shows how to handle receipts paid after a share or asset sale. If two finance systems are being merged, [CCR009 preparation assistance](/ccr009-return-assistance-motor-dealers) can help organise the statements for the reporting firm before either login closes.",
+        "Document the public changes too. The [dealer website guide](/website-compliance-motor-dealers) can help identify old disclosures, registration numbers and online finance forms. The [post-authorisation guide](/after-fca-approval-motor-dealers) gives a buyer an ownership checklist for staff, complaints and returns. If an asset buyer needs its own application, use the [dealer document checklist](/fca-application-documents-motor-dealers) to identify gaps. [009 Compliance can help assemble the new firm’s application evidence](/fca-authorisation-motor-dealers). Financial Conduct Authority authorisation and commercial partner acceptance remain separate decisions."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do we need FCA approval to buy a showroom and stock?",
+      "answer": "An asset purchase alone does not acquire control of the seller’s authorised company. Check the actual transaction, who will carry on regulated work and whether the buyer has appropriate authority."
+    },
+    {
+      "question": "Can we complete a qualifying share purchase as soon as the notification is submitted?",
+      "answer": "No. Where prior approval is required, submission alone does not clear completion. Obtain the necessary approval and check the transaction conditions."
+    },
+    {
+      "question": "Does the 33% figure apply to every dealer?",
+      "answer": "No. It is the published threshold for limited-permission consumer credit firms. Assess the target’s type and the rights, indirect interests and relationships of the proposed controllers."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/appointed-representative-or-direct-authorisation",
+      "label": "Check whether the dealer has its own permission"
+    },
+    {
+      "href": "/articles/dealer-broker-and-lender-agreement-checklist",
+      "label": "Review the finance agreements before buying"
+    },
+    {
+      "href": "/fca-application-documents-motor-dealers",
+      "label": "Prepare an application for a new trading entity"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

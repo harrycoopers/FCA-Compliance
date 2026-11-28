@@ -1,0 +1,106 @@
+{
+  "group": "reporting",
+  "title": "Monthly finance records or a year-end scramble: three ways to prepare CCR009",
+  "metaTitle": "Monthly or year-end records for a dealer’s CCR009 return?",
+  "description": "Choose monthly reconciliation, periodic reviews or a controlled year-end exercise by testing how easily your dealer records can be recovered and checked.",
+  "opening": "Keep a monthly finance record if proposals, partner statements or staff knowledge would be hard to recover at year-end. A periodic review can suit a smaller dealer with reliable exports, and a year-end preparation exercise can work where the evidence is captured as events happen and can be retrieved and reconciled later.",
+  "sections": [
+    {
+      "id": "choice",
+      "title": "Three ways to organise CCR009 preparation",
+      "paragraphs": [
+        "The [FCA’s CCR009 guidance](https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009) sets the firm’s reporting scope and timetable. It does not turn a dealership’s preferred monthly bookkeeping routine into a universal monthly CCR009 filing requirement. Check the [actual RegData schedule](https://www.fca.org.uk/firms/regdata) and [return due-date guide](/when-is-ccr009-due) before deciding how often staff should review the source records.",
+        "Monthly reconciliation means matching the proposal, partner, commission and ledger records as part of the month-end close. Staff can investigate gaps while the detail is fresh. It takes regular time, especially if several lenders send different files. A periodic approach captures the records continuously but reviews groups of months at planned checkpoints. It can fit a low-volume dealer with one clear owner and stable access to every partner.",
+        "A year-end exercise postpones mapping and reconciliation. It still depends on collecting underlying evidence when the event takes place. If the dealer has no export of [declined proposals](/articles/ccr009-introductions-declines-multiple-lenders#example), for example, downloading a December sales summary cannot recreate them. [Rebuilding missing CCR009 records](/articles/rebuild-missing-ccr009-records) shows why retrieving a forgotten year of evidence can be a larger job than maintaining a short, regular log."
+      ],
+      "table": {
+        "caption": "Choose the review rhythm using operational evidence",
+        "columns": [
+          "Approach",
+          "Fits when",
+          "Change approach if"
+        ],
+        "rows": [
+          [
+            "Monthly review",
+            "Several partners, [complex commission](/articles/ccr009-commission-clawbacks-revenue#gross) or frequent staff changes",
+            "A source becomes unavailable between monthly closes"
+          ],
+          [
+            "Periodic review",
+            "Small volumes, complete exports and someone responsible for exceptions",
+            "Open issues keep rolling across reviews or statements age off the portal"
+          ],
+          [
+            "Year-end preparation",
+            "Records are already captured and [historical exports have been tested](/ccr009-reporting-checklist-motor-dealers#export-crosswalk)",
+            "A reconstruction depends on a person’s memory or a [former provider’s goodwill](/articles/dealer-reporting-provider-handover#request)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "monthly",
+      "title": "What belongs in a monthly return folder?",
+      "paragraphs": [
+        "Save the dealer management system (DMS) proposal log, not just sales invoices. Keep proposal date, reference, product, recipient, status and relevant outcome, with a stable internal link to the underlying case. Reconcile against available partner records and mark withdrawals, declines, duplicate exports and re-proposals separately. The [introduction counting guide](/articles/ccr009-introductions-declines-multiple-lenders) explains why distinct customers, referrals and completed agreements cannot simply share one total.",
+        "Retain partner commission remittances, debit or clawback notices, bank receipts and ledger postings. Link a gross commission item to any separate fee, net receipt and adjustment. Carry a difference forward with an owner and explanation until resolved. The [commission and clawback example](/articles/ccr009-commission-clawbacks-revenue) and [reporting through a finance broker](/articles/ccr009-through-a-finance-broker) cover common reasons for differences. If files arrive on time but nobody owns the monthly review, [compare 009’s reporting preparation and ongoing administration](/services) before deciding which task to hand over.",
+        "Save a read-only original export, then work on a separate copy. Record its date range, which firm or branches it covers, export time and who supplied it. Keep a brief note if a field definition or portal changes. These small records let a different colleague repeat the monthly checks later without needing the original preparer’s memory. Refer to the [field-by-field evidence checklist](/ccr009-reporting-checklist-motor-dealers) for examples of source reports and columns.",
+        "For a monthly control, choose one case in each direction. Pick a DMS proposal and find the partner response, then pick a partner row and find the dealer record. Match a commission remittance to the bank and ledger. Log any missing evidence. A neat spreadsheet with perfectly balanced totals can still omit every proposal from a particular branch."
+      ]
+    },
+    {
+      "id": "periodic",
+      "title": "When will quarterly or periodic review do?",
+      "paragraphs": [
+        "A dealer handling a few cases with stable partners might store source documents as they arrive, ask the bookkeeper to reconcile the bank monthly for accounts purposes, then carry out the reporting-specific checks every quarter. Start by testing whether last quarter’s full [proposal history](/articles/rebuild-missing-ccr009-records#activity) and remittances are genuinely available. A login landing page does not establish that old declined proposals can still be exported.",
+        "Give each type of data an owner and name an alternative if they leave. Decide which changes prompt an earlier review. Examples include a new broker, payout account, incentive plan, DMS migration, acquisition of another site or servicing finance for the first time. The [rules for classifying finance products](/articles/ccr009-product-classification) and [staff incentive fields](/articles/ccr009-dealer-staff-incentives) show why a new business arrangement can affect a field which previously stayed empty. When an external preparer changes, [obtain the filed return and workings from the outgoing firm](/articles/dealer-reporting-provider-handover) so the next scheduled review can start with the same sources.",
+        "Keep the quarterly output short enough to use: reconciled totals for the quarter, unresolved entries, missing statements, dates chased and any change of interpretation. At the next review, start with those exceptions instead of re-reading every closed file. A calendar reminder works best when it names the export, person, period and required evidence. “Compliance review” alone does not tell a colleague what to produce."
+      ]
+    },
+    {
+      "id": "yearend",
+      "title": "Could we reproduce the year-end numbers without the usual manager?",
+      "paragraphs": [
+        "Run a trial using a past month. Ask someone familiar with the business to reconstruct introductions, partner payments, adjustments and vehicle income from the archived source material. Have them identify the exact records used and explain any exclusions. A sole trader can repeat the exercise on a different day using only the written instructions, or seek a bounded independent review. If the result relies on guessing which bank entry was commission, the archive needs work before year-end.",
+        "Tie the reporting calendar to the financial statements carefully. Where the accounting year differs from the CCR009 reporting period, use the [calendar-to-accounts reconciliation](/articles/reconciling-ccr009-with-statutory-accounts) and [separate vehicle sales, finance and add-on revenue](/articles/ccr009-splitting-dealership-revenue) for the relevant questions. Use the [official data-element file](https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx) for the definition of each field. Keep management totals, accounts totals and regulatory answers clearly labelled, including any permitted adjustments.",
+        "For example, assume one dealer uses a broker for most proposals and opens a direct account in September. At the December close, the bank includes a direct payment and two net broker remittances, while the DMS records one customer under both routes. The monthly or quarterly file should identify how the routes relate, the event counted for each field and whether one row is a duplicate. The year-end approach can reach the same answer if the dated source records and mapping survived. The dealer should be able to reproduce it without contacting a former salesperson. Use a failed retrieval as the brief for a [call about organising CCR009 records](/contact?topic=ccr009#book-meeting); identify the missing report and the partner who holds it.",
+        "Budget for a final review whatever the rhythm. Check the reporting period and actual applicable form, reconcile totals and exceptions, approve the figures, submit via authorised access and save the result. The [CCR009 preparation guide](/how-to-prepare-for-ccr009-return) provides a sequence, while [009’s administrative reporting assistance](/ccr009-return-assistance-motor-dealers) can help organise evidence where the dealer needs a second pair of hands."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does the FCA require a monthly CCR009 return from a small dealer?",
+      "answer": "No. A small dealer does not file CCR009 monthly. A monthly reconciliation prepares the evidence for the annual or other applicable filing schedule shown in RegData."
+    },
+    {
+      "question": "Is keeping bank statements until year-end enough?",
+      "answer": "Bank statements alone will usually miss introductions, declines, product details and parts of the commission chain. Keep the proposal, partner and ledger records needed for the applicable questions."
+    },
+    {
+      "question": "Can we switch from annual preparation part way through the year?",
+      "answer": "Yes. Reconstruct a documented opening period, identify unresolved gaps and start regular reconciliations from an agreed cut-off so records neither overlap nor disappear."
+    },
+    {
+      "question": "Which approach suits a sole-trader dealer with very few cases?",
+      "answer": "A simple event log and periodic check can be sufficient where complete records remain accessible. Test a prior month and use monthly checks if information is frequently missing."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/ccr009-reporting-checklist-motor-dealers",
+      "label": "Build the source-record checklist"
+    },
+    {
+      "href": "/articles/ccr009-introductions-declines-multiple-lenders",
+      "label": "Choose the correct introduction count"
+    },
+    {
+      "href": "/articles/reconciling-ccr009-with-statutory-accounts",
+      "label": "Reconcile the reporting period to your accounts"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

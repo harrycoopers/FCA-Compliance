@@ -1,0 +1,104 @@
+{
+  "group": "authorisation",
+  "title": "Directly authorised for finance but selling GAP as someone else's appointed representative: can a dealer do both?",
+  "metaTitle": "Can a credit-authorised dealer be a GAP insurance AR?",
+  "description": "Check when a dealer with direct credit permission can distribute GAP insurance for a principal, and how to separate the two customer journeys.",
+  "opening": "A dealer holding only qualifying limited credit permission may also be able to distribute Guaranteed Asset Protection (GAP) insurance as an appointed representative of a principal with the relevant insurance permission. The FCA says that route is unavailable to a firm with full credit permission. Check the same legal entity, its exact permission and the proposed insurance appointment before offering GAP.",
+  "sections": [
+    {
+      "id": "capacity",
+      "title": "Identify which firm is doing each job",
+      "paragraphs": [
+        "Start with the actual showroom sale. [One legal entity introduces a customer to a finance provider](/articles/separate-dealership-finance-and-insurance-company#test), while someone explains the GAP product, arranges a policy or passes the customer to an insurer. Both conversations may happen at one desk. Identify who does each activity, in whose name, using which system and under which agreement.",
+        "The [FCA insurance sellers guide](https://www.fca.org.uk/firms/authorisation/process/insurance-sellers) describes the limited-credit-permission route to an insurance appointment and the restriction on a full-permission credit firm. Read it alongside [section 39 of the Financial Services and Markets Act 2000](https://www.legislation.gov.uk/ukpga/2000/8/section/39) and the [FCA Handbook on appointments with limited permission](https://handbook.fca.org.uk/handbook/sup12/sup12s2). Do not use a trading name, lender account or the presence of an insurance product on a portal as a substitute for the firm's permissions and written appointment.",
+        "For example, a limited company may hold its own limited permission for secondary credit broking. If that company is to distribute GAP as a representative, obtain confirmation of the qualifying credit position and the insurance principal’s acceptance of responsibility for the specific activities. An appointment offered to its sister company, former sole trader or individual salesperson would require its own analysis. Check the [Financial Services Register](https://register.fca.org.uk/) using the actual names and firm reference numbers."
+      ]
+    },
+    {
+      "id": "insurance",
+      "title": "Does the appointment cover the insurance conversation?",
+      "paragraphs": [
+        "A product being available commercially does not tell staff what the principal will permit them to do. Ask the proposed principal to identify the insurer, product version, distribution model and what staff may say. An introduction, handing over information and arranging a policy can involve different activities. Review the [introducer and wider appointment comparison](/articles/introducer-or-full-appointed-representative) before assuming a basic introduction agreement covers a sale.",
+        "The FCA explains that the connected-contracts exclusion is restricted for authorised firms and cannot simply be assumed for sales linked to motor vehicles. Its [insurance sellers guidance](https://www.fca.org.uk/firms/authorisation/process/insurance-sellers) addresses this common mistake. Ask for written confirmation of the legal basis rather than treating the policy as an incidental extra because it appears next to a tyre or warranty option.",
+        "GAP insurance has its own product rules, including customer information and timing in defined circumstances. Check the current [ICOBS product-specific GAP rules](https://handbook.fca.org.uk/handbook/icobs6a) and the instructions for the particular product. Ask for the principal's current permitted journey, including what staff do when a customer wants the vehicle today. Do not reuse an old GAP leaflet or quote merely because it was accepted the last time your dealership sold the product."
+      ]
+    },
+    {
+      "id": "test",
+      "title": "A two-column check for a combined sale",
+      "paragraphs": [
+        "Use the same sale reference to locate the two sets of evidence, with separate labels for the credit and insurance steps. A customer should be able to tell whom the dealership represents in each conversation and where to take a problem. At training, ask a salesperson to demonstrate the point of transition. If they cannot say when the insurance discussion begins or who is responsible for it, address that before launching the product.",
+        "Ask a salesperson to find the finance and insurance records from one example sale. Can they name the firm to which the customer’s finance enquiry went, identify the insurance principal and produce the wording in use on that date? If a customer later asks whether they bought optional cover, staff need to locate the policy record without relying on the finance proposal as a substitute. [Checking the dealer’s own Register entry](/articles/dealer-fca-register-entry-check) helps reconcile legal names and activities before templates are changed. Log the customer’s account once, then [record which business owns each part of the complaint](/articles/which-return-for-dealer-finance-complaints#log)."
+      ],
+      "table": {
+        "caption": "Separate decisions that can happen during one vehicle sale",
+        "columns": [
+          "Check",
+          "Credit introduction",
+          "GAP distribution"
+        ],
+        "rows": [
+          [
+            "Authority",
+            "[Dealer’s own permission, including limitations](/articles/dealer-fca-register-entry-check#identity).",
+            "Insurance principal’s permission, effective agreement and accepted scope."
+          ],
+          [
+            "Customer journey",
+            "[Who discusses credit, makes the introduction and handles the proposal](/articles/dealer-or-broker-finance-conversations#handover).",
+            "Who introduces or arranges the policy and gives the relevant product information."
+          ],
+          [
+            "Evidence",
+            "Proposal reference, customer communications and agreed finance route.",
+            "Policy/provider reference, information provided, relevant dates and customer decision."
+          ],
+          [
+            "A complaint arrives",
+            "Identify the conduct and responsible credit firm.",
+            "Use the insurance principal’s agreed process for the insurance conduct."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "decision",
+      "title": "If the existing credit route is full permission",
+      "paragraphs": [
+        "The FCA says the representative option described here is unavailable to a dealer holding full credit permission. Ask whether the same legal entity needs its own insurance distribution permissions and whether a [variation of permission](https://www.fca.org.uk/firms/variation-permission) is appropriate. Do not sign a document described as an AR agreement and start selling while the position is unresolved. If the firm needs to apply for additional activities, [prepare the dealer’s variation evidence](/articles/dealer-variation-of-permission) before promising those activities to a customer.",
+        "A change in credit arrangements can also affect a model that previously worked. If the firm plans to move from limited to full permission, review the GAP appointment with the principal before the move. Ask who will [handle existing policies and complaints](/articles/dealer-lender-compliance-responsibilities#complaints), what will be disabled on the dealer website and whether another lawful arrangement becomes effective. Use the [dealer website checklist](/website-compliance-motor-dealers) to catch a surviving insurance advert or form and the [post-approval ownership guide](/after-fca-approval-motor-dealers) to assign responsibility.",
+        "009 Compliance provides [administrative and clerical help with dealer FCA applications](/fca-authorisation-motor-dealers). An uncertain perimeter or existing insurance sale may require [specialist regulatory legal advice](/articles/choosing-fca-application-advisers#alternatives) and input from the insurance principal. Preserve the actual sales process and agreements so the correct people can assess the facts."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does all directly authorised credit broking prevent an insurance appointment?",
+      "answer": "No. The FCA describes a possible exception for qualifying limited credit permission. A firm with full credit permission cannot use the insurance representative route described here."
+    },
+    {
+      "question": "Can a GAP provider’s portal login stand in for an appointment?",
+      "answer": "No. Check the legal entity, principal, written appointment, effective date and activities before staff use the sales route."
+    },
+    {
+      "question": "Can the same salesperson handle both conversations?",
+      "answer": "Only when the actual roles are within the relevant permissions, appointment and training. Establish separate instructions and evidence for credit and insurance."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/limited-permission-fca-authorisation-motor-dealers",
+      "label": "Check what limited credit permission covers"
+    },
+    {
+      "href": "/articles/introducer-or-full-appointed-representative",
+      "label": "Understand the scope of the proposed appointment"
+    },
+    {
+      "href": "/after-fca-approval-motor-dealers",
+      "label": "Review controls after authorisation"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

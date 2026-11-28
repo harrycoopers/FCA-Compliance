@@ -1,0 +1,581 @@
+{
+  "stableID": "A133",
+  "captured": "2026-11-25T18:28:24.952001+00:00",
+  "route": "/ccr009-reporting-checklist-motor-dealers",
+  "sourceSha256": "450400ad0fb58769ca5f0c4559b2c5a68ae3a116aaf57900228d3adc263be90e",
+  "renderedSha256": "d8286272351788bcba321f0c9137f712045b7bd9c7f024fb19582945907ea027",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 59,
+  "status": 200,
+  "checks": {
+    "links": [
+      {
+        "href": "https://009compliance.com/what-information-is-needed-for-ccr009",
+        "anchor": "What Information Is Needed for CCR009?",
+        "context": "opening",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/how-to-prepare-for-ccr009-return",
+        "anchor": "How to Prepare for a CCR009 Return",
+        "context": "opening",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+        "anchor": "FCA: CCR009 reporting, scope and submission",
+        "context": "guide-section-1",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s152",
+        "anchor": "FCA Handbook: SUP 16 Annex 38C: CCR009 data items",
+        "context": "guide-section-1",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+        "anchor": "FCA Handbook: SUP 16 Annex 38D: completion notes",
+        "context": "guide-section-1",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+        "anchor": "FCA: CCR009 data elements (Excel)",
+        "context": "guide-section-1",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/what-information-is-needed-for-ccr009",
+        "anchor": "See the data preparation map",
+        "context": "guide-section-2",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/common-ccr009-reporting-mistakes",
+        "anchor": "submission error or unresolved discrepancy",
+        "context": "guide-section-3",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/how-to-prepare-for-ccr009-return",
+        "anchor": "deal with access problems early",
+        "context": "guide-section-4",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/how-to-prepare-for-ccr009-return",
+        "anchor": "Plan the preparation process",
+        "context": "guide-section-4",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/when-is-ccr009-due",
+        "anchor": "Check reporting periods and deadlines",
+        "context": "guide-section-4",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/what-information-is-needed-for-ccr009",
+        "anchor": "Check each question against the records available",
+        "context": "export-crosswalk",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/common-ccr009-reporting-mistakes",
+        "anchor": "Investigate common reconciliation mistakes",
+        "context": "export-crosswalk",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+        "anchor": "FCA: CCR009 data elements (Excel)",
+        "context": "export-crosswalk",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+        "anchor": "FCA: CCR009 reporting, scope and submission",
+        "context": "export-crosswalk",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+        "anchor": "FCA: CCR009 reporting, scope and submission",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s152",
+        "anchor": "FCA Handbook: SUP 16 Annex 38C: CCR009 data items",
+        "context": "guide-sources",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+        "anchor": "FCA Handbook: SUP 16 Annex 38D: completion notes",
+        "context": "guide-sources",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+        "anchor": "FCA: CCR009 data elements (Excel)",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/what-information-is-needed-for-ccr009",
+        "anchor": "What Information Is Needed for CCR009?",
+        "context": "opening"
+      },
+      {
+        "href": "https://009compliance.com/how-to-prepare-for-ccr009-return",
+        "anchor": "How to Prepare for a CCR009 Return",
+        "context": "opening"
+      },
+      {
+        "href": "https://009compliance.com/common-ccr009-reporting-mistakes",
+        "anchor": "CCR009 Reporting Mistakes Motor Dealers Should Check For",
+        "context": "opening"
+      }
+    ],
+    "faqs": [
+      [
+        "Is this checklist an FCA form?",
+        "No. It is an administrative preparation aid. The actual return and official completion notes determine the required answers."
+      ],
+      [
+        "Do we need a second reviewer?",
+        "A second check can be useful where proportionate. This checklist does not claim that every firm must use a separate reviewer for CCR009."
+      ],
+      [
+        "What confirms the return has been submitted?",
+        "Check the submission status in the FCA system and retain the confirmation. Saving a draft or spreadsheet is not the same as submission."
+      ]
+    ],
+    "h1": [
+      "CCR009 Reporting Checklist for Motor Dealers"
+    ],
+    "byline": "By 009 Compliance",
+    "opening": "Use this CCR009 checklist when the draft return and supporting records are ready for final review. Check the firm, period, applicable questions, reconciliations, unresolved items and submitter access; then confirm the return was actually submitted. It is a practical readiness aid, not the FCA form or a replacement for your firm’s deadline. Start with the DMS proposal log, lender or broker proposal and commission records, and the bank and nominal ledger extracts.",
+    "date": "2026-11-25",
+    "title": "CCR009 Checklist: Ready to Submit? (Car Dealers)",
+    "description": "Before you submit CCR009, check access, reporting period, evidence and reconciliation. After submission, check the status and keep confirmation.",
+    "canonical": [
+      "https://009compliance.com/ccr009-reporting-checklist-motor-dealers"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "currentBreadcrumb": "CCR009 Reporting Checklist for Motor Dealers",
+    "breadcrumbGroup": null,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://009compliance.com/#organization",
+        "name": "009 Compliance",
+        "legalName": "009 Compliance Ltd",
+        "url": "https://009compliance.com",
+        "logo": "https://009compliance.com/images/logo1resized.png",
+        "description": "Administrative assistance for UK motor dealers with FCA authorisation, regulatory reporting and ongoing compliance.",
+        "foundingDate": "2025-12-15",
+        "areaServed": {
+          "@type": "Country",
+          "name": "GB"
+        },
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "Companies House company number",
+          "value": "16910484"
+        },
+        "sameAs": [
+          "https://find-and-update.company-information.service.gov.uk/company/16910484"
+        ],
+        "email": "info@009compliance.com",
+        "telephone": "03300432377",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Hilton Jones Hollinwood Business Centre, Albert Street",
+          "addressLocality": "Oldham",
+          "postalCode": "OL8 3QL",
+          "addressCountry": "GB"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "@id": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers#article",
+        "headline": "CCR009 Reporting Checklist for Motor Dealers",
+        "description": "Before you submit CCR009, check access, reporting period, evidence and reconciliation. After submission, check the status and keep confirmation.",
+        "author": {
+          "@type": "Organization",
+          "@id": "https://009compliance.com/#organization",
+          "name": "009 Compliance"
+        },
+        "image": "https://009compliance.com/images/logo1resized.png",
+        "datePublished": "2026-06-01",
+        "dateModified": "2026-11-25",
+        "mainEntityOfPage": {
+          "@id": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers#webpage"
+        },
+        "inLanguage": "en-GB",
+        "publisher": {
+          "@id": "https://009compliance.com/#organization"
+        },
+        "citation": [
+          "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+          "https://handbook.fca.org.uk/handbook/sup16/sup16s152",
+          "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+          "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is this checklist an FCA form?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It is an administrative preparation aid. The actual return and official completion notes determine the required answers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do we need a second reviewer?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A second check can be useful where proportionate. This checklist does not claim that every firm must use a separate reviewer for CCR009."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What confirms the return has been submitted?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Check the submission status in the FCA system and retain the confirmation. Saving a draft or spreadsheet is not the same as submission."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://009compliance.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Motor dealer guides",
+            "item": "https://009compliance.com/guides"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "CCR009 Reporting Checklist for Motor Dealers",
+            "item": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers#webpage",
+        "url": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "name": "CCR009 Checklist: Ready to Submit? (Car Dealers)",
+        "description": "Before you submit CCR009, check access, reporting period, evidence and reconciliation. After submission, check the status and keep confirmation.",
+        "inLanguage": "en-GB",
+        "isPartOf": {
+          "@id": "https://009compliance.com/#website"
+        },
+        "publisher": {
+          "@id": "https://009compliance.com/#organization"
+        }
+      }
+    ],
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "insideArticles": [],
+    "readMoreHeading": "Read more",
+    "sourceCount": 4,
+    "xRobotsTag": null,
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 16
+        },
+        "total": 16,
+        "per1000": 14.8
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 14
+        },
+        "total": 14,
+        "per1000": 12.95
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 1
+        },
+        "total": 1,
+        "per1000": 0.93
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Which DMS, lender portal and bank reports you need for CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "dealer management system": {
+        "matches": {
+          "dealer management system": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "DMS": {
+        "matches": {
+          "DMS": 4
+        },
+        "total": 4,
+        "per1000": 3.7
+      },
+      "lender portal": {
+        "matches": {
+          "lender portal": 1
+        },
+        "total": 1,
+        "per1000": 0.93
+      },
+      "bank statement": {
+        "matches": {
+          "bank statement": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "bank statements": {
+        "matches": {
+          "bank statements": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "reconciliation": {
+        "matches": {
+          "reconciliation": 1
+        },
+        "total": 1,
+        "per1000": 0.93
+      }
+    },
+    "metrics": {
+      "words": 1081,
+      "bodyLinks": 19,
+      "uniqueDestinations": 8,
+      "ownedPracticalHelp": 6,
+      "otherOwned": 3,
+      "external": 10,
+      "relatedGuidesArticles": 9,
+      "serviceOrContactPricing": 0,
+      "hosts": {
+        "009compliance.com": 9,
+        "www.fca.org.uk": 6,
+        "handbook.fca.org.uk": 4
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "CCR009",
+      "primary": 14,
+      "brand": 1
+    }
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 2,
+    "contents": 7,
+    "templatePromotion": 7,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/common-ccr009-reporting-mistakes",
+      "status": 200,
+      "finalURL": "https://009compliance.com/common-ccr009-reporting-mistakes",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/how-to-prepare-for-ccr009-return",
+      "status": 200,
+      "finalURL": "https://009compliance.com/how-to-prepare-for-ccr009-return",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/what-information-is-needed-for-ccr009",
+      "status": 200,
+      "finalURL": "https://009compliance.com/what-information-is-needed-for-ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/when-is-ccr009-due",
+      "status": 200,
+      "finalURL": "https://009compliance.com/when-is-ccr009-due",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup16/sup16s152",
+      "status": 429,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup16/sup16s152",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+      "status": 429,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ],
+  "visibleText": "H1 CCR009 Reporting Checklist for Motor Dealers\n\nP Use this CCR009 checklist when the draft return and supporting records are ready for final review. Check the firm, period, applicable questions, reconciliations, unresolved items and submitter access; then confirm the return was actually submitted. It is a practical readiness aid, not the FCA form or a replacement for your firm’s deadline. Start with the DMS proposal log, lender or broker proposal and commission records, and the bank and nominal ledger extracts.\n\nLI If you need to work out which records answer each question instead, see What Information Is Needed for CCR009?.\n\nLI If you need a plan for the whole CCR009 process instead, see How to Prepare for a CCR009 Return.\n\nH2 Final readiness checklist\n\nP Copy these tasks into your own working record and add an owner, target date and status. The suggested evidence helps demonstrate how an answer was prepared; it is not a list of additional documents the FCA always requires you to upload.\n\nCAPTION Final readiness checklist\n\nTH Task\n\nTH Suggested completion evidence\n\nTH Correct firm and return\n\nTD Firm Reference Number (FRN), return name, reporting period and deadline match the schedule.\n\nTH Applicable questions answered\n\nTD Answers follow the current form, notes and relevant question route.\n\nTH Evidence and figures checked\n\nTD Source records, definitions, period boundaries and calculations agree.\n\nTH Open items resolved\n\nTD Missing data, unsupported zeros, duplicates and material discrepancies investigated.\n\nTH Review completed\n\nTD The responsible person has checked the final version; record unresolved escalation if any.\n\nTH Submitter ready\n\nTD The intended user has access to submit this return; absence cover has been considered.\n\nTH Submission confirmed\n\nTD After submitting, check the final status and retain the confirmation. A saved draft is not completion.\n\nP Official sources: FCA: CCR009 reporting, scope and submission · FCA Handbook: SUP 16 Annex 38C: CCR009 data items · FCA Handbook: SUP 16 Annex 38D: completion notes · FCA: CCR009 data elements (Excel)\n\nH2 Questions for the final review\n\nLI Are we reporting the correct legal entity rather than a trading name’s previous owner?\n\nLI Have we distinguished the reporting period from our accounting year?\n\nLI Does each number answer its particular question?\n\nLI Have we avoided duplicate records and unsupported zero answers?\n\nLI Where appointed representative (AR) data is relevant, is the responsible activity included correctly?\n\nLI Have changes in staff, activities or partners been considered where the form asks about them?\n\nLI See the data preparation map\n\nH2 Saving a draft is not submission\n\nP Check the return’s final status and keep the confirmation after submitting. A useful internal record includes the version submitted, source records, preparer and date. Follow the firm’s applicable retention and data protection arrangements.\n\nP If a submission error or unresolved discrepancy appears, investigate promptly. Do not describe the work as complete merely because the figures have been entered.\n\nH2 A suggested readiness check\n\nP Mark each task complete, awaiting information or blocked. Assign an owner to every open item and deal with access problems early. A shorter, accurate checklist that somebody uses is more helpful than a long checklist nobody owns.\n\nLI Plan the preparation process\n\nLI Check reporting periods and deadlines\n\nH2 Which DMS, portal and bank reports should we run?\n\nP Ask for exports with individual lines and dates. Report names vary by software and lender; the names here describe the export you need. Record who supplied it, which firm and sites it covers, the start and end dates, inclusion of cancelled or declined cases and the extraction date. Keep an untouched copy so you can reproduce a figure after the live system changes.\n\nP Use the FCA data elements workbook to map each line to the field actually displayed for your firm. In its Credit Broking tab, motor vehicle credit introduction fields 114A–W in section 1.3.2 concern introductions, including unsuccessful ones, excluding appointed representative business from the firm’s own line. Fields 126AF–FF in section 1.6.1 count individuals introduced. Keep a person reference as well as an event reference. Several status changes on one proposal are not evidence of several distinct introductions.\n\nP On the money side, match gross statement lines and clawbacks to the net bank settlement, then identify which components meet the individual revenue question. A bank report by itself cannot establish either how many customers were introduced or that an entire lender payment was commission. If an expected export is absent, document the gap and the alternative evidence, including who checked it.\n\nCAPTION Which DMS, portal and bank reports should we run?\n\nTH Suggested export and source\n\nTH Minimum columns to retain\n\nTH Use and limits\n\nTH DMS sales ledger and finance proposal log\n\nTD Legal entity, site, local customer key, vehicle/deal ID, proposal date, partner, status and status date.\n\nTD Reconcile completed sales to proposals; add unsuccessful introductions missing from the sales ledger.\n\nTH Broker or lender portal proposal history\n\nTD Partner reference, introducer, prospective lender, individual key, submission date, product, outcome and cancellation.\n\nTD Supports field-specific introductions and individual counts; distinguish resubmissions and copied status records.\n\nTH Commission statement and adjustment export\n\nTD Payer, agreement reference, gross amount, payment date, clawback and original deal reference.\n\nTD Bridge stated revenue or adjustment categories to source lines; keep broker-paid business distinct.\n\nTH Bank transactions and nominal ledger detail\n\nTD Date, payer, bank reference, amount received, fee or commission nominal code and posting date.\n\nTD Match statement totals and investigate receipts covering several deals or more than one income type.\n\nLI Check each question against the records available\n\nLI Investigate common reconciliation mistakes\n\nP Official sources: FCA: CCR009 data elements (Excel) · FCA: CCR009 reporting, scope and submission\n\nH2 Frequently asked questions\n\nSUMMARY Is this checklist an FCA form?\n\nP No. It is an administrative preparation aid. The actual return and official completion notes determine the required answers.\n\nSUMMARY Do we need a second reviewer?\n\nP A second check can be useful where proportionate. This checklist does not claim that every firm must use a separate reviewer for CCR009.\n\nSUMMARY What confirms the return has been submitted?\n\nP Check the submission status in the FCA system and retain the confirmation. Saving a draft or spreadsheet is not the same as submission.\n\nH2 Sources and scope\n\nP The original regulatory explanations were checked on 1 November 2026. Added a source-to-field export checklist for dealer, partner and bank systems, checked on 25 November 2026. Suggested checklists and fictional examples are identified separately. Requirements depend on the firm and activity; check the current rules and your firm’s actual permissions and schedule.\n\nLI FCA: CCR009 reporting, scope and submission\n\nLI FCA Handbook: SUP 16 Annex 38C: CCR009 data items\n\nLI FCA Handbook: SUP 16 Annex 38D: completion notes\n\nLI FCA: CCR009 data elements (Excel)\n\nP 009 Compliance provides administrative assistance, not legal or regulatory advice. The applicant or authorised firm remains responsible for its information, activities and obligations. The FCA makes authorisation decisions."
+}

@@ -1,0 +1,387 @@
+{
+  "stableID": "A031",
+  "captured": "2026-11-25T20:54:48.754722+00:00",
+  "route": "/articles/vehicle-sourcing-credit-permission",
+  "sourceSha256": "c1b6a7f32316e28faa7c026e26b09f9c9352514439b403b8d9e9d848824dab8d",
+  "renderedSha256": "56a0a9cc544055f908eedb098b31890b31cbbd68e4489ef37f857a93036fd363",
+  "visibleText": "H1 Vehicle sourcing or car broking business: can we still apply for limited permission?\n\nP A vehicle sourcing business may qualify for limited permission if it introduces customers to finance only because it supplies the sourcing service and most of its revenue comes from sourcing rather than the credit introductions. Helping customers part exchange vehicles with outstanding finance changes the activities you need to consider.\n\nH2 What did the customer first ask you to do?\n\nP Follow a recent enquiry from the first email. Did the customer engage your business to locate a particular car and then ask about funding that purchase? Or did they come for finance and ask you to find a car afterwards? Keep the sourcing brief, fee agreement, vehicle search and introduction together. The sequence is more informative than describing the business as a “car broker”.\n\nP The FCA’s guidance for motor dealers includes a specific table for introductions connected to a service. It asks whether the firm would make the introductions without the vehicle sourcing work and whether most revenue comes from sourcing rather than the credit introduced. Work through the branch for your handling of existing vehicle finance. If the conditions in that branch are not met the table points to full permission. A page describing motor dealer credit broking can help explain why introducing a customer is a separate activity.\n\nH2 Show where the revenue comes from\n\nP Separate sourced-car fees from commission or other income from arranging credit. Choose a consistent period and keep the invoices or partner statements behind the figures. Check how bundled customer payments have been recorded. If a fee is charged only when the customer takes finance, explain that connection rather than treating the wording on the invoice as conclusive.\n\nP For a start-up, identify the assumptions in the forecast, the planned fee for each service and how customers will reach the business. For an established business, put actual receipts beside the trade description and explain any recent change to the model. Do not assume that the number of vehicles sourced answers a test about revenue.\n\nP For example, ten invoices of £120 for locating vehicles produce £1,200 of sourcing income. Two finance commission receipts of £750 each add £1,500. In that illustrative period, sourcing accounts for £1,200 of the £2,700 from those two streams, despite the ten customers who used the sourcing service. Keep other relevant income visible and explain the period chosen. This is a way to test an assumption, not a legal classification from a single month. Use the revenue split working paper to trace which part is sourcing and which comes from finance.\n\nP If different businesses within a group receive the fees, identify the legal entity applying and map its own flows. Use the FCA application document guide to organise the evidence you can actually produce.\n\nH2 What if the customer wants to part exchange an existing car?\n\nP Under the FCA sourcing table, if the conditions concerning sourcing and revenue are met and you help customers part exchange vehicles with existing finance, the likely limited-permission activities include secondary credit broking and debt adjusting and debt counselling limited to vehicle-finance settlement. Without that help, the corresponding branch identifies secondary credit broking. Check the actual FCA table against the full workflow.\n\nP Try a handover in which the customer produces an outstanding finance statement. Who asks the original lender for the final figure? Who explains the settlement and arranges payment? Is the activity performed by your firm or by the supplying dealer? Record what the agreement says and what staff are trained to do. A clause giving a dealer responsibility is of little use if your own staff habitually take the call and agree the arrangements. Where the proposed work includes contacting the old lender, map the settlement alongside the new vehicle introduction.\n\nH2 Separate a sourcing service from a finance lead business\n\nP Imagine two contacts. One pays you to locate a model within a budget, then requests finance for the car you found. The other has already chosen a vehicle from an unrelated seller and simply wants a loan. The second enquiry needs its own assessment. Count and document these enquiries instead of relying on the business model you intended to operate when you started.\n\nP Use separate example journeys in the business plan, including the case your firm would decline or pass to someone else without providing regulated services. Compare them with the non-owner sale-or-return decision if your business also takes customer vehicles onto the pitch. A sourcing service for a buyer and an agreement to sell a third party’s vehicle can involve different FCA tests.\n\nP When asking for application assistance, provide the evidence and the unresolved question. If considering a new line of business after authorisation, check the FCA’s variation guidance before starting it. Commercial access to a finance broker relationship comes separately from the permissions your firm needs. An authorised dealer can use the variation evidence checklist to show the new activity separately.\n\nH2 Frequently asked questions\n\nH3 Is “car broker” enough to identify the right permission?\n\nP No. Explain the service provided, whether introductions depend on that service, where revenue comes from and what happens to outstanding finance on a part exchange.\n\nH3 Which figures should an established sourcing business prepare?\n\nP Prepare sourcing income and credit-introduction income for the same meaningful period, with underlying records. Identify the legal entity entitled to each amount and explain bundled payments.\n\nH3 What if I occasionally arrange finance without sourcing a vehicle?\n\nP Assess that activity separately before relying on the limited-permission sourcing route. The FCA specifically asks whether introductions would happen without the sourcing service.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 160,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Vehicle sourcing or car broking business: can we still apply for limited permission?"
+    ],
+    "opening": "A vehicle sourcing business may qualify for limited permission if it introduces customers to finance only because it supplies the sourcing service and most of its revenue comes from sourcing rather than the credit introductions. Helping customers part exchange vehicles with outstanding finance changes the activities you need to consider.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Vehicle Sourcing and FCA Limited Permission for Dealers",
+    "description": "Test whether broking follows the sourcing service, where the revenue comes from and how your business handles settlements on part exchanges.",
+    "canonical": [
+      "https://009compliance.com/articles/vehicle-sourcing-credit-permission"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA’s guidance for motor dealers",
+        "context": "activity",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/credit-broking-permission-motor-dealers",
+        "anchor": "motor dealer credit broking",
+        "context": "activity",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-splitting-dealership-revenue",
+        "anchor": "the revenue split working paper",
+        "context": "income",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "FCA application document guide",
+        "context": "income",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "actual FCA table",
+        "context": "settlements",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+        "anchor": "map the settlement alongside the new vehicle introduction",
+        "context": "settlements",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+        "anchor": "non-owner sale-or-return decision",
+        "context": "boundary",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "application assistance",
+        "context": "boundary",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/variation-permission",
+        "anchor": "variation guidance",
+        "context": "boundary",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/motor-finance-for-dealerships",
+        "anchor": "finance broker relationship",
+        "context": "boundary",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-variation-of-permission",
+        "anchor": "variation evidence checklist",
+        "context": "boundary",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/credit-broking-permission-motor-dealers",
+        "anchor": "Credit broking permission for dealers",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "anchor": "Limited permission for motor dealers",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers",
+        "anchor": "Applying for FCA limited permission",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Is “car broker” enough to identify the right permission?",
+        "No. Explain the service provided, whether introductions depend on that service, where revenue comes from and what happens to outstanding finance on a part exchange."
+      ],
+      [
+        "Which figures should an established sourcing business prepare?",
+        "Prepare sourcing income and credit-introduction income for the same meaningful period, with underlying records. Identify the legal entity entitled to each amount and explain bundled payments."
+      ],
+      [
+        "What if I occasionally arrange finance without sourcing a vehicle?",
+        "Assess that activity separately before relying on the limited-permission sourcing route. The FCA specifically asks whether introductions would happen without the sourcing service."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 7
+        },
+        "total": 7,
+        "per1000": 7.56
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 2,
+          "limited permissions": 0,
+          "limited-permission": 2
+        },
+        "total": 4,
+        "per1000": 4.32
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 1,
+          "finance brokers": 0
+        },
+        "total": 1,
+        "per1000": 1.08
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Vehicle sourcing or car broking business: can we still apply for limited permission": 1
+        },
+        "total": 1,
+        "per1000": 1.08
+      },
+      "vehicle sourcing": {
+        "matches": {
+          "vehicle sourcing": 3,
+          "vehicle-sourcing": 0
+        },
+        "total": 3,
+        "per1000": 3.24
+      },
+      "sourcing fee": {
+        "matches": {
+          "sourcing fee": 0,
+          "sourcing fees": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "revenue": {
+        "matches": {
+          "revenue": 7
+        },
+        "total": 7,
+        "per1000": 7.56
+      }
+    },
+    "metrics": {
+      "words": 926,
+      "bodyLinks": 11,
+      "uniqueDestinations": 10,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 7,
+      "external": 3,
+      "relatedGuidesArticles": 6,
+      "serviceOrContactPricing": 2,
+      "hosts": {
+        "www.fca.org.uk": 3,
+        "009compliance.com": 8
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "vehicle sourcing",
+      "primary": 3,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Vehicle sourcing or car broking business: can we still apply for limited permission?",
+    "breadcrumbGroup": "/articles#authorisation"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/ccr009-splitting-dealership-revenue",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-splitting-dealership-revenue",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-variation-of-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-variation-of-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/motor-finance-for-dealerships",
+      "status": 200,
+      "finalURL": "https://009compliance.com/motor-finance-for-dealerships",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/variation-permission",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/variation-permission",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

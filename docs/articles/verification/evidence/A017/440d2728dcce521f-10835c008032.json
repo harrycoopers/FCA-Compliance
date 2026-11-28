@@ -1,0 +1,436 @@
+{
+  "stableID": "A017",
+  "captured": "2026-11-25T20:53:14.992377+00:00",
+  "route": "/articles/credit-permission-after-insurance-authorisation",
+  "sourceSha256": "440d2728dcce521ffe767795d06f4fd014b7f11691cc2bda865cbcefbe7d8c0c",
+  "renderedSha256": "10835c00803243c989967924751bb44519b7da6bfaf36a2ffefb0c6d1fb9deb9",
+  "visibleText": "H1 Already FCA authorised for insurance: why limited permission may not be open to your dealership\n\nP If your dealership is already directly authorised for insurance distribution, the FCA says the same legal entity remains a full-permission firm when it adds consumer credit activities. Check whether your existing permission already covers the proposed credit broking and apply for the appropriate variation before starting any additional regulated activity.\n\nH2 Is the dealership directly authorised or appointed?\n\nP Find the Financial Services Register entry and latest decision letter for the legal entity that will introduce finance. Check whether that entity holds a Part 4A permission for insurance distribution itself or sells insurance as an appointed representative (AR) of a principal. Both can be described informally as “FCA registered for insurance”, but they do not put the dealer in the same starting position.\n\nP The FCA's consumer credit broker application guide says that a firm already authorised for non-consumer-credit activity, such as insurance broking, remains a full-permission firm whatever consumer credit activity it carries on. An insurance-appointed representative does not acquire its principal's direct permission. Record which entity holds which authority before making an application or asking a finance partner for access.\n\nP An easy mistake occurs in a dealer group with a shared trading name. A sister company may hold the insurance permission while the stock-owning company wants to introduce credit. Put each company number, firm reference number and customer-facing activity on a separate line. A statement about what “the group” already has cannot establish that the applicant is authorised. The Financial Services Register is a useful independent check alongside the actual letters and agreements. The group legal-entity exercise can identify the actual insurance holder and proposed finance introducer.\n\nH2 Does selling our own stock still matter?\n\nP Yes. Selling vehicles the firm owns remains relevant to the particular credit activities and permissions it needs. What changes here is the availability of the limited-permission category for the already directly insurance-authorised firm. The FCA’s motor dealer matrix distinguishes own-stock introductions, other arrangements, and helping customers settle part-exchange finance. Read the dealer examples together with the rule for a firm holding a non-credit permission.\n\nP Take a fictional directly insurance-authorised dealership introducing only buyers of its own cars to a hire-purchase lender. The fact pattern might point a new credit-only applicant towards limited-permission secondary credit broking. This dealer must begin with its existing non-credit authorisation instead. It must still describe the introductions it makes and avoid asking for unrelated regulated activities merely because it uses the full-permission route.\n\nP For a mixed model, identify which company owns sourced vehicles, where customers are introduced and who handles the settling of finance on cars taken in exchange. Use the sale-or-return permission guide for stock owned by others and the part-exchange settlement check for the extra steps staff actually take. Capture promotional, telephone and online routes as well as conversations in the showroom.\n\nH2 What goes into the variation decision?\n\nP Compare the planned activities line by line with the firm's existing scope. If the firm already holds an appropriate permission without a relevant restriction, confirm that before submitting another application. If it needs more, follow the FCA’s variation of permission process. Identify any limitations that also need attention. Buying a lender system or signing a dealer agreement cannot make a missing permission effective.\n\nP Make the differences visible to the case officer. A customer coming to buy a GAP policy under your existing business model may now speak to the dealer about vehicle finance, be introduced to a lender and ask how the dealer earns commission. Describe who handles the finance discussion, how that differs from the insurance conversation and what happens if the dealer receives a complaint about both. Map the existing and proposed journeys in the dealer variation of permission guide before drafting revised staff scripts.\n\nP Compare the credit broker supporting material with the dealer application documents guide. An existing set of insurance procedures is useful evidence about the firm; it should still be adapted to the credit journey. Show what changed, who approved it, what staff training is planned and how the dealership will check its first live cases. Record the changes that must wait for FCA approval and those that can be prepared internally now.\n\nH2 What should sales staff do while the firm waits?\n\nP Give staff a short instruction identifying the activity already covered, the work still awaiting permission and the person to ask when uncertain. If the website is being redesigned to include finance, make sure unpublished forms and test screens cannot send real customers to a partner prematurely. The website checks for motor dealers can help you inventory the parts of the journey to activate later.\n\nP Once the decision arrives, confirm the effective date, legal entity and exact credit scope. Check the agreement with the intended partner and retain an approved copy of the customer script. The post-authorisation guide covers the handover from application work to ongoing ownership. A partner’s own onboarding is a separate decision, even for a firm with an established insurance record.\n\nP If the dealer instead holds limited credit permission and proposes a separate insurance appointment, that is the reverse question. The GAP and credit-authorisation comparison explains why that narrower combination has its own checks. 009 Compliance can provide administrative and clerical assistance with the evidence; the FCA determines the permission.\n\nH2 Frequently asked questions\n\nH3 Can we create a second limited-permission status for the same insurance-authorised company?\n\nP The FCA says a firm directly authorised for non-credit activities stays a full-permission firm when adding consumer credit. Check the required scope or variation for that legal person.\n\nH3 Does being an insurance appointed representative mean we are directly authorised for insurance?\n\nP No. An appointment under a principal is different from holding your own permission. Check the written appointment and the actual register entry.\n\nH3 Does full permission allow every type of credit activity?\n\nP No. The dealer must have the specific regulated activities it carries on within its permission, including any applicable limitations or requirements.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 160,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Already FCA authorised for insurance: why limited permission may not be open to your dealership"
+    ],
+    "opening": "If your dealership is already directly authorised for insurance distribution, the FCA says the same legal entity remains a full-permission firm when it adds consumer credit activities. Check whether your existing permission already covers the proposed credit broking and apply for the appropriate variation before starting any additional regulated activity.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Adding credit broking to an insurance-authorised dealer",
+    "description": "Understand why direct insurance permission changes the credit permission route, and how to apply when your dealership wants to add motor finance.",
+    "canonical": [
+      "https://009compliance.com/articles/credit-permission-after-insurance-authorisation"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+        "anchor": "consumer credit broker application guide",
+        "context": "check",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://register.fca.org.uk/",
+        "anchor": "Financial Services Register",
+        "context": "check",
+        "host": "register.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+        "anchor": "group legal-entity exercise",
+        "context": "check",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA’s motor dealer matrix",
+        "context": "activities",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+        "anchor": "sale-or-return permission guide",
+        "context": "activities",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+        "anchor": "part-exchange settlement check",
+        "context": "activities",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/variation-permission",
+        "anchor": "FCA’s variation of permission process",
+        "context": "variation",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-variation-of-permission",
+        "anchor": "dealer variation of permission guide",
+        "context": "variation",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+        "anchor": "credit broker supporting material",
+        "context": "variation",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "dealer application documents guide",
+        "context": "variation",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "website checks for motor dealers",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "anchor": "post-authorisation guide",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/gap-insurance-appointment-and-credit-authorisation",
+        "anchor": "GAP and credit-authorisation comparison",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "administrative and clerical assistance",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/credit-broking-permission-motor-dealers",
+        "anchor": "Identify the actual credit broking activities",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/gap-insurance-appointment-and-credit-authorisation",
+        "anchor": "Compare the reverse credit-plus-insurance arrangement",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "Prepare the evidence for an FCA application",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Can we create a second limited-permission status for the same insurance-authorised company?",
+        "The FCA says a firm directly authorised for non-credit activities stays a full-permission firm when adding consumer credit. Check the required scope or variation for that legal person."
+      ],
+      [
+        "Does being an insurance appointed representative mean we are directly authorised for insurance?",
+        "No. An appointment under a principal is different from holding your own permission. Check the written appointment and the actual register entry."
+      ],
+      [
+        "Does full permission allow every type of credit activity?",
+        "No. The dealer must have the specific regulated activities it carries on within its permission, including any applicable limitations or requirements."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 9
+        },
+        "total": 9,
+        "per1000": 9.1
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 1,
+          "limited permissions": 0,
+          "limited-permission": 3
+        },
+        "total": 4,
+        "per1000": 4.04
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 1
+        },
+        "total": 1,
+        "per1000": 1.01
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Already FCA authorised for insurance: why limited permission may not be open to your dealership": 1
+        },
+        "total": 1,
+        "per1000": 1.01
+      },
+      "full permission": {
+        "matches": {
+          "full permission": 1
+        },
+        "total": 1,
+        "per1000": 1.01
+      },
+      "insurance distribution": {
+        "matches": {
+          "insurance distribution": 2
+        },
+        "total": 2,
+        "per1000": 2.02
+      },
+      "credit broking": {
+        "matches": {
+          "credit broking": 2
+        },
+        "total": 2,
+        "per1000": 2.02
+      }
+    },
+    "metrics": {
+      "words": 989,
+      "bodyLinks": 14,
+      "uniqueDestinations": 14,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 8,
+      "external": 5,
+      "relatedGuidesArticles": 8,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 4,
+        "register.fca.org.uk": 1,
+        "009compliance.com": 9
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "full permission",
+      "primary": 1,
+      "brand": 1
+    },
+    "currentBreadcrumb": "Already FCA authorised for insurance: why limited permission may not be open to your dealership",
+    "breadcrumbGroup": "/articles#authorisation"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-variation-of-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-variation-of-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/gap-insurance-appointment-and-credit-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/gap-insurance-appointment-and-credit-authorisation",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/website-compliance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/website-compliance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://register.fca.org.uk/",
+      "status": 200,
+      "finalURL": "https://register.fca.org.uk/s/",
+      "redirects": [
+        301
+      ],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/variation-permission",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/variation-permission",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

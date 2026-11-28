@@ -1,0 +1,118 @@
+{
+  "group": "finance",
+  "title": "Who handles compliance when a dealer offers finance through a lender?",
+  "metaTitle": "Who handles compliance in dealer and lender finance?",
+  "description": "Allocate advertising, sales conversations, credit decisions, commission, complaints and records between a dealer, broker, lender and any principal.",
+  "opening": "The dealer is responsible for the regulated work it carries on, and the lender is responsible for its lending decisions and obligations. If the dealer is an appointed representative, its principal accepts responsibility for the activities covered by the appointment. Put a name against each stage of the sale, including the points where two firms need to cooperate.",
+  "sections": [
+    {
+      "id": "identify",
+      "title": "Identify the firms before allocating the jobs",
+      "paragraphs": [
+        "A dealership can introduce customers directly to a lender, introduce them to a finance broker working with several lenders, or act within a principal’s appointed representative arrangement. Write down the legal names, [firm reference numbers](/fca-licence-car-dealers#guide-section-2), contractual roles and customer-facing descriptions. In a broker-panel model the firm receiving the first proposal may not be the lender that ultimately enters the agreement. A lender providing a quoting tool does not thereby become the dealer’s principal.",
+        "Read the [FCA’s regulatory guide for smaller credit brokers](https://www.fca.org.uk/firms/regulatory-guide-credit-brokers), the [credit broker rules overview](https://www.fca.org.uk/firms/credit-broking-rules) and [appointed representative requirements](https://www.fca.org.uk/firms/principals-appointed-representatives/become). A directly authorised dealer must stay within its own scope and operate the controls relevant to its activities. In an appointment, the principal’s responsibility relates to the business it actually accepts under the written agreement. The [introducer and wider appointment comparison](/articles/introducer-or-full-appointed-representative) explains why a dealer appointed only to introduce cannot automatically handle an entire proposal.",
+        "Consumer Duty responsibilities also follow the firm’s role and influence on retail customer outcomes across the distribution chain. The FCA’s [credit broker letter](https://www.fca.org.uk/publication/correspondence/consumer-duty-letter-credit-brokers.pdf) and [final Consumer Duty guidance](https://www.fca.org.uk/publication/finalised-guidance/fg22-5.pdf) explain that a firm should understand the effect of its activities and cooperate with others where appropriate. A customer experiencing a failed handover may need action from both firms. A contract assigning a task to the lender does not make a misleading statement by the dealer harmless."
+      ]
+    },
+    {
+      "id": "stages",
+      "title": "Which decisions belong on the dealer’s side of a sale?",
+      "paragraphs": [
+        "The dealer knows what car is being sold, its condition, price, deposit, intended use and what was said in the showroom or on the telephone. It controls which adverts it chooses to publish, the accuracy of information entered into its systems, staff permissions and the way it introduces the customer. It should be clear who approved finance wording, which provider supplied a calculation and what the salesperson added. Use the [dealer website checklist](/website-compliance-motor-dealers) to find information embedded in a feed or calculator.",
+        "If the dealer discusses finance, train staff to identify their role, explain the range actually available and avoid improvising about approval, affordability or a product outside scope. The [FCA motor dealer guidance](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) emphasises the description of the customer journey, how customers know they are dealing with a broker and how the firm controls risks. Check evidence of what staff say and what the customer actually sees. A provider’s training certificate alone cannot show what happened in a particular sale.",
+        "The lender takes its own credit decision and enters the credit agreement if it accepts the customer. A dealer or intermediary may collect information or provide required explanations within the arrangements, but staff must know precisely which steps are delegated and what the lender confirms. For regulated credit, check the applicable [pre-contract explanation rules](https://handbook.fca.org.uk/handbook/conc4/conc4s2). Do not convert a provisional acceptance into permission to release the vehicle. Compare the [first financed handover](/articles/first-dealer-finance-transaction-after-authorisation) with the actual provider’s instructions."
+      ],
+      "table": {
+        "caption": "A responsibility map to complete with the named partner",
+        "columns": [
+          "Stage",
+          "Dealer should confirm",
+          "Partner should confirm"
+        ],
+        "rows": [
+          [
+            "Promotion",
+            "Where it appears and whether staff changed wording.",
+            "[Who produced or approved the actual finance material](/website-compliance-motor-dealers#guide-section-4)."
+          ],
+          [
+            "Proposal",
+            "[Accuracy, consent, recipient](/articles/remote-dealer-finance-applications#form) and what staff explained.",
+            "Which information is needed and who assesses it."
+          ],
+          [
+            "Agreement",
+            "Vehicle, invoice, agreed customer and handover point.",
+            "Decision, contract, [payout and any conditions](/articles/dealer-finance-payout-timing#check)."
+          ],
+          [
+            "Aftercare",
+            "Which complaints or enquiries the dealer receives and keeps.",
+            "Which cases the lender or broker handles and how both exchange evidence."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "twofirms",
+      "title": "What if the lender supplies the forms and disclosures?",
+      "paragraphs": [
+        "[Check the lender’s template against the actual commission disclosure](/articles/dealer-lender-commission-disclosure). Establish whether the template describes this dealer, this product, the actual commission arrangement and the right point at which customers see it. The [FCA commission communications guidance](https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission) explains the need to know what customers see when a broker uses lender-produced material. A signed document can be useful evidence, but the first time someone sees an important explanation must make sense in the actual customer journey.",
+        "For example, a dealer quotes a monthly figure over the phone and tells the customer the finance arrangement “costs us nothing”. The lender later sends a standard document saying it may pay a commission to the dealer. The documents do not settle whether the dealer’s earlier statement gave the customer a misleading impression. Check the original call, the exact agreement, how the commission is calculated and what corrective action is needed. Align the phone script, website and lender process. If the proposed broker also supplies compliance administration, [compare combined and separate providers](/articles/finance-and-compliance-one-provider-or-two#apart) before allocating the file checks.",
+        "A similar problem arises when customers receive two different versions of a settlement figure. Identify who obtained the figure, when it expires, who must verify it and who can explain a shortfall. Read the [part-exchange permission guide](/articles/part-exchange-settlement-permissions) and [negative-equity example](/articles/negative-equity-part-exchange-finance). If staff have no authority to advise on a particular debt, the appropriate step is to stop or refer rather than assume the lender will fix the earlier conversation."
+      ]
+    },
+    {
+      "id": "complaints",
+      "title": "Who acts when something goes wrong?",
+      "paragraphs": [
+        "A complaint about the car, the broker’s explanation, a lender’s credit decision and a later collection action can involve different responsibilities. Give customers an accessible first contact and make sure the business understands the applicable complaint-handling requirements. Record what was received, when, which company or companies the allegation concerns and what was agreed about forwarding or responding. Do not abandon the customer because the first person reached is on the other side of the chain.",
+        "Run a practical test with a mixed complaint. The customer says the monthly figure changed after an optional product was added, a salesperson did not explain commission and the lender is still taking payments. The dealer can retrieve its invoice, advert, quote and communications; the lender holds the agreement and payment record. Agree who requests each item, how sensitive information is shared and who keeps the customer informed. Avoid promising to stop payments or reimburse a sum before the relevant firm has investigated.",
+        "The [dealer complaint and reporting guide](/articles/which-return-for-dealer-finance-complaints) distinguishes complaints received and their subsequent outcomes. If the firm later submits an application, the [complaints disclosure guide](/articles/disclosing-dealer-finance-complaints) explains a different decision about reporting material history. Design the first record so either later reviewer can see who actually handled the issue."
+      ]
+    },
+    {
+      "id": "contract",
+      "title": "Write down the handoff and test it with real staff",
+      "paragraphs": [
+        "Take the [dealer and lender agreement checklist](/articles/dealer-broker-and-lender-agreement-checklist) into a meeting with the proposed partner. Ask for named responsibilities covering marketing, customer explanations, commission, financial difficulty, complaints, data access, staff training and the end of the relationship. Ask who can issue a changed instruction and how staff identify the current version. If the dealer chooses a [broker panel instead of direct lenders](/articles/finance-broker-panel-or-direct-lenders), include the broker in the map. If the dealer is deciding between help running the process and a new finance partner, [compare the two service scopes](/services) before changing the contract.",
+        "For an illustrative check, give a salesperson a practice case with a customer who needs a telephone call rather than an online signature. Can they identify who adapts the process, who confirms the customer understands and how the dealer learns the outcome? If the answer is “the portal sorts it”, ask the partner to demonstrate. A real phone number, escalation route and test result are more valuable than an abstract commitment to cooperate.",
+        "Use the [ongoing dealer task guide](/after-fca-approval-motor-dealers) to assign the person who reviews these arrangements when a provider or employee changes. For administrative help or a potential finance introduction, compare [009’s motor finance service](/motor-finance-for-dealerships) with the tasks your firm expects someone else to perform. The dealer, broker, lender and any principal should each be able to describe their own part when a customer asks who is responsible."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is the lender responsible for everything because it approves the loan?",
+      "answer": "No. The lender is responsible for its own lending decision and applicable obligations, even where another firm services the agreement. The dealer remains responsible for its own activities and statements within its regulatory route."
+    },
+    {
+      "question": "Does a lender automatically become our principal?",
+      "answer": "No. A principal must have an actual appointed representative arrangement and accept responsibility for the specified activities."
+    },
+    {
+      "question": "Can two firms both need to act on one complaint?",
+      "answer": "Yes. Identify the allegations and who controls the information and action for each part. Agree handling and communication so the customer gets a meaningful response."
+    },
+    {
+      "question": "What is the best evidence of a workable handover?",
+      "answer": "A current agreement and customer journey backed by sample records, named contacts and a tested escalation route show who does each job."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/dealer-broker-and-lender-agreement-checklist",
+      "label": "Review the dealer and lender agreement"
+    },
+    {
+      "href": "/articles/finance-broker-panel-or-direct-lenders",
+      "label": "Choose a broker panel or direct lender"
+    },
+    {
+      "href": "/consumer-duty-motor-dealers",
+      "label": "Check the dealer’s Consumer Duty responsibilities"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

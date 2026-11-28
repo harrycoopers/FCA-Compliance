@@ -1,0 +1,104 @@
+{
+  "group": "authorisation",
+  "title": "Already authorised but need another permission: adding it by variation of permission",
+  "metaTitle": "Adding a dealer activity by FCA variation of permission",
+  "description": "Compare current permissions with the proposed activity, prepare the correct variation and keep staff within the existing scope until it takes effect.",
+  "opening": "An already authorised dealership normally applies for a variation of permission if the same legal entity wants to add a regulated activity it does not hold or change a limitation that prevents its proposed work. Identify the exact gap first and wait until the variation is effective before carrying on the added activity.",
+  "sections": [
+    {
+      "id": "before",
+      "title": "Compare what the firm can do now with the proposed transaction",
+      "paragraphs": [
+        "Print the current permission notice and check the [Financial Services Register](https://register.fca.org.uk/). Record the firm reference number, permitted activities, limitations and any requirements. Describe the new customer journey in plain language. For example, “we introduce customers to an HP provider and now want to lend our own money” identifies a different role. “We want another lender on our panel” may only mean a [commercial agreement](/articles/dealer-broker-and-lender-agreement-checklist) if the same activities and restrictions already cover the arrangement. If authority is already settled and the actual gap is partner access, [see how a dealer broker introduction works](/motor-finance-for-dealerships#finance-process).",
+        "The [FCA variation of permission process](https://www.fca.org.uk/firms/variation-permission) explains how an authorised firm can add or remove a regulated activity, change a limitation or address a requirement as appropriate. Check whether the firm is the same legal person. A sole trader whose business is now carried on by a limited company faces a [change of legal status](https://www.fca.org.uk/firms/change-legal-status), and a purchaser of shares may face a [change in control](https://www.fca.org.uk/firms/change-control). Neither becomes a straightforward variation simply because the site still uses the same trading name.",
+        "Identify the branch in the [FCA motor dealer table](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) that fits what is changing. Common examples include taking part exchanges with outstanding finance, moving from stock owned by the dealer to [customer-owned stock](/articles/sale-or-return-dealer-credit-permission#tests), or starting to provide regulated credit directly. Document how the new business differs from the case the FCA originally approved. The [part-exchange settlement guide](/articles/part-exchange-settlement-permissions) and [own lending example](/articles/dealer-lending-own-money) can help turn a general request into a specific activity description."
+      ]
+    },
+    {
+      "id": "gap",
+      "title": "Check whether the present restriction or the business model is the issue",
+      "paragraphs": [
+        "List each step the dealer wants staff to take, the existing activity covering it and any limitation. If staff can already make the introduction but a [new lender will not onboard the firm](/articles/lender-declined-dealer-onboarding#repair), establish the lender’s actual reason before applying for wider regulatory permission. The [lender onboarding checklist](/articles/documents-to-join-a-lender-panel) distinguishes company identity, commercial criteria and regulatory scope. A partner may ask for evidence of a permission that the firm already has.",
+        "For example, a company currently introduces customers to finance for cars it owns and now wants to add hire arrangements. If it introduces a customer to a third-party owner, that is a different fact from hiring its own vehicles out for an extended term. Follow the [personal contract hire decision](/articles/adding-personal-contract-hire) and the [dealer-owned hire example](/articles/long-term-dealer-consumer-hire) before choosing a permission name in Connect.",
+        "If the firm already has direct insurance permission, assess the effect on its credit category with the [insurance-authorised dealer guide](/articles/credit-permission-after-insurance-authorisation). If it is only an appointed representative, its authority derives from its principal’s appointment. An AR cannot apply to vary its principal’s permission as though it were its own. Ask the principal about the actual activity, permitted providers and responsibilities, and consider the [direct authorisation comparison](/articles/appointed-representative-or-direct-authorisation) if the desired model is outside the arrangement."
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "Prepare a short change case, with evidence of delivery",
+      "paragraphs": [
+        "Set out the current and proposed customer journey alongside each other. Mark new actions, who performs them and what controls change. Include updated projections if the new activity changes income, costs or risk. Provide evidence of staff competence, monitoring, complaints handling and any external providers involved. The [FCA credit supporting material](https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance) identifies requirements by firm type and the official variation page explains which pack and forms apply to the proposed change.",
+        "Take the proposed policy into the showroom. Can the team identify exactly when it should stop an out-of-scope introduction? Who will approve a new finance promotion? Where will the company record newly introduced hire contracts or [settlement activity for reporting](/articles/ccr009-part-exchange-debt-adjusting#example)? Use the [dealer document tracker](/downloads/fca-application-document-tracker.xlsx) to link an artefact, owner and status to each change. A current policy marked “reviewed” is less convincing if it still describes only the old business. If nobody currently gathers settlement figures for CCR009, [look at what reporting preparation can cover](/ccr009-return-assistance-motor-dealers#how-we-help) before the first deal under the new permission.",
+        "Set a commercial launch date that can move. Do not describe an anticipated effective date as approved to a lender, employee or customer. Put in place a private test environment, training and draft material if useful, with the [live functionality disabled](/articles/advertising-finance-before-fca-authorisation#approve) until the appropriate decision and any partner permissions are in force."
+      ],
+      "table": {
+        "caption": "Questions to resolve before submitting the variation",
+        "columns": [
+          "Issue",
+          "Decision or evidence"
+        ],
+        "rows": [
+          [
+            "Current firm",
+            "Correct legal name, FRN, activities, limitations and requirements."
+          ],
+          [
+            "Proposed work",
+            "A customer journey showing new responsibilities."
+          ],
+          [
+            "Controls",
+            "Trained staff, approved documents, financial and operational capacity."
+          ],
+          [
+            "Go-live",
+            "Decision notice, any conditions, activation owner and first case check."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "decision",
+      "title": "What should happen when the FCA replies?",
+      "paragraphs": [
+        "Answer a request for evidence against its specific questions and deadline. If [the FCA says the application is incomplete](/articles/incomplete-fca-dealer-application), distinguish the missing item from an invitation to change the business proposal. The [application delays guide](/why-fca-applications-get-delayed) distinguishes preparation time, a published processing target and a statutory decision period. If the FCA proposes a narrower permission or conditions, compare the actual words with the transaction you intend to run. Ask for clarification while the scenario and evidence are still in front of the case team.",
+        "When the decision arrives, check the [effective date and limits](/after-fca-approval-motor-dealers#guide-section-1) before changing customer-facing material. Send the correct evidence to the partner onboarding team, update the [website disclosures](/website-compliance-motor-dealers), brief staff and assign the relevant [ongoing compliance tasks](/after-fca-approval-motor-dealers). Review an early case to see whether staff follow the journey the application described.",
+        "[009’s administrative and clerical assistance](/fca-authorisation-motor-dealers) can help organise an application pack and follow up missing facts. The FCA decides whether to grant the variation. Take specialist advice if the firm may already have carried on an activity outside its current scope."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do we need a variation for every new lender?",
+      "answer": "Only if the proposed business falls outside the firm’s existing permission or limitations. Commercial onboarding with another provider can be a separate issue."
+    },
+    {
+      "question": "Can we trade while the variation is pending?",
+      "answer": "Continue only activity already within a lawful existing scope. Wait for the variation to be effective before carrying on the new work it is intended to authorise."
+    },
+    {
+      "question": "Can a replacement company use a variation of the former company’s permission?",
+      "answer": "A change of legal entity needs its own assessment and often a new authorisation process. Establish the correct applicant before choosing the variation form."
+    },
+    {
+      "question": "Does a grant remove every condition on the old permission?",
+      "answer": "Read the decision and the resulting scope. A grant can be limited to specified changes, with other limitations or requirements continuing."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/credit-broking-permission-motor-dealers",
+      "label": "Check the credit broking activity"
+    },
+    {
+      "href": "/articles/dealer-lending-own-money",
+      "label": "Consider a move into lending"
+    },
+    {
+      "href": "/after-fca-approval-motor-dealers",
+      "label": "Allocate ongoing responsibilities"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

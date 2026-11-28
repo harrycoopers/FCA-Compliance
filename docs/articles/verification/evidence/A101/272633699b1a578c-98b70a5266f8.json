@@ -1,0 +1,487 @@
+{
+  "stableID": "A101",
+  "captured": "2026-11-25T21:03:33.092522+00:00",
+  "route": "/articles/ccr009-monthly-or-year-end-records",
+  "sourceSha256": "272633699b1a578cd22dea43c2aca2321ade634c8d3bbea9229fc8c1c2746cfd",
+  "renderedSha256": "98b70a5266f862ef055784777ac68308a24e29e9a44e0eeff7ca32830c0f30ff",
+  "visibleText": "H1 Monthly finance records or a year-end scramble: three ways to prepare CCR009\n\nP Keep a monthly finance record if proposals, partner statements or staff knowledge would be hard to recover at year-end. A periodic review can suit a smaller dealer with reliable exports, and a year-end preparation exercise can work where the evidence is captured as events happen and can be retrieved and reconciled later.\n\nH2 Three ways to organise CCR009 preparation\n\nP The FCA’s CCR009 guidance sets the firm’s reporting scope and timetable. It does not turn a dealership’s preferred monthly bookkeeping routine into a universal monthly CCR009 filing requirement. Check the actual RegData schedule and return due-date guide before deciding how often staff should review the source records.\n\nP Monthly reconciliation means matching the proposal, partner, commission and ledger records as part of the month-end close. Staff can investigate gaps while the detail is fresh. It takes regular time, especially if several lenders send different files. A periodic approach captures the records continuously but reviews groups of months at planned checkpoints. It can fit a low-volume dealer with one clear owner and stable access to every partner.\n\nP A year-end exercise postpones mapping and reconciliation. It still depends on collecting underlying evidence when the event takes place. If the dealer has no export of declined proposals, for example, downloading a December sales summary cannot recreate them. Rebuilding missing CCR009 records shows why retrieving a forgotten year of evidence can be a larger job than maintaining a short, regular log.\n\nCAPTION CHOOSE THE REVIEW RHYTHM USING OPERATIONAL EVIDENCE\n\nTH Approach\n\nTH Fits when\n\nTH Change approach if\n\nTH Monthly review\n\nTD Several partners, complex commission or frequent staff changes\n\nTD A source becomes unavailable between monthly closes\n\nTH Periodic review\n\nTD Small volumes, complete exports and someone responsible for exceptions\n\nTD Open issues keep rolling across reviews or statements age off the portal\n\nTH Year-end preparation\n\nTD Records are already captured and historical exports have been tested\n\nTD A reconstruction depends on a person’s memory or a former provider’s goodwill\n\nH2 What belongs in a monthly return folder?\n\nP Save the dealer management system (DMS) proposal log, not just sales invoices. Keep proposal date, reference, product, recipient, status and relevant outcome, with a stable internal link to the underlying case. Reconcile against available partner records and mark withdrawals, declines, duplicate exports and re-proposals separately. The introduction counting guide explains why distinct customers, referrals and completed agreements cannot simply share one total.\n\nP Retain partner commission remittances, debit or clawback notices, bank receipts and ledger postings. Link a gross commission item to any separate fee, net receipt and adjustment. Carry a difference forward with an owner and explanation until resolved. The commission and clawback example and reporting through a finance broker cover common reasons for differences.\n\nP Save a read-only original export, then work on a separate copy. Record its date range, which firm or branches it covers, export time and who supplied it. Keep a brief note if a field definition or portal changes. These small records let a different colleague repeat the monthly checks later without needing the original preparer’s memory. Refer to the field-by-field evidence checklist for examples of source reports and columns.\n\nP For a monthly control, choose one case in each direction. Pick a DMS proposal and find the partner response, then pick a partner row and find the dealer record. Match a commission remittance to the bank and ledger. Log any missing evidence. A neat spreadsheet with perfectly balanced totals can still omit every proposal from a particular branch.\n\nH2 When will quarterly or periodic review do?\n\nP A dealer handling a few cases with stable partners might store source documents as they arrive, ask the bookkeeper to reconcile the bank monthly for accounts purposes, then carry out the reporting-specific checks every quarter. Start by testing whether last quarter’s full proposal history and remittances are genuinely available. A login landing page does not establish that old declined proposals can still be exported.\n\nP Give each type of data an owner and name an alternative if they leave. Decide which changes prompt an earlier review. Examples include a new broker, payout account, incentive plan, DMS migration, acquisition of another site or servicing finance for the first time. The rules for classifying finance products and staff incentive fields show why a new business arrangement can affect a field which previously stayed empty. When an external preparer changes, obtain the filed return and workings from the outgoing firm so the next scheduled review can start with the same sources.\n\nP Keep the quarterly output short enough to use: reconciled totals for the quarter, unresolved entries, missing statements, dates chased and any change of interpretation. At the next review, start with those exceptions instead of re-reading every closed file. A calendar reminder works best when it names the export, person, period and required evidence. “Compliance review” alone does not tell a colleague what to produce.\n\nH2 Could we reproduce the year-end numbers without the usual manager?\n\nP Run a trial using a past month. Ask someone familiar with the business to reconstruct introductions, partner payments, adjustments and vehicle income from the archived source material. Have them identify the exact records used and explain any exclusions. A sole trader can repeat the exercise on a different day using only the written instructions, or seek a bounded independent review. If the result relies on guessing which bank entry was commission, the archive needs work before year-end.\n\nP Tie the reporting calendar to the financial statements carefully. Where the accounting year differs from the CCR009 reporting period, use the calendar-to-accounts reconciliation and separate vehicle sales, finance and add-on revenue for the relevant questions. Use the official data-element file for the definition of each field. Keep management totals, accounts totals and regulatory answers clearly labelled, including any permitted adjustments.\n\nP For example, assume one dealer uses a broker for most proposals and opens a direct account in September. At the December close, the bank includes a direct payment and two net broker remittances, while the DMS records one customer under both routes. The monthly or quarterly file should identify how the routes relate, the event counted for each field and whether one row is a duplicate. The year-end approach can reach the same answer if the dated source records and mapping survived. The dealer should be able to reproduce it without contacting a former salesperson.\n\nP Budget for a final review whatever the rhythm. Check the reporting period and actual applicable form, reconcile totals and exceptions, approve the figures, submit via authorised access and save the result. The CCR009 preparation guide provides a sequence, while 009’s administrative reporting assistance can help organise evidence where the dealer needs a second pair of hands.\n\nH2 Frequently asked questions\n\nH3 Does the FCA require a monthly CCR009 return from a small dealer?\n\nP No. A small dealer does not file CCR009 monthly. A monthly reconciliation prepares the evidence for the annual or other applicable filing schedule shown in RegData.\n\nH3 Is keeping bank statements until year-end enough?\n\nP Bank statements alone will usually miss introductions, declines, product details and parts of the commission chain. Keep the proposal, partner and ledger records needed for the applicable questions.\n\nH3 Can we switch from annual preparation part way through the year?\n\nP Yes. Reconstruct a documented opening period, identify unresolved gaps and start regular reconciliations from an agreed cut-off so records neither overlap nor disappear.\n\nH3 Which approach suits a sole-trader dealer with very few cases?\n\nP A simple event log and periodic check can be sufficient where complete records remain accessible. Test a prior month and use monthly checks if information is frequently missing.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 160,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Monthly finance records or a year-end scramble: three ways to prepare CCR009"
+    ],
+    "opening": "Keep a monthly finance record if proposals, partner statements or staff knowledge would be hard to recover at year-end. A periodic review can suit a smaller dealer with reliable exports, and a year-end preparation exercise can work where the evidence is captured as events happen and can be retrieved and reconciled later.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Monthly or year-end records for a dealer’s CCR009 return?",
+    "description": "Choose monthly reconciliation, periodic reviews or a controlled year-end exercise by testing how easily your dealer records can be recovered and checked.",
+    "canonical": [
+      "https://009compliance.com/articles/ccr009-monthly-or-year-end-records"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+        "anchor": "FCA’s CCR009 guidance",
+        "context": "choice",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/regdata",
+        "anchor": "actual RegData schedule",
+        "context": "choice",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/when-is-ccr009-due",
+        "anchor": "return due-date guide",
+        "context": "choice",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+        "anchor": "Rebuilding missing CCR009 records",
+        "context": "choice",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+        "anchor": "introduction counting guide",
+        "context": "monthly",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+        "anchor": "commission and clawback example",
+        "context": "monthly",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+        "anchor": "reporting through a finance broker",
+        "context": "monthly",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "field-by-field evidence checklist",
+        "context": "monthly",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-product-classification",
+        "anchor": "rules for classifying finance products",
+        "context": "periodic",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-dealer-staff-incentives",
+        "anchor": "staff incentive fields",
+        "context": "periodic",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-reporting-provider-handover",
+        "anchor": "obtain the filed return and workings from the outgoing firm",
+        "context": "periodic",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/reconciling-ccr009-with-statutory-accounts",
+        "anchor": "calendar-to-accounts reconciliation",
+        "context": "yearend",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-splitting-dealership-revenue",
+        "anchor": "separate vehicle sales, finance and add-on revenue",
+        "context": "yearend",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+        "anchor": "official data-element file",
+        "context": "yearend",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/how-to-prepare-for-ccr009-return",
+        "anchor": "CCR009 preparation guide",
+        "context": "yearend",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+        "anchor": "009’s administrative reporting assistance",
+        "context": "yearend",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "Build the source-record checklist",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+        "anchor": "Choose the correct introduction count",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/reconciling-ccr009-with-statutory-accounts",
+        "anchor": "Reconcile the reporting period to your accounts",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Does the FCA require a monthly CCR009 return from a small dealer?",
+        "No. A small dealer does not file CCR009 monthly. A monthly reconciliation prepares the evidence for the annual or other applicable filing schedule shown in RegData."
+      ],
+      [
+        "Is keeping bank statements until year-end enough?",
+        "Bank statements alone will usually miss introductions, declines, product details and parts of the commission chain. Keep the proposal, partner and ledger records needed for the applicable questions."
+      ],
+      [
+        "Can we switch from annual preparation part way through the year?",
+        "Yes. Reconstruct a documented opening period, identify unresolved gaps and start regular reconciliations from an agreed cut-off so records neither overlap nor disappear."
+      ],
+      [
+        "Which approach suits a sole-trader dealer with very few cases?",
+        "A simple event log and periodic check can be sufficient where complete records remain accessible. Test a prior month and use monthly checks if information is frequently missing."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 2
+        },
+        "total": 2,
+        "per1000": 1.61
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 9
+        },
+        "total": 9,
+        "per1000": 7.22
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 1,
+          "finance brokers": 0
+        },
+        "total": 1,
+        "per1000": 0.8
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Monthly finance records or a year-end scramble: three ways to prepare CCR009": 1
+        },
+        "total": 1,
+        "per1000": 0.8
+      },
+      "return": {
+        "matches": {
+          "return": 4,
+          "returns": 0
+        },
+        "total": 4,
+        "per1000": 3.21
+      },
+      "reporting": {
+        "matches": {
+          "reporting": 7
+        },
+        "total": 7,
+        "per1000": 5.62
+      },
+      "record": {
+        "matches": {
+          "record": 3,
+          "records": 14
+        },
+        "total": 17,
+        "per1000": 13.64
+      },
+      "monthly": {
+        "matches": {
+          "monthly": 16
+        },
+        "total": 16,
+        "per1000": 12.84
+      },
+      "year-end": {
+        "matches": {
+          "year-end": 9,
+          "year end": 0
+        },
+        "total": 9,
+        "per1000": 7.22
+      },
+      "reconciliation": {
+        "matches": {
+          "reconciliation": 4,
+          "reconciliations": 1
+        },
+        "total": 5,
+        "per1000": 4.01
+      }
+    },
+    "metrics": {
+      "words": 1246,
+      "bodyLinks": 16,
+      "uniqueDestinations": 16,
+      "ownedPracticalHelp": 2,
+      "otherOwned": 11,
+      "external": 3,
+      "relatedGuidesArticles": 12,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 3,
+        "009compliance.com": 13
+      },
+      "faqs": 4,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "CCR009",
+      "primary": 9,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Monthly finance records or a year-end scramble: three ways to prepare CCR009",
+    "breadcrumbGroup": "/articles#reporting"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-dealer-staff-incentives",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-dealer-staff-incentives",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-product-classification",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-product-classification",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-splitting-dealership-revenue",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-splitting-dealership-revenue",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-reporting-provider-handover",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-reporting-provider-handover",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/reconciling-ccr009-with-statutory-accounts",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/reconciling-ccr009-with-statutory-accounts",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/how-to-prepare-for-ccr009-return",
+      "status": 200,
+      "finalURL": "https://009compliance.com/how-to-prepare-for-ccr009-return",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/when-is-ccr009-due",
+      "status": 200,
+      "finalURL": "https://009compliance.com/when-is-ccr009-due",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/regdata",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/regdata",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

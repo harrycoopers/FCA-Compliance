@@ -1,0 +1,59 @@
+<link rel="stylesheet" href="<%= assetPath('/css/guide-premium.css') %>">
+<link rel="stylesheet" href="<%= assetPath('/css/article-read-next.css') %>">
+<article class="gx dealer-article" aria-labelledby="article-title">
+  <header class="gx-hero">
+    <nav class="gx-breadcrumb" aria-label="Breadcrumb"><ol>
+      <li><a href="/">Home</a></li><li><a href="/articles">Articles</a></li>
+      <li><a href="/articles#<%= article.group %>"><%= articles.groups[article.group] %></a></li>
+      <li class="sr-only" aria-current="page"><%= article.title %></li>
+    </ol></nav>
+    <h1 id="article-title" data-editorial><%= article.title %></h1>
+    <div class="gx-answer"><p class="gx-answer__text" data-editorial><%= article.opening %></p></div>
+    <p class="guide-byline">By 009 Compliance</p>
+    <p class="gx-meta">Updated <time datetime="<%= article.modified %>"><%= new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(article.modified + 'T12:00:00Z')) %></time></p>
+  </header>
+  <div class="gx-layout">
+    <aside class="gx-aside"><nav class="gx-toc" aria-label="On this page"><details class="gx-toc__details" open>
+      <summary>On this page</summary><ol class="gx-toc__list">
+        <% article.sections.forEach(section => { %><li><a href="#<%= section.id %>"><%= section.title %></a></li><% }); %>
+        <li><a href="#questions">Frequently asked questions</a></li>
+      </ol>
+    </details></nav></aside>
+    <div class="gx-article">
+      <% article.sections.forEach(section => { %>
+        <section class="gx-section" id="<%= section.id %>" data-editorial>
+          <h2><%= section.title %></h2>
+          <% section.paragraphs.forEach(paragraph => { %><p><%- include('partials/article_text', { text: paragraph }) %></p><% }); %>
+          <% if (section.items) { %><ul><% section.items.forEach(item => { %><li><%- include('partials/article_text', { text: item }) %></li><% }); %></ul><% } %>
+          <% if (section.table) { const table = section.table; %>
+            <div class="gx-table-wrap" role="region" tabindex="0" aria-label="<%= table.caption %>">
+              <table class="gx-table"><caption><%= table.caption %></caption><thead><tr><% table.columns.forEach(column => { %><th scope="col"><%= column %></th><% }); %></tr></thead>
+                <tbody><% table.rows.forEach(row => { %><tr><th scope="row"><%- include('partials/article_text', { text: row[0] }) %></th><% row.slice(1).forEach((cell, i) => { %><td data-label="<%= table.columns[i + 1] %>"><%- include('partials/article_text', { text: cell }) %></td><% }); %></tr><% }); %></tbody>
+              </table>
+            </div>
+          <% } %>
+        </section>
+      <% }); %>
+      <section class="gx-section" id="questions" data-editorial>
+        <h2>Frequently asked questions</h2>
+        <% article.faqs.forEach(faq => { %><div><h3><%= faq.question %></h3><p><%= faq.answer %></p></div><% }); %>
+      </section>
+    </div>
+  </div>
+  <nav class="article-read-next" aria-labelledby="read-more-title" data-read-more data-read-next>
+    <h2 id="read-more-title">Read next</h2>
+    <ul class="article-read-next__grid" role="list">
+      <% article.readMore.forEach((link, index) => { const card = articles.readNextCard(link.href, campaign.showPrice); %>
+        <li>
+          <a class="article-read-next__card" href="<%= card.href %>" aria-labelledby="read-next-headline-<%= index %>">
+            <span aria-hidden="true" class="article-read-next__cover article-read-next__cover--<%= card.texture %>" style="<%= card.artwork %>">
+              <span><%= card.title %></span>
+            </span>
+            <% if (card.dateLabel) { %><time datetime="<%= card.date %>"><%= card.dateLabel %></time><% } %>
+            <span class="article-read-next__headline" id="read-next-headline-<%= index %>"><%= card.title %></span>
+          </a>
+        </li>
+      <% }); %>
+    </ul>
+  </nav>
+</article>

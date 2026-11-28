@@ -1,0 +1,458 @@
+{
+  "stableID": "A111",
+  "captured": "2026-11-25T20:19:39.671015+00:00",
+  "route": "/articles/ccr009-no-finance-deals",
+  "sourceSha256": "6eae068102d0aabbd32e63ba65b5be7234445af0261e67aba3fb89311d2392dc",
+  "renderedSha256": "b0573d17dd2b4c10df8e3be22cc6b887f43470d3b49ecfa853f9acf4ef853410",
+  "visibleText": "H1 No finance deals this year: do we still submit CCR009?\n\nP Yes, if the dealership holds an in-scope permission and CCR009 is due for the firm, a year with no completed finance deals does not remove the filing requirement. Check what actually happened: introductions can count even when declined, and income, staff or marketing answers may still be required.\n\nH2 What makes CCR009 due?\n\nP The FCA’s CCR009 guidance covers firms with permission for credit broking, debt adjusting, debt counselling or providing credit information services. It says limited-permission firms holding relevant permissions submit CCR009 alongside a reduced CCR007 where applicable. The reporting form tailors questions to activities and the business model. Start with the authorised legal entity and the actual data item in its RegData schedule.\n\nP Ask whether “no finance” means no new funded agreement, no application sent, no credit activity of any kind, cessation part way through the year or simply no commission received in the bank. Those answers describe different facts. Check for online, telephone, broker and salesperson referrals and part-exchange settlements as well as completed showroom deals. The who must submit guide and debt-adjusting section for settlements can help establish the relevant route.\n\nP If a director says “we stopped in June”, record what stopped and when. Did the dealer continue to advertise a finance option, refer leads, collect commissions from earlier cases or settle debts on trade-ins? Has the FCA granted a cancellation or variation, and on what effective date? The final returns when cancelling permission guide explains why an intention to stop, an application and a completed permission change have different consequences.\n\nH2 Which answers can still be non-zero?\n\nP The official CCR009 data-element workbook shows that motor-vehicle credit question 114A–W counts introductions by the reporting firm to prospective lenders regardless of outcome, excluding its appointed representatives’ activity. A declined proposal can therefore count even if no financed car left the forecourt. A person asking whether finance is available is not automatically an introduction to a prospective lender. Use the actual handover, partner reference and field definition. The introduction-count guide explains the distinction from counting individuals in a different field.\n\nP General fields 402A–C ask for revenue received from the firm’s relevant regulated credit activities, excluding its appointed representatives’ activity where applicable. The guidance expressly allows zero where no income was derived from the permissions held. Vehicle-sale proceeds alone do not become credit-broking revenue. A payment from a partner in the period, even if the underlying case started earlier, merits a check against the exact field and period. The revenue split guide and clawback working example show why a nil monthly bank balance can be misleading.\n\nP General questions can also ask about marketing channels or trade body membership. An applicable yes/no or multiple-choice answer is not interchangeable with entering a numerical zero. Review the displayed question, options and evidence and complete the applicable branch. If a field is hidden or inapplicable, do not invent activity just to produce a complete-looking spreadsheet. Permitted default values are confined to the documented circumstances.\n\nCAPTION WHAT “NO FINANCE SALES” MIGHT CONCEAL\n\nTH What the dealer recalls\n\nTH Check against\n\nTH What may follow\n\nTH No lender paid for a vehicle\n\nTD Proposal and lender logs\n\nTD An actual declined or abandoned introduction can still count\n\nTH No new proposals this month\n\nTD Commission statements and prior cases\n\nTD Income or adjustments may relate to earlier business\n\nTH No commission received\n\nTD Proposal log and vehicle-sale records\n\nTD Introductions and commercial turnover answer different questions\n\nTH Finance stopped earlier in the year\n\nTD Permission dates, RegData and part-exchange records\n\nTD An assigned return or another activity may remain\n\nH2 How should a dealer substantiate a quiet year?\n\nP Reconcile the full period. Search the DMS for all proposals and statuses, ask relevant finance partners for a statement or activity export and check the sales ledger, bank and commission remittances. Include cancelled or reversed deals and any new partner the accountant may not recognise. Keep lightly redacted or controlled source evidence as appropriate and record the date range and system searched. The record checklist shows which columns make the retrospective check repeatable.\n\nP For a genuinely inactive firm, an empty export can support one conclusion if it covers the right dates, trading sites and activities. Save the filter definition and extract date. A list filtered to “paid out” will always conceal declined cases. Test it against the broker portal or an independent activity report and record any gap. Where historic files are missing, rebuild the source records rather than relying entirely on memory.\n\nP For example, a dealer sells 38 vehicles for cash and has no funded hire-purchase agreement. Staff nevertheless transmitted two individuals’ applications to prospective lenders, both declined. The two transmissions can be relevant introductions for the applicable motor credit field, while vehicle-sale revenue has its own treatment and credit-broking revenue might still be zero if no commission, customer fee or other income was received. Confirm each fact separately. A different dealer with cash-only sales, no introductions, but commission received in January from a December case may reach different answers.\n\nP File the checked return using a user with the right permissions and save submission evidence. If the dealer cannot see the item it reasonably expects, use the RegData access checks and contact the FCA rather than treating a missing tile as clearance. If the firm no longer intends to use its authority, consider whether to keep or cancel the permission. 009’s administrative return assistance can help organise evidence for a genuinely quiet period.\n\nH2 Frequently asked questions\n\nH3 Does a failed proposal count if the customer never bought the car?\n\nP It can count if the customer was actually introduced to a prospective lender under the relevant CCR009 field. A mere enquiry without that introduction is different.\n\nH3 Can every figure be set to zero if we received no commission?\n\nP No. Revenue, introductions, activities, marketing and other questions have different definitions. Use zero only for a field where the true value is zero.\n\nH3 Do we still check CCR007 as well?\n\nP Yes, if it appears on the firm’s applicable reporting schedule. The FCA describes a reduced CCR007 for relevant limited-permission firms, and its income rules need their own check.\n\nH3 Can a missing RegData tile prove we owe no return?\n\nP No. Check the firm, permission, reporting window and user rights, and ask the FCA about an unresolved mismatch. Retain its response.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 153,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "No finance deals this year: do we still submit CCR009?"
+    ],
+    "opening": "Yes, if the dealership holds an in-scope permission and CCR009 is due for the firm, a year with no completed finance deals does not remove the filing requirement. Check what actually happened: introductions can count even when declined, and income, staff or marketing answers may still be required.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Must a dealer with no finance deals still file CCR009?",
+    "description": "Check permission, scheduled returns, declined introductions and credit-related income before treating a year without funded car sales as a nil return.",
+    "canonical": [
+      "https://009compliance.com/articles/ccr009-no-finance-deals"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+        "anchor": "FCA’s CCR009 guidance",
+        "context": "scope",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/regdata",
+        "anchor": "RegData schedule",
+        "context": "scope",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/who-needs-to-submit-ccr009",
+        "anchor": "who must submit guide",
+        "context": "scope",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-part-exchange-debt-adjusting",
+        "anchor": "debt-adjusting section for settlements",
+        "context": "scope",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/final-returns-when-cancelling-permission",
+        "anchor": "final returns when cancelling permission",
+        "context": "scope",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+        "anchor": "official CCR009 data-element workbook",
+        "context": "zeros",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+        "anchor": "introduction-count guide",
+        "context": "zeros",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-splitting-dealership-revenue",
+        "anchor": "revenue split guide",
+        "context": "zeros",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+        "anchor": "clawback working example",
+        "context": "zeros",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-permitted-default-values",
+        "anchor": "Permitted default values",
+        "context": "zeros",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "The record checklist",
+        "context": "test",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+        "anchor": "rebuild the source records",
+        "context": "test",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/regdata-access-after-principal-user-leaves",
+        "anchor": "RegData access checks",
+        "context": "test",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/cancel-or-retain-unused-fca-permission",
+        "anchor": "whether to keep or cancel the permission",
+        "context": "test",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+        "anchor": "009’s administrative return assistance",
+        "context": "test",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+        "anchor": "Check what counts as an introduction",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-permitted-default-values",
+        "anchor": "Find when a default value is allowed",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/final-returns-when-cancelling-permission",
+        "anchor": "Check final returns after stopping finance",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Does a failed proposal count if the customer never bought the car?",
+        "It can count if the customer was actually introduced to a prospective lender under the relevant CCR009 field. A mere enquiry without that introduction is different."
+      ],
+      [
+        "Can every figure be set to zero if we received no commission?",
+        "No. Revenue, introductions, activities, marketing and other questions have different definitions. Use zero only for a field where the true value is zero."
+      ],
+      [
+        "Do we still check CCR007 as well?",
+        "Yes, if it appears on the firm’s applicable reporting schedule. The FCA describes a reduced CCR007 for relevant limited-permission firms, and its income rules need their own check."
+      ],
+      [
+        "Can a missing RegData tile prove we owe no return?",
+        "No. Check the firm, permission, reporting window and user rights, and ask the FCA about an unresolved mismatch. Retain its response."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 5
+        },
+        "total": 5,
+        "per1000": 4.8
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 2
+        },
+        "total": 2,
+        "per1000": 1.92
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 7
+        },
+        "total": 7,
+        "per1000": 6.72
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "No finance deals this year: do we still submit CCR009": 1
+        },
+        "total": 1,
+        "per1000": 0.96
+      },
+      "return": {
+        "matches": {
+          "return": 4,
+          "returns": 1
+        },
+        "total": 5,
+        "per1000": 4.8
+      },
+      "zero": {
+        "matches": {
+          "zero": 7,
+          "zeros": 0,
+          "zeroes": 0
+        },
+        "total": 7,
+        "per1000": 6.72
+      },
+      "introduction": {
+        "matches": {
+          "introduction": 4,
+          "introductions": 6
+        },
+        "total": 10,
+        "per1000": 9.6
+      },
+      "permission": {
+        "matches": {
+          "permission": 9,
+          "permissions": 3
+        },
+        "total": 12,
+        "per1000": 11.52
+      }
+    },
+    "metrics": {
+      "words": 1042,
+      "bodyLinks": 15,
+      "uniqueDestinations": 15,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 11,
+      "external": 3,
+      "relatedGuidesArticles": 11,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 3,
+        "009compliance.com": 12
+      },
+      "faqs": 4,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "CCR009",
+      "primary": 7,
+      "brand": 0
+    },
+    "currentBreadcrumb": "No finance deals this year: do we still submit CCR009?",
+    "breadcrumbGroup": "/articles#reporting"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 4,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/cancel-or-retain-unused-fca-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/cancel-or-retain-unused-fca-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-part-exchange-debt-adjusting",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-part-exchange-debt-adjusting",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-permitted-default-values",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-permitted-default-values",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-splitting-dealership-revenue",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-splitting-dealership-revenue",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/final-returns-when-cancelling-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/final-returns-when-cancelling-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/regdata-access-after-principal-user-leaves",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/regdata-access-after-principal-user-leaves",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/who-needs-to-submit-ccr009",
+      "status": 200,
+      "finalURL": "https://009compliance.com/who-needs-to-submit-ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/regdata",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/regdata",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

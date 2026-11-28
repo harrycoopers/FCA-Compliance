@@ -1,0 +1,109 @@
+{
+  "group": "reporting",
+  "title": "Introduced through a finance broker instead of direct to lenders: how your CCR009 answers change",
+  "metaTitle": "Reporting finance broker introductions on CCR009",
+  "description": "Map dealers, brokers, lenders and payers to the relevant CCR009 fields. Work through an indirect broker-panel case and a direct lender agreement.",
+  "opening": "If you introduce the customer to another finance broker, identify that broker as the dealership’s actual recipient in the relevant CCR009 relationship questions. Keep the eventual lender and the party paying commission separately. You should not report every lender on the broker’s panel as a direct dealership relationship.",
+  "sections": [
+    {
+      "id": "recipient",
+      "title": "Who received the dealership’s introduction?",
+      "paragraphs": [
+        "Take one completed case and one declined case. Look at the actual route out of the dealership. Did your salesperson submit to a lender in the dealer’s own account, or give the enquiry to another regulated broker that then searched a panel? Record the [legal name, capacity and reference](/articles/dealer-fca-register-entry-check#identity) for the recipient. A lender logo shown in a quotation is evidence of a possible product provider, not an answer about which party the dealer introduced to.",
+        "The [CCR009 credit broking workbook](https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx) starts at 101A by distinguishing introductions to a prospective lender, a prospective owner under consumer hire, and another person carrying on qualifying credit broking. In 125A the firm selects the categories it engages with: lenders, brokers or owners, and whether they are within its corporate group. “Within group” concerns corporate structure. A commercial partner calling its panel a “group” does not make the lender a group company.",
+        "Use the [FCA’s credit broking flow diagram](https://www.fca.org.uk/publication/consumer-credit-information/ccr009-credit-broking-data-flow-diagram.pdf) to follow the branches for the reporting firm. Where both models operate, record each genuinely applicable relationship. A dealer that introduces van buyers directly to one lender and used-car finance customers to an independent broker has two real routes to explain. The distinction between a [broker panel and direct lender agreements](/articles/finance-broker-panel-or-direct-lenders) is a useful starting point before the reporting preparer requests exports."
+      ]
+    },
+    {
+      "id": "top-partners",
+      "title": "What changes in the partner-specific tables?",
+      "paragraphs": [
+        "The workbook distinguishes top lenders (128–132), top brokers (138–142) and top hire owners (148–152) for the relevant direct activity tables. The broker table defines brokers as firms to which your firm introduces. Check the actual form and guidance for how to identify the relevant partners and required fields. Related tables exist for business through appointed representatives where applicable.",
+        "Keep each relevant partner’s legal name, firm reference number where applicable, unique customer count for the field, commission earned and amounts paid. The [Financial Services Register](https://register.fca.org.uk/) can help confirm identity. Be careful where a broker uses a brand name but pays through another group company. Check the contract, proposal confirmation and remittance against one another. If a group finance department makes the transfer on behalf of the broker, describe that relationship instead of silently treating the bank payer as the recipient of every introduction.",
+        "Suppose a dealer sends Priya’s details to Broker B and B sends proposals to Lenders X and Y. The customer eventually signs with Y. The dealer’s evidence supports an introduction to B. It does not establish that the dealer made two direct introductions to X and Y. Record Y as the ultimate lender for the agreement where relevant and retain B as the actual recipient. Compare the [CCR009 introduction-counting guide](/articles/ccr009-introductions-declines-multiple-lenders) if repeated submissions appear in the partner file."
+      ]
+    },
+    {
+      "id": "money",
+      "title": "What if the broker pays us?",
+      "paragraphs": [
+        "[Identify who owes the dealer the commission](/articles/dealer-commission-paid-through-a-broker) under the signed terms. Start with the partner remittance, then reconcile to the bank. Fields 126AA–FA ask about total broking revenue and subsequent columns distinguish commission, customer fees, other revenue and amounts paid. In the broker-specific table, 138D–142D asks about commission earned from the broker. See the original [FCA workbook definitions](https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx). A settlement from B relating to a contract with Y is one payment; the underlying lender name is not permission to count the same income twice.",
+        "If B deducts a reversal or a dealer charge before payout, preserve the separate lines. The [CCR009 commission and clawback guide](/articles/ccr009-commission-clawbacks-revenue) explains why an amount received on the bank should not automatically be entered in both earned and paid fields. Ask the partner for the original agreement reference, dates, gross amount, adjustment reason and the legal payer. Use the [missing statements guide](/articles/rebuild-missing-ccr009-records) when a broker has ceased trading or access has ended."
+      ]
+    },
+    {
+      "id": "records",
+      "title": "A practical cross-check for a mixed panel",
+      "paragraphs": [
+        "Make one matrix per legal entity and reporting period. Choose a sample with a successful direct proposal, a failed broker proposal and a funded broker case. Keep each party in the correct column. Check for portal software that displays several lenders behind a single broker submission, and for intermediaries operating more than one contractual route."
+      ],
+      "table": {
+        "caption": "Working relationship matrix for the return",
+        "columns": [
+          "Column",
+          "What belongs here"
+        ],
+        "rows": [
+          [
+            "Legal introducer",
+            "The reporting entity or its [appointed representative](/articles/ccr009-appointed-representative-or-principal#fields) where separately required."
+          ],
+          [
+            "Recipient and capacity",
+            "The actual broker, prospective lender or prospective owner to whom the dealer made the introduction."
+          ],
+          [
+            "Outcome and ultimate funder",
+            "The end result where known; this may be a different company from the dealer’s recipient."
+          ],
+          [
+            "[Payer and remuneration](/articles/dealer-commission-paid-through-a-broker#work)",
+            "Who paid the dealer, on whose behalf, and what the relevant statement line represents."
+          ],
+          [
+            "[Reporting reference](/what-information-is-needed-for-ccr009#guide-section-2)",
+            "The applicable field, person or event reference, period and source that supports the entry."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "action",
+      "title": "What should we request from the broker?",
+      "paragraphs": [
+        "Ask for the dealer-level [proposal history](/articles/rebuild-missing-ccr009-records#activity) and remuneration statement, including closed and declined events and adjustments. Confirm what each report omits. A report prepared for the panel’s funding team may show lender outcomes but omit proposals the broker rejected before approaching any lender. The [CCR009 records checklist](/ccr009-reporting-checklist-motor-dealers) covers the underlying exports and the [dealer agreement guide](/articles/dealer-broker-and-lender-agreement-checklist) helps identify who must supply them under the actual arrangement. Where the dealer needs outside help collecting these statements, [check the relationship records covered by CCR009 assistance](/ccr009-return-assistance-motor-dealers#how-we-help).",
+        "Retain the reconciliation and unresolved questions with the draft. [009’s CCR009 assistance](/ccr009-return-assistance-motor-dealers) can help organise and reconcile this evidence. The firm still needs to understand which partner it introduced to, which route the customer followed and why the figures match the relevant questions."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do we list every lender our broker could use?",
+      "answer": "No. Identify the counterparties relevant to the reporting field and your actual activity. A list of potential panel lenders does not establish a dealership introduction to each one."
+    },
+    {
+      "question": "Does broker-paid commission still count as broking income?",
+      "answer": "Yes, where it is remuneration for the dealership’s credit broking. Identify the broker and match its statement to the appropriate income fields."
+    },
+    {
+      "question": "Can the same dealership report direct lender and broker relationships?",
+      "answer": "Yes, if it genuinely engages with both. Keep separate evidence for each route and follow the relevant branches of the return."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/finance-broker-panel-or-direct-lenders",
+      "label": "Compare direct agreements with a broker panel"
+    },
+    {
+      "href": "/articles/ccr009-introductions-declines-multiple-lenders",
+      "label": "Count introductions and people correctly"
+    },
+    {
+      "href": "/articles/rebuild-missing-ccr009-records",
+      "label": "Recover missing partner reports"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

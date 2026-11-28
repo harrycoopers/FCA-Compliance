@@ -1,0 +1,677 @@
+{
+  "stableID": "A120",
+  "captured": "2026-11-25T19:01:51.190608+00:00",
+  "route": "/what-is-ccr007",
+  "sourceSha256": "8cf4f3a250266a95d5d3f8225f6e14301781e239ef153b85840da7bec420fa0f",
+  "renderedSha256": "6efd95d63c3af6faf897224610c1751e420234ab3aeeeaf05310ceeb63df7f4b",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 89,
+  "status": 200,
+  "checks": {
+    "links": [
+      {
+        "href": "https://009compliance.com/ccr009-vs-ccr007",
+        "anchor": "CCR009 vs CCR007: What Motor Dealers Need to Know",
+        "context": "opening",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/regulatory-reporting/consumer-credit-reporting",
+        "anchor": "FCA: consumer credit reporting",
+        "context": "guide-section-1",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/ccr007-consumer-credit-data",
+        "anchor": "FCA: completing CCR007",
+        "context": "guide-section-1",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/ccr007-consumer-credit-data",
+        "anchor": "FCA: completing CCR007",
+        "context": "guide-section-2",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees/consumer-credit-income-help",
+        "anchor": "FCA: consumer credit income for fees",
+        "context": "guide-section-2",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s3",
+        "anchor": "FCA Handbook: SUP 16.3.14R late reporting administrative fee",
+        "context": "guide-section-3",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/when-is-ccr009-due",
+        "anchor": "Check CCR009 periods and deadlines",
+        "context": "guide-section-3",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/regulatory-reporting/consumer-credit-reporting",
+        "anchor": "FCA: consumer credit reporting",
+        "context": "guide-section-3",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s41",
+        "anchor": "FCA Handbook: SUP 16.12: reporting schedules",
+        "context": "guide-section-3",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/ccr007-consumer-credit-data",
+        "anchor": "FCA: completing CCR007",
+        "context": "guide-section-3",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s3",
+        "anchor": "FCA Handbook: SUP 16.3.14R late reporting administrative fee",
+        "context": "guide-section-3",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-vs-ccr007",
+        "anchor": "Compare CCR009 and CCR007",
+        "context": "guide-section-4",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/what-is-ccr009",
+        "anchor": "Read what CCR009 covers",
+        "context": "guide-section-4",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+        "anchor": "FCA: CCR009 reporting, scope and submission",
+        "context": "guide-section-4",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+        "anchor": "FCA: CCR009 reporting, scope and submission",
+        "context": "guide-section-5",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-vs-ccr007",
+        "anchor": "Distinguish the CCR009 and CCR007 figures",
+        "context": "ccr007-fee-income",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-cost-car-dealers",
+        "anchor": "Understand periodic fees and levies",
+        "context": "ccr007-fee-income",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/ccr007-consumer-credit-data",
+        "anchor": "FCA: completing CCR007",
+        "context": "ccr007-fee-income",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees/consumer-credit-income-help",
+        "anchor": "FCA: consumer credit income for fees",
+        "context": "ccr007-fee-income",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees-and-levies/fee-movements",
+        "anchor": "FCA: 2026/27 minimum fees and variable rates",
+        "context": "ccr007-fee-income",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/regulatory-reporting/consumer-credit-reporting",
+        "anchor": "FCA: consumer credit reporting",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/ccr007-consumer-credit-data",
+        "anchor": "FCA: completing CCR007",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees/consumer-credit-income-help",
+        "anchor": "FCA: consumer credit income for fees",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s41",
+        "anchor": "FCA Handbook: SUP 16.12: reporting schedules",
+        "context": "guide-sources",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+        "anchor": "FCA: CCR009 reporting, scope and submission",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s3",
+        "anchor": "FCA Handbook: SUP 16.3.14R late reporting administrative fee",
+        "context": "guide-sources",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees-and-levies/fee-movements",
+        "anchor": "FCA: 2026/27 minimum fees and variable rates",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/ccr009-vs-ccr007",
+        "anchor": "CCR009 vs CCR007: What Motor Dealers Need to Know",
+        "context": "opening"
+      },
+      {
+        "href": "https://009compliance.com/what-is-ccr009",
+        "anchor": "What Is CCR009? FCA Reporting for Motor Dealers",
+        "context": "opening"
+      },
+      {
+        "href": "https://009compliance.com/when-is-ccr009-due",
+        "anchor": "When Is CCR009 Due? Reporting Periods and Deadlines",
+        "context": "opening"
+      }
+    ],
+    "faqs": [
+      [
+        "Who has to submit CCR007?",
+        "The FCA says all firms with limited permission must submit CCR007. Check your firm’s reporting schedule in RegData."
+      ],
+      [
+        "Is CCR007 the same as CCR009?",
+        "No. CCR007 is the Key Data return for limited permission firms; CCR009 covers relevant ancillary credit firms. A limited permission dealer can need to submit both."
+      ],
+      [
+        "What period does CCR007 cover?",
+        "From 2026, the calendar year from 1 January to 31 December, not the firm’s accounting reference date."
+      ]
+    ],
+    "h1": [
+      "What Is CCR007?"
+    ],
+    "byline": "By 009 Compliance",
+    "opening": "CCR007 is the FCA’s Key Data return for credit firms with limited permission, and all firms with limited permission must submit it. It asks for revenue, transaction and complaint figures for credit related regulated activities, reported on a calendar-year basis from 2026. Dealers that also submit CCR009 can enter zero in some CCR007 fields. Reconcile question 6 separately to the FCA-defined annual income used for fee calculations.",
+    "date": "2026-11-25",
+    "title": "What Is CCR007? The FCA Key Data Return Explained",
+    "description": "All limited-permission firms submit CCR007. See what it asks for, the 30-business-day deadline and which fields CCR009 filers can report as zero.",
+    "canonical": [
+      "https://009compliance.com/what-is-ccr007"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "currentBreadcrumb": "What Is CCR007?",
+    "breadcrumbGroup": null,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://009compliance.com/#organization",
+        "name": "009 Compliance",
+        "legalName": "009 Compliance Ltd",
+        "url": "https://009compliance.com",
+        "logo": "https://009compliance.com/images/logo1resized.png",
+        "description": "Administrative assistance for UK motor dealers with FCA authorisation, regulatory reporting and ongoing compliance.",
+        "foundingDate": "2025-12-15",
+        "areaServed": {
+          "@type": "Country",
+          "name": "GB"
+        },
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "Companies House company number",
+          "value": "16910484"
+        },
+        "sameAs": [
+          "https://find-and-update.company-information.service.gov.uk/company/16910484"
+        ],
+        "email": "info@009compliance.com",
+        "telephone": "03300432377",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Hilton Jones Hollinwood Business Centre, Albert Street",
+          "addressLocality": "Oldham",
+          "postalCode": "OL8 3QL",
+          "addressCountry": "GB"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "@id": "https://009compliance.com/what-is-ccr007#article",
+        "headline": "What Is CCR007?",
+        "description": "All limited-permission firms submit CCR007. See what it asks for, the 30-business-day deadline and which fields CCR009 filers can report as zero.",
+        "author": {
+          "@type": "Organization",
+          "@id": "https://009compliance.com/#organization",
+          "name": "009 Compliance"
+        },
+        "image": "https://009compliance.com/images/logo1resized.png",
+        "datePublished": "2026-11-21",
+        "dateModified": "2026-11-25",
+        "mainEntityOfPage": {
+          "@id": "https://009compliance.com/what-is-ccr007#webpage"
+        },
+        "inLanguage": "en-GB",
+        "publisher": {
+          "@id": "https://009compliance.com/#organization"
+        },
+        "citation": [
+          "https://www.fca.org.uk/firms/regulatory-reporting/consumer-credit-reporting",
+          "https://www.fca.org.uk/firms/ccr007-consumer-credit-data",
+          "https://www.fca.org.uk/firms/fees/consumer-credit-income-help",
+          "https://handbook.fca.org.uk/handbook/sup16/sup16s41",
+          "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+          "https://handbook.fca.org.uk/handbook/sup16/sup16s3",
+          "https://www.fca.org.uk/firms/fees-and-levies/fee-movements"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Who has to submit CCR007?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The FCA says all firms with limited permission must submit CCR007. Check your firm’s reporting schedule in RegData."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is CCR007 the same as CCR009?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. CCR007 is the Key Data return for limited permission firms; CCR009 covers relevant ancillary credit firms. A limited permission dealer can need to submit both."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What period does CCR007 cover?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "From 2026, the calendar year from 1 January to 31 December, not the firm’s accounting reference date."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://009compliance.com/what-is-ccr007#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://009compliance.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Motor dealer guides",
+            "item": "https://009compliance.com/guides"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "What Is CCR007?",
+            "item": "https://009compliance.com/what-is-ccr007"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://009compliance.com/what-is-ccr007#webpage",
+        "url": "https://009compliance.com/what-is-ccr007",
+        "name": "What Is CCR007? The FCA Key Data Return Explained",
+        "description": "All limited-permission firms submit CCR007. See what it asks for, the 30-business-day deadline and which fields CCR009 filers can report as zero.",
+        "inLanguage": "en-GB",
+        "isPartOf": {
+          "@id": "https://009compliance.com/#website"
+        },
+        "publisher": {
+          "@id": "https://009compliance.com/#organization"
+        }
+      }
+    ],
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "insideArticles": [],
+    "readMoreHeading": "Read more",
+    "sourceCount": 7,
+    "xRobotsTag": null,
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 39
+        },
+        "total": 39,
+        "per1000": 33.08
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 9,
+          "limited permissions": 1,
+          "limited-permission": 0
+        },
+        "total": 10,
+        "per1000": 8.48
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 19
+        },
+        "total": 19,
+        "per1000": 16.12
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 1
+        },
+        "total": 1,
+        "per1000": 0.85
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Why your CCR007 income figure sets your FCA fee, and how to get it right": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR007": {
+        "matches": {
+          "CCR007": 25
+        },
+        "total": 25,
+        "per1000": 21.2
+      },
+      "credit income": {
+        "matches": {
+          "credit income": 3
+        },
+        "total": 3,
+        "per1000": 2.54
+      },
+      "commission": {
+        "matches": {
+          "commission": 7
+        },
+        "total": 7,
+        "per1000": 5.94
+      },
+      "commissions": {
+        "matches": {
+          "commissions": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "annual income": {
+        "matches": {
+          "annual income": 3
+        },
+        "total": 3,
+        "per1000": 2.54
+      },
+      "proxy": {
+        "matches": {
+          "proxy": 4
+        },
+        "total": 4,
+        "per1000": 3.39
+      }
+    },
+    "metrics": {
+      "words": 1179,
+      "bodyLinks": 27,
+      "uniqueDestinations": 11,
+      "ownedPracticalHelp": 0,
+      "otherOwned": 6,
+      "external": 21,
+      "relatedGuidesArticles": 6,
+      "serviceOrContactPricing": 0,
+      "hosts": {
+        "009compliance.com": 6,
+        "www.fca.org.uk": 16,
+        "handbook.fca.org.uk": 5
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "CCR007",
+      "primary": 25,
+      "brand": 1
+    }
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 2,
+    "contents": 8,
+    "templatePromotion": 7,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/ccr009-vs-ccr007",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-vs-ccr007",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-cost-car-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-cost-car-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/what-is-ccr009",
+      "status": 200,
+      "finalURL": "https://009compliance.com/what-is-ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/when-is-ccr009-due",
+      "status": 200,
+      "finalURL": "https://009compliance.com/when-is-ccr009-due",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup16/sup16s3",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup16/sup16s3",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup16/sup16s41",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup16/sup16s41",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/ccr007-consumer-credit-data",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/ccr007-consumer-credit-data",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/fees-and-levies/fee-movements",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/fees-and-levies/fee-movements",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/fees/consumer-credit-income-help",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/fees/consumer-credit-income-help",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/regulatory-reporting/consumer-credit-reporting",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/regulatory-reporting/consumer-credit-reporting",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ],
+  "visibleText": "H1 What Is CCR007?\n\nP CCR007 is the FCA’s Key Data return for credit firms with limited permission, and all firms with limited permission must submit it. It asks for revenue, transaction and complaint figures for credit related regulated activities, reported on a calendar-year basis from 2026. Dealers that also submit CCR009 can enter zero in some CCR007 fields. Reconcile question 6 separately to the FCA-defined annual income used for fee calculations.\n\nLI If you need a side-by-side comparison with CCR009 instead, see CCR009 vs CCR007: What Motor Dealers Need to Know.\n\nH2 What CCR007 is and who submits it\n\nP CCR007 is the data item “Key Data for Credit Firms with Limited Permissions”. The FCA says all firms with limited permission must submit it, so a car dealer with limited permission for secondary credit broking should expect it on its reporting schedule.\n\nP Consumer credit returns are submitted through RegData, the FCA’s online data collection platform. Check your firm’s schedule there for the returns and due dates that apply.\n\nP Official sources: FCA: consumer credit reporting · FCA: completing CCR007\n\nH2 What it asks for\n\nP The last item is the income figure the FCA uses to calculate annual fees.\n\nLI Revenue from credit related regulated activities.\n\nLI Total revenue, including from other activities.\n\nLI Number of transactions involving credit related regulated activities in the period.\n\nLI Number of complaints about credit related regulated activities received in the period.\n\nLI The credit related regulated activity that generated the most turnover.\n\nLI Total annual income as defined for FCA fees (FEES 4 Annex 11BR).\n\nP Official sources: FCA: completing CCR007 · FCA: consumer credit income for fees\n\nH2 When it is due\n\nP From 2026, the FCA requires CCR007 and CCR009 to be reported on a calendar-year basis, 1 January to 31 December, rather than by reference to the firm’s accounting reference date. The FCA’s reporting table gives 30 business days to submit CCR007, compared with 40 for CCR009.\n\nP The FCA says firms that do not complete their reporting by the due date are subject to an administrative fee of £100.\n\nP FCA fees checked : FCA Handbook: SUP 16.3.14R late reporting administrative fee\n\nLI Check CCR009 periods and deadlines\n\nP Official sources: FCA: consumer credit reporting · FCA Handbook: SUP 16.12: reporting schedules · FCA: completing CCR007 · FCA Handbook: SUP 16.3.14R late reporting administrative fee\n\nH2 How CCR009 changed CCR007\n\nP CCR009 came into effect on 7 May 2025. Firms submitting CCR009 may report zero in CCR007 fields 1A and 3A where those fields relate only to credit broking or not for profit debt management. Accurate figures are still needed for other limited permission activities and in all the remaining fields.\n\nLI Compare CCR009 and CCR007\n\nLI Read what CCR009 covers\n\nP Official sources: FCA: CCR009 reporting, scope and submission\n\nH2 Fictional example: one dealer, two returns\n\nP Fictional example. Example Motors Ltd has limited permission for secondary credit broking. Its schedule shows CCR007 and CCR009 for the 2026 calendar year. It gathers its commission income, the number of transactions and the complaints received for the year.\n\nP Because fields 1A and 3A relate only to its credit broking, it enters zero there, completes the remaining CCR007 fields accurately and answers the CCR009 questions separately.\n\nP Official sources: FCA: CCR009 reporting, scope and submission\n\nH2 How does question 6 affect our fee?\n\nP CCR007 question 6 asks for total annual income under the FCA fee definition. Keep a separate reconciliation from the accounts to that answer. Begin with the reporting entity, return period and activity. For a credit broker, identify commission, fees and other income relating to credit broking. Keep vehicle sale proceeds out of the broking income figure and retain the separate calculation for the return’s total revenue question. A dealership selling a financed car both sells a vehicle and may earn broking income.\n\nP If commission is received on some but not all introductions, check the FCA’s question 6 guidance on fair value. Its mixed-commission example uses average earnings on paid referrals to value unpaid ones. Do not assume that every unpaid deal in such a population triggers the separate five per cent calculation. If a broker receives no commission, fees or incentives on any relevant referrals, the FCA describes a proxy of 5% of the gross credit brokered. Consumer hire broking, lending and subsidised transactions need their own applicable basis; do not substitute the cash price of the cars.\n\nP Illustrative example. A dealer receives no commission, fees or incentives from any of its finance referrals. In the relevant year it brokers three regulated credit agreements of £4,000, £6,000 and £8,000. Gross credit is £18,000. At 5%, the proxy income for question 6 is £900. That £900 is a tariff input, not the amount the dealer pays to the FCA. Retain the agreement values, the partner terms showing how the dealer is remunerated and the arithmetic.\n\nP The period’s periodic fee rates and minimum determine how the tariff input affects the FCA invoice. A higher reported income need not change an invoice while the applicable minimum governs the charge. Where the variable rate applies, the tariff data can affect what the firm pays. Other levies may appear too. Compare the correct fee block and fee year with the invoice instead of using the previous invoice to work backwards to an income figure.\n\nCAPTION How does question 6 affect our fee?\n\nTH Reconciliation line\n\nTH Evidence to keep\n\nTH Ordinary paid introductions\n\nTD Deal reference, who paid, commission statement and other related income.\n\nTH Mixed or unpaid introductions\n\nTD Group the relevant transactions, identify the remuneration model and document the applicable FCA method.\n\nTH Question 6 total\n\nTD Retain any proxy calculation separately and bridge to the accounts; check for duplicate lender and broker reports.\n\nTH Final review\n\nTD Record who checked scope, dates, arithmetic and the income figure actually submitted.\n\nLI Distinguish the CCR009 and CCR007 figures\n\nLI Understand periodic fees and levies\n\nP Official sources: FCA: completing CCR007 · FCA: consumer credit income for fees · FCA: 2026/27 minimum fees and variable rates\n\nH2 Frequently asked questions\n\nSUMMARY Who has to submit CCR007?\n\nP The FCA says all firms with limited permission must submit CCR007. Check your firm’s reporting schedule in RegData.\n\nSUMMARY Is CCR007 the same as CCR009?\n\nP No. CCR007 is the Key Data return for limited permission firms; CCR009 covers relevant ancillary credit firms. A limited permission dealer can need to submit both.\n\nSUMMARY What period does CCR007 cover?\n\nP From 2026, the calendar year from 1 January to 31 December, not the firm’s accounting reference date.\n\nH2 Sources and scope\n\nP The original regulatory explanations were checked on 21 November 2026. Added a question 6 reconciliation, including when the broking proxy applies, checked on 25 November 2026. Suggested checklists and fictional examples are identified separately. Requirements depend on the firm and activity; check the current rules and your firm’s actual permissions and schedule.\n\nLI FCA: consumer credit reporting\n\nLI FCA: completing CCR007\n\nLI FCA: consumer credit income for fees\n\nLI FCA Handbook: SUP 16.12: reporting schedules\n\nLI FCA: CCR009 reporting, scope and submission\n\nLI FCA Handbook: SUP 16.3.14R late reporting administrative fee\n\nLI FCA: 2026/27 minimum fees and variable rates\n\nP 009 Compliance provides administrative assistance, not legal or regulatory advice. The applicant or authorised firm remains responsible for its information, activities and obligations. The FCA makes authorisation decisions."
+}

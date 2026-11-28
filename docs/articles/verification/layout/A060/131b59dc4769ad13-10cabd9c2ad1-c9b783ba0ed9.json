@@ -1,0 +1,85 @@
+{
+  "id": "A060",
+  "captured": "2026-11-25T20:58:58.732755+00:00",
+  "contentEvidence": "evidence/A060/131b59dc4769ad13-10cabd9c2ad1.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Review dormant compliance documents now, starting with the customer-facing processes that could cause harm if they no longer match the dealership.",
+      "technicalSha256": "c9b783ba0ed967d723da0d5ea0e9d712da78d204ebf95aa2ed8774e0dc9c06dd",
+      "top": 500,
+      "bottom": 554,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#risk",
+          "targets": 1
+        },
+        {
+          "href": "#triggers",
+          "targets": 1
+        },
+        {
+          "href": "#annual",
+          "targets": 1
+        },
+        {
+          "href": "#test",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 13,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Review dormant compliance documents now, starting with the customer-facing processes that could cause harm if they no longer match the dealership.",
+      "technicalSha256": "c9b783ba0ed967d723da0d5ea0e9d712da78d204ebf95aa2ed8774e0dc9c06dd",
+      "top": 463,
+      "bottom": 593,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#risk",
+          "targets": 1
+        },
+        {
+          "href": "#triggers",
+          "targets": 1
+        },
+        {
+          "href": "#annual",
+          "targets": 1
+        },
+        {
+          "href": "#test",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 13,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ]
+}

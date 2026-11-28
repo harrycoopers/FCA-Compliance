@@ -1,0 +1,35 @@
+{
+  "build": {
+    "command": "npm run build",
+    "startedUtc": "2026-11-25T20:31:54.5829801Z",
+    "finishedUtc": "2026-11-25T20:31:56.4578618Z",
+    "exitCode": 0,
+    "versionedAssets": 68
+  },
+  "test": {
+    "command": "npm test",
+    "NODE_ENV": null,
+    "BASE_URL": null,
+    "startedUtc": "2026-11-25T20:37:05.8258112Z",
+    "finishedUtc": "2026-11-25T20:37:57.4435213Z",
+    "exitCode": 0,
+    "summary": {
+      "tests": 102,
+      "suites": 0,
+      "pass": 102,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "duration_ms": 51268.6617
+    }
+  },
+  "release": {
+    "command": "node scripts/release-final-check.cjs",
+    "startedUtc": "2026-11-25T20:36:19.0768539Z",
+    "finishedUtc": "2026-11-25T20:37:04.2554261Z",
+    "exitCode": 0,
+    "checks": 27,
+    "evidence": "final-release.json"
+  }
+}

@@ -1193,13 +1193,14 @@
   },
   "/why-fca-applications-get-delayed": {
     "title": "Why FCA Applications Get Delayed: A Motor Dealer Guide",
-    "answer": "By law the FCA must decide a complete application within 6 months of receiving it, and an incomplete one within 12 months. Its own target is to decide 95% of new firm authorisation applications within 4 months if complete and 10 months if incomplete; in the first quarter of 2026/27 the median determination time for new firms of all types, not only consumer credit firms, was 131 days. Missing information, inconsistent documents and questions about how the dealership will operate can add time.",
+    "answer": "The FCA targets four months for complete new firm applications and ten months for incomplete ones, with a 95% target. Its 2026/27 first-quarter median for closed credit and lending limited-permission authorisation cases was 108 days. This is the closest published group, across businesses including dealers. Allow separately for preparation, and check Connect if a submitted case has gone quiet.",
     "sections": [
       {
         "title": "Separate preparation from FCA assessment",
         "paragraphs": [
           "Allow for gathering information and resolving permission questions before submitting. That preparation period is distinct from the FCA’s assessment of the submitted application. A six-month assistance subscription is also a commercial commitment, not an FCA decision timetable.",
-          "The FCA may ask follow-up questions, request documents or hold a call or discussion. Approval depends on the application meeting the applicable standards."
+          "The FCA may ask follow-up questions, request documents or hold a call or discussion. Approval depends on the application meeting the applicable standards.",
+          "The latest quarterly figures located at the November review were 2026/27 Q1. The FCA’s new firm authorisations table shows 85 days at the lower quartile, 108 at the median and 158 at the upper quartile for credit and lending limited permission. The median across all new firm types was 131 days. These are times for closed cases in that quarter, not dealer-only results or a forecast for an open case. The table does not give a separate denominator for motor dealers."
         ],
         "bullets": [],
         "columns": [
@@ -1240,6 +1241,11 @@
             "id": "s55V",
             "label": "legislation.gov.uk: FSMA 2000 s.55V — determination of applications",
             "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/55V"
+          },
+          {
+            "id": "cohort",
+            "label": "FCA: 2026/27 Q1 published authorisations metrics and scope",
+            "href": "https://www.fca.org.uk/data/fca-authorisations-operating-service-metrics-2026-27-q1"
           }
         ],
         "links": [
@@ -1334,6 +1340,46 @@
         ],
         "links": [],
         "id": "guide-section-4"
+      },
+      {
+        "id": "chase-an-application",
+        "title": "Submitted months ago? How to follow up",
+        "paragraphs": [
+          "Open the application in Connect and check its reference, submission acknowledgement, status, named owner and messages. Look in the authorised contact’s mailbox, including spam and any mailbox used by a departing administrator. A saved application, a fee payment and a submission acknowledgement are different pieces of evidence. Record the actual submission date and the dates of any request and reply.",
+          "The FCA’s Connect guide says it will normally contact the applicant within three weeks to name the case officer or say when it will allocate the application. If a case officer is assigned, contact that officer using the details in the correspondence. If the allocation message is missing or access fails, use the FCA’s published Connect help route with the firm name, application reference, submission date and the specific problem. Do not send customer documents by ordinary email just to obtain an update.",
+          "An effective enquiry might read: “Example Motors Ltd, application reference [reference]. We submitted on [date] and answered the request of [date] on [date]. Connect shows [status]. Please confirm whether anything remains outstanding, who currently owns the case and when we should next expect contact.” Keep the reply and any promised contact date. If that date passes, follow up on the same reference. Ask for an explanation where an applicable formal decision period may have expired and take specialist advice if needed. A fresh application can create confusion while the first one is still open."
+        ],
+        "bullets": [],
+        "columns": [],
+        "rows": [],
+        "sources": [
+          {
+            "id": "connect",
+            "label": "FCA: track progress and allocation in Connect",
+            "href": "https://www.fca.org.uk/firms/connect"
+          },
+          {
+            "id": "connectHelp",
+            "label": "FCA: contact the Connect support team",
+            "href": "https://www.fca.org.uk/firms/connect/help"
+          },
+          {
+            "id": "apply",
+            "label": "FCA: applying for authorisation",
+            "href": "https://www.fca.org.uk/firms/authorisation/apply"
+          },
+          {
+            "id": "s55V",
+            "label": "legislation.gov.uk: FSMA 2000 s.55V — determination of applications",
+            "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/55V"
+          }
+        ],
+        "links": [
+          [
+            "/fca-application-refused-motor-dealers",
+            "If the FCA has indicated refusal"
+          ]
+        ]
       }
     ],
     "faqs": [
@@ -1380,6 +1426,21 @@
         "id": "s55V",
         "label": "legislation.gov.uk: FSMA 2000 s.55V — determination of applications",
         "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/55V"
+      },
+      {
+        "id": "cohort",
+        "label": "FCA: 2026/27 Q1 published authorisations metrics and scope",
+        "href": "https://www.fca.org.uk/data/fca-authorisations-operating-service-metrics-2026-27-q1"
+      },
+      {
+        "id": "connect",
+        "label": "FCA: track progress and allocation in Connect",
+        "href": "https://www.fca.org.uk/firms/connect"
+      },
+      {
+        "id": "connectHelp",
+        "label": "FCA: contact the Connect support team",
+        "href": "https://www.fca.org.uk/firms/connect/help"
       }
     ],
     "group": "fca",
@@ -1387,8 +1448,8 @@
     "reviewed": "2026-11-01",
     "description": "The FCA must decide by the earlier of 6 months from a complete application or 12 months from an incomplete one. See what can delay a decision.",
     "seoTitle": "How Long Does FCA Authorisation Take? Delays Explained",
-    "modified": "RELEASE_DATE",
-    "updateSummary": "Updated explanations and practical aids checked on 12 November 2026; original source-check date retained for unchanged material.",
+    "modified": "2026-11-25",
+    "updateSummary": "Added the limited-permission cohort and a practical status enquiry sequence, checked 25 November 2026.",
     "published": "2026-06-01",
     "siblings": [
       {
@@ -1396,11 +1457,12 @@
         "href": "/fca-application-refused-motor-dealers"
       }
     ],
-    "directorySummary": "Understand FCA assessment timescales, clarification requests and preparation checks for motor dealers. Learn what assistance can and cannot do."
+    "directorySummary": "Understand FCA assessment timescales, clarification requests and preparation checks for motor dealers. Learn what assistance can and cannot do.",
+    "organisationByline": true
   },
   "/after-fca-approval-motor-dealers": {
     "title": "After FCA Approval: A Motor Dealer’s Next Steps",
-    "answer": "After authorisation, start with the FCA’s approval letter: check when permission begins, which activities are allowed and any limitations or requirements. Then align your customer processes, staff, website and reporting arrangements with that permission. Authorisation is the start of ongoing responsibilities, not the end of compliance work.",
+    "answer": "After approval, check the activities and start date in your FCA decision letter. Keep the administration in-house if someone can get the records, prepare the returns and cover absences. Buy help with the specific job that keeps slipping, such as reconciling lender statements. Someone at the dealership still needs to check the figures and act on problems.",
     "sections": [
       {
         "title": "Read the decision before starting activity",
@@ -1536,6 +1598,75 @@
           ]
         ],
         "id": "guide-section-4"
+      },
+      {
+        "id": "ongoing-owners",
+        "title": "Which ongoing jobs can we hand over?",
+        "paragraphs": [
+          "Before renewing support, ask a colleague to find last month’s lender statements, the open complaints and the next return date while the usual administrator is away. If they can find all three and explain who checks them, keep that arrangement. If the same task stalls each time, ask for a price for that task and agree what the preparer will hand back. The table shows one way a small dealer can divide the work. A sole trader may do several of these jobs.",
+          "A provider can keep a calendar, organise documents and compile a draft from the evidence you supply. Ask who tells the provider about a new lender, website change or complaint, who supplies missing records, and how you get the file back when the contract ends. Your firm needs to understand its own activity, approve the facts and be able to explain what it did when something went wrong. A monthly invoice for support does not by itself show that any file has been checked.",
+          "Try the arrangement against a real event. A salesperson begins using a new monthly-payment banner before a bank holiday. The named website owner should be able to find the approved version, check the change with the responsible person, and preserve or remove the banner as appropriate. The office administrator should be able to find any affected customer enquiries. An outside clerk can help organise the evidence; the dealer needs a named decision-maker who can act on it."
+        ],
+        "bullets": [],
+        "columns": [
+          "Job",
+          "What help can prepare",
+          "What the dealership keeps"
+        ],
+        "rows": [
+          [
+            "Permission and change log",
+            "Maintain a copy of the decision and a list of proposed changes.",
+            "Check a new activity, entity or finance route before it starts."
+          ],
+          [
+            "Staff and customer journey",
+            "Prepare training records and collect sample files.",
+            "Observe actual practice, address gaps and check whether the change worked."
+          ],
+          [
+            "Complaints and problems",
+            "Keep the log, correspondence and calendar.",
+            "Identify the issue, ensure an appropriate response and act on recurring causes."
+          ],
+          [
+            "Regulatory returns",
+            "Organise partner statements, reconcile data and prepare drafts.",
+            "Own the figures, authorise access, check the submission and keep evidence."
+          ],
+          [
+            "Management review",
+            "Compile a short pack of issues, owners and dates.",
+            "Record decisions and check that open actions close."
+          ]
+        ],
+        "sources": [
+          {
+            "id": "apply",
+            "label": "FCA: applying for authorisation",
+            "href": "https://www.fca.org.uk/firms/authorisation/apply"
+          },
+          {
+            "id": "small",
+            "label": "FCA: regulatory guide for credit brokers",
+            "href": "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers"
+          },
+          {
+            "id": "ccr",
+            "label": "FCA: CCR009 reporting, scope and submission",
+            "href": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009"
+          }
+        ],
+        "links": [
+          [
+            "/motor-dealer-compliance",
+            "Check the scope of ongoing administrative assistance"
+          ],
+          [
+            "/ccr009-reporting-checklist-motor-dealers",
+            "Use the final reporting checklist"
+          ]
+        ]
       }
     ],
     "faqs": [
@@ -1579,13 +1710,15 @@
     "reviewed": "2026-11-01",
     "description": "Approved by the FCA? Check permission limits, brief staff, update website wording and review your reporting schedule, including whether CCR009 applies.",
     "seoTitle": "Just Got FCA Approval? Car Dealer Next Steps",
-    "modified": "2026-11-21",
+    "modified": "2026-11-28",
     "published": "2026-06-01",
-    "directorySummary": "Use a practical post-authorisation checklist for permission conditions, staff, website disclosures, systems access, CCR009 reporting and business changes."
+    "directorySummary": "Use a practical post-authorisation checklist for permission conditions, staff, website disclosures, systems access, CCR009 reporting and business changes.",
+    "organisationByline": true,
+    "updateSummary": "The in-house and paid support options were reviewed on 28 November 2026."
   },
   "/what-is-ccr009": {
     "title": "What Is CCR009? FCA Reporting for Motor Dealers",
-    "answer": "CCR009 is the FCA’s ‘Relevant Ancillary Credit Firm’ return. Consumer credit firms with permission for credit broking, debt adjusting, debt counselling or providing credit information must submit it, including limited-permission motor dealers, and it came into effect on 7 May 2025. Most firms report once a year, using the calendar year from 1 January to 31 December; firms with annual revenue of £5m or more from credit-related regulated activities report every 6 months. When the reporting window opens, firms have 40 business days to submit, and the exact due date is on the firm’s schedule in My FCA.",
+    "answer": "CCR009 is the FCA return for firms with permission for credit broking, debt adjusting, debt counselling or providing credit information services, including relevant limited-permission dealers. Most report for January to December. Above £5 million annual credit-related regulated revenue, an established firm also reports for January to June. Check the Handbook and your FCA schedule at exactly £5 million or in your first reporting year.",
     "sections": [
       {
         "title": "What the return covers",
@@ -1694,14 +1827,21 @@
         "id": "guide-section-3"
       },
       {
-        "title": "Reporting is different from internal record collection",
+        "title": "Which periods do we file, and when?",
         "paragraphs": [
-          "Most firms report annually; a larger-firm exception applies. Your internal records can be updated more frequently to make preparation easier. Keeping monthly records does not turn CCR009 into a monthly FCA return."
+          "Under SUP 16.12.29CR Note 12(c) to (e), an established relevant ancillary credit firm with annual revenue of £5 million or less from credit-related regulated activities reports for 1 January to 31 December. Above £5 million, report twice: 1 January to 30 June, then 1 January to 31 December. The second submission contains the full calendar year. The FCA describes a 40-business-day submission window. Check the dates on the firm’s own schedule in My FCA.",
+          "At exactly £5 million, the public FCA overview describes twice-yearly reporting from £5 million upwards, while the ongoing Handbook rule includes equality in the annual band. For firms first becoming relevant on or after 1 January 2026 during January to June, Note 12(g) and (h) both include equality. Seek written FCA clarification for the particular firm and protect every scheduled deadline.",
+          "For the first reporting period, Note 12(f) gives the original pre-2026 cohort the 2025 calendar year. A firm first becoming relevant from January to June 2026 or in that part of a subsequent year follows the applicable revenue branch. A firm first becoming relevant from July to December has a calendar-year first period under Note 12(i). Keeping records monthly can help prepare these returns."
         ],
         "bullets": [],
         "columns": [],
         "rows": [],
         "sources": [
+          {
+            "id": "frequency",
+            "label": "FCA Handbook reporting periods in SUP 16.12.29CR, Note 12",
+            "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s41"
+          },
           {
             "id": "ccr",
             "label": "FCA: CCR009 reporting, scope and submission",
@@ -1751,6 +1891,11 @@
         "id": "notes",
         "label": "FCA Handbook: SUP 16 Annex 38D — completion notes",
         "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s153"
+      },
+      {
+        "id": "frequency",
+        "label": "FCA Handbook reporting periods in SUP 16.12.29CR, Note 12",
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s41"
       }
     ],
     "group": "ccr",
@@ -1758,10 +1903,16 @@
     "reviewed": "2026-11-01",
     "description": "CCR009 is the FCA return for relevant ancillary credit firms, including credit brokers. See what it asks and how to prepare your dealership’s records.",
     "seoTitle": "What Is CCR009? The FCA Return for Car Dealers",
-    "modified": "RELEASE_DATE",
-    "updateSummary": "Updated explanations and practical aids checked on 12 November 2026; original source-check date retained for unchanged material.",
+    "modified": "2026-11-25",
+    "updateSummary": "Clarified the continuing and first reporting periods and the exact revenue boundary against the current FCA Handbook on 25 November 2026.",
     "published": "2026-06-01",
-    "directorySummary": "See what CCR009 covers, which reporting it replaced and how motor dealers can prepare. Learn how FCA filing differs from internal record collection."
+    "directorySummary": "See what CCR009 covers, which reporting it replaced and how motor dealers can prepare. Learn how FCA filing differs from internal record collection.",
+    "organisationByline": true,
+    "openingSource": {
+      "id": "frequency",
+      "label": "FCA Handbook reporting periods in SUP 16.12.29CR, Note 12",
+      "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s41"
+    }
   },
   "/who-needs-to-submit-ccr009": {
     "title": "Who Needs to Submit CCR009? A Motor Dealer Guide",
@@ -2215,7 +2366,7 @@
   },
   "/ccr009-reporting-checklist-motor-dealers": {
     "title": "CCR009 Reporting Checklist for Motor Dealers",
-    "answer": "Use this CCR009 checklist when the draft return and supporting records are ready for final review. Check the firm, period, applicable questions, reconciliations, unresolved items and submitter access; then confirm the return was actually submitted. It is a practical readiness aid, not the FCA form or a replacement for your firm’s deadline.",
+    "answer": "Use this CCR009 checklist when the draft return and supporting records are ready for final review. Check the firm, period, applicable questions, reconciliations, unresolved items and submitter access; then confirm the return was actually submitted. It is a practical readiness aid, not the FCA form or a replacement for your firm’s deadline. Start with the DMS proposal log, lender or broker proposal and commission records, and the bank and nominal ledger extracts.",
     "sections": [
       {
         "title": "Final readiness checklist",
@@ -2337,6 +2488,65 @@
           ]
         ],
         "id": "guide-section-4"
+      },
+      {
+        "id": "export-crosswalk",
+        "title": "Which DMS, portal and bank reports should we run?",
+        "paragraphs": [
+          "Ask for exports with individual lines and dates. Report names vary by software and lender; the names here describe the export you need. Record who supplied it, which firm and sites it covers, the start and end dates, inclusion of cancelled or declined cases and the extraction date. Keep an untouched copy so you can reproduce a figure after the live system changes.",
+          "Use the FCA data elements workbook to map each line to the field actually displayed for your firm. In its Credit Broking tab, motor vehicle credit introduction fields 114A–W in section 1.3.2 concern introductions, including unsuccessful ones, excluding appointed representative business from the firm’s own line. Fields 126AF–FF in section 1.6.1 count individuals introduced. Keep a person reference as well as an event reference. Several status changes on one proposal are not evidence of several distinct introductions.",
+          "On the money side, match gross statement lines and clawbacks to the net bank settlement, then identify which components meet the individual revenue question. A bank report by itself cannot establish either how many customers were introduced or that an entire lender payment was commission. If an expected export is absent, document the gap and the alternative evidence, including who checked it."
+        ],
+        "bullets": [],
+        "columns": [
+          "Suggested export and source",
+          "Minimum columns to retain",
+          "Use and limits"
+        ],
+        "rows": [
+          [
+            "DMS sales ledger and finance proposal log",
+            "Legal entity, site, local customer key, vehicle/deal ID, proposal date, partner, status and status date.",
+            "Reconcile completed sales to proposals; add unsuccessful introductions missing from the sales ledger."
+          ],
+          [
+            "Broker or lender portal proposal history",
+            "Partner reference, introducer, prospective lender, individual key, submission date, product, outcome and cancellation.",
+            "Supports field-specific introductions and individual counts; distinguish resubmissions and copied status records."
+          ],
+          [
+            "Commission statement and adjustment export",
+            "Payer, agreement reference, gross amount, payment date, clawback and original deal reference.",
+            "Bridge stated revenue or adjustment categories to source lines; keep broker-paid business distinct."
+          ],
+          [
+            "Bank transactions and nominal ledger detail",
+            "Date, payer, bank reference, amount received, fee or commission nominal code and posting date.",
+            "Match statement totals and investigate receipts covering several deals or more than one income type."
+          ]
+        ],
+        "sources": [
+          {
+            "id": "dataElements",
+            "label": "FCA: CCR009 data elements (Excel)",
+            "href": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx"
+          },
+          {
+            "id": "ccr",
+            "label": "FCA: CCR009 reporting, scope and submission",
+            "href": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009"
+          }
+        ],
+        "links": [
+          [
+            "/what-information-is-needed-for-ccr009",
+            "Check each question against the records available"
+          ],
+          [
+            "/common-ccr009-reporting-mistakes",
+            "Investigate common reconciliation mistakes"
+          ]
+        ]
       }
     ],
     "faqs": [
@@ -2385,8 +2595,8 @@
     "reviewed": "2026-11-01",
     "description": "Before you submit CCR009, check access, reporting period, evidence and reconciliation. After submission, check the status and keep confirmation.",
     "seoTitle": "CCR009 Checklist: Ready to Submit? (Car Dealers)",
-    "modified": "RELEASE_DATE",
-    "updateSummary": "Updated explanations and practical aids checked on 12 November 2026; original source-check date retained for unchanged material.",
+    "modified": "2026-11-25",
+    "updateSummary": "Added a source-to-field export checklist for dealer, partner and bank systems, checked on 25 November 2026.",
     "published": "2026-06-01",
     "siblings": [
       {
@@ -2398,7 +2608,8 @@
         "href": "/how-to-prepare-for-ccr009-return"
       }
     ],
-    "directorySummary": "Check CCR009 readiness before submission: access, period, evidence, reconciliation, open questions and confirmation that the return was submitted."
+    "directorySummary": "Check CCR009 readiness before submission: access, period, evidence, reconciliation, open questions and confirmation that the return was submitted.",
+    "organisationByline": true
   },
   "/ccr009-vs-ccr007": {
     "title": "CCR009 vs CCR007: What Motor Dealers Need to Know",
@@ -3792,15 +4003,15 @@
     "group": "fca",
     "finance": true,
     "reviewed": "2026-11-21",
-    "modified": "RELEASE_DATE",
+    "modified": "2026-11-25",
     "published": "2026-11-21",
     "navigationGroup": "preparation",
     "title": "How Much Does FCA Authorisation Cost for a Car Dealer?",
     "seoTitle": "FCA Authorisation Cost for Car Dealers ({feeYear})",
     "description": "Limited permission costs {applicationFee} to apply. The {feeYear} minimum annual FCA fee is {annualFee}. See when you pay, the refund rules and which levies may apply.",
-    "answer": "For a car dealer applying for limited permission, the FCA application fee is £560 (Category 2), paid in Connect when you submit. It is not refunded if the application is withdrawn or refused. Once authorised, you pay an annual FCA fee, with a minimum of £1,100 for limited-permission firms in 2026/27, plus levies the FCA collects for other bodies. There is no separate consumer credit licence fee: the licence is now FCA authorisation.",
+    "answer": "For a dealer applying for limited permission, first-year cost is the FCA application fee plus regulatory invoices falling in your budget period, any optional help and the value of staff time. The Category 2 application fee is £560. The full-year CC.1 minimum in 2026/27 is £1,100, but the first invoice covers the authorisation month to 31 March and may also include levies. Use the worksheet below before committing to a total.",
     "feeNote": {
-      "checked": "2026-11-21",
+      "checked": "2026-11-25",
       "href": "https://www.fca.org.uk/firms/authorisation/apply/fees",
       "label": "FCA: authorisation application fees"
     },
@@ -3865,7 +4076,7 @@
         "links": [],
         "id": "guide-section-1",
         "feeNote": {
-          "checked": "2026-11-21",
+          "checked": "2026-11-25",
           "links": [
             {
               "href": "https://www.fca.org.uk/firms/authorisation/apply/fees",
@@ -3948,7 +4159,7 @@
           ],
           [
             "Consumer credit income",
-            "For credit broking, commission and related income. Where there is no commission income, the FCA’s proxy is 5% of the value of the credit agreement."
+            "For CCR007 question 6, credit brokers receiving commission on some referrals should check the FCA’s mixed-commission fair-value method. Where there is no commission, fee or incentive on any relevant credit referrals, its proxy is 5% of the gross credit brokered."
           ],
           [
             "Invoices",
@@ -3979,12 +4190,17 @@
             "id": "levies",
             "label": "FCA: levies collected for other organisations",
             "href": "https://www.fca.org.uk/firms/fees/organisations-we-collect-for"
+          },
+          {
+            "id": "invoices",
+            "label": "FCA: first regulatory invoice and fee period",
+            "href": "https://www.fca.org.uk/firms/fees/online-invoices"
           }
         ],
         "links": [],
         "id": "guide-section-3",
         "feeNote": {
-          "checked": "2026-11-21",
+          "checked": "2026-11-25",
           "links": [
             {
               "href": "https://www.fca.org.uk/firms/fees-and-levies/fee-movements",
@@ -4050,6 +4266,74 @@
         "links": [],
         "id": "guide-section-5",
         "feeNote": true
+      },
+      {
+        "id": "first-year-budget",
+        "title": "Fill in your first-year budget",
+        "paragraphs": [
+          "Choose a start and end date for your first twelve months. The FCA fee year runs from April to March. A dealer submitting in November and authorised the following February may see an initial invoice for February and March and a later invoice for the next fee year. Use the amounts and payment dates from your own estimates or invoices. A full-year minimum plus an application fee is not a reliable prediction of either invoice.",
+          "Put optional supplier charges on their actual payment dates. A one-off amount and a monthly commitment should be compared over the same period. If a subscription continues beyond the budget end, show the remaining commitment separately. Where VAT matters, confirm the terms and ask the bookkeeper how to present it.",
+          "Add rows A to D for expected cash the business will pay in the twelve months. Add E to see the economic cost including internal time. If a salaried manager’s normal pay is already included in operating costs, do not count it again in the cash forecast. Put unknown levies or an unconfirmed authorisation date on a second scenario instead of silently entering zero."
+        ],
+        "bullets": [],
+        "columns": [
+          "Worksheet row",
+          "Working amount for your dealership"
+        ],
+        "rows": [
+          [
+            "A · Application",
+            "Application payment due on submission for the actual permission route: £____."
+          ],
+          [
+            "B · Periodic fees",
+            "In-period FCA invoice amounts attributable to regulatory fees: £____. Record first fee period, subsequent invoice and assumptions."
+          ],
+          [
+            "C · Levies",
+            "In-period levies shown or estimated separately: £____. If B already includes them, separate them before adding."
+          ],
+          [
+            "D · Optional purchases",
+            "Application assistance, document checks and systems actually purchased: £____. Exclude any official fee already entered in A."
+          ],
+          [
+            "E · Internal time",
+            "Owner and staff hours × the dealer’s chosen hourly cost: £____."
+          ],
+          [
+            "Totals",
+            "Cash budget A + B + C + D = £____. Cost including internal time = cash budget + E = £____."
+          ]
+        ],
+        "sources": [
+          {
+            "id": "fees",
+            "label": "FCA: authorisation application fees",
+            "href": "https://www.fca.org.uk/firms/authorisation/apply/fees"
+          },
+          {
+            "id": "invoices",
+            "label": "FCA: first regulatory invoice and fee period",
+            "href": "https://www.fca.org.uk/firms/fees/online-invoices"
+          },
+          {
+            "id": "feeMovements",
+            "label": "FCA: 2026/27 fee movements and minimum fees",
+            "href": "https://www.fca.org.uk/firms/fees-and-levies/fee-movements"
+          },
+          {
+            "id": "levies",
+            "label": "FCA: levies collected for other organisations",
+            "href": "https://www.fca.org.uk/firms/fees/organisations-we-collect-for"
+          }
+        ],
+        "links": [
+          [
+            "/pricing",
+            "Check current optional assistance terms"
+          ]
+        ]
       }
     ],
     "faqs": [
@@ -4064,13 +4348,13 @@
       },
       {
         "question": "Do I still need a consumer credit licence?",
-        "answer": "No. The FCA took over consumer credit regulation from the Office of Fair Trading on 1 April 2014. Car dealers now need FCA authorisation with the right permissions."
+        "answer": "No. The FCA took over consumer credit regulation from the Office of Fair Trading on 1 April 2014. A dealer carrying on regulated credit broking needs an appropriate legal basis, such as direct permission or a valid appointed representative arrangement covering the activity. Vehicle sales alone do not require credit broking permission."
       },
       {
         "question": "Are there annual FCA fees after authorisation?",
         "answer": "Yes. Authorised firms pay an annual FCA fee and levies. For 2026/27 the minimum annual fee for a limited-permission firm is £1,100.",
         "feeNote": {
-          "checked": "2026-11-21",
+          "checked": "2026-11-25",
           "links": [
             {
               "href": "https://www.fca.org.uk/firms/fees-and-levies/fee-movements",
@@ -4141,10 +4425,15 @@
         "id": "supporting",
         "label": "FCA: supporting material for credit and consumer finance applications",
         "href": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance"
+      },
+      {
+        "id": "invoices",
+        "label": "FCA: first regulatory invoice and fee period",
+        "href": "https://www.fca.org.uk/firms/fees/online-invoices"
       }
     ],
     "openingFeeNote": {
-      "checked": "2026-11-21",
+      "checked": "2026-11-25",
       "links": [
         {
           "href": "https://www.fca.org.uk/firms/authorisation/apply/fees",
@@ -4153,10 +4442,16 @@
         {
           "href": "https://www.fca.org.uk/firms/fees-and-levies/fee-movements",
           "label": "FCA: 2026/27 fee movements and minimum fees"
+        },
+        {
+          "href": "https://www.fca.org.uk/firms/fees/online-invoices",
+          "label": "FCA: first regulatory invoice and fee period"
         }
       ]
     },
-    "directorySummary": "What a consumer credit licence costs now: the FCA application fee, annual FCA fees and levies, and other costs car dealers should plan for before applying."
+    "directorySummary": "What a consumer credit licence costs now: the FCA application fee, annual FCA fees and levies, and other costs car dealers should plan for before applying.",
+    "organisationByline": true,
+    "updateSummary": "First-year budgeting worksheet and FCA fee sources checked on 25 November 2026."
   },
   "/how-to-apply-fca-limited-permission-car-dealers": {
     "group": "fca",
@@ -4468,13 +4763,13 @@
     "group": "fca",
     "finance": true,
     "reviewed": "2026-11-21",
-    "modified": "2026-11-21",
+    "modified": "2026-11-25",
     "published": "2026-11-21",
     "navigationGroup": "preparation",
     "title": "FCA Application Refused or Rejected: What Motor Dealers Can Do",
     "seoTitle": "FCA Application Refused? What Car Dealers Can Do",
     "description": "You can withdraw before a decision or reply to an FCA warning notice in writing. You can refer the decision notice to the Upper Tribunal.",
-    "answer": "An FCA refusal follows a set process: the FCA gives feedback and you can withdraw; if you continue, you receive a warning notice and can make written representations before any decision notice, which you can refer to the Upper Tribunal. A submission rejected for missing minimum information is different: you can resubmit it with the missing information. Check the FCA’s current fees page on refunds.",
+    "answer": "If the FCA signals likely refusal, first identify the concern and the response deadline. Withdrawal can make sense if the business needs to change materially before it is ready. Continuing can make sense if you have evidence that answers the concern within the time allowed. A warning notice sets its own representations deadline, so seek specialist legal advice promptly where the decision is disputed.",
     "sections": [
       {
         "title": "Rejected, withdrawn or refused: the difference",
@@ -4572,7 +4867,7 @@
           "The deadline for referring a decision notice to the Upper Tribunal is confirmed in the notice itself."
         ],
         "bullets": [
-          "Before a warning notice, the FCA gives feedback. If you withdraw at this stage, the assessment ends.",
+          "Before a warning notice, the FCA case officer may give informal feedback where appropriate but is not required to do so. If the firm withdraws at this stage, the assessment ends.",
           "A warning notice sets out the proposed refusal and the reasons, and allows at least 14 days for representations. The FCA can extend the period.",
           "Representations are normally made in writing to the FCA’s decision maker, who can still decide not to refuse.",
           "A decision notice states any right to refer the matter to the Upper Tribunal and the procedure. Once it is given, the application has been determined and cannot be withdrawn.",
@@ -4666,6 +4961,42 @@
         ],
         "links": [],
         "id": "guide-section-5"
+      },
+      {
+        "id": "withdraw-or-continue",
+        "title": "Should the dealer withdraw or continue?",
+        "paragraphs": [
+          "Write the concern in the FCA’s words, then put each disputed fact beside the evidence available on the date of assessment. Separate a factual misunderstanding from an actual weakness. A signed document already in the original pack may answer a misunderstanding. A control the firm hopes to introduce next month is a different proposition. Check earlier submissions and confirm the director, partner or sole trader can explain the difference.",
+          "For example, a case officer says the forecast does not show how the firm can meet its costs. If the cash balance and committed funding already exist, an annotated reconciliation and evidence of availability may answer the specific concern. If the dealer must still raise funds or change its model, rushing in a new forecast is unlikely to demonstrate that the old assumptions were sound. Record what has to change and the realistic evidence date before deciding how to respond.",
+          "Check which document you have. Informal feedback, a warning notice and a decision notice call for different responses. A warning notice states the timeframe for representations; read the date, recipient and procedure in that notice and seek specialist legal advice promptly if you want to challenge it. Ask about any extension in good time and do not assume it is granted. A decision notice determines the application; the remaining route may be referral to the Upper Tribunal within the timeframe identified in the notice.",
+          "If considering withdrawal, obtain confirmation of the step required at the current stage, retain the file and write an action plan for any fresh application. Withdrawal does not resolve an underlying problem or guarantee success next time. If continuing, answer each concern in order, identify the dated evidence and make clear what you are asking the decision maker to reconsider."
+        ],
+        "bullets": [],
+        "columns": [],
+        "rows": [],
+        "sources": [
+          {
+            "id": "refusal",
+            "label": "FCA: our refusal process",
+            "href": "https://www.fca.org.uk/firms/authorisation/apply/refusal-process"
+          },
+          {
+            "id": "s387",
+            "label": "legislation.gov.uk: FSMA 2000 s.387 — warning notices",
+            "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/387"
+          },
+          {
+            "id": "s388",
+            "label": "legislation.gov.uk: FSMA 2000 s.388 — decision notices",
+            "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/388"
+          }
+        ],
+        "links": [
+          [
+            "/fca-application-documents-motor-dealers",
+            "Check the documents supporting your response"
+          ]
+        ]
       }
     ],
     "faqs": [
@@ -4759,7 +5090,9 @@
         "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers"
       }
     ],
-    "directorySummary": "Why the FCA refuses or rejects applications, how this differs from withdrawal, what a warning notice means and what to change before you reapply."
+    "directorySummary": "Why the FCA refuses or rejects applications, how this differs from withdrawal, what a warning notice means and what to change before you reapply.",
+    "organisationByline": true,
+    "updateSummary": "Added the dealer’s withdrawal and representations decision, checked against the FCA refusal process on 25 November 2026."
   },
   "/how-to-offer-car-finance-dealers": {
     "group": "fca",
@@ -5021,18 +5354,18 @@
     "group": "ccr",
     "finance": true,
     "reviewed": "2026-11-21",
-    "modified": "2026-11-21",
+    "modified": "2026-11-25",
     "published": "2026-11-21",
     "navigationGroup": "reporting",
     "title": "What Is CCR007?",
     "seoTitle": "What Is CCR007? The FCA Key Data Return Explained",
     "description": "All limited-permission firms submit CCR007. See what it asks for, the 30-business-day deadline and which fields CCR009 filers can report as zero.",
-    "answer": "CCR007 is the FCA’s Key Data return for credit firms with limited permission, and all firms with limited permission must submit it. It asks for revenue, transaction and complaint figures for credit-related regulated activities, reported on a calendar-year basis from 2026. Dealers that also submit CCR009 can enter zero in some CCR007 fields.",
+    "answer": "CCR007 is the FCA’s Key Data return for credit firms with limited permission, and all firms with limited permission must submit it. It asks for revenue, transaction and complaint figures for credit-related regulated activities, reported on a calendar-year basis from 2026. Dealers that also submit CCR009 can enter zero in some CCR007 fields. Reconcile question 6 separately to the FCA-defined annual income used for fee calculations.",
     "feeNote": {
-      "checked": "2026-11-21",
-      "href": "https://www.fca.org.uk/firms/ccr007-consumer-credit-data",
-      "label": "FCA: completing CCR007",
-      "prefix": "FCA guidance checked",
+      "checked": "2026-11-25",
+      "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s3",
+      "label": "FCA Handbook: SUP 16.3.14R late reporting administrative fee",
+      "prefix": "FCA fees checked",
       "inOpening": false
     },
     "sections": [
@@ -5114,6 +5447,11 @@
             "id": "ccr007",
             "label": "FCA: completing CCR007",
             "href": "https://www.fca.org.uk/firms/ccr007-consumer-credit-data"
+          },
+          {
+            "id": "late",
+            "label": "FCA Handbook: SUP 16.3.14R late reporting administrative fee",
+            "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s3"
           }
         ],
         "links": [
@@ -5170,6 +5508,66 @@
         ],
         "links": [],
         "id": "guide-section-5"
+      },
+      {
+        "id": "ccr007-fee-income",
+        "title": "How does question 6 affect our fee?",
+        "paragraphs": [
+          "CCR007 question 6 asks for total annual income under the FCA fee definition. Keep a separate reconciliation from the accounts to that answer. Begin with the reporting entity, return period and activity. For a credit broker, identify commission, fees and other income relating to credit broking. Keep vehicle sale proceeds out of the broking income figure and retain the separate calculation for the return’s total revenue question. A dealership selling a financed car both sells a vehicle and may earn broking income.",
+          "If commission is received on some but not all introductions, check the FCA’s question 6 guidance on fair value. Its mixed-commission example uses average earnings on paid referrals to value unpaid ones. Do not assume that every unpaid deal in such a population triggers the separate five per cent calculation. If a broker receives no commission, fees or incentives on any relevant referrals, the FCA describes a proxy of 5% of the gross credit brokered. Consumer hire broking, lending and subsidised transactions need their own applicable basis; do not substitute the cash price of the cars.",
+          "Illustrative example. A dealer receives no commission, fees or incentives from any of its finance referrals. In the relevant year it brokers three regulated credit agreements of £4,000, £6,000 and £8,000. Gross credit is £18,000. At 5%, the proxy income for question 6 is £900. That £900 is a tariff input, not the amount the dealer pays to the FCA. Retain the agreement values, the partner terms showing how the dealer is remunerated and the arithmetic.",
+          "The period’s periodic fee rates and minimum determine how the tariff input affects the FCA invoice. A higher reported income need not change an invoice while the applicable minimum governs the charge. Where the variable rate applies, the tariff data can affect what the firm pays. Other levies may appear too. Compare the correct fee block and fee year with the invoice instead of using the previous invoice to work backwards to an income figure."
+        ],
+        "bullets": [],
+        "columns": [
+          "Reconciliation line",
+          "Evidence to keep"
+        ],
+        "rows": [
+          [
+            "Ordinary paid introductions",
+            "Deal reference, who paid, commission statement and other related income."
+          ],
+          [
+            "Mixed or unpaid introductions",
+            "Group the relevant transactions, identify the remuneration model and document the applicable FCA method."
+          ],
+          [
+            "Question 6 total",
+            "Retain any proxy calculation separately and bridge to the accounts; check for duplicate lender and broker reports."
+          ],
+          [
+            "Final review",
+            "Record who checked scope, dates, arithmetic and the income figure actually submitted."
+          ]
+        ],
+        "sources": [
+          {
+            "id": "ccr007",
+            "label": "FCA: completing CCR007",
+            "href": "https://www.fca.org.uk/firms/ccr007-consumer-credit-data"
+          },
+          {
+            "id": "ccIncome",
+            "label": "FCA: consumer credit income for fees",
+            "href": "https://www.fca.org.uk/firms/fees/consumer-credit-income-help"
+          },
+          {
+            "id": "movements",
+            "label": "FCA: 2026/27 minimum fees and variable rates",
+            "href": "https://www.fca.org.uk/firms/fees-and-levies/fee-movements"
+          }
+        ],
+        "links": [
+          [
+            "/ccr009-vs-ccr007",
+            "Distinguish the CCR009 and CCR007 figures"
+          ],
+          [
+            "/fca-authorisation-cost-car-dealers",
+            "Understand periodic fees and levies"
+          ]
+        ]
       }
     ],
     "faqs": [
@@ -5222,21 +5620,33 @@
         "id": "ccr",
         "label": "FCA: CCR009 reporting, scope and submission",
         "href": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009"
+      },
+      {
+        "id": "late",
+        "label": "FCA Handbook: SUP 16.3.14R late reporting administrative fee",
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s3"
+      },
+      {
+        "id": "movements",
+        "label": "FCA: 2026/27 minimum fees and variable rates",
+        "href": "https://www.fca.org.uk/firms/fees-and-levies/fee-movements"
       }
     ],
-    "directorySummary": "CCR007 is the FCA Key Data return for limited-permission credit firms: who submits it, how often, what it asks and how it links to CCR009."
+    "directorySummary": "CCR007 is the FCA Key Data return for limited-permission credit firms: who submits it, how often, what it asks and how it links to CCR009.",
+    "organisationByline": true,
+    "updateSummary": "Added a question 6 reconciliation, including when the broking proxy applies, checked on 25 November 2026."
   },
   "/van-commercial-vehicle-dealers-fca-permissions": {
     "group": "fca",
     "finance": true,
     "reviewed": "2026-11-21",
-    "modified": "2026-11-21",
+    "modified": "2026-11-28",
     "published": "2026-11-21",
     "navigationGroup": "permissions",
     "title": "Do Van and Commercial Vehicle Dealers Need FCA Permission?",
     "seoTitle": "Van Dealers: When Business Finance Needs the FCA",
     "description": "Selling vans to sole traders or small partnerships? Finance up to £25,000 is often still regulated. See which customers count and the permission you need.",
-    "answer": "Often, yes. Finance for a sole trader, a partnership of two or three partners (not all of them companies) or another unincorporated body can still be regulated consumer credit, so introducing those customers to finance needs FCA credit broking permission. Finance for a limited company is outside these rules, and some business agreements over £25,000 are exempt, although introducing them can still be credit broking.",
+    "answer": "A van dealer introducing a sole trader or small partnership to finance can need credit broking permission even when the van is for business. Check who will sign the agreement first. Use an existing manufacturer arrangement if it covers that borrower, van and contract. Ask a commercial vehicle broker about a case outside those terms before promising the customer a quote.",
     "sections": [
       {
         "title": "Which business customers are covered",
@@ -5414,12 +5824,43 @@
         ],
         "links": [],
         "id": "guide-section-5"
+      },
+      {
+        "id": "van-finance-providers",
+        "title": "Who can provide finance for each customer?",
+        "paragraphs": [
+          "Start with the borrower and agreement. A self-employed plumber buying a van in their own name and a director signing for their limited company are different legal customers. Confirm the amount of credit, purpose, entity signing and whether the customer wants ownership or use of the vehicle. Apply the classification and exemptions above to those facts before choosing the finance route. A commercial logo on a quote does not decide whether the agreement or introduction is regulated.",
+          "If the dealer already has access to a manufacturer finance house, check whether it accepts this make, age and use of van, this legal borrower and the customer’s preferred purchase or hire arrangement. If all fit, use the existing route. An advertised product alone does not confirm dealer access.",
+          "If one of those points falls outside the existing arrangement, give a specialist commercial vehicle broker the same case description. Ask which lender or owner could consider it, what dealer onboarding is required and who will speak to the customer. If neither route accepts the case, tell the customer you have no suitable arrangement. Keep using the current route for vehicles and borrowers it covers.",
+          "A useful referral note states who is buying, whether the borrower acts personally or through a company, the actual use, credit amount and whether a personal guarantee has been mentioned. Send the details through the agreed secure route. If the partner cannot tell you which contracts it will consider for that borrower, check before advertising availability or promising monthly terms."
+        ],
+        "bullets": [],
+        "columns": [],
+        "rows": [],
+        "sources": [
+          {
+            "id": "rao60C",
+            "label": "legislation.gov.uk: Regulated Activities Order art. 60C — exempt credit agreements",
+            "href": "https://www.legislation.gov.uk/uksi/2001/544/article/60C"
+          },
+          {
+            "id": "rao36A",
+            "label": "legislation.gov.uk: Regulated Activities Order art. 36A — credit broking",
+            "href": "https://www.legislation.gov.uk/uksi/2001/544/article/36A"
+          }
+        ],
+        "links": [
+          [
+            "/motor-finance-for-dealerships",
+            "How 009’s dealership finance introduction service works"
+          ]
+        ]
       }
     ],
     "faqs": [
       {
         "question": "Do van dealers need FCA authorisation if they only sell to businesses?",
-        "answer": "It depends on the businesses. Sole traders, partnerships of two or three partners (not all of them companies) and some unincorporated bodies are covered by consumer credit rules; limited companies are not."
+        "answer": "A dealer introducing sole traders, partnerships of two or three partners with at least one non-corporate partner, or certain unincorporated bodies can need permission. An ordinary limited company borrowing in its own name falls outside these consumer credit rules. The borrower and agreement determine the position."
       },
       {
         "question": "Is van finance for business use always exempt?",
@@ -5428,6 +5869,10 @@
       {
         "question": "If the finance agreement is exempt, do we still need credit broking permission?",
         "answer": "Possibly. Introducing an individual or relevant recipient of credit to an agreement that would be regulated but for the business exemption is still credit broking."
+      },
+      {
+        "question": "What if the manufacturer will not accept this van or borrower?",
+        "answer": "Check the reason first. If the vehicle, borrower or type of agreement is outside the manufacturer’s criteria, ask a commercial vehicle broker whether a lender can consider those specific facts. Confirm access and terms before offering the customer a finance route."
       }
     ],
     "related": [
@@ -5488,6 +5933,13 @@
         "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers"
       }
     ],
-    "directorySummary": "Selling vans to sole traders or small partnerships? Some business vehicle finance is still regulated consumer credit. See which customers are covered."
+    "directorySummary": "Selling vans to sole traders or small partnerships? Some business vehicle finance is still regulated consumer credit. See which customers are covered.",
+    "organisationByline": true,
+    "updateSummary": "The manufacturer and specialist broker routes and their fit for different van buyers were reviewed on 28 November 2026.",
+    "openingSource": {
+      "id": "rao36A",
+      "label": "legislation.gov.uk: Regulated Activities Order art. 36A — credit broking",
+      "href": "https://www.legislation.gov.uk/uksi/2001/544/article/36A"
+    }
   }
 }

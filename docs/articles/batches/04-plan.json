@@ -1,0 +1,146 @@
+{
+  "batch": "04",
+  "checked": "2026-11-25",
+  "sources": [
+    {
+      "url": "https://www.fca.org.uk/firms/principals-appointed-representatives/move-to-authorised",
+      "date": "16 November 2026",
+      "application": "A013/A015 change of FRN, firm readiness, customer access and notice period restrictions."
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/principals-appointed-representatives/onboard-change-terminate",
+      "date": "Read 25 November 2026",
+      "application": "Principal’s role, notifications and termination."
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/authorisation/process/insurance-sellers",
+      "date": "5 December 2025",
+      "application": "Limited credit permission and separately appointed insurance activities; excludes full credit permission."
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+      "date": "15 July 2026",
+      "application": "Direct non-credit authorised person remains full permission for credit activity."
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2000/8/section/39",
+      "application": "Statutory AR exception checked with FCA rules."
+    },
+    {
+      "url": "https://consumercreditapplication.co.uk/motor-dealers/",
+      "application": "Price evidence verified via public native GET 25 November 2026. Use package card labels; inconsistent VAT elsewhere excluded."
+    },
+    {
+      "url": "https://regulationhub.co.uk/faqs",
+      "application": "25 November 2026: limited-permission applications start at £1,150 plus VAT; a starting quotation not a market survey."
+    }
+  ],
+  "articles": {
+    "dealer-fca-application-consultant-costs": {
+      "id": "A002",
+      "primary": "application support",
+      "question": "How much do FCA application consultants charge car dealers?",
+      "supporting": {
+        "application support": [
+          "application support",
+          "application help"
+        ],
+        "consultant": [
+          "consultant",
+          "consultants"
+        ],
+        "quote": [
+          "quote",
+          "quotes"
+        ],
+        "VAT": [
+          "VAT"
+        ]
+      }
+    },
+    "ending-an-appointed-representative-agreement": {
+      "id": "A013",
+      "primary": "appointed representative",
+      "question": "Our appointed representative principal is ending our agreement: how do we keep offering finance?",
+      "supporting": {
+        "appointed representative": [
+          "appointed representative",
+          "appointed representatives"
+        ],
+        "principal": [
+          "principal",
+          "principals"
+        ],
+        "permission": [
+          "permission",
+          "permissions"
+        ],
+        "FRN": [
+          "FRN"
+        ]
+      }
+    },
+    "appointed-representative-during-fca-application": {
+      "id": "A015",
+      "primary": "appointment",
+      "question": "Waiting for FCA approval: can we operate as an appointed representative in the meantime?",
+      "supporting": {
+        "appointment": [
+          "appointment",
+          "appointments"
+        ],
+        "FCA": [
+          "FCA"
+        ],
+        "appointed representative": [
+          "appointed representative",
+          "appointed representatives"
+        ],
+        "agreement": [
+          "agreement",
+          "agreements"
+        ]
+      }
+    },
+    "gap-insurance-appointment-and-credit-authorisation": {
+      "id": "A016",
+      "primary": "GAP insurance",
+      "question": "Directly authorised for finance but selling GAP as someone else's appointed representative: can a dealer do both?",
+      "supporting": {
+        "GAP insurance": [
+          "GAP insurance"
+        ],
+        "GAP": [
+          "GAP"
+        ],
+        "principal": [
+          "principal",
+          "principals"
+        ],
+        "limited permission": [
+          "limited permission",
+          "limited permissions"
+        ]
+      }
+    },
+    "credit-permission-after-insurance-authorisation": {
+      "id": "A017",
+      "primary": "full permission",
+      "question": "Already FCA authorised for insurance: why limited permission may not be open to your dealership",
+      "supporting": {
+        "full permission": [
+          "full permission"
+        ],
+        "limited permission": [
+          "limited permission"
+        ],
+        "insurance distribution": [
+          "insurance distribution"
+        ],
+        "credit broking": [
+          "credit broking"
+        ]
+      }
+    }
+  }
+}

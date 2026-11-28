@@ -1,0 +1,73 @@
+{
+  "id": "A005",
+  "captured": "2026-11-25T19:45:00.977895+00:00",
+  "contentEvidence": "evidence/A005/60a1c6045a8fbf40-69bcb48cb7e2.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "FCA application help should deliver an agreed set of tasks, such as collecting evidence, tracking missing documents and preparing drafts for the dealership to check.",
+      "technicalSha256": "2df7b805ddbe206fcabc543f16968c9fd569aabc93997ead651313f09cdfddcd",
+      "top": 441,
+      "bottom": 494,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#scope",
+          "targets": 1
+        },
+        {
+          "href": "#provider-questions",
+          "targets": 1
+        },
+        {
+          "href": "#extras",
+          "targets": 1
+        },
+        {
+          "href": "#handover",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 12,
+      "visibleTables": []
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "FCA application help should deliver an agreed set of tasks, such as collecting evidence, tracking missing documents and preparing drafts for the dealership to check.",
+      "technicalSha256": "2df7b805ddbe206fcabc543f16968c9fd569aabc93997ead651313f09cdfddcd",
+      "top": 429,
+      "bottom": 559,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#scope",
+          "targets": 1
+        },
+        {
+          "href": "#provider-questions",
+          "targets": 1
+        },
+        {
+          "href": "#extras",
+          "targets": 1
+        },
+        {
+          "href": "#handover",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 12,
+      "visibleTables": []
+    }
+  ]
+}

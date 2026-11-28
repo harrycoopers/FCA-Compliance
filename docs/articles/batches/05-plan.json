@@ -1,0 +1,175 @@
+{
+  "batch": "05",
+  "checked": "2026-11-25",
+  "sources": [
+    {
+      "url": "https://www.fca.org.uk/firms/change-legal-status",
+      "date": "7 May 2024",
+      "application": "Structure-specific table, Deed Poll, new authorisation, cancellation, notification and customer contracts."
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2000/8/section/32",
+      "application": "Continuing partnership and statutory successor tests."
+    },
+    {
+      "url": "https://www.gov.uk/set-up-business",
+      "application": "Distinguishes ownership, liabilities and business structures."
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/change-control",
+      "application": "Pre-acquisition control, family holdings versus asset transfers."
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/change-control/submit-notification",
+      "date": "19 Nov 2026",
+      "application": "Section 178, evidence and parties to notify."
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/change-control/control-thresholds-bands",
+      "application": "33% limited credit threshold and influence assessment."
+    },
+    {
+      "url": "https://www.fca.org.uk/publication/finalised-guidance/fg24-5.pdf",
+      "application": "Indirect and aggregated holdings, voting rights and influence."
+    },
+    {
+      "url": "https://www.fca.org.uk/publication/forms/limited-consumer-credit-firm-notes.pdf",
+      "application": "Applicant and controller disclosure, firm details."
+    }
+  ],
+  "articles": {
+    "incorporate-before-dealer-fca-application": {
+      "id": "A019",
+      "primary": "sole trader",
+      "question": "Applying as a sole trader car dealer: should we incorporate before we apply?",
+      "supporting": {
+        "sole trader": [
+          "sole trader",
+          "sole traders"
+        ],
+        "company": [
+          "company",
+          "companies"
+        ],
+        "incorporation": [
+          "incorporation",
+          "incorporate",
+          "incorporating"
+        ],
+        "application": [
+          "application",
+          "applications"
+        ]
+      }
+    },
+    "sole-trader-to-company-fca-permission": {
+      "id": "A020",
+      "primary": "legal status",
+      "question": "Changing from sole trader to limited company after authorisation: do we need a new FCA application?",
+      "supporting": {
+        "legal status": [
+          "legal status"
+        ],
+        "sole trader": [
+          "sole trader",
+          "sole traders"
+        ],
+        "company": [
+          "company",
+          "companies"
+        ],
+        "permission": [
+          "permission",
+          "permissions"
+        ]
+      }
+    },
+    "dealer-partnership-change-fca-permission": {
+      "id": "A021",
+      "primary": "partnership",
+      "question": "Partnership dealerships: what happens to FCA permission when a partner joins or leaves?",
+      "supporting": {
+        "partnership": [
+          "partnership",
+          "partnerships"
+        ],
+        "partner": [
+          "partner",
+          "partners"
+        ],
+        "membership": [
+          "membership"
+        ],
+        "notification": [
+          "notification",
+          "notifications"
+        ]
+      }
+    },
+    "buying-an-authorised-dealership": {
+      "id": "A022",
+      "primary": "change in control",
+      "question": "Buying a dealership that's already FCA authorised: how change in control affects the deal",
+      "supporting": {
+        "change in control": [
+          "change in control",
+          "change of control"
+        ],
+        "controller": [
+          "controller",
+          "controllers"
+        ],
+        "shares": [
+          "share",
+          "shares"
+        ],
+        "approval": [
+          "approval",
+          "approvals"
+        ]
+      }
+    },
+    "family-dealership-succession-and-permission": {
+      "id": "A023",
+      "primary": "permission",
+      "question": "Handing the dealership to a son or daughter: does our FCA permission go with it?",
+      "supporting": {
+        "permission": [
+          "permission",
+          "permissions"
+        ],
+        "succession": [
+          "succession"
+        ],
+        "control": [
+          "control"
+        ],
+        "family": [
+          "family",
+          "families"
+        ]
+      }
+    },
+    "dealer-investors-and-fca-application": {
+      "id": "A024",
+      "primary": "controller",
+      "question": "Silent partner or investor in the dealership: do they need to be named on our FCA application?",
+      "supporting": {
+        "controller": [
+          "controller",
+          "controllers"
+        ],
+        "investor": [
+          "investor",
+          "investors"
+        ],
+        "voting power": [
+          "voting power"
+        ],
+        "influence": [
+          "influence"
+        ]
+      }
+    }
+  }
+}

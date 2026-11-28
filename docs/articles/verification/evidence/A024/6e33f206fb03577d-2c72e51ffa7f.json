@@ -1,0 +1,419 @@
+{
+  "stableID": "A024",
+  "captured": "2026-11-25T20:52:14.176453+00:00",
+  "route": "/articles/dealer-investors-and-fca-application",
+  "sourceSha256": "6e33f206fb03577d93209e0ba5e29a778effd2277810fb41500bc8d9e805af53",
+  "renderedSha256": "2c72e51ffa7fd81cda9aaec4d66ef31de83962c1cf7a4726894d23e102fb7daa",
+  "visibleText": "H1 Silent partner or investor in the dealership: do they need to be named on our FCA application?\n\nP Name an investor wherever the FCA application asks for their ownership, influence or funding, and assess separately whether they are a controller requiring the relevant information or form. “Silent” describes day-to-day involvement. It tells you nothing conclusive about shares, votes, indirect holdings or influence over the dealership.\n\nH2 What rights does the investor actually have?\n\nP Collect the shareholder register, articles, partnership agreement where relevant, any shareholder or investment agreement and the terms of loans or convertible funding. Draw the ownership chain from the applicant to the people who ultimately own it. Put percentages for shares and voting rights on separate lines. Write down any person who can appoint a director, block an important decision or change the way the finance business is run.\n\nP For a limited-permission applicant, the FCA’s limited consumer credit notes explain that controllers can include those holding 33% or more of shares or voting power in the applicant or its parent, or otherwise meeting the relevant influence tests. Check the correct firm category in the FCA control thresholds guide. Other categories can have different thresholds. A check based only on an ordinary share percentage can miss rights attached to a different class of shares, indirect ownership or people acting together.\n\nP As an example, a silent shareholder owns half of the ordinary voting shares but has never visited the showroom. That absence does not remove the ownership and voting facts. Conversely, a family friend making an ordinary arm’s-length loan without shares or control rights is not necessarily a controller because money changed hands. The loan may still need to be explained as funding in the application and forecast. Read the forms for what they actually request.\n\nH2 How do we separate funding, ownership and management?\n\nP Make three lists. The first shows who provides cash and on what terms. The second shows who owns shares, votes or interests in the business or its parent. The third shows who makes regulated business decisions and who supervises staff. Names may appear on more than one list; the point is to explain why. Do not assign a senior management function to someone merely to acknowledge an investment, or leave an influential investor out because another person handles customer calls.\n\nP The FCA’s guidance on assessing control discusses indirect controllers, aggregation and significant influence. Read agreements as well as the company chart. An investor who can block changes to the whole business plan raises a different question from a lender entitled to receive ordinary financial reports. Obtain specialist advice where rights are unusual, disputed or exercised through a trust or holding company. Keep a note of the question, the document that created it and how it was resolved.\n\nP Compare this material with the FCA supporting documents for motor dealers. The dealer application document guide explains how corporate controllers, trust controllers and owners or influencers may require distinct information in the application pack. Answer each relevant question even if the same individual has already been mentioned elsewhere. A name in the business plan alone does not complete a required controller form.\n\nP For each person on the chart, note the legal entity where they hold rights, the class of shares, actual voting rights, a relevant clause or schedule and whether the information describes today or a proposed completion. Keep a separate line for funding that gives no ownership on its stated terms. The document tracker can identify who will obtain the missing agreement or verify a percentage before sign-off.\n\nH2 Three contrasting arrangements\n\nP The examples below are illustrations for planning a conversation with an adviser. They do not determine an investor’s status without the actual documents. In each case, record the basis for the conclusion and which part of the application uses that evidence.\n\nCAPTION FACTS TO VERIFY ABOUT A COMMERCIALLY “SILENT” INVESTOR\n\nTH Arrangement\n\nTH What to check and record\n\nTH An investor takes 40% of ordinary votes in a qualifying limited-permission applicant\n\nTD Compare voting rights and shares with the applicable 33% test. Prepare the relevant controller information even if the investor has no showroom duties.\n\nTH An investor holds a minority interest in a parent company with special rights\n\nTD Trace the parent chain, what is controlled, reserved decisions and any other holdings or agreements. Ask whether indirect control or significant influence arises.\n\nTH A relative makes a repayable loan without shares\n\nTD Record terms and source of funds, test conditions for control or influence, and explain funding separately from any controller conclusion.\n\nH2 What if the investment is only proposed?\n\nP Prepare current and proposed diagrams. Date each one and state whether the investment is signed, conditional, completed or only being discussed. If the proposed cash forms part of the evidence of adequate resources for the forecast, explain its status. A conditional promise cannot be presented as cash in the company's bank account. If ownership changes during assessment, contact the assigned case officer so they can explain what updated information is needed. The FCA application process places responsibility for an accurate description on the applicant.\n\nP For an already authorised company, a qualifying new investment can trigger the FCA change in control notification process. Deal with the assessment before any transfer that requires prior approval, including changes agreed as part of a succession plan. The dealer acquisition guide shows how to plan the deal timetable; the family handover guide covers cases where relatives divide ownership and management.\n\nP For the application file, retain the dated ownership chart, extracts of supporting agreements, evidence of funding and the forms actually supplied. Record who verified the figures. If the work is administrative, the 009 application service can help collect and organise it. Advice on interpreting control rights should come from a qualified professional with the documents in front of them. Before ordering background documents simply because someone is an investor, check the specific controller and individual-role evidence.\n\nH2 Frequently asked questions\n\nH3 Does avoiding a director appointment keep a shareholder off the FCA application?\n\nP No. Ownership, voting power, indirect control and influence are separate from being a director. Answer the relevant application questions and complete any required controller forms.\n\nH3 Is every person lending money to the dealership a controller?\n\nP No. Check their actual rights and influence, and still explain the loan wherever the application asks about funding and financial resources.\n\nH3 Should we list an investor who has not yet completed the deal?\n\nP Describe the current and proposed positions accurately where relevant. Distinguish completed holdings or funding from conditional commitments and report material changes during assessment.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 160,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Silent partner or investor in the dealership: do they need to be named on our FCA application?"
+    ],
+    "opening": "Name an investor wherever the FCA application asks for their ownership, influence or funding, and assess separately whether they are a controller requiring the relevant information or form. “Silent” describes day-to-day involvement. It tells you nothing conclusive about shares, votes, indirect holdings or influence over the dealership.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Must a dealer name a silent investor in its FCA application?",
+    "description": "Check shares, votes, parent companies and influence to decide how to identify a silent investor in a motor dealer’s FCA application.",
+    "canonical": [
+      "https://009compliance.com/articles/dealer-investors-and-fca-application"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/publication/forms/limited-consumer-credit-firm-notes.pdf",
+        "anchor": "FCA’s limited consumer credit notes",
+        "context": "paper",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/change-control/control-thresholds-bands",
+        "anchor": "FCA control thresholds guide",
+        "context": "paper",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/finalised-guidance/fg24-5.pdf",
+        "anchor": "FCA’s guidance on assessing control",
+        "context": "maps",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+        "anchor": "FCA supporting documents for motor dealers",
+        "context": "maps",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "dealer application document guide",
+        "context": "maps",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+        "anchor": "document tracker",
+        "context": "maps",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/adequate-resources-small-dealer",
+        "anchor": "the evidence of adequate resources for the forecast",
+        "context": "timing",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA application process",
+        "context": "timing",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/change-control/submit-notification",
+        "anchor": "FCA change in control notification process",
+        "context": "timing",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/buying-an-authorised-dealership",
+        "anchor": "dealer acquisition guide",
+        "context": "timing",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/family-dealership-succession-and-permission",
+        "anchor": "family handover guide",
+        "context": "timing",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009 application service",
+        "context": "timing",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://009compliance.com/articles/criminal-record-checks-dealer-application",
+        "anchor": "check the specific controller and individual-role evidence",
+        "context": "timing",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "Identify the forms and evidence needed",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/buying-an-authorised-dealership",
+        "anchor": "When acquiring control needs approval",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/family-dealership-succession-and-permission",
+        "anchor": "Check family share transfers and management changes",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Does avoiding a director appointment keep a shareholder off the FCA application?",
+        "No. Ownership, voting power, indirect control and influence are separate from being a director. Answer the relevant application questions and complete any required controller forms."
+      ],
+      [
+        "Is every person lending money to the dealership a controller?",
+        "No. Check their actual rights and influence, and still explain the loan wherever the application asks about funding and financial resources."
+      ],
+      [
+        "Should we list an investor who has not yet completed the deal?",
+        "Describe the current and proposed positions accurately where relevant. Distinguish completed holdings or funding from conditional commitments and report material changes during assessment."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 9
+        },
+        "total": 9,
+        "per1000": 8.34
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 2
+        },
+        "total": 2,
+        "per1000": 1.85
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Silent partner or investor in the dealership: do they need to be named on our FCA application": 1
+        },
+        "total": 1,
+        "per1000": 0.93
+      },
+      "controller": {
+        "matches": {
+          "controller": 8,
+          "controllers": 4
+        },
+        "total": 12,
+        "per1000": 11.12
+      },
+      "investor": {
+        "matches": {
+          "investor": 12,
+          "investors": 0
+        },
+        "total": 12,
+        "per1000": 11.12
+      },
+      "voting power": {
+        "matches": {
+          "voting power": 2
+        },
+        "total": 2,
+        "per1000": 1.85
+      },
+      "influence": {
+        "matches": {
+          "influence": 8
+        },
+        "total": 8,
+        "per1000": 7.41
+      }
+    },
+    "metrics": {
+      "words": 1079,
+      "bodyLinks": 13,
+      "uniqueDestinations": 13,
+      "ownedPracticalHelp": 2,
+      "otherOwned": 5,
+      "external": 6,
+      "relatedGuidesArticles": 5,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 6,
+        "009compliance.com": 7
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "controller",
+      "primary": 12,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Silent partner or investor in the dealership: do they need to be named on our FCA application?",
+    "breadcrumbGroup": "/articles#authorisation"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/adequate-resources-small-dealer",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/adequate-resources-small-dealer",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/buying-an-authorised-dealership",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/buying-an-authorised-dealership",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/criminal-record-checks-dealer-application",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/criminal-record-checks-dealer-application",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/family-dealership-succession-and-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/family-dealership-succession-and-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "status": 200,
+      "finalURL": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/apply",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/apply",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/change-control/control-thresholds-bands",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/change-control/control-thresholds-bands",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/change-control/submit-notification",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/change-control/submit-notification",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/finalised-guidance/fg24-5.pdf",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/finalised-guidance/fg24-5.pdf",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/forms/limited-consumer-credit-firm-notes.pdf",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/forms/limited-consumer-credit-firm-notes.pdf",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "stableID": "A122",
+  "captured": "2026-11-25T18:43:14.581621+00:00",
+  "route": "/articles/ccr009-commission-clawbacks-revenue",
+  "sourceSha256": "8834377060488230f8dcc864b4e26123f34394b3dd2dca6b468d9798d6134ddf",
+  "renderedSha256": "b8da050b50e8f330cf692684fea4ad735f9b21953884f07bfa1b78f2cf05869d",
+  "visibleText": "H1 Commission received, paid out or clawed back: getting CCR009 revenue right\n\nP For CCR009, separate commission earned, other credit-broking income and commission or merchant fees paid. A net bank deposit can contain all three. Match each clawback to its original transaction and period, then apply the definition of the specific field before deciding the reportable figure.\n\nH2 Which revenue question is on screen?\n\nP In section 1.6.1 of the FCA’s CCR009 workbook, fields 126AA–FA concern total credit broking revenue. The related fields distinguish commission earned, fees from individuals and other revenue as subtotals. Fields 126AE–FE separately ask about commission or merchant fees paid to credit brokers, lenders, owners or vendors for the firm’s credit broking activities. Revenue components already included in a total should not be counted again when reconciling it.\n\nP A later set of questions is organised by how the dealership is remunerated. Section 1.8 uses 159A to identify arrangements and 160A–W for the firm’s own revenue by channel, such as a flat fee for an introduction, payment on a successful agreement or a percentage of transaction value. Principal reporting for an appointed representative has separate lines. Compare the Handbook’s prescribed CCR009 data item with the actual screen. A question framed around who paid is not identical to one framed around what generated the payment.\n\nP The General tab’s 402A–C concerns revenue from the firm's own regulated credit activities. A customer can pay for a vehicle while a finance partner pays a separate introduction commission. The cash price of the vehicle does not become broking revenue because the lender settled it. Use the CCR009 versus CCR007 guide before transferring an accounts figure or a fee-tariff proxy between two returns.\n\nH2 Reconstruct a net payment before assigning its components\n\nP Take a statement and match it to the bank ledger using the actual payer and payment reference. Extract each originating agreement, gross commission, adjustment, customer fee if relevant, merchant charge and remittance date. Keep evidence for the description and the original transaction when the line is negative. A partner may label both an adjustment to remuneration and a separate fee as a “deduction”.\n\nP In this illustrative example, a broker confirms £500 of commission for a current proposal and deducts a £75 reversal on an earlier deal; the dealer receives £425. The bank proves that £425 arrived. The statement establishes a new £500 commission and a distinct £75 adjustment. Neither treating £425 alone as every revenue answer nor entering £75 automatically as a merchant fee is justified. Check which field, underlying period and contractual treatment apply. If another £20 was a separately invoiced introduction charge paid to a qualifying broker, document that fact separately too.\n\nP If a previous reporting period is involved, keep its filed return, the dated adjustment and the partner’s explanation. A later withdrawal, a correction to an original error and a genuine current-period expense are different events. The published field descriptions do not supply a universal sign-and-period rule for every contractual clawback. Where they do not settle the case, seek an explanation from the partner and guidance on the reporting treatment from the FCA; record the basis used. Never create a negative commission line simply to make the form agree with one bank credit.\n\nH2 A ledger the second reader can follow\n\nP Use one row per component rather than one per monthly payment. The source report checklist identifies the partner statements, proposal exports and bank detail that support this. Keep a small reconciliation for each lender or broker, with unclear items flagged instead of hidden in a rounding difference.\n\nCAPTION MINIMUM WORKING COLUMNS FOR A MIXED REMITTANCE\n\nTH Column\n\nTH Why it helps\n\nTH Firm, partner and payer\n\nTD Separate dealer legal entities and distinguish the broker paying the dealer from the underlying lender.\n\nTH Original agreement and event\n\nTD Links a clawback or adjustment to the original introduction and its reporting period.\n\nTH Gross income and reason\n\nTD Explains what the partner paid for, including separate commission, customer fees or other income where relevant.\n\nTH Outgoing payment or reversal\n\nTD Preserves the distinction between a charge paid for broking activity and a cancellation of earlier remuneration.\n\nTH Settled bank amount and date\n\nTD Allows several statement lines to reconcile to a single credit or debit.\n\nTH CCR009 field and sign-off\n\nTD Shows which question uses the line, who resolved exceptions and which source confirms the treatment.\n\nH2 What if two totals disagree?\n\nP First compare like dates and legal persons. A lender report may record the contract date while your bank report records payment days later. A broker statement may cover a different number of sites. Ask whether the finance partner’s export includes VAT, adjustments carried forward or rows already included on another report. A difference has to be explained even if it is small.\n\nP Next test one paid deal and one clawback end to end. Trace the source through the internal worksheet, category subtotal and amount entered on the actual return. For a missing partner statement, the dealership recovery guide explains how to request substitute evidence and avoid counting a broker-paid deal twice. If the uncertainty is about the agreement, use the dealer agreement checklist to find the terms governing payment and recovery.\n\nP Before submitting, save the source file, calculations, questions raised and answers received. Use the CCR009 preparer and reviewer comparison to decide who can assemble the evidence and who will approve it. 009’s administrative return assistance can help reconcile records, while the dealership remains responsible for the completed return.\n\nH2 Frequently asked questions\n\nH3 Is every clawback commission paid to the lender?\n\nP No. A reversal of previously credited remuneration may be different from a commission or merchant fee paid for broking. Identify the adjustment and check the relevant CCR009 field.\n\nH3 Can we enter total bank credits as CCR009 commission earned?\n\nP Only if the underlying records establish that the total matches the specific field. Mixed settlements, vehicle proceeds, timing differences and adjustments need to be separated.\n\nH3 Should the finance commission and the whole vehicle sale both be included as credit broking revenue?\n\nP No. Separate the vehicle sale from remuneration for the regulated broking activity, using the applicable FCA revenue definition.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 73,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Commission received, paid out or clawed back: getting CCR009 revenue right"
+    ],
+    "opening": "For CCR009, separate commission earned, other credit-broking income and commission or merchant fees paid. A net bank deposit can contain all three. Match each clawback to its original transaction and period, then apply the definition of the specific field before deciding the reportable figure.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "CCR009 commission, merchant fees and clawbacks",
+    "description": "Reconcile earned commission, fees paid, reversals and bank receipts for CCR009, using the definition of each revenue field and an example dealer settlement.",
+    "canonical": [
+      "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+        "anchor": "FCA’s CCR009 workbook",
+        "context": "field",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s152",
+        "anchor": "Handbook’s prescribed CCR009 data item",
+        "context": "field",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-vs-ccr007",
+        "anchor": "CCR009 versus CCR007 guide",
+        "context": "field",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "source report checklist",
+        "context": "file",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+        "anchor": "dealership recovery guide",
+        "context": "review",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+        "anchor": "dealer agreement checklist",
+        "context": "review",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-accountant-specialist-or-in-house",
+        "anchor": "CCR009 preparer and reviewer comparison",
+        "context": "review",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+        "anchor": "009’s administrative return assistance",
+        "context": "review",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "Identify the finance and bank reports required",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+        "anchor": "Rebuild missing lender-by-lender figures",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/ccr009-vs-ccr007",
+        "anchor": "Compare CCR009 and CCR007 income questions",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Is every clawback commission paid to the lender?",
+        "No. A reversal of previously credited remuneration may be different from a commission or merchant fee paid for broking. Identify the adjustment and check the relevant CCR009 field."
+      ],
+      [
+        "Can we enter total bank credits as CCR009 commission earned?",
+        "Only if the underlying records establish that the total matches the specific field. Mixed settlements, vehicle proceeds, timing differences and adjustments need to be separated."
+      ],
+      [
+        "Should the finance commission and the whole vehicle sale both be included as credit broking revenue?",
+        "No. Separate the vehicle sale from remuneration for the regulated broking activity, using the applicable FCA revenue definition."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 3
+        },
+        "total": 3,
+        "per1000": 2.98
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 9
+        },
+        "total": 9,
+        "per1000": 8.95
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Commission received, paid out or clawed back: getting CCR009 revenue right": 1
+        },
+        "total": 1,
+        "per1000": 0.99
+      },
+      "commission": {
+        "matches": {
+          "commission": 15
+        },
+        "total": 15,
+        "per1000": 14.91
+      },
+      "commissions": {
+        "matches": {
+          "commissions": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "clawback": {
+        "matches": {
+          "clawback": 5
+        },
+        "total": 5,
+        "per1000": 4.97
+      },
+      "clawbacks": {
+        "matches": {
+          "clawbacks": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "revenue": {
+        "matches": {
+          "revenue": 11
+        },
+        "total": 11,
+        "per1000": 10.93
+      }
+    },
+    "metrics": {
+      "words": 1006,
+      "bodyLinks": 8,
+      "uniqueDestinations": 8,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 5,
+      "external": 2,
+      "relatedGuidesArticles": 5,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 1,
+        "handbook.fca.org.uk": 1,
+        "009compliance.com": 6
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "commission",
+      "primary": 15,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Commission received, paid out or clawed back: getting CCR009 revenue right",
+    "breadcrumbGroup": "/articles#reporting"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/ccr009-accountant-specialist-or-in-house",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-accountant-specialist-or-in-house",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-vs-ccr007",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-vs-ccr007",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup16/sup16s152",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup16/sup16s152",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

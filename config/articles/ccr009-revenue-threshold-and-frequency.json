@@ -1,0 +1,100 @@
+{
+  "group": "reporting",
+  "title": "Approaching £5 million credit-related revenue: preparing for twice-yearly CCR009",
+  "metaTitle": "Approaching £5m: when does CCR009 move to twice a year?",
+  "description": "Check the FCA Handbook, first-period rules and the exact £5m boundary. Prepare both the January–June report and full calendar-year return if required.",
+  "opening": "Under the ongoing CCR009 Handbook rule, a firm above £5 million annual revenue from credit-related regulated activities files twice: January to June and then January to December. At exactly £5 million the continuing rule puts the firm in the annual band, but the FCA overview and certain first-period wording differ. Check the assigned schedule and seek written FCA confirmation at that boundary.",
+  "sections": [
+    {
+      "id": "threshold",
+      "title": "Which revenue belongs in the threshold check?",
+      "paragraphs": [
+        "Use the specific measure, annual revenue from credit-related regulated activities, for the reporting firm. Start with [SUP 16.12.29CR, Note 12](https://handbook.fca.org.uk/handbook/sup16/sup16s41) and reconcile the revenue sources that apply to its business. The price of vehicles sold, value of finance advanced to customers, number of proposals and size of the wider group’s turnover do not establish this measure. If the firm has credit activities beyond ordinary dealer broking, do not assume that the one line conveniently labelled “dealer commission” is its complete annual credit-related regulated revenue.",
+        "Identify the legal entity, [permissions, period, revenue streams and source records](/what-information-is-needed-for-ccr009#guide-section-1). Keep the rationale for including or excluding each amount, including fees, partner payments and adjustments as appropriate. The [CCR009 revenue split guide](/articles/ccr009-splitting-dealership-revenue) and [commission and adjustment guide](/articles/ccr009-commission-clawbacks-revenue) explain how to separate credit income from vehicle-sale proceeds. Where a group or principal structure matters, start with the [group reporting decision](/articles/ccr009-for-dealer-groups) and [appointed representative fields](/articles/ccr009-appointed-representative-or-principal). Seek FCA clarification if the measure or reporting basis remains unclear.",
+        "Create a monthly bridge that management can use before the June cut-off. Record actual source values and the year-end forecast in separate columns. A projection can show that the data must be ready earlier, but a forecast cannot prove that the regulatory threshold has been crossed or change the firm’s assigned schedule. Preserve the unrounded underlying figure. A dashboard rounded to “£5.0m” can hide a legally relevant difference either side of the boundary."
+      ]
+    },
+    {
+      "id": "periods",
+      "title": "What do the ongoing and first-period rules actually say?",
+      "paragraphs": [
+        "For an established relevant ancillary credit firm, [Note 12(c)–(e)](https://handbook.fca.org.uk/handbook/sup16/sup16s41) puts annual revenue of £5 million or less in the annual category and more than £5 million in the twice-yearly category. Twice-yearly means a six-month period from 1 January to 30 June, followed by a full annual period from 1 January to 31 December. The December return includes the first six months again. It is not a separate July-to-December return.",
+        "The [public FCA overview](https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009) uses “£5m or more” for larger firms. If the exact underlying figure is £5 million, explain to the FCA which firm, period and revenue measure are involved, quote the discrepancy and ask how the schedule should be applied. The ongoing Handbook wording is specific. Do not infer that a rounded number settles the issue or independently remove a scheduled item while seeking clarification.",
+        "For a firm first becoming relevant on or after 1 January 2026 between January and June, Note 12(g) includes £5 million or more in the first half-year branch and (h) includes £5 million or less in the first full-year branch. Both descriptions therefore include exactly £5 million. A firm first becoming relevant between July and December has the first annual calendar period under (i). The original pre-2026 cohort had a special first period for 2025 under (f). Preserve the actual dates and which branch applies before relying on a generic “large firm” description. The [part-year authorisation and annualisation example](/articles/first-ccr009-part-year-annualisation) explains why those period dates do not authorise a blanket multiplier."
+      ],
+      "table": {
+        "caption": "First identify the firm and the applicable period",
+        "columns": [
+          "Situation",
+          "Handbook wording and practical implication"
+        ],
+        "rows": [
+          [
+            "Established; underlying revenue below £5m",
+            "Annual January–December return"
+          ],
+          [
+            "Established; above £5m",
+            "January–June plus January–December annual return"
+          ],
+          [
+            "Established; exactly £5m",
+            "Ongoing annual rule includes equality; public summary differs. [Check schedule](/when-is-ccr009-due#guide-section-2) and obtain confirmation."
+          ],
+          [
+            "Newly relevant in January–June from 2026; exactly £5m",
+            "First-period paragraphs (g) and (h) both include equality. Ask the FCA which item applies."
+          ],
+          [
+            "Newly relevant in July–December from 2026",
+            "[First reporting period](/articles/first-ccr009-part-year-annualisation#first) is the annual calendar period under (i)."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prepare",
+      "title": "How do you prepare both returns without double counting?",
+      "paragraphs": [
+        "Retain one underlying event and revenue ledger with stable references and dates. Generate two different report-period selections: first January through June, then January through December. Label the mid-year extract, formulas, exceptions and filed version. For the annual return, rerun the full calendar-year population and reconcile it to first-half and second-half source records. The [monthly records comparison](/articles/ccr009-monthly-or-year-end-records) and [calendar-year accounts bridge](/articles/reconciling-ccr009-with-statutory-accounts) show how to avoid a rushed cut-off. If the second reporting window changes the staffing needed, [check the finance records 009 can help organise throughout the year](/ccr009-return-assistance-motor-dealers#mi-title) before commissioning a second annual pack.",
+        "Suppose the business has checked annual credit-related [regulated revenue](/articles/ccr009-splitting-dealership-revenue#bridge) of £5.2 million for the applicable assessment and has both submissions on its schedule. Its [qualifying motor-credit introductions](/articles/ccr009-introductions-declines-multiple-lenders#unit) are 380 in January–June and 420 in July–December in this illustration. If events are distinct and the same field definition applies, the June figure is 380 and the full-year figure is 800. The December answer is neither 420 nor 1,180: adding an already cumulative annual total to June counts the first half twice. For fields that count people, rates, proportions or point-in-time facts, apply their own definition rather than summing two counts. Use a [month-by-month bridge](/articles/reconciling-ccr009-with-statutory-accounts#calendar) to show how the first half-year fits into the annual total.",
+        "Plan for adjustments identified after June. If a genuine correction shows that an earlier submitted figure may have been inaccurate, use the [CCR009 correction workflow](/articles/correcting-a-submitted-ccr009) and distinguish a historic error from a subsequent event. Do not silently overwrite the saved June working paper so that the annual answer appears to agree. Record the cause, affected field, which version was filed and what the FCA was told. If you are changing how often records are collected, [compare monthly and periodic preparation](/articles/ccr009-monthly-or-year-end-records#choice) before giving staff a second set of deadlines.",
+        "The [FCA guidance on submitting CCR009](https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009) says there are 40 business days when the reporting window opens. Review the actual dates in [My FCA or RegData](https://www.fca.org.uk/firms/regdata), the appointed submitter and the person available to approve both packs. If an expected item is absent or a second one appears unexpectedly, contact the [FCA](https://www.fca.org.uk/contact) with the facts and continue preparing for the earliest possible date. [009’s reporting assistance](/ccr009-return-assistance-motor-dealers) can help organise the underlying evidence and schedule within an agreed scope."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is the second CCR009 only for July to December?",
+      "answer": "No. Under the twice-yearly rule, it covers the full period from 1 January to 31 December, following the January-to-June submission."
+    },
+    {
+      "question": "Does £5 million of vehicle sales put a dealer into twice-yearly reporting?",
+      "answer": "No. The relevant comparison is annual revenue from credit-related regulated activities. Reconcile that measure for the correct firm rather than using vehicle turnover or value financed."
+    },
+    {
+      "question": "What should we do at exactly £5 million?",
+      "answer": "Check the firm’s actual schedule and obtain written FCA clarification, especially for a first period. The ongoing rule includes equality in the annual band, the overview differs and certain first-period branches both include it."
+    },
+    {
+      "question": "Can we simply copy our June figures and add six months?",
+      "answer": "Only additive fields on the same definition can be built up that way after reconciliation. Recalculate full-year populations, unique individuals and other field-specific measures on their proper basis."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/when-is-ccr009-due",
+      "label": "Check calendar periods and filing deadlines"
+    },
+    {
+      "href": "/articles/reconciling-ccr009-with-statutory-accounts",
+      "label": "Reconcile calendar-year and accounts periods"
+    },
+    {
+      "href": "/articles/correcting-a-submitted-ccr009",
+      "label": "Correct a submitted figure where necessary"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

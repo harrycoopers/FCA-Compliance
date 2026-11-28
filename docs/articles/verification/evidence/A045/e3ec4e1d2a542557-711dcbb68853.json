@@ -1,0 +1,455 @@
+{
+  "stableID": "A045",
+  "captured": "2026-11-25T19:26:38.034134+00:00",
+  "route": "/articles/dealer-fca-connect-access-and-submission",
+  "sourceSha256": "e3ec4e1d2a5425571b79d3443ef7ba52d5fda4274607cc03e03327cfb2012521",
+  "renderedSha256": "711dcbb68853bda09ae09ae0da0bda73343333e6cc4e162430f88a833680f485",
+  "visibleText": "H1 Stuck on FCA Connect: who can set up and submit the application for our dealership?\n\nP A new dealership applying for authorisation uses Standard Connect. An existing authorised firm normally uses Firm Specific Connect for a change to its own permissions, with access managed by its Principal User or user administrator. Someone may help prepare the application, but the correct user needs submission rights and the applicant remains responsible for its declarations.\n\nH2 Choose the correct registration route before asking for access\n\nP The FCA’s Connect registration page distinguishes Standard Connect, used for new authorisation and other non-firm-specific applications, from Firm Specific Connect for applications and notifications relating to an already authorised or registered firm. Select the route for the legal person and the job. A dealer applying for its first authorisation should not try to register as Principal User of a firm that does not yet have that authorisation.\n\nP An authorised company wanting to add another activity should start with its existing account and the variation of permission route. Firm-specific Principal User registration has its own identification requirements, including an eligible controlled or senior management function. The FCA says a firm can have only one Connect Principal User. Establish who that is before trying to create another one. Ask the user administrator to check the named user and application-specific permissions.\n\nP A new company formed by a previously authorised sole trader is a different case. The old firm reference number or the ability to open a saved form does not make the new company the existing authorised person. Read the legal entity change example and confirm the intended route before transferring answers. During a group restructure, cross-check the entity map against the application’s legal name and company number.\n\nH2 Separate typing answers from submitting a declaration\n\nP Make a simple list of four roles: who gathers the facts, who enters them, who checks them for the applicant, and who can submit the relevant form. One person can hold several roles but should understand each. For firm-specific work a user may be able to see or edit a draft without having the Submitter permission for that application. The FCA Connect questions page describes the permission and the Ready for Submission step.\n\nP An accountant or administrator can collate invoices, projections, organisation charts and documents. If an external adviser is helping with the form, agree the actual permitted access route, identity of the submitting user and applicant sign-off before entering information. Never share a password or one-time security code to make a colleague or adviser appear to be you. The FCA’s application guidance says the regulator expects to deal directly with the applicant in correspondence and meetings, even when an adviser helps prepare.\n\nP The right person at the applicant firm should actually read the declarations and final documents, sign where required and be able to explain the answers. For an individual senior management application, check the SMF form process and signatures separately. Someone with portal access cannot make a statement of fact on behalf of an individual by guessing their employment history or disclosures. The administrative help scope is useful when splitting work with an external provider.\n\nH2 Find the precise reason Submit is missing\n\nP Open the correct application and check the applicant name, application type, status and related forms. On the FCA’s Connect troubleshooting page, completion of all sections and related applications precedes Ready for Submission, which makes Submit appear. For the relevant application, the user must also have Submitter rights. Review each section and related application instead of starting an identical draft from scratch.\n\nP If all visible sections seem complete, check the relationship between the firm form and any individuals or controllers. Look for a section requiring confirmation after an earlier answer changed. Keep a screenshot of the error and the application reference, with personal details masked when seeking ordinary technical help. The form’s own question guidance can clarify which information it expects. Use official Connect help for a system or account fault.\n\nP If the former Principal User has left, do not keep using their credentials. Identify the appropriate incoming firm representative and follow the FCA’s process for managing or recovering access. Connect and RegData are different systems and a reporting login does not prove you can submit a Connect variation. A director who is also replacing a regulatory senior manager should handle the SMF29 change separately.\n\nCAPTION FIND THE OWNER OF THE NEXT ACTION\n\nTH Symptom\n\nTH First check\n\nTH New applicant cannot identify an existing FRN\n\nTD Check Standard Connect and the legal applicant.\n\nTH A listed firm is missing\n\nTD Check firm-specific association, the authorised entity and the user administrator.\n\nTH All pages can be read but Submit is absent\n\nTD Check sections, related forms, Ready for Submission and Submitter rights.\n\nTH A mistake is spotted after submission\n\nTD Keep the receipt and follow the FCA’s contact instructions.\n\nH2 Keep a copy and get correspondence to the applicant\n\nP Before submitting, reconcile the final answers with the application documents and evidence tracker. Set up a monitored contact address, ensure a responsible person can receive case correspondence and make a plan for holidays. If a consultant helped, arrange delivery of the final application and source files to the dealer’s own secure records. Identify any linked application fees through the official process rather than following an unsolicited payment link.\n\nP Save a complete copy of what was submitted, its application reference and acknowledgement. The FCA Connect questions page directs firms spotting a post-submission error to reply to the receipt or contact the FCA. Give the specific question and accurate correction. If the FCA later identifies an omission, use the incomplete application response guide to handle it under the existing reference.\n\nP 009’s dealer application assistance provides administrative and clerical help. Decide who is doing each task in writing. The FCA assesses the firm’s application and the dealership needs access to its own answers and correspondence throughout.\n\nH2 Frequently asked questions\n\nH3 Do we need a firm reference number to start a first authorisation application?\n\nP Use the Standard Connect route for a genuinely new authorisation application. Firm-specific registration requirements relate to an already authorised or registered firm.\n\nH3 Can a user who can edit the form always submit it?\n\nP No. The relevant form and linked sections must be ready and the user must have the appropriate submission permission.\n\nH3 Should our consultant use the director’s login?\n\nP No. Use permitted named access and agree who prepares, reviews and submits. The applicant must understand and sign off its own information.\n\nH3 What if we spot a mistake just after submission?\n\nP Use the FCA’s process to reply to the application receipt or contact the FCA. Identify the reference, error and corrected answer and save a copy.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 109,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Stuck on FCA Connect: who can set up and submit the application for our dealership?"
+    ],
+    "opening": "A new dealership applying for authorisation uses Standard Connect. An existing authorised firm normally uses Firm Specific Connect for a change to its own permissions, with access managed by its Principal User or user administrator. Someone may help prepare the application, but the correct user needs submission rights and the applicant remains responsible for its declarations.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Who can set up and submit a dealer FCA Connect application?",
+    "description": "Choose the correct Connect route, distinguish preparing from submitting, troubleshoot missing access and keep the dealership in control of its application.",
+    "canonical": [
+      "https://009compliance.com/articles/dealer-fca-connect-access-and-submission"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/connect/registration",
+        "anchor": "FCA’s Connect registration page",
+        "context": "account",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-variation-of-permission",
+        "anchor": "variation of permission route",
+        "context": "account",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/sole-trader-to-company-fca-permission",
+        "anchor": "legal entity change example",
+        "context": "account",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+        "anchor": "entity map",
+        "context": "account",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/connect/help/connect-questions",
+        "anchor": "FCA Connect questions page",
+        "context": "permissions",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA’s application guidance",
+        "context": "permissions",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/senior-management-functions/how-apply",
+        "anchor": "SMF form process",
+        "context": "permissions",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/scope-of-dealer-application-help",
+        "anchor": "administrative help scope",
+        "context": "permissions",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/connect/help/connect-questions",
+        "anchor": "Connect troubleshooting page",
+        "context": "stuck",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/connect/help",
+        "anchor": "official Connect help",
+        "context": "stuck",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/replace-smf29-at-a-dealership",
+        "anchor": "the SMF29 change",
+        "context": "stuck",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "application documents",
+        "context": "receipt",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+        "anchor": "evidence tracker",
+        "context": "receipt",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/connect/help/connect-questions",
+        "anchor": "FCA Connect questions page",
+        "context": "receipt",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/incomplete-fca-dealer-application",
+        "anchor": "incomplete application response guide",
+        "context": "receipt",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009’s dealer application assistance",
+        "context": "receipt",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/articles/dealer-variation-of-permission",
+        "anchor": "Choose the correct application for an existing firm",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "Check the evidence accompanying the form",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/scope-of-dealer-application-help",
+        "anchor": "Agree what an administrator will do",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Do we need a firm reference number to start a first authorisation application?",
+        "Use the Standard Connect route for a genuinely new authorisation application. Firm-specific registration requirements relate to an already authorised or registered firm."
+      ],
+      [
+        "Can a user who can edit the form always submit it?",
+        "No. The relevant form and linked sections must be ready and the user must have the appropriate submission permission."
+      ],
+      [
+        "Should our consultant use the director’s login?",
+        "No. Use permitted named access and agree who prepares, reviews and submits. The applicant must understand and sign off its own information."
+      ],
+      [
+        "What if we spot a mistake just after submission?",
+        "Use the FCA’s process to reply to the application receipt or contact the FCA. Identify the reference, error and corrected answer and save a copy."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 14
+        },
+        "total": 14,
+        "per1000": 12.77
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Stuck on FCA Connect: who can set up and submit the application for our dealership": 1
+        },
+        "total": 1,
+        "per1000": 0.91
+      },
+      "Connect": {
+        "matches": {
+          "Connect": 15
+        },
+        "total": 15,
+        "per1000": 13.69
+      },
+      "Principal User": {
+        "matches": {
+          "Principal User": 5
+        },
+        "total": 5,
+        "per1000": 4.56
+      },
+      "submit": {
+        "matches": {
+          "submit": 7
+        },
+        "total": 7,
+        "per1000": 6.39
+      },
+      "applicant": {
+        "matches": {
+          "applicant": 10
+        },
+        "total": 10,
+        "per1000": 9.12
+      }
+    },
+    "metrics": {
+      "words": 1096,
+      "bodyLinks": 16,
+      "uniqueDestinations": 14,
+      "ownedPracticalHelp": 2,
+      "otherOwned": 7,
+      "external": 7,
+      "relatedGuidesArticles": 7,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 7,
+        "009compliance.com": 9
+      },
+      "faqs": 4,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "Connect",
+      "primary": 15,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Stuck on FCA Connect: who can set up and submit the application for our dealership?",
+    "breadcrumbGroup": "/articles#authorisation"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/dealer-variation-of-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-variation-of-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/incomplete-fca-dealer-application",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/incomplete-fca-dealer-application",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/replace-smf29-at-a-dealership",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/replace-smf29-at-a-dealership",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/scope-of-dealer-application-help",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/scope-of-dealer-application-help",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/sole-trader-to-company-fca-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/sole-trader-to-company-fca-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "status": 200,
+      "finalURL": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/apply",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/apply",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/connect/help",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/connect/help",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/connect/help/connect-questions",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/connect/help/connect-questions",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/connect/registration",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/connect/registration",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/senior-management-functions/how-apply",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/senior-management-functions/how-apply",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

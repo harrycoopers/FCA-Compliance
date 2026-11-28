@@ -86,3 +86,7 @@
 .nine-site .auth-support-refresh .as-finance-invite a{display:flex;justify-content:space-between;align-items:center;gap:16px;color:#a6efdb;font-size:14px;font-weight:750;text-decoration:none;padding:12px 0;border-top:1px solid #8ed8d233}
 .as-finance-invite a span{transition:transform .2s}.as-finance-invite a:hover span{transform:translate(3px,-3px)}.as-finance-invite a:focus-visible{outline:3px solid #a8d5f5;outline-offset:4px}
 .nine-site .auth-support-refresh .as-finance-invite small{display:block;color:#b8cfe2;font-size:11px;line-height:1.65;margin-top:7px}
+
+@media (max-width: 359px) {
+  #auth-title { font-size: 35px; }
+}

@@ -1,0 +1,2174 @@
+{
+  "baseline": "../coverage/user-preview-final.json",
+  "reviewer": "Independent verification agent",
+  "ledger": "../review-ledger.json",
+  "changed": [
+    {
+      "page": "A002",
+      "route": "/articles/dealer-fca-application-consultant-costs",
+      "previous": "evidence/A002/0d77803a7a75265b-519cf0094376.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A002/63ded71ed98ec627-c26e89d8f774.json",
+          "reviewTime": "2026-11-25T20:53:52.229965+00:00",
+          "layoutEvidence": "layout/A002/63ded71ed98ec627-c26e89d8f774-439e0c8af262.json",
+          "dealerRead": "The post-filing quote now covers who writes and approves a case-officer response. Legal interpretation versus a bounded review is a genuine distinction when comparing prices.",
+          "sources": "The two named provider packages remain attributed to their specific pricing pages. The new advice asks for supplier confirmation and avoids predicting approval.",
+          "commercial": "009 and official fees are distinguished. No added brand, price or regulator timeline in opening or FAQ.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A003",
+      "route": "/articles/fca-application-diy-or-paid-help",
+      "previous": "evidence/A003/dbd8ea7ebc5e1f1f-45c18f3c1a0e.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A003/b102ffd8e27af592-db082266833b.json",
+          "reviewTime": "2026-11-25T20:49:47.900024+00:00",
+          "layoutEvidence": "layout/A003/b102ffd8e27af592-db082266833b-cdc0dace9d03.json",
+          "dealerRead": "The DIY-versus-help opening still names the dividing factor. The Connect signatory, non-owned sourcing and supplier deliverables links answer different decisions at the point they arise.",
+          "sources": "The current FCA application sources still support the applicant being responsible; choosing who will use Connect is practical coordination. All three new destinations and their distinct decisions checked.",
+          "commercial": "Administrative preparation remains distinct from making the decision. The body contains one natural publisher-name mention.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A004",
+      "route": "/articles/fca-authorisation-low-volume-dealer",
+      "previous": "evidence/A004/3472a40390339e4e-dfd87e9582fe.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A004/24e10536e979259d-9f033fc4f663.json",
+          "reviewTime": "2026-11-25T20:51:37.750332+00:00",
+          "layoutEvidence": "layout/A004/24e10536e979259d-9f033fc4f663-33bb13d2b890.json",
+          "dealerRead": "Eight completed agreements at £75 produce £600; the £900 assumed cost leaves £300. The first-deal, low-volume onboarding and appointment routes are relevant to the go/no-go decision.",
+          "sources": "No source figures are implied by this hypothetical. Checked the low-volume destination distinguishes partner-specific admission from the regulator’s decision.",
+          "commercial": "Zero body name mentions. The first-year cost example identifies hypothetical input assumptions.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A005",
+      "route": "/articles/scope-of-dealer-application-help",
+      "previous": "evidence/A005/60a1c6045a8fbf40-69bcb48cb7e2.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A005/d24bc56b836f1605-bb4b8a8b7a77.json",
+          "reviewTime": "2026-11-25T20:53:52.244488+00:00",
+          "layoutEvidence": "layout/A005/d24bc56b836f1605-bb4b8a8b7a77-04b911b18286.json",
+          "dealerRead": "A handover including the source spreadsheet, old assumption and approver distinguishes document assembly from attending meetings. The buyer still has the ten concrete pre-signing questions mapped to A007.",
+          "sources": "The case-officer destination describes actual assessment and a preparation example. Quoted deliverables remain contingent on each published package or agreement.",
+          "commercial": "The dealer retains sign-off. Administrative outputs and paid extras are described as contractual choices.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A006",
+      "route": "/articles/compare-payment-models-fca-setup",
+      "previous": "evidence/A006/3bf8d18898c59ada-8b1365882736.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A006/b41bbce5e02c4ed3-d3de23ced558.json",
+          "reviewTime": "2026-11-25T20:51:37.762840+00:00",
+          "layoutEvidence": "layout/A006/b41bbce5e02c4ed3-d3de23ced558-e92bc6a68e1b.json",
+          "dealerRead": "The two options both total £720 before extras; monthly scope, revision cut-off, tax and export differ. Buyers get the fee, appointment and network-exit checks where they need them.",
+          "sources": "Both figures are explicitly fictional supplier quotes, separate from official FCA charges. Real comparison packages link to attributed sources.",
+          "commercial": "The administrative help link describes the actual service and makes no price claim. Zero body name mentions.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        },
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A006/07f71af96aa737e8-3b939c69a1f9.json",
+          "reviewTime": "2026-11-25T20:59:53.938692+00:00",
+          "layoutEvidence": "layout/A006/07f71af96aa737e8-3b939c69a1f9-5510c9e323f6.json",
+          "dealerRead": "The dealer can distinguish the cost of optional 009 administrative preparation from official fees. A separate broker introduction now explicitly needs its own onboarding terms.",
+          "sources": "The retained hypothetical £720 comparison is accurately scoped. The service landing pages keep the broker relationship and partner decision distinct.",
+          "commercial": "The body contains one full publisher name and one shorthand mention for the separate service, outside the opening and FAQ.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A008",
+      "route": "/articles/appointed-representative-or-direct-authorisation",
+      "previous": "evidence/A008/7254dd4744229fa5-a125b59c640d.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A008/a899488e8d810e73-c20683f4ee68.json",
+          "reviewTime": "2026-11-25T20:53:52.258533+00:00",
+          "layoutEvidence": "layout/A008/a899488e8d810e73-c20683f4ee68-f19eaaa636f8.json",
+          "dealerRead": "The comparison now follows both an IAR versus wider appointment and a month of records into the principal’s or directly authorised dealer’s reporting. These add decisions to the operational comparison.",
+          "sources": "FCA appointment scope and its flow diagrams distinguish a principal’s completion duties from data an AR supplies. Neither route suggests authority beyond the written scope.",
+          "commercial": "No guarantee of admission, panel eligibility or regulatory decision; no unnecessary body branding.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A009",
+      "route": "/articles/fca-compliance-software-or-support",
+      "previous": "evidence/A009/ceb29a6b22abc621-9236e6199442.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A009/3f0160c82eae1adf-bcf5b55d64c2.json",
+          "reviewTime": "2026-11-25T20:49:47.911035+00:00",
+          "layoutEvidence": "layout/A009/3f0160c82eae1adf-bcf5b55d64c2-e6a6dc58e7f5.json",
+          "dealerRead": "The illustrative handover discrepancy now tests an actual disclosure and migration specifies the export/history/access needed. The separate examples do not change the original software-versus-support answer.",
+          "sources": "Checked the disclosure destination’s current CONC 4.5 timing and the provider-handover destination’s evidence inventory. The demonstration is presented as an example.",
+          "commercial": "The deletion/exit questions apply to either provider and sell no product feature. One body mention.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A010",
+      "route": "/articles/choosing-fca-application-advisers",
+      "previous": "evidence/A010/6e4c9059ff044116-6b6d561c9d60.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A010/47fe984f10ebc66a-8a566665dc0e.json",
+          "reviewTime": "2026-11-25T20:53:52.272053+00:00",
+          "layoutEvidence": "layout/A010/47fe984f10ebc66a-8a566665dc0e-18322f18e09f.json",
+          "dealerRead": "An account-manager panel pack is distinguished from FCA application evidence. The assumed disputed historic indemnity demonstrates when the actual agreement and legal adviser matter. The linked lender-only question remains answered for A011.",
+          "sources": "The indemnity guide distinguishes contract/jurisdiction from the FCA’s modelling and the onboarding guide attributes individual lenders’ requirements.",
+          "commercial": "The article does not promise that either an account manager or 009 can give legal advice.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A012",
+      "route": "/articles/introducer-or-full-appointed-representative",
+      "previous": "evidence/A012/cede48a8b34b7249-f58b778d5a07.json",
+      "events": [
+        {
+          "verdict": "correction required",
+          "evidence": "evidence/A012/c742b4d5f20b5eec-87454378f9dd.json",
+          "reviewTime": "2026-11-25T20:53:52.286070+00:00",
+          "layoutEvidence": null,
+          "dealerRead": "The embedded form handover test is practical. The new dealer-to-broker illustration could conflate the receiving broker and the AR principal or imply responsibility transfers when a conversation begins.",
+          "sources": "SUP12 and FCA appointment guidance place responsibility for accepted activities on the principal irrespective of who physically takes the call.",
+          "commercial": "No new price terms. Distinguish commercial receipt from statutory responsibility.",
+          "findings": [
+            "A012, “dealer-to-broker conversation handover, noting the exact point at which the principal takes over”. Specify the receiving party and distinguish moving the conversation from changing responsibility."
+          ],
+          "recheck": "Returned for a narrower description of the handover."
+        },
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A012/82194748dc13be0a-a6808d436d31.json",
+          "reviewTime": "2026-11-25T20:55:22.723483+00:00",
+          "layoutEvidence": "layout/A012/82194748dc13be0a-a6808d436d31-79dd624f8bc0.json",
+          "dealerRead": "The worked handover now names the receiving broker as the party taking the conversation. It also prompts staff to explain that event to the customer.",
+          "sources": "Rechecked against the FCA guidance for principals and SUP12. The sample remains an operational handover with no transfer of accepted statutory responsibility.",
+          "commercial": "No suggestion that every receiving broker is the principal.",
+          "findings": [],
+          "recheck": "Reopened and checked amended wording, mobile/desktop and linked conversation and remote form guides."
+        }
+      ]
+    },
+    {
+      "page": "A013",
+      "route": "/articles/ending-an-appointed-representative-agreement",
+      "previous": "evidence/A013/05b165f4d9eeddce-e04895c2711e.json",
+      "events": [
+        {
+          "verdict": "correction required",
+          "evidence": "evidence/A013/7060369d624cae0d-fa1e1945125b.json",
+          "reviewTime": "2026-11-25T20:53:52.294583+00:00",
+          "layoutEvidence": null,
+          "dealerRead": "The case-by-case pipeline and file ownership tools fit the AR exit decision; “the new firm” after direct authorisation obscures whether the legal firm changes.",
+          "sources": "The FCA AR transition guidance refers to a different FRN for the move. The legal person can remain the same, and the article’s first-return destination correctly distinguishes earlier principal activity.",
+          "commercial": "No service promise was added. The proposed text should describe a change of permission without assuming incorporation.",
+          "findings": [
+            "A013, “when the new firm starts reporting” suggests the dealer must form a new legal person to move from AR to direct authorisation. Name the dealer starting to report under its own permission."
+          ],
+          "recheck": "Returned for correction before refreshing shared decision A014."
+        },
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A013/9c4c85a9d7d54f60-b53de2d8b9e1.json",
+          "reviewTime": "2026-11-25T20:55:22.740021+00:00",
+          "layoutEvidence": "layout/A013/9c4c85a9d7d54f60-b53de2d8b9e1-5d6e2ef1fa2d.json",
+          "dealerRead": "The same dealership can now be followed through the old pipeline and into reporting under its own permission. The route to A116 fits the change of responsibility and FRN.",
+          "sources": "The FCA transition and CCR009 principal guidance supports this without assuming a new legal company. The mapped no-gap question A014 retains its separate stop/start and lender-activation answer.",
+          "commercial": "The article does not promise continuity of authority or sale completion.",
+          "findings": [],
+          "recheck": "Confirmed replacement of the new-firm wording, checked the return article and rebound the mapped A014 decision."
+        }
+      ]
+    },
+    {
+      "page": "A015",
+      "route": "/articles/appointed-representative-during-fca-application",
+      "previous": "evidence/A015/67fa20e083d70d88-c4ef5b82d44c.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A015/a716fd652739dc38-1cb6cef1e904.json",
+          "reviewTime": "2026-11-25T20:53:52.302599+00:00",
+          "layoutEvidence": "layout/A015/a716fd652739dc38-1cb6cef1e904-fba11833dd86.json",
+          "dealerRead": "The new promotion-test link distinguishes rehearsing a draft from a live advert. After permission the first-finance-deal guide illustrates the separate partner activation still needed.",
+          "sources": "The linked section 19/21 analysis and FCA principal guidance support the distinction between an effective appointment, promotions and a pending direct application.",
+          "commercial": "Administrative assistance and FCA decision-making remain separate; partner acceptance remains conditional.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A016",
+      "route": "/articles/gap-insurance-appointment-and-credit-authorisation",
+      "previous": "evidence/A016/1a2007466929b373-e44825e77dfd.json",
+      "events": [
+        {
+          "verdict": "correction required",
+          "evidence": "evidence/A016/77d66caa2072df4c-13088a6ae8fc.json",
+          "reviewTime": "2026-11-25T20:51:37.774847+00:00",
+          "layoutEvidence": null,
+          "dealerRead": "The optional cover example identifies the policy record and insurance principal separately from credit; the link describing a move from limited to full permission takes the reader to the wrong starting arrangement.",
+          "sources": "FCA’s motor-dealer matrix still supports checking own credit permission and insurance appointment in combination. A017 instead starts with direct insurance authorisation and adding credit.",
+          "commercial": "No new provider eligibility claim. One body name mention.",
+          "findings": [
+            "A016, anchor “move from limited to full permission” goes to A017 (already directly authorised for insurance, adding credit). Point to the appropriate variation guidance, remove a duplicate, or explicitly introduce the different starting fact pattern."
+          ],
+          "recheck": "Returned to the implementation agent for a contextual destination correction."
+        },
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A016/db5f3354965084f5-8c772ae4c48f.json",
+          "reviewTime": "2026-11-25T20:53:03.939126+00:00",
+          "layoutEvidence": "layout/A016/db5f3354965084f5-8c772ae4c48f-ea1d200ee2d2.json",
+          "dealerRead": "Reopened the credit/GAP boundary and customer-record example. The misleading opposite-direction destination is gone and the operative paragraph still offers the correct variation route.",
+          "sources": "The FCA motor-dealer matrix and the variation evidence destination cover the distinction between limited-credit/insurance appointment and own additional regulated activities.",
+          "commercial": "Optional policy records are distinct from lender proposals; no insurer or broker commitment is asserted.",
+          "findings": [],
+          "recheck": "Confirmed A017 was removed and A042 remains beside preparing additional activities. Both viewport checks and all remaining target checks passed."
+        }
+      ]
+    },
+    {
+      "page": "A017",
+      "route": "/articles/credit-permission-after-insurance-authorisation",
+      "previous": "evidence/A017/a16cc52f5810c5ad-9bda2d9a3b92.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A017/440d2728dcce521f-10835c008032.json",
+          "reviewTime": "2026-11-25T20:53:52.315149+00:00",
+          "layoutEvidence": "layout/A017/440d2728dcce521f-10835c008032-9980bc49b7d8.json",
+          "dealerRead": "The named legal-entity exercise resolves the shared-brand example. Mapping old insurance and proposed credit before writing scripts helps present the specific variation to the regulator.",
+          "sources": "The direct-insurance premise is explicit and the FCA makes the combined directly authorised firm a full-permission firm; the links do not transpose the reverse arrangement.",
+          "commercial": "No insurance or lender appointment is implied by 009’s clerical service.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A018",
+      "route": "/articles/replace-smf29-at-a-dealership",
+      "previous": "evidence/A018/ba1600f2fbdb84df-af498a89214a.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A018/ed666d43a9b55b92-a4cf938d65f4.json",
+          "reviewTime": "2026-11-25T20:57:46.305922+00:00",
+          "layoutEvidence": "layout/A018/ed666d43a9b55b92-a4cf938d65f4-35e2acf35af8.json",
+          "dealerRead": "A retiring owner-manager now has separate tasks for role-specific criminal checks and the rights of incoming owners. The original relief limits and proposed approval remain visible.",
+          "sources": "The applicable SUP 10C cover provisions, identity of applicant and fit-and-proper checks are unchanged. Linked A051 distinguishes controller and SMF evidence.",
+          "commercial": "The administrative support sentence does not promise approval of the individual.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A019",
+      "route": "/articles/incorporate-before-dealer-fca-application",
+      "previous": "evidence/A019/c204a1ae7d096234-6a2d4382271d.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A019/531337c14a78a860-f6a2b9cd130f.json",
+          "reviewTime": "2026-11-25T20:57:46.319453+00:00",
+          "layoutEvidence": "layout/A019/531337c14a78a860-f6a2b9cd130f-28c24a482443.json",
+          "dealerRead": "The incorporation-after-authorisation link serves the point when the decision changes. The current applicant’s business records still lead the comparison.",
+          "sources": "The FCA change-of-legal-status guidance facing an individual who later incorporates remains the applicable basis.",
+          "commercial": "One natural full publisher name identifies help organising the evidence, with legal structure and permission decisions retained by the firm/FCA.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A020",
+      "route": "/articles/sole-trader-to-company-fca-permission",
+      "previous": "evidence/A020/a487217dad678491-3f4c5e3c6f13.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A020/01eee93eb0fefbef-845ebe899012.json",
+          "reviewTime": "2026-11-25T20:51:37.781353+00:00",
+          "layoutEvidence": "layout/A020/01eee93eb0fefbef-845ebe899012-1122472db8b8.json",
+          "dealerRead": "The trading-name enquiry records introduction and adjustment against its actual entity. File assembly and confirmation duties are distinguished, with routes to subsequent returns and lender checks.",
+          "sources": "The original FCA legal-status matrix remains applicable. New ownership-change and final-returns destinations explain how dates establish obligations with the firm’s actual schedule.",
+          "commercial": "The first core service placement offers file organisation only; the parties must still confirm the facts. One body publisher-name mention.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A021",
+      "route": "/articles/dealer-partnership-change-fca-permission",
+      "previous": "evidence/A021/d9fc22fed7093076-433d7b0a75ba.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A021/7ab03551b4c79463-a039a583b479.json",
+          "reviewTime": "2026-11-25T20:51:37.793368+00:00",
+          "layoutEvidence": "layout/A021/7ab03551b4c79463-a039a583b479-f61df15ed34a.json",
+          "dealerRead": "The first-week handover distinguishes bank, commission, reporting and complaints. Rights and access are tested against effective dates, with a tracker only where a new application is needed.",
+          "sources": "The FCA’s RegData Principal User reassignment instructions support transfer while the existing user is available; the connected access guide also covers the alternative after departure.",
+          "commercial": "No representation that an outside adviser can take on statutory obligations or acquire account access. One body name mention.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A022",
+      "route": "/articles/buying-an-authorised-dealership",
+      "previous": "evidence/A022/7d5bf1a6447a9cc3-ff673bf78a8b.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A022/d09ec1c652ba420c-28171404f569.json",
+          "reviewTime": "2026-11-25T20:59:53.951203+00:00",
+          "layoutEvidence": "layout/A022/d09ec1c652ba420c-28171404f569-aa1496c1ea5f.json",
+          "dealerRead": "A purchaser of business assets is offered help only if its own application is needed. The application document checklist assists with identifying the actual gaps after the transfer.",
+          "sources": "The change-in-control guidance for share purchases and the asset/legal-entity branches remain distinct. The existing ownership-date and form sources remain applicable.",
+          "commercial": "The brand describes assembling an application evidence file. Commercial partner approval and FCA permission remain separate.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A023",
+      "route": "/articles/family-dealership-succession-and-permission",
+      "previous": "evidence/A023/76195f8387728f09-7d48bc95644b.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A023/f0528da969582c5c-9c248e6d9f7b.json",
+          "reviewTime": "2026-11-25T20:57:46.331983+00:00",
+          "layoutEvidence": "layout/A023/f0528da969582c5c-9c248e6d9f7b-2017b96d621c.json",
+          "dealerRead": "A family gift and the retirement of the existing SMF29 are different events. The change-in-control and successor links lead to appropriate decisions.",
+          "sources": "The FCA change-in-control material specifically addresses family gifts and acting together. The senior management source covers approval of the successor separately.",
+          "commercial": "No blanket transfer or guarantee based on family relationship.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A024",
+      "route": "/articles/dealer-investors-and-fca-application",
+      "previous": "evidence/A024/a09f769008326b0b-7f5f964fadb8.json",
+      "events": [
+        {
+          "verdict": "correction required",
+          "evidence": "evidence/A024/6cc34b6c78ab03ea-8c87e2cb9110.json",
+          "reviewTime": "2026-11-25T20:51:37.804877+00:00",
+          "layoutEvidence": null,
+          "dealerRead": "The ownership evidence list distinguishes vote class, funding, percentage and current/proposed rights. On the added link the anchor does not tell the dealer that the guide covers showing adequate resources.",
+          "sources": "The FCA controller and disclosure sources still apply. The new background-check destination expressly distinguishes individual and controller evidence.",
+          "commercial": "No commercial or professional determination of control is promised; zero exact name mentions in the body.",
+          "findings": [
+            "A024, link labelled “the forecast” leads to demonstrating adequate resources for a small dealer. Describe that decision or the funding evidence in the anchor."
+          ],
+          "recheck": "Returned for a descriptive anchor matching the linked destination."
+        },
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A024/6e33f206fb03577d-2c72e51ffa7f.json",
+          "reviewTime": "2026-11-25T20:53:03.954627+00:00",
+          "layoutEvidence": "layout/A024/6e33f206fb03577d-2c72e51ffa7f-63314eab5197.json",
+          "dealerRead": "The investment example now links the words describing evidence of adequate resources for the forecast. The destination supplies the funding-evidence task the anchor promises.",
+          "sources": "Checked the adequate resources and controller-role evidence against the FCA applicant materials. No threshold was added.",
+          "commercial": "The 009 application service is limited to collecting and organising the file.",
+          "findings": [],
+          "recheck": "Reopened revised anchor, loaded the resources article and checked the controller evidence and links in both viewport captures."
+        }
+      ]
+    },
+    {
+      "page": "A025",
+      "route": "/articles/fca-authorisation-for-dealer-groups",
+      "previous": "evidence/A025/982b41c49ee68ae0-c7f8ae799130.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A025/a5d341e7e94fa798-0243279acd9d.json",
+          "reviewTime": "2026-11-25T20:57:46.344515+00:00",
+          "layoutEvidence": "layout/A025/a5d341e7e94fa798-0243279acd9d-fad42d07f4a5.json",
+          "dealerRead": "The new affiliate reporting link follows the constituent companies through to their own RegData tasks even when they use a common accounts office.",
+          "sources": "Article A113 distinguishes a group from the individual regulated entities filing alongside it, following FCA reporting guidance.",
+          "commercial": "The article keeps the authorisation, commercial appointment and marketing signoffs separate.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A026",
+      "route": "/articles/separate-dealership-finance-and-insurance-company",
+      "previous": "evidence/A026/a5b7e0cb4a5db524-03e1df5a2f49.json",
+      "events": [
+        {
+          "verdict": "correction required",
+          "evidence": "evidence/A026/756bded408128ea1-03f19e6ac14f.json",
+          "reviewTime": "2026-11-25T20:57:46.357046+00:00",
+          "layoutEvidence": null,
+          "dealerRead": "The rights-and-control destination is relevant, but the new first instruction repeats the next instruction about mapping an incoming investor’s controllers.",
+          "sources": "The FCA applicant and controller sources cover actual rights within the relevant legal company, with a separate test for a later acquisition.",
+          "commercial": "The article does not offer legal or tax structuring through the 009 service.",
+          "findings": [
+            "A026, consecutive sentences “Check the investor’s actual rights and controller evidence. Map ownership and controllers, particularly if bringing an investor into the new company.” Combine into one linked action."
+          ],
+          "recheck": "Returned for a small edit preserving the destination."
+        },
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A026/10f81b4dfe1bdb6e-1a91deefbe36.json",
+          "reviewTime": "2026-11-25T20:58:18.118300+00:00",
+          "layoutEvidence": "layout/A026/10f81b4dfe1bdb6e-1a91deefbe36-20a669f3b8ba.json",
+          "dealerRead": "The investor’s voting rights and supporting evidence are now one practical task when preparing the new company’s chart. The next sentence deals with group entity and branch analysis.",
+          "sources": "The investor guide supports distinction between financial input, voting rights and practical control. The legal structure remains the firm’s decision.",
+          "commercial": "No change to the stated administrative scope.",
+          "findings": [],
+          "recheck": "Confirmed the repeated instruction has been replaced with one targeted, working link."
+        }
+      ]
+    },
+    {
+      "page": "A027",
+      "route": "/articles/dealer-application-previous-trading-name",
+      "previous": "evidence/A027/245f23e3e9950f03-9c2e8f13c04e.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A027/a71e96360864fb26-8c850813f72f.json",
+          "reviewTime": "2026-11-25T20:57:46.364550+00:00",
+          "layoutEvidence": "layout/A027/a71e96360864fb26-8c850813f72f-95c3a051d408.json",
+          "dealerRead": "The new notification link is expressly for the existing authorised business taking on the name; it does not change the separate insolvent/predecessor situation.",
+          "sources": "The FCA trading-name notice and SUP 15.5 apply in the existing-authorised-firm branch. The earlier insolvency jurisdiction and exceptions remain in force.",
+          "commercial": "No proposed business is said to inherit lender or FCA permission through a name.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A028",
+      "route": "/articles/reapplying-after-missed-returns",
+      "previous": "evidence/A028/6190484609efc935-5f5f7e0c62da.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A028/097311c0e3fa9e12-a33ef2f92ce7.json",
+          "reviewTime": "2026-11-25T20:57:46.376069+00:00",
+          "layoutEvidence": "layout/A028/097311c0e3fa9e12-a33ef2f92ce7-8228602f4165.json",
+          "dealerRead": "The active-notice deadline is now placed before reconstruction. The RegData account test follows the existing named-user rehearsal and uses personal credentials.",
+          "sources": "The live-notice destination distinguishes applicable process from an actual direction; the A106 access link checks assignment independently of permission or annulment.",
+          "commercial": "Prior cancellation, a new application and successful operating controls remain distinct, with no outcome promised.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A030",
+      "route": "/articles/sale-or-return-dealer-credit-permission",
+      "previous": "evidence/A030/6ffbf2c28e21b97f-55ffa8d78f6a.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A030/a71811e91f614d16-a2eb90a9c48e.json",
+          "reviewTime": "2026-11-25T20:53:03.966633+00:00",
+          "layoutEvidence": "layout/A030/a71811e91f614d16-a2eb90a9c48e-3362c69a94b8.json",
+          "dealerRead": "The owner-at-introduction field and three-person reconciliation can be used with one anonymised consignment, and make the separate sourcing and part-exchange routes intelligible.",
+          "sources": "Checked ownership, products and settlement against the FCA motor-dealer matrix linked on the page. The three-person check is expressly a practical exercise.",
+          "commercial": "No claim about lenders accepting a particular non-owned vehicle, and no forced body brand.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A031",
+      "route": "/articles/vehicle-sourcing-credit-permission",
+      "previous": "evidence/A031/21751b92917d70c0-a9ccf698ca03.json",
+      "events": [
+        {
+          "verdict": "correction required",
+          "evidence": "evidence/A031/0bc05649e6b05f63-6bc8e6f8dcc3.json",
+          "reviewTime": "2026-11-25T20:53:03.978637+00:00",
+          "layoutEvidence": null,
+          "dealerRead": "The financial comparison is arithmetically right, but two near-identical ten-source/two-finance examples interrupt the explanation.",
+          "sources": "£1,200 plus £1,500 gives £2,700. Source-fee share is below half, illustrating the FCA most-revenue test only for those two streams and that period.",
+          "commercial": "No real dealer figures or brand are claimed.",
+          "findings": [
+            "A031 repeats ten sourcing customers and two finance cases in a qualitative example and the new numerical example. Combine them while retaining separate entities and evidence for the period."
+          ],
+          "recheck": "Returned to the author to remove unnecessary repetition."
+        },
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A031/c1b6a7f32316e28f-56a0a9cc5440.json",
+          "reviewTime": "2026-11-25T20:55:04.012812+00:00",
+          "layoutEvidence": "layout/A031/c1b6a7f32316e28f-56a0a9cc5440-f4fd932fe01d.json",
+          "dealerRead": "There is one worked revenue comparison. The text still separates funds received by different members of a group. The evidence task and actual firm receiving income remain visible.",
+          "sources": "Verified the one example totals £2,700 and £1,200 of sourcing is less than half. Its result is correctly limited to the specified streams and period under the FCA motor-dealer guidance.",
+          "commercial": "No figures are attributed to a customer, lender or 009.",
+          "findings": [],
+          "recheck": "Confirmed the duplicated ten-customer comparison was removed and qualifying facts remain in the flow."
+        },
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A031/bbb3fbd82e452f9a-bfed8d437a10.json",
+          "reviewTime": "2026-11-25T20:59:53.964318+00:00",
+          "layoutEvidence": "layout/A031/bbb3fbd82e452f9a-bfed8d437a10-b41395dab3c3.json",
+          "dealerRead": "The buyer can distinguish arranging records for an FCA application from an introduction to a finance broker. The arithmetic was rechecked after this second revision.",
+          "sources": "FCA variation instructions and actual 009 commercial service scope match. Neither service resolves the regulated boundary itself.",
+          "commercial": "009 can introduce the dealer to a broker; the broker sets its onboarding and terms. One exact body brand mention.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A032",
+      "route": "/articles/broking-personal-loans-alongside-hp-pcp",
+      "previous": "evidence/A032/3f69d11bb276738e-66e6a3848eb8.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A032/40f538d746f121f1-5080a3fb7304.json",
+          "reviewTime": "2026-11-25T20:53:03.985642+00:00",
+          "layoutEvidence": "layout/A032/40f538d746f121f1-5080a3fb7304-b1e471a0bd84.json",
+          "dealerRead": "Two specimen application journeys show the practical difference between buying a named car and allowing general borrowing. The stock number, product list, portal and staff choices can actually be checked.",
+          "sources": "The FCA motor-dealer matrix still limits the route as stated; linked variation and online evidence pages do not imply that the example alone determines permission.",
+          "commercial": "No partner loan terms or authorisation outcome promised. Zero body name mentions.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        },
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A032/baf8cd81e10d653c-0900a60da9b7.json",
+          "reviewTime": "2026-11-25T20:59:53.977474+00:00",
+          "layoutEvidence": "layout/A032/baf8cd81e10d653c-0900a60da9b7-89845bf0aec1.json",
+          "dealerRead": "Sample customer journeys can be brought to the named service for organising evidence. The unresolved product boundary is assigned to an appropriately qualified adviser.",
+          "sources": "The own-vehicle and general-borrowing distinction and the actual FCA variation process remain in their earlier contexts.",
+          "commercial": "One full publisher name identifies the administrative application service without implying legal interpretation.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A033",
+      "route": "/articles/part-exchange-settlement-permissions",
+      "previous": "evidence/A033/91d2b8405603d746-83c400b636a7.json",
+      "events": [
+        {
+          "verdict": "correction required",
+          "evidence": "evidence/A033/120091fce2983cab-70c989bdf2ea.json",
+          "reviewTime": "2026-11-25T20:53:03.997642+00:00",
+          "layoutEvidence": null,
+          "dealerRead": "The example identifies who gets the letter but the revised document-tracker instruction has an awkward, ambiguous assignment of a name and date to a person.",
+          "sources": "The FCA motor-dealer matrix backs the qualified permission answer. CCR009 record-keeping and regulatory scope remain distinct in the amended section.",
+          "commercial": "The service is solely administrative. No price or provider performance claim.",
+          "findings": [
+            "A033, “giving the person who can obtain the original settlement letter a name and date”. Name the person responsible for getting the letter and a due date for that action."
+          ],
+          "recheck": "Clarification sent to the author."
+        },
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A033/f5b174f3f7966e33-8ebcd0c45398.json",
+          "reviewTime": "2026-11-25T20:55:04.025946+00:00",
+          "layoutEvidence": "layout/A033/f5b174f3f7966e33-8ebcd0c45398-6301dd0d01ce.json",
+          "dealerRead": "The tracker instruction now names the person who will obtain the original settlement letter and gives the action a due date. The negative-equity, reconciliation and variation tasks remain distinct.",
+          "sources": "The adjacent FCA matrix continues to support the qualified answer. The document example creates no new reporting deadline.",
+          "commercial": "009’s work is stated as administrative.",
+          "findings": [],
+          "recheck": "Reopened the revised letter passage, counted the linked tracker once and checked its local download response."
+        }
+      ]
+    },
+    {
+      "page": "A034",
+      "route": "/articles/finance-for-repairs-and-servicing",
+      "previous": "evidence/A034/bebc196d01381f6c-b56d39f565fe.json",
+      "events": [
+        {
+          "verdict": "correction required",
+          "evidence": "evidence/A034/21943845569d12e7-548dc173b40b.json",
+          "reviewTime": "2026-11-25T20:53:04.004642+00:00",
+          "layoutEvidence": null,
+          "dealerRead": "The two job cards separate the outside credit firm paying the workshop from direct instalments. The closing variation instruction repeats the preceding official guidance without giving the extra link a distinct purpose.",
+          "sources": "Checked supplier, creditor and agreement distinctions against the FCA’s motor dealer and deferred-payment material; no exemption is assumed in the example.",
+          "commercial": "The prospective service concerns gathering evidence for the firm and its adviser.",
+          "findings": [
+            "A034, last paragraph repeats applying for a variation after already mentioning the FCA variation guidance. Put the second, internal link on the specific proposed activity and supporting document task or remove the repeated clause."
+          ],
+          "recheck": "Returned to the author for a precise contextual link."
+        },
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A034/9928d12f2e33a112-c7a2cece1c0a.json",
+          "reviewTime": "2026-11-25T20:55:04.038610+00:00",
+          "layoutEvidence": "layout/A034/9928d12f2e33a112-c7a2cece1c0a-873db382e836.json",
+          "dealerRead": "The creditor/supplier comparison distinguishes the two job cards. Readers now get the variation evidence guide on the actual set of documents, without the repeated closing instruction.",
+          "sources": "The FCA variation link still identifies the regulator’s process; the local link covers the evidence discussion. The consumer-credit example remains conditional.",
+          "commercial": "The applicant’s administrative and adviser roles are described correctly.",
+          "findings": [],
+          "recheck": "Confirmed removal of the redundant sentence and verified the new link text and destination in both layouts."
+        },
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A034/6f8c2662ed8a384a-87fc682c6f66.json",
+          "reviewTime": "2026-11-25T20:59:53.989988+00:00",
+          "layoutEvidence": "layout/A034/6f8c2662ed8a384a-87fc682c6f66-e84cbc8dd69b.json",
+          "dealerRead": "The job card and example contracts go to 009 for organisation, a disputed perimeter question goes to an adviser, and the FCA decides the application.",
+          "sources": "The source-based creditor/supplier distinction and variation evidence links continue to match their separate decisions.",
+          "commercial": "One body mention accurately names the provider, with no guaranteed terms or timetable.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A035",
+      "route": "/articles/dealer-interest-free-instalments",
+      "previous": "evidence/A035/b88c28262c1dfc6e-c493cdf048e1.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A035/7a719bb02de74869-2586cb029e21.json",
+          "reviewTime": "2026-11-25T20:57:46.389685+00:00",
+          "layoutEvidence": "layout/A035/7a719bb02de74869-2586cb029e21-ebd53243d6e3.json",
+          "dealerRead": "The dealer acting as creditor has a next step for funding outstanding balances. The main article still distinguishes the supplying merchant and a third-party lender.",
+          "sources": "Verified the addition against the FCA deferred-payment and motor dealer material. A036 covers evidence for own lending and avoids treating a credit-broking appointment as lending authority.",
+          "commercial": "No universal lender product terms or service guarantees.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A036",
+      "route": "/articles/dealer-lending-own-money",
+      "previous": "evidence/A036/c2f9441dd1d9c241-2bb5a04e15af.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A036/41a3fa112dac1ef1-c36fb76763a9.json",
+          "reviewTime": "2026-11-25T20:57:46.405702+00:00",
+          "layoutEvidence": "layout/A036/41a3fa112dac1ef1-c36fb76763a9-040d6b01a6fb.json",
+          "dealerRead": "The new link covers the resources exercise immediately followed by cash-flow, stock replacement, missed repayments and staff-cover checks.",
+          "sources": "The existing FCA applicant requirements identify financial-resource evidence, and linked A049 addresses proportional adequacy without a new universal minimum.",
+          "commercial": "The financial example remains illustrative; no lender capital or support claim was added.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A037",
+      "route": "/articles/long-term-dealer-consumer-hire",
+      "previous": "evidence/A037/1288a768c118d67b-adf2c858db30.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A037/31c86870aa6eb36d-dc2a5405f00f.json",
+          "reviewTime": "2026-11-25T20:53:04.012144+00:00",
+          "layoutEvidence": "layout/A037/31c86870aa6eb36d-dc2a5405f00f-815f5e0da311.json",
+          "dealerRead": "The owner/broker comparison and specimen early-return communication give different reasons for the consumer hire, PCH, entity and document tracker links.",
+          "sources": "The FCA motor-dealer guidance and section 15 of the Consumer Credit Act support the owner/activity distinction. A separate company is labelled as a separate case to assess.",
+          "commercial": "009 can help collect the pack. Legal interpretation remains with an appropriate adviser and the business.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A040",
+      "route": "/articles/caravan-motorhome-finance-authorisation",
+      "previous": "evidence/A040/b7b7efcf8117b962-0a54a7fe468f.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A040/08f6de034622d442-92f8559543d5.json",
+          "reviewTime": "2026-11-25T20:57:46.419742+00:00",
+          "layoutEvidence": "layout/A040/08f6de034622d442-92f8559543d5-8d3181767eca.json",
+          "dealerRead": "The handover to the first-live-proposal guide occurs after permission and before the partner account is activated, which is the real operational gap.",
+          "sources": "The motor-dealer regulator material still differentiates vehicle type and consignment; named provider product terms remain attributed.",
+          "commercial": "009 offers administrative and clerical application help only. Partner availability and approval are separate.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A041",
+      "route": "/articles/online-only-dealer-fca-application",
+      "previous": "evidence/A041/37f060137cb5afe7-5dc39f8c14a7.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A041/848581da1f96b347-5af2621db0bf.json",
+          "reviewTime": "2026-11-25T20:57:46.431764+00:00",
+          "layoutEvidence": "layout/A041/848581da1f96b347-5af2621db0bf-108c9abca36d.json",
+          "dealerRead": "The online test now follows the remote form to the provider and the retained evidence of customer instructions. The original screenshots are examples using fictional details.",
+          "sources": "The linked remote guide distinguishes the information stage, agreement and product-specific distance requirements. The article does not invent a prescribed screenshot pack.",
+          "commercial": "No guarantee that a widget, website or remote process satisfies FCA requirements.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A042",
+      "route": "/articles/dealer-variation-of-permission",
+      "previous": "evidence/A042/b01e9c4e53d80e6e-fa55bbb863aa.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A042/d8fdef977cf8e46a-2afeafc47aa1.json",
+          "reviewTime": "2026-11-25T20:57:46.444788+00:00",
+          "layoutEvidence": "layout/A042/d8fdef977cf8e46a-2afeafc47aa1-76dc620c6cde.json",
+          "dealerRead": "An incomplete file is distinguished from being asked to revise the proposed scope. The adjacent link gives the responding dealer a concrete next action.",
+          "sources": "The FCA variation and incomplete-application guidance support responding to the case officer’s actual deadline, without a new fixed response period.",
+          "commercial": "The applicant and case officer retain their stated roles; no paid clean-up or approval is promised.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A044",
+      "route": "/articles/incomplete-fca-dealer-application",
+      "previous": "evidence/A044/bd07cc954e954147-402941b67b5a.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A044/010c060283e352fd-d534bde203ce.json",
+          "reviewTime": "2026-11-25T20:59:28.412145+00:00",
+          "layoutEvidence": "layout/A044/010c060283e352fd-d534bde203ce-1da1075b84df.json",
+          "dealerRead": "A missing account permission now leads to the Connect access/authorised-submitter decision, without asking users to share credentials.",
+          "sources": "The actual case officer’s instructions still control channel and deadline; the linked FCA access guidance differentiates representative and firm permissions.",
+          "commercial": "An administrator can gather supporting files; the firm remains able to explain its own response.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A047",
+      "route": "/articles/new-dealership-fca-application",
+      "previous": "evidence/A047/ea25176c4d6b6f57-6ad840dafa9f.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A047/333545ac902ab117-3a3547e735c4.json",
+          "reviewTime": "2026-11-25T20:59:28.426166+00:00",
+          "layoutEvidence": "layout/A047/333545ac902ab117-3a3547e735c4-10a8d9fd2093.json",
+          "dealerRead": "Linked financial and staffing evidence is followed by concrete opening balances, conditional funding and expenditure. The article remains clear about new applicants’ actual readiness.",
+          "sources": "The applicable FCA credit broker applicant documentation supports evidencing financial resources, not a universal minimum number of months trading.",
+          "commercial": "No startup acceptance or panel access forecast is promised.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A048",
+      "route": "/articles/dealer-fca-case-officer-interview",
+      "previous": "evidence/A048/63e75d4407704b62-1bca100c9e3e.json",
+      "events": [
+        {
+          "verdict": "correction required",
+          "evidence": "evidence/A048/1c6070bc34ccd457-db673bc25f9a.json",
+          "reviewTime": "2026-11-25T20:59:28.438680+00:00",
+          "layoutEvidence": null,
+          "dealerRead": "The destination answers a case officer’s questions about funding or staff, but double “for” in the linked instruction breaks the sentence.",
+          "sources": "The FCA evidence requirements and adequate-resources guide support gathering opening cash, operating costs and staffing cover.",
+          "commercial": "The submission and factual answers remain with the applicant.",
+          "findings": [
+            "A048, “prepare source evidence for adequate resources for opening cash, recurring costs…” obscures the verb and object. Link the resources evidence, then name its concrete records."
+          ],
+          "recheck": "Returned for a clearer instruction."
+        },
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A048/6c23257740d6730f-429ec74ddac9.json",
+          "reviewTime": "2026-11-25T21:00:42.114178+00:00",
+          "layoutEvidence": "layout/A048/6c23257740d6730f-429ec74ddac9-fa33eb65234b.json",
+          "dealerRead": "The evidence invitation now names opening cash, recurring costs, management time and cover for absence in one readable sentence.",
+          "sources": "FCA supporting material and resources guide support the evidence choice without implying universally prescribed evidence.",
+          "commercial": "No 009 guarantee or required intermediary.",
+          "findings": [],
+          "recheck": "Reopened the revised phrase and confirmed the correct data and guide are next to the case officer question."
+        }
+      ]
+    },
+    {
+      "page": "A050",
+      "route": "/articles/dealer-director-adverse-financial-history",
+      "previous": "evidence/A050/b1d767ebeb35121c-8909d748613f.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A050/2c3a524995bbd7cf-443e09340cbc.json",
+          "reviewTime": "2026-11-25T20:59:28.447194+00:00",
+          "layoutEvidence": "layout/A050/2c3a524995bbd7cf-443e09340cbc-8198665fcef6.json",
+          "dealerRead": "A person’s company role now leads to the required evidence about a shareholder’s rights. That is additional to checking the individual’s financial history.",
+          "sources": "The FCA controller guidance and FIT analysis apply separately to the applicant and individual. No new automatic disqualification rule was claimed.",
+          "commercial": "A consultant cannot give the factual/approval decision on a director’s account.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A051",
+      "route": "/articles/criminal-record-checks-dealer-application",
+      "previous": "evidence/A051/b7556ba4a1bee066-3852fb958857.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A051/5021e456ef9796dd-a4474fa8cf7d.json",
+          "reviewTime": "2026-11-25T20:59:28.460221+00:00",
+          "layoutEvidence": "layout/A051/5021e456ef9796dd-a4474fa8cf7d-0004d1cfee04.json",
+          "dealerRead": "The overseas check now leads separately to the head-office facts if the concern is actual management. It preserves the distinction between unavailable and pending foreign checks.",
+          "sources": "The original references cover the conditional country, role, age and jurisdiction of a criminal records check; A029 concerns the separate UK head-office condition.",
+          "commercial": "Conditional language avoids guaranteeing that a check can be obtained.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A053",
+      "route": "/articles/previous-lender-panel-removal",
+      "previous": "evidence/A053/867bf2082150c730-3a640b1a9ff2.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A053/4b983ee811eeec9c-f2c9929d6b1d.json",
+          "reviewTime": "2026-11-25T20:59:28.473237+00:00",
+          "layoutEvidence": "layout/A053/4b983ee811eeec9c-f2c9929d6b1d-3ca847987be3.json",
+          "dealerRead": "The two linked possible past events are embedded separately: inaccurate commission explanations and sales outside permission. Neither is claimed for the reader’s firm.",
+          "sources": "The contextual destinations distinguish regulatory disclosure, the general prohibition, permitted scope, and the regulator’s own assessment.",
+          "commercial": "The article does not assume a universal lender removal reason or reporting arrangement.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A054",
+      "route": "/articles/disclosing-dealer-finance-complaints",
+      "previous": "evidence/A054/8fa3fcb98b5beb17-46fd58d0b8f0.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A054/9579299f6f16b83a-a327700e92cc.json",
+          "reviewTime": "2026-11-25T20:59:28.485751+00:00",
+          "layoutEvidence": "layout/A054/9579299f6f16b83a-a327700e92cc-ed9b87106855.json",
+          "dealerRead": "The contemporaneous customer file is reviewed separately from present commission controls and a historic redress letter. The new disclosure link matches that testing decision.",
+          "sources": "The earlier FCA application notes qualify previous trading/material complaints. The October legal update, contemporary labelled dates and current communication guidance remain differentiated.",
+          "commercial": "No redress liability or guaranteed result is inferred from receiving a complaint.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A057",
+      "route": "/articles/advertising-finance-before-fca-authorisation",
+      "previous": "evidence/A057/f886a50a0a90c6cc-be7115694f4b.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A057/e4f1d9d04e15cad2-5b10b0ee5106.json",
+          "reviewTime": "2026-11-25T20:59:28.497799+00:00",
+          "layoutEvidence": "layout/A057/e4f1d9d04e15cad2-5b10b0ee5106-a312823f8e2f.json",
+          "dealerRead": "Reviewing an old finance price on Autotrader is a concrete additional place a pending applicant can find a live invitation.",
+          "sources": "The platform source is scoped to Autotrader; the FCA promotion approval and regulated activity tests stay distinct.",
+          "commercial": "No implication that a platform’s availability authorises the business to promote or arrange finance.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A058",
+      "route": "/articles/dealer-fca-register-entry-check",
+      "previous": "evidence/A058/06774ec62c0b4bd3-922d4439300f.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A058/6dce77e36d8d4cf2-e4c5281e4e83.json",
+          "reviewTime": "2026-11-25T20:59:28.511820+00:00",
+          "layoutEvidence": "layout/A058/6dce77e36d8d4cf2-e4c5281e4e83-5de0ffc82cfa.json",
+          "dealerRead": "A real new branch or trading name now leads to the notification task, in addition to checking public register details.",
+          "sources": "The FCA trading-name guidance still requires the firm to use its own genuine trading name, while A061 explains the different notice branches.",
+          "commercial": "No affiliate can acquire authority by using a similar brand.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A059",
+      "route": "/articles/cancel-or-retain-unused-fca-permission",
+      "previous": "evidence/A059/f3b72d47306efd61-42232790e6db.json",
+      "events": [
+        {
+          "verdict": "correction required",
+          "evidence": "evidence/A059/c948bcfa6fe4b540-e5800a27114b.json",
+          "reviewTime": "2026-11-25T20:59:28.524337+00:00",
+          "layoutEvidence": null,
+          "dealerRead": "The final-return link is relevant but “retiring the person or login” runs unlike activities together and misstates the owner handover.",
+          "sources": "FCA cancellation and wind-down guidance covers reporting while the application is under assessment. A118 explains the final-assigned items.",
+          "commercial": "No suggestion of automatic date or cancellation approval.",
+          "findings": [
+            "A059, “before retiring the person or login that receives filing reminders”. Name the handover when a staff member leaves and when their account access closes."
+          ],
+          "recheck": "Returned for correction."
+        },
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A059/8e2b44432adac8c1-0dcfd1e5b338.json",
+          "reviewTime": "2026-11-25T21:00:42.131195+00:00",
+          "layoutEvidence": "layout/A059/8e2b44432adac8c1-0dcfd1e5b338-aeb3389a4f3e.json",
+          "dealerRead": "The final-return task and responsibility for reminders now remain with an assigned person before a contact leaves or access ends.",
+          "sources": "The linked final-return guide and FCA cancellation guidance still distinguish pending, effective and final schedules.",
+          "commercial": "Assigning reminders does not claim that a provider assumes the firm’s duty.",
+          "findings": [],
+          "recheck": "Verified the previous “retiring the person” wording is gone and the link/load/layout pass."
+        }
+      ]
+    },
+    {
+      "page": "A060",
+      "route": "/articles/reviewing-dealer-compliance-documents",
+      "previous": "evidence/A060/ecab06dd4574f228-7b6ded5077d1.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A060/131b59dc4769ad13-10cabd9c2ad1.json",
+          "reviewTime": "2026-11-25T20:59:28.532356+00:00",
+          "layoutEvidence": "layout/A060/131b59dc4769ad13-10cabd9c2ad1-c9b783ba0ed9.json",
+          "dealerRead": "A dated commission sample and the current process are separately checked. Staff can follow the resulting version correction through document release and archiving.",
+          "sources": "The current FCA commission guidance and A088 distinguish the dealer’s duty from lender-supplied forms. The old customer file remains dated evidence.",
+          "commercial": "The 009 Compliance mention describes administrative help with records and schedules scoped against the dealership’s actual needs.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A062",
+      "route": "/articles/dealer-lender-compliance-responsibilities",
+      "previous": "evidence/A062/68fdb3064ee570c0-599d7ec3e812.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A062/3eaa92457e802049-1f44e706fd49.json",
+          "reviewTime": "2026-11-25T21:00:42.146719+00:00",
+          "layoutEvidence": "layout/A062/3eaa92457e802049-1f44e706fd49-888fe0aac4d8.json",
+          "dealerRead": "The new template link leads to whether this dealer’s buyer saw the correct commission information at the proper stage of their journey.",
+          "sources": "The FCA’s January 2026 guidance and CONC 4.5 distinguish using lender-produced wording from satisfying the broker’s obligations in its own customer journey.",
+          "commercial": "No allocation of all compliance to the lender or 009.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A063",
+      "route": "/articles/finance-broker-panel-or-direct-lenders",
+      "previous": "evidence/A063/ba86ca5b68563120-d59e5d384723.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A063/b383b1bf8c9bc2ab-67f75c0e7756.json",
+          "reviewTime": "2026-11-25T20:49:47.923054+00:00",
+          "layoutEvidence": "layout/A063/b383b1bf8c9bc2ab-67f75c0e7756-6f454f2f0ce1.json",
+          "dealerRead": "Read the additional underlying-lender tracing, customer conversation and panel-onboarding instructions. The low-volume direct answer also remains complete and the panel-size decision is answered for A067.",
+          "sources": "The additional checks are due diligence, with no fixed quota or lender availability claim. FCA and original service sources still apply.",
+          "commercial": "The copy avoids a promise to search every lender and names the actual route. One body mention.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A064",
+      "route": "/articles/selecting-a-dealer-finance-broker",
+      "previous": "evidence/A064/2d7a9ece5f514634-29b3fe0b3cf5.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A064/92c31ac5c22cc7e9-d79d6d205e7e.json",
+          "reviewTime": "2026-11-25T21:00:42.161750+00:00",
+          "layoutEvidence": "layout/A064/92c31ac5c22cc7e9-d79d6d205e7e-618bf4c04564.json",
+          "dealerRead": "Both sample cases make partner selection testable: trace actual commission after deductions and test access to outstanding-proposal versus completed-but-unpaid records.",
+          "sources": "The linked commission article separates contractual entitlement from remittance; the switch article shows how to agree custody of records without asserting retention/access terms.",
+          "commercial": "Provider-specific commission, software and exit conditions are requested rather than assumed.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A066",
+      "route": "/articles/dealer-or-broker-finance-conversations",
+      "previous": "evidence/A066/64321d7921d3f6c8-45fb2fdf25a6.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A066/2fc4059b6fabf0a8-f950a160b566.json",
+          "reviewTime": "2026-11-25T21:00:42.177204+00:00",
+          "layoutEvidence": "layout/A066/2fc4059b6fabf0a8-f950a160b566-b0cf55f28353.json",
+          "dealerRead": "When the broker handles the conversation, the additional template link applies to the specific commission wording the customer sees under the agreed handover.",
+          "sources": "The FCA guidance requires checking the customer journey when relying on material prepared or delivered by another firm.",
+          "commercial": "No promise that giving a document to a broker discharges the dealer’s responsibilities.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A068",
+      "route": "/articles/first-dealer-finance-transaction-after-authorisation",
+      "previous": "evidence/A068/7ea1eb8030515a9f-28fca3a7cd6f.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A068/25126f452aaed81a-a3efbd06f4f7.json",
+          "reviewTime": "2026-11-25T21:00:42.191303+00:00",
+          "layoutEvidence": "layout/A068/25126f452aaed81a-a3efbd06f4f7-0b6d4155e480.json",
+          "dealerRead": "The practical document comparison is placed beside the partner’s current checklist and the two named minimum trading period examples.",
+          "sources": "AutoMoney Trust’s two years and Marsh’s over-twelve-month dealership first stage remain distinct, attributed provider terms rather than FCA requirements.",
+          "commercial": "No promised account-opening or payout deadline.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A069",
+      "route": "/articles/documents-to-join-a-lender-panel",
+      "previous": "evidence/A069/04e7b00e57fb42aa-3836e0f93c5d.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A069/e9a32aab7d99b56d-f2b2fb260962.json",
+          "reviewTime": "2026-11-25T21:00:42.204820+00:00",
+          "layoutEvidence": "layout/A069/e9a32aab7d99b56d-f2b2fb260962-f44dc091f1df.json",
+          "dealerRead": "A dealer rejected by one lender now has the alternatives guide precisely where the article distinguishes missing paperwork from a commercial criterion.",
+          "sources": "Provider sources remain specific to Marsh/AutoMoney, and the FCA register link verifies the counterparties separately.",
+          "commercial": "The 009 introduction wording explicitly leaves acceptance with the provider.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A070",
+      "route": "/articles/lender-declined-dealer-onboarding",
+      "previous": "evidence/A070/af6d78e62554ae94-4f7f0d469a5d.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A070/179563a2a46908b7-6452839ca215.json",
+          "reviewTime": "2026-11-25T21:00:42.218367+00:00",
+          "layoutEvidence": "layout/A070/179563a2a46908b7-6452839ca215-73542aa93a41.json",
+          "dealerRead": "A low-volume dealer now gets a way to express both annual unit sales and completed finance deals when a partner queries business volume.",
+          "sources": "Named time-in-business conditions are still attributable; the low-volume link offers questions to ask rather than a universal minimum threshold.",
+          "commercial": "The article neither invents a trading history nor guarantees access to another lender.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A071",
+      "route": "/articles/low-volume-dealer-lender-eligibility",
+      "previous": "evidence/A071/166daaa5e6903d7d-7f7d54b3517d.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A071/cff1f67bd4ae1bc6-fd0593adf9ad.json",
+          "reviewTime": "2026-11-25T21:00:42.230884+00:00",
+          "layoutEvidence": "layout/A071/cff1f67bd4ae1bc6-fd0593adf9ad-8a0e4157e2bd.json",
+          "dealerRead": "The zero-completion month is a useful additional test for software costs and partner choice when finance volumes are low.",
+          "sources": "The linked software article checks deal-specific platform and partner terms; the worked deal count remains an illustrative comparison.",
+          "commercial": "No universal no-charge platform or lender subsidy asserted.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A072",
+      "route": "/articles/dealer-specialist-finance-poor-credit",
+      "previous": "evidence/A072/7985e4dd374941e7-f0a0d3d2a070.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A072/0addb812a28bcd07-442f751c3d99.json",
+          "reviewTime": "2026-11-25T21:00:42.243943+00:00",
+          "layoutEvidence": "layout/A072/0addb812a28bcd07-442f751c3d99-8fac0c66aaf9.json",
+          "dealerRead": "A thin UK credit file leads to the separate no-history article, and differing remuneration links to its separate comparison beside the customer handover question.",
+          "sources": "The FCA’s commission guidance supports inspecting what the customer sees during the sale; product and lender specifics remain attributed.",
+          "commercial": "No assumption that lack of UK file implies poor credit, or that a specialist product succeeds.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A077",
+      "route": "/articles/adding-personal-contract-hire",
+      "previous": "evidence/A077/c1de729af378bc7d-d1a6ffda914d.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A077/555d2f0c2028c93f-2e19e5b3954f.json",
+          "reviewTime": "2026-11-25T21:00:42.255961+00:00",
+          "layoutEvidence": "layout/A077/555d2f0c2028c93f-2e19e5b3954f-a18c8db0c533.json",
+          "dealerRead": "Linked vehicle ownership and sourcing phrases answer two distinct conditions within the regulator’s matrix for adding personal contract hire.",
+          "sources": "The FCA motor dealer guidance and section 15 distinguish a direct hire owner, nonowner intro or separate sourcing service.",
+          "commercial": "The article does not claim an automatic lease-provider agreement or universal dealer eligibility.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A078",
+      "route": "/articles/motorcycle-manufacturer-or-independent-panel",
+      "previous": "evidence/A078/13ab0946d9579a17-c8a2751aa8a4.json",
+      "events": [
+        {
+          "verdict": "correction required",
+          "evidence": "evidence/A078/24bb772f09800a48-6b392c874a26.json",
+          "reviewTime": "2026-11-25T21:00:42.269493+00:00",
+          "layoutEvidence": null,
+          "dealerRead": "The franchise terms link is relevant, but its imperative presumes a manufacturer tie before the dealer has assessed the actual agreement.",
+          "sources": "The linked article and official FCA guidance distinguish an actual contractual or practical tie from the fact of dealing with a manufacturer finance house.",
+          "commercial": "No scheme name alone establishes tied status.",
+          "findings": [
+            "A078, “Check how the manufacturer tie works in practice” presupposes a tie from a motorcycle franchise. Ask whether there is a tie and then how it operates."
+          ],
+          "recheck": "Sent to author for a conditional anchor."
+        },
+        {
+          "verdict": "correction required",
+          "evidence": "evidence/A078/64ab6dbc737f4bc9-929c2624eafa.json",
+          "reviewTime": "2026-11-25T21:02:03.152572+00:00",
+          "layoutEvidence": null,
+          "dealerRead": "The tie comparison is corrected. A cross-page term count also identifies this as the only actual article with zero occurrences of its relevant predeclared primary term, motorcycle finance.",
+          "sources": "No change to the applicable manufacturer and scheme evidence. The link now accurately leaves the contractual outcome to the facts.",
+          "commercial": "No forced body branding or promise of consumer acceptance.",
+          "findings": [
+            "The 1,452-word comparison uses zero predeclared “motorcycle finance” variants. One natural use in the comparison itself would identify its actual subject; preserve the supplied H1."
+          ],
+          "recheck": "The first tie finding has passed on this capture; a natural subject-term revision was requested separately."
+        },
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A078/62e1e2c337b85407-c2041dc79797.json",
+          "reviewTime": "2026-11-25T21:03:11.384639+00:00",
+          "layoutEvidence": "layout/A078/62e1e2c337b85407-c2041dc79797-60281555a856.json",
+          "dealerRead": "The manufacturer arrangement now starts by determining whether a tie exists. “A motorcycle finance appointment” is a natural description of the object being compared, directly distinguishing it from a franchise agreement.",
+          "sources": "The contract and manufacturer eligibility sources apply only to the named schemes; practical ties turn on the actual agreements.",
+          "commercial": "No forced brand placement; a single relevant primary term occurs outside the unchanged supplied H1.",
+          "findings": [],
+          "recheck": "Verified one exact primary term, zero publisher-body mentions, revised conditional anchor, all sources and both layouts."
+        }
+      ]
+    },
+    {
+      "page": "A079",
+      "route": "/articles/dealer-funded-or-lender-funded-quoting",
+      "previous": "evidence/A079/48e24c96056939f9-d3acc3f594b4.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A079/e6c90b0c07647071-142d7d77cc0f.json",
+          "reviewTime": "2026-11-25T21:01:36.932451+00:00",
+          "layoutEvidence": "layout/A079/e6c90b0c07647071-142d7d77cc0f-17ca62cc2c68.json",
+          "dealerRead": "An Autotrader price is checked only when it is a live channel in the dealer’s software test, alongside disabling the feed and old quotes.",
+          "sources": "The linked platform terms distinguish dealer- and partner-supplied quotation routes; the original named software examples remain attributed.",
+          "commercial": "No assertion that one supplier powers every channel or that the dealer can remove another firm’s feed.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A081",
+      "route": "/articles/remote-dealer-finance-applications",
+      "previous": "evidence/A081/5b746dc77b11dad4-425d30b88314.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A081/db42b261294f20fd-1ce97d7eab6f.json",
+          "reviewTime": "2026-11-25T21:01:36.946992+00:00",
+          "layoutEvidence": "layout/A081/db42b261294f20fd-1ce97d7eab6f-2d12aed0317c.json",
+          "dealerRead": "The lender-form link is relevant to the dealer’s commission wording and timing as the customer moves through the remote sale.",
+          "sources": "The FCA’s current communication guidance is placed beside the test, distinct from the statutory withdrawal, cancellation and product-specific durable-medium requirements elsewhere.",
+          "commercial": "No substitution of the lender form for the dealer’s own responsibilities.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A082",
+      "route": "/articles/dealer-finance-payout-timing",
+      "previous": "evidence/A082/bd2052485fe7d86e-361c61517073.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A082/aa7d46325f48a24a-b0fdf79e4aeb.json",
+          "reviewTime": "2026-11-25T21:01:36.960536+00:00",
+          "layoutEvidence": "layout/A082/aa7d46325f48a24a-b0fdf79e4aeb-717ac1cfcc7e.json",
+          "dealerRead": "A lender pause is now distinguished from a slow payout on a particular file; the linked contingency guide separates existing approved cases from new proposals.",
+          "sources": "Close Brothers and AutoMoney payout information is attributed. The new branch asks for the provider’s exact position without inventing a universal timeline.",
+          "commercial": "No promised payout or finance availability.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A083",
+      "route": "/articles/dealer-broker-and-lender-agreement-checklist",
+      "previous": "evidence/A083/a257f3a25486891f-81bd7e1c0094.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A083/ef4ba0fd288760f1-b167b62dee8e.json",
+          "reviewTime": "2026-11-25T20:49:47.934566+00:00",
+          "layoutEvidence": "layout/A083/ef4ba0fd288760f1-b167b62dee8e-2900430e4303.json",
+          "dealerRead": "First refusal, percentage commission, indemnities and exit allocation are linked against their individual contract clauses; the three outstanding cases illustrate why the exit term matters.",
+          "sources": "The original FCA disclosure and commission sources remain adjacent. The indemnity destination distinguishes the actual contract, jurisdiction and the historic FCA redress modelling.",
+          "commercial": "The prospective counterparties must establish their own terms. Zero body brand uses is natural in this independent checklist.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A084",
+      "route": "/articles/dealer-first-refusal-lender-clause",
+      "previous": "evidence/A084/af9701751f328658-bee832adefea.json",
+      "events": [
+        {
+          "verdict": "correction required",
+          "evidence": "evidence/A084/74e5359ba8059ac3-b4c7b4b6bc9d.json",
+          "reviewTime": "2026-11-25T21:01:36.973995+00:00",
+          "layoutEvidence": null,
+          "dealerRead": "The new historic lender-request link serves a specific decision, but the new franchise branch presumes that a broad tie exists merely because the outlet is franchised.",
+          "sources": "The FCA redress scope analysis distinguishes first refusal and exclusivity or practical ties, subject to the specific documents and historical facts.",
+          "commercial": "A franchise and separate finance schedule do not themselves prove a tie.",
+          "findings": [
+            "A084, “If the outlet is franchised, assess the manufacturer finance tie” presupposes what readers need to determine. Ask whether franchise and finance documents establish a tie."
+          ],
+          "recheck": "Returned to author."
+        },
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A084/23123504d4456406-3842632af438.json",
+          "reviewTime": "2026-11-25T21:03:11.398654+00:00",
+          "layoutEvidence": "layout/A084/23123504d4456406-3842632af438-0e48ba302da2.json",
+          "dealerRead": "The amended franchise sentence now assesses whether the documents create a tie. The historic lender-file task remains conditional on an actual request.",
+          "sources": "Historical distribution and customer evidence are distinguished from current lender documents and commercial terms.",
+          "commercial": "No presumption that being franchised constitutes a tie.",
+          "findings": [],
+          "recheck": "Reopened the revised clause/anchor and inspected its A085 destination."
+        }
+      ]
+    },
+    {
+      "page": "A085",
+      "route": "/articles/franchise-finance-tied-arrangements",
+      "previous": "evidence/A085/164c0bcd4e49e534-34cab9fcf260.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A085/22de96b26dd6544a-55889ec17232.json",
+          "reviewTime": "2026-11-25T21:01:36.983014+00:00",
+          "layoutEvidence": "layout/A085/22de96b26dd6544a-55889ec17232-ff9777b89872.json",
+          "dealerRead": "A live lender request has a separate scope check before choosing a sample; the article distinguishes a broker’s remittance chain from contractual control.",
+          "sources": "The linked redress record article gives the surviving evidence obligations on the dated scheme, with exact scope and timeframe.",
+          "commercial": "No claim that every manufacturer franchise or finance arrangement creates a tie.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A086",
+      "route": "/articles/flat-or-percentage-dealer-commission",
+      "previous": "evidence/A086/432bba1576dfd212-26ca142ced60.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A086/fcb2fee5618cdfe3-0ef46c77c021.json",
+          "reviewTime": "2026-11-25T21:01:36.996032+00:00",
+          "layoutEvidence": "layout/A086/fcb2fee5618cdfe3-0ef46c77c021-b2211ebfc139.json",
+          "dealerRead": "The changed anchors for a direct customer fee and an extra volume target sit beside their specific remuneration terms and do not recast the basic flat/percentage comparison.",
+          "sources": "The linked CONC fee, disclosure and lender incentive analyses apply to different payments; the original illustrative numerical comparison is unchanged.",
+          "commercial": "No invented commission terms or assumed levy on customers.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        },
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A086/fcb2fee5618cdfe3-d74cb78ec0dc.json",
+          "reviewTime": "2026-11-25T21:06:45.240886+00:00",
+          "layoutEvidence": "layout/A086/fcb2fee5618cdfe3-d74cb78ec0dc-b2211ebfc139.json",
+          "dealerRead": "The polished phrase explicitly identifies a fee charged by the dealer to the customer for arranging finance. It cleanly distinguishes this from a lender-paid flat fee and a broker payment.",
+          "sources": "The customer-fee destination opens and covers dealer-charged arrangements and duties; no source, trigger, funding example or current rule changed.",
+          "commercial": "The direct-fee comparison is clearly described without a brand requirement or price claim.",
+          "findings": [],
+          "recheck": "A full stable-reader replay caught that the earlier editor response omitted three words from the final source. Read the actual reader response twice, reopened both layouts, confirmed 1,309 words and 15 links, and bound this exact rendered version."
+        }
+      ]
+    },
+    {
+      "page": "A087",
+      "route": "/articles/dealer-commission-paid-through-a-broker",
+      "previous": "evidence/A087/1637093cd552b9fd-4feb04fbe49b.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A087/7c466f13495b0db2-2a303c334e29.json",
+          "reviewTime": "2026-11-25T21:01:37.009577+00:00",
+          "layoutEvidence": "layout/A087/7c466f13495b0db2-2a303c334e29-b22908dc577e.json",
+          "dealerRead": "A lender template is now tested against compensation actually paid through a broker. The article still follows the agreement, trigger and payment rather than treating remitter as debtor.",
+          "sources": "The FCA’s current commission communication guidance and CONC conditional disclosure duties support this test.",
+          "commercial": "No claim that the dealer must know or can promise another party’s exact remuneration in all cases.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A088",
+      "route": "/articles/dealer-lender-commission-disclosure",
+      "previous": "evidence/A088/9e16d740d740acb7-792998ed965c.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A088/299f5cb7ea0d71a5-b4e128e57238.json",
+          "reviewTime": "2026-11-25T21:01:37.023591+00:00",
+          "layoutEvidence": "layout/A088/299f5cb7ea0d71a5-b4e128e57238-7845ef02d9bf.json",
+          "dealerRead": "The historical scheme branch now sends a dealer with an actual lender request to the evidence and retained response steps.",
+          "sources": "January 2026 current-sales guidance remains distinguished from historic agreements and the FCA’s partial scheme suspension.",
+          "commercial": "No promise that compensation is due or that a signed form proves compliance.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A089",
+      "route": "/articles/lender-volume-bonuses-and-commission",
+      "previous": "evidence/A089/ebab1b0c6cf93149-8478653836df.json",
+      "events": [
+        {
+          "verdict": "correction required",
+          "evidence": "evidence/A089/346e750d1f94fa4b-796cb60c73c0.json",
+          "reviewTime": "2026-11-25T21:01:37.037635+00:00",
+          "layoutEvidence": null,
+          "dealerRead": "The new staff-field link reaches A126, but the same paragraph already has a second staff-reporting link whose actual destination is paid introducer costs.",
+          "sources": "The current 171A staff/incentive field belongs to the staff guide, not the paid-leads reporting guide. CONC 2.11 still distinguishes staff controls from lender inducements.",
+          "commercial": "Corporate remuneration and employee pay must remain separate.",
+          "findings": [
+            "A089, “CCR009 staff and incentive reporting guide” links to /articles/ccr009-paid-leads-introducer-costs. The new same-paragraph link to A126 is correct. Eliminate the duplicate and wrong target."
+          ],
+          "recheck": "Returned with both anchor destinations."
+        },
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A089/f3d80232811d9e36-6646fcad1850.json",
+          "reviewTime": "2026-11-25T21:03:11.412161+00:00",
+          "layoutEvidence": "layout/A089/f3d80232811d9e36-6646fcad1850-0b56ef4e48ac.json",
+          "dealerRead": "The staff pay-plan check points once in this paragraph to the correctly scoped A126 guide. The previous paid-leads destination has been removed from that instruction.",
+          "sources": "The current 171A field and separate CONC 2.11 controls remain appropriate. No business-paid supplier fees have been conflated with staff remuneration.",
+          "commercial": "Dealer-level bonuses and employee payments remain distinctly described.",
+          "findings": [],
+          "recheck": "Verified the old A125 anchor/placement is absent and confirmed the remaining staff guide opens."
+        }
+      ]
+    },
+    {
+      "page": "A090",
+      "route": "/articles/charging-a-customer-credit-broking-fee",
+      "previous": "evidence/A090/a15e12097cbb787b-1bb07c0b1c01.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A090/d972637061d4f5c8-e8d1237db2cf.json",
+          "reviewTime": "2026-11-25T21:01:37.046137+00:00",
+          "layoutEvidence": "layout/A090/d972637061d4f5c8-e8d1237db2cf-7806225a0a8b.json",
+          "dealerRead": "The additional case checks a fee and commission together against what the customer gets for the cost, with an appropriate dedicated fair-value guide.",
+          "sources": "The FCA Consumer Duty distribution and fair-value rules apply to the in-scope chain, separately from the actual broker-fee and refund conditions.",
+          "commercial": "No prescribed or endorsed price, and the sample concerns value to the customer.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A096",
+      "route": "/articles/dealer-lender-compliance-audit",
+      "previous": "evidence/A096/c29da8c87925c4a5-a64983c54dab.json",
+      "events": [
+        {
+          "verdict": "correction required",
+          "evidence": "evidence/A096/54d53d9cd17a0b4f-f15593ef54da.json",
+          "reviewTime": "2026-11-25T21:01:37.059647+00:00",
+          "layoutEvidence": null,
+          "dealerRead": "A portal archive example and review of showroom forms fit the lender-audit decision, but the amended paragraph asks to test a later file twice.",
+          "sources": "The article preserves the original named lender/material scope and identifies the sample as an illustrative method, not a regulator’s universal audit requirement.",
+          "commercial": "The full publisher name introduces administrative support for organising material only.",
+          "findings": [
+            "A096, “test a later file” and “check a later file” repeat in the same short example. Condense while keeping the dated document-review destination."
+          ],
+          "recheck": "Returned for an occurrence-level edit."
+        },
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A096/1033ab57d343148d-b28513c0380e.json",
+          "reviewTime": "2026-11-25T21:03:11.425169+00:00",
+          "layoutEvidence": "layout/A096/1033ab57d343148d-b28513c0380e-628121460a78.json",
+          "dealerRead": "The new dated form review finishes with a single subsequent file check. The sample remains a method for the dealer, linked to a separate document-version task.",
+          "sources": "The provider audit criteria remain attributed and the lender determines the treatment of its own finding.",
+          "commercial": "Administrative support for filing is correctly identified as such.",
+          "findings": [],
+          "recheck": "Reopened the full example and confirmed there is a single follow-up sample action."
+        }
+      ]
+    },
+    {
+      "page": "A098",
+      "route": "/articles/ccr009-accountant-specialist-or-in-house",
+      "previous": "evidence/A098/1e78cf323ce8441d-260802df8315.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A098/1fcdb7e2a73a7ca9-56c726958e9e.json",
+          "reviewTime": "2026-11-25T20:49:47.946077+00:00",
+          "layoutEvidence": "layout/A098/1fcdb7e2a73a7ca9-56c726958e9e-3b18905be9db.json",
+          "dealerRead": "Annual accounts dates, predecessor knowledge and RegData access now lead to their specific next tasks. The example retains control of source records, approval and submission with the dealership as applicable, answering A100.",
+          "sources": "The regulator’s RegData access and current CCR009 instructions support the preparation/submission distinction. The added record-recovery recommendation is conditional.",
+          "commercial": "No new delegation of regulatory responsibility or access is promised. One body mention.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A099",
+      "route": "/articles/cost-of-ccr009-return-help",
+      "previous": "evidence/A099/3b9c6273100624db-c8cd413b46ca.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A099/367fabdfeb3cc5fb-42f27ce52e09.json",
+          "reviewTime": "2026-11-25T21:03:11.439192+00:00",
+          "layoutEvidence": "layout/A099/367fabdfeb3cc5fb-42f27ce52e09-5e599c06f1d8.json",
+          "dealerRead": "A preparer can now compare quotes against exactly which reports are already reconciled in-house and the timing of its records.",
+          "sources": "The official CCR009 and broker-chain guidance distinguish reportable introductions from funded sales. No new official fee figure or estimate was introduced.",
+          "commercial": "One-off pricing is still by scope, and any current subscription terms come from the live pricing page.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A101",
+      "route": "/articles/ccr009-monthly-or-year-end-records",
+      "previous": "evidence/A101/252c255469c39c8a-7739a0edf0da.json",
+      "events": [
+        {
+          "verdict": "correction required",
+          "evidence": "evidence/A101/1dc2985614443d35-aef3a942e8a2.json",
+          "reviewTime": "2026-11-25T21:03:11.453704+00:00",
+          "layoutEvidence": null,
+          "dealerRead": "The outgoing preparer’s workings are a helpful handover, but a three-route comparison assumes the successor’s next check is necessarily quarterly.",
+          "sources": "The monthly/quarterly/year-end frequencies in this article are operating choices distinct from FCA reporting periods.",
+          "commercial": "An outgoing firm should provide records within actual access/engagement rights.",
+          "findings": [
+            "A101 refers to “the next quarterly check” in general advice for multiple preparation frequencies. Use the next scheduled review without assuming which option the dealership selected."
+          ],
+          "recheck": "Sent to author."
+        },
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A101/272633699b1a578c-98b70a5266f8.json",
+          "reviewTime": "2026-11-25T21:03:43.836963+00:00",
+          "layoutEvidence": "layout/A101/272633699b1a578c-98b70a5266f8-50e5f71c391f.json",
+          "dealerRead": "The successor now asks for filed work and supporting records for the next scheduled review, fitting each of the three preparation choices.",
+          "sources": "The dealer’s preparation frequency remains separate from the regulator’s reporting schedule.",
+          "commercial": "The provider handover remains bounded by the agreed task.",
+          "findings": [],
+          "recheck": "Reopened the revised paragraph and confirmed it no longer presumes a quarterly preparation cycle."
+        }
+      ]
+    },
+    {
+      "page": "A102",
+      "route": "/articles/dealer-reporting-provider-handover",
+      "previous": "evidence/A102/ac74c39683ad7118-1d3fe74a7c88.json",
+      "events": [
+        {
+          "verdict": "correction required",
+          "evidence": "evidence/A102/5234fc7ce22193cf-8f6e6886485c.json",
+          "reviewTime": "2026-11-25T21:03:11.462722+00:00",
+          "layoutEvidence": null,
+          "dealerRead": "The new principal-user access destination is correct, but the combined verb/object “Identify or replace ... and which users” is ungrammatical.",
+          "sources": "The FCA entry and Principal User reassignment instructions apply to the user/role. Checking which individuals can edit or submit is a different access task.",
+          "commercial": "External preparers should not rely on a former user’s credentials.",
+          "findings": [
+            "A102, “Identify or replace the RegData Principal User and which users can…”: separate following the correct user replacement process from identifying which other users have each permission."
+          ],
+          "recheck": "Returned for a readable handover instruction."
+        },
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A102/147c1c682c831db6-131f94b7ab0c.json",
+          "reviewTime": "2026-11-25T21:03:43.851276+00:00",
+          "layoutEvidence": "layout/A102/147c1c682c831db6-131f94b7ab0c-4d7ad6374d06.json",
+          "dealerRead": "The user holding the Principal User role and the permissions of operational users are now two separate, readable checks.",
+          "sources": "The linked FCA reassignment directions cover the role holder and official alternatives if the person left; individual access remains separately checked.",
+          "commercial": "No sharing of old credentials is recommended.",
+          "findings": [],
+          "recheck": "Verified the split instruction, correct individual user-guide link and complete rendered FAQ."
+        }
+      ]
+    },
+    {
+      "page": "A103",
+      "route": "/articles/rebuild-missing-ccr009-records",
+      "previous": "evidence/A103/b03f4c158d17c5eb-de043baa3c2e.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A103/a024b8c8edd46866-6c6beb986cb8.json",
+          "reviewTime": "2026-11-25T20:49:47.957090+00:00",
+          "layoutEvidence": "layout/A103/a024b8c8edd46866-6c6beb986cb8-9297fdcf419f.json",
+          "dealerRead": "Read the linked two-company DMS and future monthly activity-report decisions. Checked the body, field distinctions and lender-by-lender rebuild against the mapped A123 problem.",
+          "sources": "The new internal links illustrate firm identity and source collection; the underlying evidence on account control, workbook field units and separate matched balances remains intact.",
+          "commercial": "No data-reconstruction provider or definitive treatment for unexplained evidence is promised. One body mention.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A104",
+      "route": "/articles/overdue-ccr009-and-ccr007",
+      "previous": "evidence/A104/d42d57775dcd8183-76ed7bb93d7b.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A104/cd13d9dc14e3f9be-13d52d5cd53a.json",
+          "reviewTime": "2026-11-25T21:03:11.471244+00:00",
+          "layoutEvidence": "layout/A104/cd13d9dc14e3f9be-13d52d5cd53a-73dadb7e0b51.json",
+          "dealerRead": "The addition links a formal direction to the stage-specific official notice response, alongside the dated source evidence the dealer can actually provide.",
+          "sources": "Schedule 6A directions, warning stages and previously missed CCR007 returns remain differentiated from the first 2025 CCR009 period.",
+          "commercial": "There is no promise of annulment, successful admission or permission to declare future transactions as completed.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A105",
+      "route": "/articles/fca-unsubmitted-return-notice",
+      "previous": "evidence/A105/8aa5cce87c489bb2-f4e7b2c83efd.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A105/90632d023eea082c-f7b845ec7223.json",
+          "reviewTime": "2026-11-25T21:03:11.484772+00:00",
+          "layoutEvidence": "layout/A105/90632d023eea082c-f7b845ec7223-a7e83e9e33f6.json",
+          "dealerRead": "A concrete handling step is supplied for inaccessible RegData while responding to an FCA direction, and the extension request remains separate.",
+          "sources": "The FCA firm contact and account recovery instructions do not extend a notice deadline; the article explicitly waits for a clear change.",
+          "commercial": "The firm owns submission of real evidence and response to the regulator.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A106",
+      "route": "/articles/regdata-access-after-principal-user-leaves",
+      "previous": "evidence/A106/dc221e38f2a16e37-ade555fa0149.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A106/ff0394dcbb958089-f9d6ed972c97.json",
+          "reviewTime": "2026-11-25T21:03:11.498351+00:00",
+          "layoutEvidence": "layout/A106/ff0394dcbb958089-f9d6ed972c97-974ef324a7c9.json",
+          "dealerRead": "A shared user now checks firm reference number before deciding that an absent return is an access issue. The reporting group article has the correct separate-entity branch.",
+          "sources": "The FCA RegData role guidance, correct legal entity and assigned reporting window are individually identified.",
+          "commercial": "External team access depends on individual permissions; no general delegation is implied.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A107",
+      "route": "/articles/dealer-firm-details-attestation",
+      "previous": "evidence/A107/d8327323abc256a2-a2980b4dd5b1.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A107/b995f5b13c7e0b8e-25ad0764342a.json",
+          "reviewTime": "2026-11-25T21:03:11.512374+00:00",
+          "layoutEvidence": "layout/A107/b995f5b13c7e0b8e-25ad0764342a-2bf74832b8a0.json",
+          "dealerRead": "The handover guide is now linked at the exact case where a former compliance firm handled attestation. This remains a Connect obligation separate from RegData returns.",
+          "sources": "The annual attestation deadline, enforcement possibilities and public banner remain grounded in FCA/FCA Handbook sources.",
+          "commercial": "An outside agent can assist with records; the firm retains responsibility for attestation.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A108",
+      "route": "/articles/unpaid-dealer-fca-fee-invoice",
+      "previous": "evidence/A108/332b97cd4d8498da-220db67768c4.json",
+      "events": [
+        {
+          "verdict": "correction required",
+          "evidence": "evidence/A108/bf7afe9e5db42bbe-6839096880ed.json",
+          "reviewTime": "2026-11-25T21:03:11.525953+00:00",
+          "layoutEvidence": null,
+          "dealerRead": "The scope of answering the actual direction is with the dealer, but invoice reminders are now stated as part of 009’s ongoing service when the landing page only specifies agreed support.",
+          "sources": "The FCA fees and reporting-rule citations remain dated and separate. The published service’s individual scope needs confirmation for invoice-specific activity.",
+          "commercial": "The website confirms document and reporting administration generally, without an unconditional invoice diary service.",
+          "findings": [
+            "A108, “Ongoing dealer support from 009 Compliance can help maintain the invoice file and reminders”. Ask whether those particular tasks fall in the agreed scope, leaving payment and official response with the firm."
+          ],
+          "recheck": "Returned for supported commercial scope."
+        },
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A108/838faa68474fbfc1-091d309d942e.json",
+          "reviewTime": "2026-11-25T21:03:43.864777+00:00",
+          "layoutEvidence": "layout/A108/838faa68474fbfc1-091d309d942e-1f22fe909de0.json",
+          "dealerRead": "The dealer now asks whether invoice records and reminders are covered in their actual support agreement and keeps responsibility for sending payment evidence and the formal response.",
+          "sources": "Checked the actual ongoing support landing page’s scoped administrative assistance; confirmed the dated distinction between FCA fee invoicing and overdue returns remains intact.",
+          "commercial": "The full publisher name identifies the provider without promising invoice administration to all customers.",
+          "findings": [],
+          "recheck": "Confirmed conditional wording on the final local page, one exact body name and the separate organisation byline."
+        }
+      ]
+    },
+    {
+      "page": "A109",
+      "route": "/articles/correcting-a-submitted-ccr009",
+      "previous": "evidence/A109/75b653e1f7c5bc65-e2089d82e090.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A109/96a7da910f4a2cb3-e669935d8a74.json",
+          "reviewTime": "2026-11-25T21:03:11.534471+00:00",
+          "layoutEvidence": "layout/A109/96a7da910f4a2cb3-e669935d8a74-33127051c4dc.json",
+          "dealerRead": "The dealer now tracks the date of a supervisory query next to its separate amendment. That complements the immediate-notification and later-figures example.",
+          "sources": "SUP 15.6 distinguishes the substantive notification from opening the return to edit it. The existing query reference and deadline are factual rather than invented.",
+          "commercial": "No automatic approval or revised RegData submission is promised.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A113",
+      "route": "/articles/ccr009-for-dealer-groups",
+      "previous": "evidence/A113/e7682b497cfd2209-ea1e9c5fbb14.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A113/18da449be22cb006-849786514222.json",
+          "reviewTime": "2026-11-25T21:03:11.548513+00:00",
+          "layoutEvidence": "layout/A113/18da449be22cb006-849786514222-1f32a4c14c1f.json",
+          "dealerRead": "The specific post-acquisition case-routing link separates who earned or handled an open case from totals assembled for a shared group.",
+          "sources": "The FCA return scopes each relevant regulated legal firm and the linked A117 differentiates share and asset sales from reporting ownership.",
+          "commercial": "009’s offer remains conditional on an agreed scope covering multiple firms; each firm identifies its approver.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A118",
+      "route": "/articles/final-returns-when-cancelling-permission",
+      "previous": "evidence/A118/0da46fd71f8b0104-b21e4b015d27.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A118/a6eeb5614bad0ccd-df57ff6f6a49.json",
+          "reviewTime": "2026-11-25T21:03:11.562544+00:00",
+          "layoutEvidence": "layout/A118/a6eeb5614bad0ccd-df57ff6f6a49-da741a5d85f2.json",
+          "dealerRead": "The link at an outstanding FCA invoice supplies the additional collection/cancellation decision, separate from the final returns that remain assigned.",
+          "sources": "The current FEES and SUP provisions are distinct and their actual amounts and dates are covered in the linked guide.",
+          "commercial": "Stopping payments or portal reminders does not establish that the permission or reporting task has ended.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A121",
+      "route": "/articles/ccr009-introductions-declines-multiple-lenders",
+      "previous": "evidence/A121/260fa349210adda7-b1a8d296df9f.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A121/d0eaa0c73c981b5b-c4f34630f69c.json",
+          "reviewTime": "2026-11-25T20:56:46.568773+00:00",
+          "layoutEvidence": "layout/A121/d0eaa0c73c981b5b-c4f34630f69c-58b0fb65f8b8.json",
+          "dealerRead": "The return preparer can now split AR and directly authorised capacities before deduplicating the customer key. The dealer keeps the field-level decision and approval.",
+          "sources": "FCA workbook fields distinguish the firm’s introductions from AR introductions; the first-direct-return example uses dated evidence without counting the old principal’s activity again.",
+          "commercial": "009 Compliance’s return assistance describes draft organisation only, with the dealership approving the totals.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A122",
+      "route": "/articles/ccr009-commission-clawbacks-revenue",
+      "previous": "evidence/A122/c18b985bedbcf8c0-0187b34ccded.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A122/565c73c42fe14dfb-c0490c2058fb.json",
+          "reviewTime": "2026-11-25T20:56:46.581801+00:00",
+          "layoutEvidence": "layout/A122/565c73c42fe14dfb-c0490c2058fb-b3c3645a647f.json",
+          "dealerRead": "The new links distinguish an erroneous historic submission from a later contractual clawback, and a multi-site statement from a statement spanning two legal firms.",
+          "sources": "The reporting fields do not set a universal sign or period convention for every clawback. A109 explains SUP 15.6 notification/correction where required.",
+          "commercial": "No invented lender recovery terms or required accountant package.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A124",
+      "route": "/articles/ccr009-through-a-finance-broker",
+      "previous": "evidence/A124/b6f1d4a3650a6398-39b302ca1558.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A124/9b9aed13545a96a2-da86f16a051b.json",
+          "reviewTime": "2026-11-25T20:56:46.593322+00:00",
+          "layoutEvidence": "layout/A124/9b9aed13545a96a2-da86f16a051b-02a3583d0e1b.json",
+          "dealerRead": "Identifying who owes the commission before matching the remittance helps prevent counting the underlying lender’s amount twice.",
+          "sources": "Rechecked the broker-specific table and 126/138–142 distinctions. The payment-flow guide at A087 separates payer, legal entitlement and receipt.",
+          "commercial": "Payment from a broker does not mean every lender or broker uses that agreement.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A125",
+      "route": "/articles/ccr009-paid-leads-introducer-costs",
+      "previous": "evidence/A125/d6fb1c30e7428b7f-c1049d47b101.json",
+      "events": [
+        {
+          "verdict": "correction required",
+          "evidence": "evidence/A125/7fe5aea68cc3a598-59955bf05dca.json",
+          "reviewTime": "2026-11-25T20:56:46.605848+00:00",
+          "layoutEvidence": null,
+          "dealerRead": "The marketplace example jumps from a generic monthly instalment to naming Autotrader, although the preceding hypothetical does not identify the platform.",
+          "sources": "The relevant FCA worksheet asks about activity and platform role. A080 covers Autotrader-specific advertising terms and correctly limits its own scope.",
+          "commercial": "No marketplace generally establishes Autotrader’s provider identity or pricing terms.",
+          "findings": [
+            "A125, “If the advert also shows a monthly instalment, identify who supplies the Autotrader finance price” applies Autotrader-specific terms to an unnamed marketplace. State that the listing is on Autotrader before invoking that guide."
+          ],
+          "recheck": "Returned for scope clarification."
+        },
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A125/315a40aa4553bff0-f655ecee9a13.json",
+          "reviewTime": "2026-11-25T20:58:01.494612+00:00",
+          "layoutEvidence": "layout/A125/315a40aa4553bff0-f655ecee9a13-ea62005591c6.json",
+          "dealerRead": "The general marketplace case remains platform-neutral until an advert is explicitly on Autotrader and shows a monthly instalment.",
+          "sources": "The linked guide accurately attributes its different quotation models to Autotrader’s own terms. It does not govern other marketplace enquiries.",
+          "commercial": "No provider identity or price is presumed for other marketplaces.",
+          "findings": [],
+          "recheck": "Confirmed the new named-platform condition directly precedes the linked Autotrader task."
+        }
+      ]
+    },
+    {
+      "page": "A126",
+      "route": "/articles/ccr009-dealer-staff-incentives",
+      "previous": "evidence/A126/c5ad709e79a86ab7-b387a4c7acdd.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A126/183ec0eb118a0651-5b1c9a9270e0.json",
+          "reviewTime": "2026-11-25T20:56:46.614371+00:00",
+          "layoutEvidence": "layout/A126/183ec0eb118a0651-5b1c9a9270e0-b7eae19e781d.json",
+          "dealerRead": "The £250 dealer receipt and £30 staff bonus remain individual movements; the new lender-volume link explains a third party’s remuneration separately from the employer’s incentive design.",
+          "sources": "Checked the continuing express distinction between amended 171A, the older workbook and the dealer’s separate income. The new CONC volume-link destination gives lender and staff rule scopes.",
+          "commercial": "No invented staff or partner arrangement is asserted as universal.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A127",
+      "route": "/articles/ccr009-part-exchange-debt-adjusting",
+      "previous": "evidence/A127/0d4cf2a696b04002-11336357e878.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A127/13ae52fa5aa2032b-90bc483a9742.json",
+          "reviewTime": "2026-11-25T20:56:46.625768+00:00",
+          "layoutEvidence": "layout/A127/13ae52fa5aa2032b-90bc483a9742-579ca0a98655.json",
+          "dealerRead": "The negative-equity link supplies a sale-file explanation before the reporting reconciliation, and two expired quotations remain distinct from a completed payment.",
+          "sources": "The workbook’s debt-adjusting fields use the recorded payments/events, not every settlement quote. The example avoids asserting lender availability.",
+          "commercial": "No finance approval or promise to roll the shortfall into a new deal.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A128",
+      "route": "/articles/ccr009-product-classification",
+      "previous": "evidence/A128/f5f430d1a3638c8b-1831b1010266.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A128/b90312bb5d6618a8-1da002d0f3bd.json",
+          "reviewTime": "2026-11-25T20:56:46.638325+00:00",
+          "layoutEvidence": "layout/A128/b90312bb5d6618a8-1da002d0f3bd-6b1ce426334e.json",
+          "dealerRead": "The owner-hire and separate provider introduction branches point to different guides. The new business-van guide checks customer and transaction before counting products.",
+          "sources": "Fields 114A–W and 116A–W reflect different own-firm motor credit and consumer hire introductions. Regulatory status is not inferred from the presence of a van.",
+          "commercial": "009’s commercial paragraph is limited to organising a reconciliation and draft.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A129",
+      "route": "/articles/ccr009-permitted-default-values",
+      "previous": "evidence/A129/92677ada3eebec26-c568e83c2a6b.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A129/245dc00fb59d6a0b-58016ec2a853.json",
+          "reviewTime": "2026-11-25T20:56:46.650345+00:00",
+          "layoutEvidence": "layout/A129/245dc00fb59d6a0b-58016ec2a853-5f5575ee8b33.json",
+          "dealerRead": "An empty deal book, genuine field zero and historical first-period calculation now lead to separate examples. The opening still rejects assuming default values across returns.",
+          "sources": "Cross-checked the official workbook/Annex 38C instructions. Different first-period/cohort rules remain explicit and A115 explains the historical date discrepancy.",
+          "commercial": "The article does not claim missing evidence can be replaced by a purchased result.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A130",
+      "route": "/articles/ccr009-cross-checks-with-lender-data",
+      "previous": "evidence/A130/ee65b6a37c1921c5-9bf3bbbfd14f.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A130/36a7efddbcdc12a0-a38c8fa4cd9f.json",
+          "reviewTime": "2026-11-25T20:56:46.662366+00:00",
+          "layoutEvidence": "layout/A130/36a7efddbcdc12a0-a38c8fa4cd9f-bcd9eb994c6e.json",
+          "dealerRead": "Two separate embedded links give the dealer an answer for a supported figure queried by the FCA and for an actual amendment.",
+          "sources": "The official workbook establishes units; the linked A109 and A110 distinguish correction versus explanation. No automated comparison outcome is asserted.",
+          "commercial": "No guaranteed tolerance or special access to regulator or lender data claimed.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    },
+    {
+      "page": "A132",
+      "route": "/articles/ccr009-splitting-dealership-revenue",
+      "previous": "evidence/A132/03c86b575248f7ac-3c223b239cdd.json",
+      "events": [
+        {
+          "verdict": "correction required",
+          "evidence": "evidence/A132/025c778405fd7ad3-0f0598880788.json",
+          "reviewTime": "2026-11-25T20:56:46.673886+00:00",
+          "layoutEvidence": null,
+          "dealerRead": "Adding the charging-a-fee guide at the relevant example is useful; the new sentence echoes the existing immediately following instruction.",
+          "sources": "The fee and delivery payment remain separate transaction types. The linked A090 covers the dealer’s actual fee terms, rights and disclosure.",
+          "commercial": "No amount or new fee charging right is asserted.",
+          "findings": [
+            "A132 starts the paragraph by directing a fee check, then immediately introduces the same separately identified fee. Put the useful A090 link on the existing example to avoid repetition."
+          ],
+          "recheck": "Returned for a smaller intervention that preserves the destination."
+        },
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A132/67c009546488a116-3c8415b94c97.json",
+          "reviewTime": "2026-11-25T20:58:01.510642+00:00",
+          "layoutEvidence": "layout/A132/67c009546488a116-3c8415b94c97-b4b245b02fb8.json",
+          "dealerRead": "The broker fee example now carries the contextual link within its opening sentence. The once-only explanation distinguishes delivery fees, customer fees and regulated revenue.",
+          "sources": "The official CCR009 field instructions remain in context and A090 supplies the credit-broking fee, disclosure and refund decision.",
+          "commercial": "The case is hypothetical; no 009 price or customer fee commitment appears.",
+          "findings": [],
+          "recheck": "Confirmed the repeated sentence was removed and the existing relevant fee remains an informative, working link."
+        }
+      ]
+    },
+    {
+      "page": "A134",
+      "route": "/articles/which-return-for-dealer-finance-complaints",
+      "previous": "evidence/A134/78e61e69709a5b3e-784c20b6607b.json",
+      "events": [
+        {
+          "verdict": "accepted",
+          "evidence": "evidence/A134/60021f7977d356eb-ce9359753579.json",
+          "reviewTime": "2026-11-25T20:56:46.681404+00:00",
+          "layoutEvidence": "layout/A134/60021f7977d356eb-ce9359753579-c8b43eb5aff2.json",
+          "dealerRead": "A dealer can use the lender-file link when the letter requests scheme evidence. The next sentence draws the distinction from classifying a complaint on a return.",
+          "sources": "The dated FCA redress information, retained information steps and separate reporting question scopes remain explicit. No new scheme timetable or general lender deadline was asserted.",
+          "commercial": "No promise about complaint disposition, compensation or 009 acting on complaints.",
+          "findings": [],
+          "recheck": "Accepted after reading the amended local page, expanding the FAQ, checking link targets, and comparing desktop, phone and signed baseline."
+        }
+      ]
+    }
+  ],
+  "unchanged": [
+    "A001",
+    "A029",
+    "A038",
+    "A039",
+    "A043",
+    "A045",
+    "A046",
+    "A049",
+    "A055",
+    "A056",
+    "A061",
+    "A065",
+    "A073",
+    "A074",
+    "A075",
+    "A076",
+    "A080",
+    "A091",
+    "A092",
+    "A093",
+    "A094",
+    "A095",
+    "A110",
+    "A111",
+    "A112",
+    "A114",
+    "A115",
+    "A116",
+    "A117",
+    "A119",
+    "A120",
+    "A131",
+    "A133",
+    "G001"
+  ],
+  "findings": [
+    [
+      "A012",
+      "evidence/A012/c742b4d5f20b5eec-87454378f9dd.json",
+      [
+        "A012, “dealer-to-broker conversation handover, noting the exact point at which the principal takes over”. Specify the receiving party and distinguish moving the conversation from changing responsibility."
+      ]
+    ],
+    [
+      "A013",
+      "evidence/A013/7060369d624cae0d-fa1e1945125b.json",
+      [
+        "A013, “when the new firm starts reporting” suggests the dealer must form a new legal person to move from AR to direct authorisation. Name the dealer starting to report under its own permission."
+      ]
+    ],
+    [
+      "A016",
+      "evidence/A016/77d66caa2072df4c-13088a6ae8fc.json",
+      [
+        "A016, anchor “move from limited to full permission” goes to A017 (already directly authorised for insurance, adding credit). Point to the appropriate variation guidance, remove a duplicate, or explicitly introduce the different starting fact pattern."
+      ]
+    ],
+    [
+      "A024",
+      "evidence/A024/6cc34b6c78ab03ea-8c87e2cb9110.json",
+      [
+        "A024, link labelled “the forecast” leads to demonstrating adequate resources for a small dealer. Describe that decision or the funding evidence in the anchor."
+      ]
+    ],
+    [
+      "A026",
+      "evidence/A026/756bded408128ea1-03f19e6ac14f.json",
+      [
+        "A026, consecutive sentences “Check the investor’s actual rights and controller evidence. Map ownership and controllers, particularly if bringing an investor into the new company.” Combine into one linked action."
+      ]
+    ],
+    [
+      "A031",
+      "evidence/A031/0bc05649e6b05f63-6bc8e6f8dcc3.json",
+      [
+        "A031 repeats ten sourcing customers and two finance cases in a qualitative example and the new numerical example. Combine them while retaining separate entities and evidence for the period."
+      ]
+    ],
+    [
+      "A033",
+      "evidence/A033/120091fce2983cab-70c989bdf2ea.json",
+      [
+        "A033, “giving the person who can obtain the original settlement letter a name and date”. Name the person responsible for getting the letter and a due date for that action."
+      ]
+    ],
+    [
+      "A034",
+      "evidence/A034/21943845569d12e7-548dc173b40b.json",
+      [
+        "A034, last paragraph repeats applying for a variation after already mentioning the FCA variation guidance. Put the second, internal link on the specific proposed activity and supporting document task or remove the repeated clause."
+      ]
+    ],
+    [
+      "A048",
+      "evidence/A048/1c6070bc34ccd457-db673bc25f9a.json",
+      [
+        "A048, “prepare source evidence for adequate resources for opening cash, recurring costs…” obscures the verb and object. Link the resources evidence, then name its concrete records."
+      ]
+    ],
+    [
+      "A059",
+      "evidence/A059/c948bcfa6fe4b540-e5800a27114b.json",
+      [
+        "A059, “before retiring the person or login that receives filing reminders”. Name the handover when a staff member leaves and when their account access closes."
+      ]
+    ],
+    [
+      "A078",
+      "evidence/A078/24bb772f09800a48-6b392c874a26.json",
+      [
+        "A078, “Check how the manufacturer tie works in practice” presupposes a tie from a motorcycle franchise. Ask whether there is a tie and then how it operates."
+      ]
+    ],
+    [
+      "A078",
+      "evidence/A078/64ab6dbc737f4bc9-929c2624eafa.json",
+      [
+        "The 1,452-word comparison uses zero predeclared “motorcycle finance” variants. One natural use in the comparison itself would identify its actual subject; preserve the supplied H1."
+      ]
+    ],
+    [
+      "A084",
+      "evidence/A084/74e5359ba8059ac3-b4c7b4b6bc9d.json",
+      [
+        "A084, “If the outlet is franchised, assess the manufacturer finance tie” presupposes what readers need to determine. Ask whether franchise and finance documents establish a tie."
+      ]
+    ],
+    [
+      "A089",
+      "evidence/A089/346e750d1f94fa4b-796cb60c73c0.json",
+      [
+        "A089, “CCR009 staff and incentive reporting guide” links to /articles/ccr009-paid-leads-introducer-costs. The new same-paragraph link to A126 is correct. Eliminate the duplicate and wrong target."
+      ]
+    ],
+    [
+      "A096",
+      "evidence/A096/54d53d9cd17a0b4f-f15593ef54da.json",
+      [
+        "A096, “test a later file” and “check a later file” repeat in the same short example. Condense while keeping the dated document-review destination."
+      ]
+    ],
+    [
+      "A101",
+      "evidence/A101/1dc2985614443d35-aef3a942e8a2.json",
+      [
+        "A101 refers to “the next quarterly check” in general advice for multiple preparation frequencies. Use the next scheduled review without assuming which option the dealership selected."
+      ]
+    ],
+    [
+      "A102",
+      "evidence/A102/5234fc7ce22193cf-8f6e6886485c.json",
+      [
+        "A102, “Identify or replace the RegData Principal User and which users can…”: separate following the correct user replacement process from identifying which other users have each permission."
+      ]
+    ],
+    [
+      "A108",
+      "evidence/A108/bf7afe9e5db42bbe-6839096880ed.json",
+      [
+        "A108, “Ongoing dealer support from 009 Compliance can help maintain the invoice file and reminders”. Ask whether those particular tasks fall in the agreed scope, leaving payment and official response with the firm."
+      ]
+    ],
+    [
+      "A125",
+      "evidence/A125/7fe5aea68cc3a598-59955bf05dca.json",
+      [
+        "A125, “If the advert also shows a monthly instalment, identify who supplies the Autotrader finance price” applies Autotrader-specific terms to an unnamed marketplace. State that the listing is on Autotrader before invoking that guide."
+      ]
+    ],
+    [
+      "A132",
+      "evidence/A132/025c778405fd7ad3-0f0598880788.json",
+      [
+        "A132 starts the paragraph by directing a fee check, then immediately introduces the same separately identified fee. Put the useful A090 link on the existing example to avoid repetition."
+      ]
+    ]
+  ]
+}

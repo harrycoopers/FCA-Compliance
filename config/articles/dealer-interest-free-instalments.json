@@ -1,0 +1,107 @@
+{
+  "group": "authorisation",
+  "title": "Offering our own interest-free instalments: when a dealer can stay on limited permission",
+  "metaTitle": "Interest-free instalments and dealer FCA permission",
+  "description": "Test a dealer’s own fixed-sum payment plan against the July 2026 exemption, then check limited permission and any separate finance introductions.",
+  "opening": "A dealer supplying its own vehicle may be able to offer exempt interest-free instalments if the fixed-sum agreement meets every exemption condition, including payment in no more than 12 instalments within 12 months and no interest or charges. A regulated interest-free arrangement can still fall within limited permission in narrower circumstances. Check the agreement first and the dealership’s other activities separately.",
+  "sections": [
+    {
+      "id": "terms",
+      "title": "Check what the customer will sign and who supplies the goods",
+      "paragraphs": [
+        "Write the cash price, amount of credit, number and dates of repayments, interest, every charge and the point at which ownership passes on one sheet. Identify the legal name of the vehicle supplier and the legal name of the lender. A group company which funds sales for the stock-owning dealership is a different person. A salesperson calling the plan “interest-free” answers only one question.",
+        "For the straightforward fixed-sum exemption, the FCA’s [instalment credit guidance](https://www.fca.org.uk/firms/authorisation/apply/exemptions-exclusions), updated 15 July 2026, specifies a borrower-lender-supplier agreement financing particular goods or services for a fixed amount. There must be no more than twelve instalments within twelve months, with no interest or charges. The FCA also excludes conditional sale, hire purchase, pawn agreements and financing land from that description. Check the [actual conditions and exceptions in article 60F](https://www.legislation.gov.uk/uksi/2001/544/article/60F). A contract that reserves title until the final payment may need legal review as a conditional sale, even if the dealer has labelled it a simple invoice.",
+        "Following the July 2026 change, financing another supplier’s goods can bring an agreement into regulated deferred payment credit even if it is interest-free. Article 60F also addresses particular arrangements in which the lender buys the goods from a principal supplier to supply them on to the customer. Do not create a paper purchase between group companies and assume that resolves the exemption. The [FCA perimeter guidance](https://handbook.fca.org.uk/handbook/perg2/perg2s7) and [specialist legal advice](/articles/choosing-fca-application-advisers#alternatives) are appropriate where the supplier and lender relationships are unusual."
+      ]
+    },
+    {
+      "id": "check",
+      "title": "Apply the test to actual payment schedules",
+      "paragraphs": [
+        "For an illustration, a dealer sells its own vehicle and gives the customer six monthly instalments for a fixed balance of £3,600. There is no interest or charge, and the customer takes ownership under a straightforward sale. On those facts the payment count and duration fit the FCA’s instalment criteria. Confirm that the full contract and the way staff actually operate the plan meet every other condition before relying on the exemption.",
+        "Change just one fact. An administration fee is due only if the customer uses instalments. Calling it a paperwork charge does not satisfy the FCA’s no-charges condition. Alternatively, suppose the six payments run over fifteen months. Six is fewer than twelve, but the duration fails the twelve-month requirement. Or the same company takes twelve payments in full within a year, but the contract is hire purchase. Each change sends the dealer back to a regulated-permission assessment."
+      ],
+      "table": {
+        "caption": "Facts that can change the instalment decision",
+        "columns": [
+          "Change to the proposal",
+          "What to check next"
+        ],
+        "rows": [
+          [
+            "Twelve instalments over fourteen months",
+            "The duration condition fails even though the number fits."
+          ],
+          [
+            "A charge solely for using the payment plan",
+            "Check whether the no-charges condition is lost."
+          ],
+          [
+            "Another company finances the goods",
+            "Consider regulated deferred payment credit and its actual scope."
+          ],
+          [
+            "Dealer retains title until the last payment",
+            "Have the [written agreement classified](/articles/dealer-lending-own-money#fund), including conditional sale."
+          ],
+          [
+            "Dealer also makes finance introductions",
+            "Assess the [separate broking activities](/credit-broking-permission-motor-dealers#guide-section-4)."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "limited",
+      "title": "If it is regulated, can the dealer still be limited permission?",
+      "paragraphs": [
+        "The [FCA motor dealer guidance](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) distinguishes a dealer providing finance itself from a dealer introducing the buyer to someone else. It says the dealer can only be limited permission for that own-finance model if it supplies the vehicles it sells, the lending is always free of interest and charges, and it never uses hire purchase or conditional sale. That is a different question from whether the specific agreement was exempt. A genuinely interest-free supplier plan lasting more than twelve months illustrates why both tests are necessary.",
+        "List the rest of the business before deciding. Do you introduce customers to third-party HP providers, obtain finance settlements for [part exchanges](/articles/part-exchange-settlement-permissions), source vehicles you do not own or operate a [separate finance company](/articles/separate-dealership-finance-and-insurance-company#test)? Use the [credit broking scope guide](/credit-broking-permission-motor-dealers) and [dealer group entity map](/articles/fca-authorisation-for-dealer-groups) to test each relevant activity. A dealer can carry on regulated activities alongside an exempt agreement. The exemption for one contract does not transfer to all customer conversations.",
+        "If the current authorisation only covers introductions and the dealer will become a regulated lender, compare its existing permission against the [FCA variation process](https://www.fca.org.uk/firms/variation-permission). A favourable commercial decision or approval for [secondary credit broking](/limited-permission-fca-authorisation-motor-dealers#guide-section-4) does not authorise regulated lending. A firm relying on a principal should check the [actual permitted activity and agreement with that principal](/articles/appointed-representative-during-fca-application#existing) before offering terms. If the dealership will itself be the creditor, [compare the application evidence for own-money lending](/articles/dealer-lending-own-money), including how outstanding balances will be funded."
+      ]
+    },
+    {
+      "id": "control",
+      "title": "Make the decision usable at the sales desk",
+      "paragraphs": [
+        "Keep the written classification, approved agreement and customer explanation together. Give staff a version with the permitted repayment pattern and a clear instruction about who can authorise a change. An informal promise to delay the last payment or add a processing charge can create a different arrangement from the one assessed. Agree how to handle a customer struggling with payment and when the matter needs specialist advice. [Trace the separate introduction to the third-party lender](/credit-broking-permission-motor-dealers#guide-section-1) even when the showroom also offers its own payment plan.",
+        "If the deal is genuinely exempt, keep evidence explaining why. If it is regulated, read the [FCA credit application supporting material](https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance) and [dealer application document list](/fca-application-documents-motor-dealers) for the lending work. How does the company assess affordability, look after customers in arrears and manage the [risk of carrying the debts](/articles/adequate-resources-small-dealer#cash)? Compare the demands with arranging credit through a [third-party funding partner](/articles/finance-broker-panel-or-direct-lenders).",
+        "For help organising evidence for an application, see [009’s administrative service](/fca-authorisation-motor-dealers). Have a suitably qualified professional assess disputed agreement terms or redraft a credit document. The decision should turn on what the dealership and customer actually agree, not on the heading at the top of a quotation."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is charging no interest enough for an exemption?",
+      "answer": "No. Check all the conditions, including identity of the supplier and lender, fixed sum, number and timing of payments, charges and legal form of agreement."
+    },
+    {
+      "question": "What if a sister company provides the money?",
+      "answer": "Treat that company as a separate person and assess the deferred payment credit rules and any applicable exceptions before offering the arrangement."
+    },
+    {
+      "question": "Does the dealer need permission for unrelated HP introductions?",
+      "answer": "Assess that broking activity separately. An exempt dealer instalment agreement does not make third-party credit broking exempt."
+    },
+    {
+      "question": "Can an existing broker start offering a regulated loan?",
+      "answer": "Only if its lawful scope covers the lending activity. Check the current permission and obtain any required variation before starting."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/limited-permission-fca-authorisation-motor-dealers",
+      "label": "Understand limited credit permission"
+    },
+    {
+      "href": "/credit-broking-permission-motor-dealers",
+      "label": "Check credit broking activities"
+    },
+    {
+      "href": "/articles/fca-authorisation-for-dealer-groups",
+      "label": "Identify the legal supplier and lender"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

@@ -1,0 +1,141 @@
+{
+  "ran": "2026-11-25T21:05:54.340Z",
+  "results": [
+    {
+      "name": "No [CONFIRM, [VERIFY or {{ in public pages, sitemap or llms.txt",
+      "pass": true,
+      "detail": "0 found"
+    },
+    {
+      "name": "RELEASE_DATE set to a real date (config/release.js)",
+      "pass": true,
+      "detail": "value: 2026-11-21"
+    },
+    {
+      "name": "No duplicate or empty titles",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No duplicate or empty descriptions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No duplicate or empty h1s",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Exactly one H1 per public page",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Every indexable page has a title of 1–60 characters",
+      "pass": true,
+      "detail": "160 pages"
+    },
+    {
+      "name": "Every indexable page has a description of 1–155 characters",
+      "pass": true,
+      "detail": "160 pages"
+    },
+    {
+      "name": "All internal links resolve, including new guide links and fragments",
+      "pass": true,
+      "detail": "172 unique targets; none broken"
+    },
+    {
+      "name": "New guides return 200 and are in /guides, sitemap (with lastmod) and llms.txt",
+      "pass": true,
+      "detail": "/fca-authorisation-cost-car-dealers, /how-to-apply-fca-limited-permission-car-dealers, /fca-application-refused-motor-dealers, /how-to-offer-car-finance-dealers, /what-is-ccr007, /van-commercial-vehicle-dealers-fca-permissions"
+    },
+    {
+      "name": "FAQPage JSON-LD matches the visible FAQs on every guide",
+      "pass": true,
+      "detail": "24 guides"
+    },
+    {
+      "name": "No 009 Compliance prices (£100, £600) in guide openings, FAQs or FAQ schema",
+      "pass": true,
+      "detail": "FCA fees and regulatory thresholds allowed"
+    },
+    {
+      "name": "FCA fee figures carry an \"FCA fees/guidance checked [date]\" note with an FCA link",
+      "pass": true,
+      "detail": "cost guide, CCR007 guide"
+    },
+    {
+      "name": "FCA authorisation guides: full card at the decision point (after the quick answer), optional compact card before the FAQs, max 2; none on other guides",
+      "pass": true,
+      "detail": "11 FCA guides"
+    },
+    {
+      "name": "Every guide offer card carries \"009 Compliance’s assistance fee, not an FCA fee.\"",
+      "pass": true,
+      "detail": "all offer cards"
+    },
+    {
+      "name": "Promotional blocks carry data-nosnippet, sit below the quick answer and leave the article snippet-eligible",
+      "pass": true,
+      "detail": "all guides"
+    },
+    {
+      "name": "Every indexable title is 60 characters or fewer",
+      "pass": true,
+      "detail": "160 pages"
+    },
+    {
+      "name": "Guide `modified` dates move only when visible guide text changes (config/guide-visible-hashes.json)",
+      "pass": true,
+      "detail": "24 guides"
+    },
+    {
+      "name": "CCR009 guides keep the CCR009 CTA primary with one small text link to the FCA offer page",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Every guide link to /fca-authorisation-motor-dealers uses a rotated descriptive anchor",
+      "pass": true,
+      "detail": "anchors used: FCA authorisation for motor dealers | FCA application help for car dealers | car dealer FCA approval support"
+    },
+    {
+      "name": "No \"click here\" anchors on public pages",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No public page HTML contains \"£1,000\" or \"£1000\"",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "No vague anchors (\"learn more\", \"read more\", \"click here\", \"more\") in main or aside",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "Pages showing \"£560\" or \"£1,100\" also show \"FCA fees checked\"",
+      "pass": true,
+      "detail": "offer page, /pricing, cost guide"
+    },
+    {
+      "name": "Offer fallback renders when the date is mocked to 26 Dec 2026 (continue, unconfirmed, custom)",
+      "pass": true,
+      "detail": "24 renders"
+    },
+    {
+      "name": "Offer banner: animation runs normally and stops under prefers-reduced-motion; no headings inside",
+      "pass": true,
+      "detail": "12 browser cases"
+    },
+    {
+      "name": "Offer banner: reserved space and zero layout shift (CLS) at 1280 and 390px",
+      "pass": true,
+      "detail": "12 browser cases, banner layout-shift 0"
+    }
+  ],
+  "inventory": []
+}

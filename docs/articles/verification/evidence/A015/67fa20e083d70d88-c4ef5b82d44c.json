@@ -1,0 +1,398 @@
+{
+  "stableID": "A015",
+  "captured": "2026-11-25T18:35:05.898462+00:00",
+  "route": "/articles/appointed-representative-during-fca-application",
+  "sourceSha256": "67fa20e083d70d88a23ca04be1f7f4401f3a22f29f08403f0f52fb2200ec04f4",
+  "renderedSha256": "c4ef5b82d44c010a7ee02a741ca5230a18246b14cd7b789f19a1b3360bdcaf79",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 65,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Waiting for FCA approval: can we operate as an appointed representative in the meantime?"
+    ],
+    "opening": "Yes, a genuinely effective appointed representative arrangement can cover the activities your principal accepts while the Financial Conduct Authority (FCA) assesses your direct application. A pending application, a conversation with a network or an unsigned agreement gives you no right to start introducing customers.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Can a dealer act as an AR while its FCA application runs?",
+    "description": "Identify when a current or new appointed representative agreement can cover finance while a dealer waits for an FCA decision, and when activity must pause.",
+    "canonical": [
+      "https://009compliance.com/articles/appointed-representative-during-fca-application"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA's application guide",
+        "context": "existing",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/introducer-or-full-appointed-representative",
+        "anchor": "narrower introducer appointment",
+        "context": "existing",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/principals-appointed-representatives/become",
+        "anchor": "FCA's guide to becoming an AR",
+        "context": "new",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/principals-appointed-representatives/onboard-change-terminate",
+        "anchor": "onboarding guide for principals",
+        "context": "new",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://register.fca.org.uk/",
+        "anchor": "Financial Services Register",
+        "context": "new",
+        "host": "register.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "application evidence pack",
+        "context": "new",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "the published dealer website checks",
+        "context": "new",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/principals-appointed-representatives/move-to-authorised",
+        "anchor": "guide to moving from AR to direct authorisation",
+        "context": "notify",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "anchor": "after-approval guide",
+        "context": "notify",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ending-an-appointed-representative-agreement",
+        "anchor": "AR exit calendar",
+        "context": "switch",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009 Compliance provides administrative and clerical assistance",
+        "context": "switch",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/articles/ending-an-appointed-representative-agreement",
+        "anchor": "Plan a changeover with the principal",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/appointed-representative-or-direct-authorisation",
+        "anchor": "Choose an arrangement for the longer term",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/why-fca-applications-get-delayed",
+        "anchor": "Check how an application is progressing",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Can we put an appointment date in the business plan and start then?",
+        "Only start once an actual arrangement is effective and covers the activity. A forecast date or a submitted principal notification is insufficient."
+      ],
+      [
+        "Can an existing introducer appointment cover a full proposal while we wait?",
+        "No, if preparing or completing the proposal goes beyond your permitted introduction or distribution of permitted non-real-time material. An informal instruction from a principal does not widen an introducer appointment."
+      ],
+      [
+        "What if our principal stops supporting us before direct permission arrives?",
+        "Pause activity that no longer has a valid basis. Agree the handover of existing customer cases and restart only when the new route is effective and ready."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 8
+        },
+        "total": 8,
+        "per1000": 8.7
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 1
+        },
+        "total": 1,
+        "per1000": 1.09
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Waiting for FCA approval: can we operate as an appointed representative in the meantime": 1
+        },
+        "total": 1,
+        "per1000": 1.09
+      },
+      "appointment": {
+        "matches": {
+          "appointment": 8,
+          "appointments": 0
+        },
+        "total": 8,
+        "per1000": 8.7
+      },
+      "appointed representative": {
+        "matches": {
+          "appointed representative": 3,
+          "appointed representatives": 0
+        },
+        "total": 3,
+        "per1000": 3.26
+      },
+      "agreement": {
+        "matches": {
+          "agreement": 2,
+          "agreements": 0
+        },
+        "total": 2,
+        "per1000": 2.17
+      }
+    },
+    "metrics": {
+      "words": 920,
+      "bodyLinks": 11,
+      "uniqueDestinations": 11,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 5,
+      "external": 5,
+      "relatedGuidesArticles": 5,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 4,
+        "009compliance.com": 6,
+        "register.fca.org.uk": 1
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "appointment",
+      "primary": 8,
+      "brand": 1
+    },
+    "currentBreadcrumb": "Waiting for FCA approval: can we operate as an appointed representative in the meantime?",
+    "breadcrumbGroup": "/articles#authorisation"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/appointed-representative-or-direct-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/appointed-representative-or-direct-authorisation",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ending-an-appointed-representative-agreement",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ending-an-appointed-representative-agreement",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/introducer-or-full-appointed-representative",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/introducer-or-full-appointed-representative",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/website-compliance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/website-compliance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/why-fca-applications-get-delayed",
+      "status": 200,
+      "finalURL": "https://009compliance.com/why-fca-applications-get-delayed",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://register.fca.org.uk/",
+      "status": 200,
+      "finalURL": "https://register.fca.org.uk/s/",
+      "redirects": [
+        301
+      ],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/apply",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/apply",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/principals-appointed-representatives/become",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/principals-appointed-representatives/become",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/principals-appointed-representatives/move-to-authorised",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/principals-appointed-representatives/move-to-authorised",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/principals-appointed-representatives/onboard-change-terminate",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/principals-appointed-representatives/onboard-change-terminate",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ],
+  "visibleText": "H1 Waiting for FCA approval: can we operate as an appointed representative in the meantime?\n\nP Yes, a genuinely effective appointed representative arrangement can cover the activities your principal accepts while the Financial Conduct Authority (FCA) assesses your direct application. A pending application, a conversation with a network or an unsigned agreement gives you no right to start introducing customers.\n\nH2 If you already have an appointment\n\nP Start with the legal name of the business trading today. Match it to the principal's appointment and the direct applicant. It is easy to assume that an appointment for Jane trading as Example Cars covers a newly incorporated Example Cars Ltd with the same website, stock and owners. Treat each legal person and activity separately and check the agreement and register entry that apply to it.\n\nP The FCA's application guide explains that a firm must not start regulated work during assessment unless an exemption or temporary permission applies. An appointed representative (AR) can rely on the arrangement only for business the principal has agreed to cover. Ask the principal to confirm the continuing scope and any restriction caused by the direct application or notice. An existing route for passing names to the principal does not automatically cover completing applications or introducing to a new lender.\n\nP Map two current sales. For an ordinary sale, can staff state where the handover occurs, which party holds the evidence and who will handle a concern? For a customer needing another product, what tells the salesperson to stop and contact the principal? Compare the answers with the narrower introducer appointment. Keep a copy of the principal’s current instructions with the submitted application so a case officer can see how the business operates in the meantime.\n\nH2 If a network has only offered to appoint you\n\nP A willingness to become your principal starts a commercial discussion. The prospective principal must assess the business, agree a written scope and notify the FCA in advance. The FCA's guide to becoming an AR says that notification is required 30 calendar days in advance. Its onboarding guide for principals says that the process can take longer. Day 31 on a calendar is not authority to switch on the finance page.\n\nP Ask why a principal wants to take on the business while it is seeking its own permission, how it will monitor the short-term arrangement, and what happens if the direct application is delayed or withdrawn. The principal may decide not to appoint the dealership, or may offer a narrower scope than the business plan assumes. Get the actual effective date and the accepted activity in writing. Check the Financial Services Register alongside the documents.\n\nP While waiting, separate preparation from customer-facing activity. Draft a staff procedure, organise the application evidence pack and review the handover with the prospective principal. Do not treat rehearsing with staff as authority to seek a real customer proposal. If your website already collects customer details for a finance application, review the published dealer website checks and establish who actually receives them before leaving that process live.\n\nH2 How should the direct application describe the interim route?\n\nP Describe the current arrangement and proposed direct business separately. The principal may own the current scripts, file reviews and complaint routes. Explain what the applicant will own and how it will operate once it becomes directly authorised. The FCA's guide to moving from AR to direct authorisation explains that the FCA may ask your principal for a reference and that notice can restrict activity. Tell the principal about the application in good time and keep the case officer informed of material changes to the proposal.\n\nP For example, a dealer may intend to take finance applications itself once authorised but only introduce enquiries under the interim arrangement. Record two process diagrams, each with an effective period, responsible legal entity, agreed partners and named staff owner. A director should be able to explain why one version shows the principal handling a proposal while the other shows the dealership. The after-approval guide helps identify which jobs must be supported by the new business itself.\n\nH2 Agree the switch before promising a customer a date\n\nP Plan for three outcomes. If the old appointment remains effective and covers the work, follow that scope until the agreed stop. If the principal withdraws first, pause the affected activity and use its instructions for existing files. If direct permission is granted, check the effective date, scope, new reference number and finance partner onboarding before changing the route. A letter granting direct permission does not rewrite the old network’s contract.\n\nP Use the AR exit calendar to assign dates and customer owners. Give the person responsible for the forecourt, website and lender portal the same instructions. For help organising the direct application evidence, 009 Compliance provides administrative and clerical assistance. The power to grant the direct permission stays with the FCA.\n\nH2 Frequently asked questions\n\nH3 Can we put an appointment date in the business plan and start then?\n\nP Only start once an actual arrangement is effective and covers the activity. A forecast date or a submitted principal notification is insufficient.\n\nH3 Can an existing introducer appointment cover a full proposal while we wait?\n\nP No, if preparing or completing the proposal goes beyond your permitted introduction or distribution of permitted non-real-time material. An informal instruction from a principal does not widen an introducer appointment.\n\nH3 What if our principal stops supporting us before direct permission arrives?\n\nP Pause activity that no longer has a valid basis. Agree the handover of existing customer cases and restart only when the new route is effective and ready."
+}

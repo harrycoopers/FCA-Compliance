@@ -1,0 +1,666 @@
+{
+  "checked": "2026-11-25",
+  "baseline": "a2779fc",
+  "guides": {
+    "/why-fca-applications-get-delayed": {
+      "topics": [
+        "A043",
+        "A052"
+      ],
+      "sources": [
+        "https://www.fca.org.uk/publication/data/authorisations-operating-service-metrics-2026-27-q1.pdf",
+        "https://www.legislation.gov.uk/ukpga/2000/8/section/55V",
+        "https://www.fca.org.uk/firms/connect",
+        "https://www.fca.org.uk/firms/connect/help",
+        "https://www.fca.org.uk/firms/authorisation/apply"
+      ],
+      "changes": [
+        {
+          "path": [
+            "answer"
+          ],
+          "before": "By law the FCA must decide a complete application within 6 months of receiving it, and an incomplete one within 12 months. Its own target is to decide 95% of new firm authorisation applications within 4 months if complete and 10 months if incomplete; in the first quarter of 2026/27 the median determination time for new firms of all types, not only consumer credit firms, was 131 days. Missing information, inconsistent documents and questions about how the dealership will operate can add time.",
+          "reviewedAfter": "f47824ae9ea901511cf20dfd3e34de1008ab008e190a062ee039b18e8edffb47"
+        },
+        {
+          "path": [
+            "sections",
+            0,
+            "paragraphs",
+            2
+          ],
+          "reviewedAfter": "6fa884ef908e17231771552358d82f322182a9ecb5e94ee4323e3c7d51e5c1c4"
+        },
+        {
+          "path": [
+            "sections",
+            0,
+            "sources",
+            4
+          ],
+          "reviewedAfter": "cf0190df7c23ebc5ed0fd18e6263fc161aa8ada17b25ecdd5c3c76abcafbb0b3"
+        },
+        {
+          "path": [
+            "sections",
+            4
+          ],
+          "reviewedAfter": "379b034c550ebe8994a93ce099aaad3cc207bc4f57f5c92b4ac4e669e9e01434"
+        },
+        {
+          "path": [
+            "sources",
+            5
+          ],
+          "reviewedAfter": "cf0190df7c23ebc5ed0fd18e6263fc161aa8ada17b25ecdd5c3c76abcafbb0b3"
+        },
+        {
+          "path": [
+            "sources",
+            6
+          ],
+          "reviewedAfter": "95f076e31462fbbc44c70f1c0275ac471c3f412bda7f09801a45628bc1c648a9"
+        },
+        {
+          "path": [
+            "sources",
+            7
+          ],
+          "reviewedAfter": "d2c437918b8ccc2c2ef6e8a4b46d2b24844b19cc122ae170aec23617a6d4963d"
+        },
+        {
+          "path": [
+            "modified"
+          ],
+          "before": "RELEASE_DATE",
+          "reviewedAfter": "661df755a6fb12fe02c26c036e7f26e1958b88fe84e39ad3156c4a67968ecf2e"
+        },
+        {
+          "path": [
+            "updateSummary"
+          ],
+          "before": "Updated explanations and practical aids checked on 12 November 2026; original source-check date retained for unchanged material.",
+          "reviewedAfter": "47ae7066062a7d17658d04bc81e161631ad51cc50a17ea6ab5c4389300f0aa39"
+        },
+        {
+          "path": [
+            "organisationByline"
+          ],
+          "reviewedAfter": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+        }
+      ]
+    },
+    "/after-fca-approval-motor-dealers": {
+      "topics": [
+        "A056"
+      ],
+      "sources": [
+        "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers",
+        "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+        "https://www.fca.org.uk/firms/authorisation/apply"
+      ],
+      "changes": [
+        {
+          "path": [
+            "answer"
+          ],
+          "before": "After authorisation, start with the FCA’s approval letter: check when permission begins, which activities are allowed and any limitations or requirements. Then align your customer processes, staff, website and reporting arrangements with that permission. Authorisation is the start of ongoing responsibilities, not the end of compliance work.",
+          "reviewedAfter": "8cce609ef6eb04d589f2580f1c6dad18086ee37588f6db2a7deb83f50a343484"
+        },
+        {
+          "path": [
+            "sections",
+            4
+          ],
+          "reviewedAfter": "038aabb64b04d217880d59e2dfdf01813a9c1381815a753d1f2702c1cc2f4ef6"
+        },
+        {
+          "path": [
+            "modified"
+          ],
+          "before": "2026-11-21",
+          "reviewedAfter": "661df755a6fb12fe02c26c036e7f26e1958b88fe84e39ad3156c4a67968ecf2e"
+        },
+        {
+          "path": [
+            "organisationByline"
+          ],
+          "reviewedAfter": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+        },
+        {
+          "path": [
+            "updateSummary"
+          ],
+          "reviewedAfter": "11134fcde87e2dd0200e6b268288d382dc2a2985636149fe283a517dc73ab427"
+        }
+      ]
+    },
+    "/what-is-ccr009": {
+      "topics": [
+        "G001"
+      ],
+      "sources": [
+        "https://handbook.fca.org.uk/handbook/sup16/sup16s41",
+        "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009"
+      ],
+      "changes": [
+        {
+          "path": [
+            "answer"
+          ],
+          "before": "CCR009 is the FCA’s ‘Relevant Ancillary Credit Firm’ return. Consumer credit firms with permission for credit broking, debt adjusting, debt counselling or providing credit information must submit it, including limited-permission motor dealers, and it came into effect on 7 May 2025. Most firms report once a year, using the calendar year from 1 January to 31 December; firms with annual revenue of £5m or more from credit-related regulated activities report every 6 months. When the reporting window opens, firms have 40 business days to submit, and the exact due date is on the firm’s schedule in My FCA.",
+          "reviewedAfter": "6cf6961fa786d8be98ccc476669d7c41d0b1ff046115567fec04dadd3db77028"
+        },
+        {
+          "path": [
+            "sections",
+            3,
+            "title"
+          ],
+          "before": "Reporting is different from internal record collection",
+          "reviewedAfter": "d114a03e1497deeef7e108d3c9f8a39daef5ddd55a92b645ce8f9070d49557e6"
+        },
+        {
+          "path": [
+            "sections",
+            3,
+            "paragraphs",
+            0
+          ],
+          "before": "Most firms report annually; a larger-firm exception applies. Your internal records can be updated more frequently to make preparation easier. Keeping monthly records does not turn CCR009 into a monthly FCA return.",
+          "reviewedAfter": "b2b1eaa6c9df1e5fe4fe764fe5e605bf5f581e0d9434016f7a09e24fe537a55d"
+        },
+        {
+          "path": [
+            "sections",
+            3,
+            "paragraphs",
+            1
+          ],
+          "reviewedAfter": "4dea49301b2ddbb5d9ebaa7335f3514c1e11f4feabb72d1fc93f5adca60bda0b"
+        },
+        {
+          "path": [
+            "sections",
+            3,
+            "paragraphs",
+            2
+          ],
+          "reviewedAfter": "529432d65dbb6128bbf718db286fccea008f7d746e054e81e08d72409cda2663"
+        },
+        {
+          "path": [
+            "sections",
+            3,
+            "sources",
+            0,
+            "id"
+          ],
+          "before": "ccr",
+          "reviewedAfter": "cc15689f24b30c3f0761fa5bac55cce210e46fbcc9c942700b4c7ed62d5154d4"
+        },
+        {
+          "path": [
+            "sections",
+            3,
+            "sources",
+            0,
+            "label"
+          ],
+          "before": "FCA: CCR009 reporting, scope and submission",
+          "reviewedAfter": "58bb6c721d13c496ed8fc5a8d119dd02b50c41e430603af139efabbd967465e3"
+        },
+        {
+          "path": [
+            "sections",
+            3,
+            "sources",
+            0,
+            "href"
+          ],
+          "before": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+          "reviewedAfter": "86818cf177bd16af89ec7073800e9f65bf82e87676c09e5652dc2edfa37e0d22"
+        },
+        {
+          "path": [
+            "sections",
+            3,
+            "sources",
+            1
+          ],
+          "reviewedAfter": "9884ed69c0333ed86194add3829e1abbf9e10a5989f491808bdd0e1364198af4"
+        },
+        {
+          "path": [
+            "sources",
+            3
+          ],
+          "reviewedAfter": "d388956b7a749df5bcbe81e2ff51cb37ff371724fab4cdeda919ec49e29ca783"
+        },
+        {
+          "path": [
+            "modified"
+          ],
+          "before": "RELEASE_DATE",
+          "reviewedAfter": "661df755a6fb12fe02c26c036e7f26e1958b88fe84e39ad3156c4a67968ecf2e"
+        },
+        {
+          "path": [
+            "updateSummary"
+          ],
+          "before": "Updated explanations and practical aids checked on 12 November 2026; original source-check date retained for unchanged material.",
+          "reviewedAfter": "e36a7a46d11df70f1064f03bee7b212fed8d506a34a26fa04d68f7f1a0b711ef"
+        },
+        {
+          "path": [
+            "organisationByline"
+          ],
+          "reviewedAfter": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+        },
+        {
+          "path": [
+            "openingSource"
+          ],
+          "reviewedAfter": "d388956b7a749df5bcbe81e2ff51cb37ff371724fab4cdeda919ec49e29ca783"
+        }
+      ]
+    },
+    "/ccr009-reporting-checklist-motor-dealers": {
+      "topics": [
+        "A133"
+      ],
+      "sources": [
+        "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+        "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009"
+      ],
+      "changes": [
+        {
+          "path": [
+            "answer"
+          ],
+          "before": "Use this CCR009 checklist when the draft return and supporting records are ready for final review. Check the firm, period, applicable questions, reconciliations, unresolved items and submitter access; then confirm the return was actually submitted. It is a practical readiness aid, not the FCA form or a replacement for your firm’s deadline.",
+          "reviewedAfter": "1d80ad1118c9a6511ea01ce43da8e91aca73c6d8c0d9c80e0d7cb1291e7d3d75"
+        },
+        {
+          "path": [
+            "sections",
+            4
+          ],
+          "reviewedAfter": "27956ddc6961f819eb0b96e727320cb179132534d2dad47b965f817fe6de93a7"
+        },
+        {
+          "path": [
+            "modified"
+          ],
+          "before": "RELEASE_DATE",
+          "reviewedAfter": "661df755a6fb12fe02c26c036e7f26e1958b88fe84e39ad3156c4a67968ecf2e"
+        },
+        {
+          "path": [
+            "updateSummary"
+          ],
+          "before": "Updated explanations and practical aids checked on 12 November 2026; original source-check date retained for unchanged material.",
+          "reviewedAfter": "d5fdeda869c09d643379b93e7c3a972417e860fbe35f82d3a16603456ae7cf83"
+        },
+        {
+          "path": [
+            "organisationByline"
+          ],
+          "reviewedAfter": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+        }
+      ]
+    },
+    "/fca-authorisation-cost-car-dealers": {
+      "topics": [
+        "A001"
+      ],
+      "sources": [
+        "https://www.fca.org.uk/firms/authorisation/apply/fees",
+        "https://www.fca.org.uk/firms/fees-and-levies/fee-movements",
+        "https://www.fca.org.uk/firms/fees/online-invoices",
+        "https://www.fca.org.uk/firms/fees/organisations-we-collect-for"
+      ],
+      "changes": [
+        {
+          "path": [
+            "modified"
+          ],
+          "before": "RELEASE_DATE",
+          "reviewedAfter": "661df755a6fb12fe02c26c036e7f26e1958b88fe84e39ad3156c4a67968ecf2e"
+        },
+        {
+          "path": [
+            "answer"
+          ],
+          "before": "For a car dealer applying for limited permission, the FCA application fee is £560 (Category 2), paid in Connect when you submit. It is not refunded if the application is withdrawn or refused. Once authorised, you pay an annual FCA fee, with a minimum of £1,100 for limited-permission firms in 2026/27, plus levies the FCA collects for other bodies. There is no separate consumer credit licence fee: the licence is now FCA authorisation.",
+          "reviewedAfter": "977e1706566a1355fc81a8492daf0b28a0a8c657a438bbc7cf9967a061e94984"
+        },
+        {
+          "path": [
+            "feeNote",
+            "checked"
+          ],
+          "before": "2026-11-21",
+          "reviewedAfter": "661df755a6fb12fe02c26c036e7f26e1958b88fe84e39ad3156c4a67968ecf2e"
+        },
+        {
+          "path": [
+            "sections",
+            0,
+            "feeNote",
+            "checked"
+          ],
+          "before": "2026-11-21",
+          "reviewedAfter": "661df755a6fb12fe02c26c036e7f26e1958b88fe84e39ad3156c4a67968ecf2e"
+        },
+        {
+          "path": [
+            "sections",
+            2,
+            "rows",
+            2,
+            1
+          ],
+          "before": "For credit broking, commission and related income. Where there is no commission income, the FCA’s proxy is 5% of the value of the credit agreement.",
+          "reviewedAfter": "5d3250a0125af58d6044890f3f335a8dab1a958633fe7e97d5217199c1e94d9d"
+        },
+        {
+          "path": [
+            "sections",
+            2,
+            "sources",
+            4
+          ],
+          "reviewedAfter": "2f57f61f8560e0c7f85b39c7b0d3031aef1010f5093f5d6884e5da8095ea80e0"
+        },
+        {
+          "path": [
+            "sections",
+            2,
+            "feeNote",
+            "checked"
+          ],
+          "before": "2026-11-21",
+          "reviewedAfter": "661df755a6fb12fe02c26c036e7f26e1958b88fe84e39ad3156c4a67968ecf2e"
+        },
+        {
+          "path": [
+            "sections",
+            5
+          ],
+          "reviewedAfter": "f16a7872ba6b821a88cd9f9e62ee512e721e26e17be86d78775230cb88e715d8"
+        },
+        {
+          "path": [
+            "faqs",
+            2,
+            "answer"
+          ],
+          "before": "No. The FCA took over consumer credit regulation from the Office of Fair Trading on 1 April 2014. Car dealers now need FCA authorisation with the right permissions.",
+          "reviewedAfter": "175e10fc00a86bb4017675045344b86a49a9b39faeac68dacdcad0dee9cdf588"
+        },
+        {
+          "path": [
+            "faqs",
+            3,
+            "feeNote",
+            "checked"
+          ],
+          "before": "2026-11-21",
+          "reviewedAfter": "661df755a6fb12fe02c26c036e7f26e1958b88fe84e39ad3156c4a67968ecf2e"
+        },
+        {
+          "path": [
+            "sources",
+            10
+          ],
+          "reviewedAfter": "2f57f61f8560e0c7f85b39c7b0d3031aef1010f5093f5d6884e5da8095ea80e0"
+        },
+        {
+          "path": [
+            "openingFeeNote",
+            "checked"
+          ],
+          "before": "2026-11-21",
+          "reviewedAfter": "661df755a6fb12fe02c26c036e7f26e1958b88fe84e39ad3156c4a67968ecf2e"
+        },
+        {
+          "path": [
+            "openingFeeNote",
+            "links",
+            2
+          ],
+          "reviewedAfter": "4a95bbad8880119b29b09a5b1270098b38a1c572ca7b04148e706153604a0d74"
+        },
+        {
+          "path": [
+            "organisationByline"
+          ],
+          "reviewedAfter": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+        },
+        {
+          "path": [
+            "updateSummary"
+          ],
+          "reviewedAfter": "0883e0506f9e9d6e1d0a1ab1561b3805f1e6bc1c14551f091b69e794e581f056"
+        }
+      ]
+    },
+    "/fca-application-refused-motor-dealers": {
+      "topics": [
+        "A046"
+      ],
+      "sources": [
+        "https://www.fca.org.uk/firms/authorisation/apply/refusal-process",
+        "https://www.legislation.gov.uk/ukpga/2000/8/section/387",
+        "https://www.legislation.gov.uk/ukpga/2000/8/section/388"
+      ],
+      "changes": [
+        {
+          "path": [
+            "modified"
+          ],
+          "before": "2026-11-21",
+          "reviewedAfter": "661df755a6fb12fe02c26c036e7f26e1958b88fe84e39ad3156c4a67968ecf2e"
+        },
+        {
+          "path": [
+            "answer"
+          ],
+          "before": "An FCA refusal follows a set process: the FCA gives feedback and you can withdraw; if you continue, you receive a warning notice and can make written representations before any decision notice, which you can refer to the Upper Tribunal. A submission rejected for missing minimum information is different: you can resubmit it with the missing information. Check the FCA’s current fees page on refunds.",
+          "reviewedAfter": "5bdc5be3ec6d3f769a88527050dc640ae27c2a6aa2b03bd08bfe169d71bfcef5"
+        },
+        {
+          "path": [
+            "sections",
+            2,
+            "bullets",
+            0
+          ],
+          "before": "Before a warning notice, the FCA gives feedback. If you withdraw at this stage, the assessment ends.",
+          "reviewedAfter": "57369e8024f451067e4680a3ea4de6d33153a2c5fdf5b93ffd0ffab8c69261b0"
+        },
+        {
+          "path": [
+            "sections",
+            5
+          ],
+          "reviewedAfter": "ef76e72b334b0b6884af98cb87052ebdd44b15f66ff6f370197926a281021a06"
+        },
+        {
+          "path": [
+            "organisationByline"
+          ],
+          "reviewedAfter": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+        },
+        {
+          "path": [
+            "updateSummary"
+          ],
+          "reviewedAfter": "5e65924ecb6c40795c26d6e318601eaadf23f0f215cb1715e96c08efc4733df4"
+        }
+      ]
+    },
+    "/what-is-ccr007": {
+      "topics": [
+        "A120"
+      ],
+      "sources": [
+        "https://www.fca.org.uk/firms/ccr007-consumer-credit-data",
+        "https://www.fca.org.uk/firms/fees/consumer-credit-income-help",
+        "https://www.fca.org.uk/firms/fees-and-levies/fee-movements",
+        "https://handbook.fca.org.uk/handbook/sup16/sup16s3"
+      ],
+      "changes": [
+        {
+          "path": [
+            "modified"
+          ],
+          "before": "2026-11-21",
+          "reviewedAfter": "661df755a6fb12fe02c26c036e7f26e1958b88fe84e39ad3156c4a67968ecf2e"
+        },
+        {
+          "path": [
+            "answer"
+          ],
+          "before": "CCR007 is the FCA’s Key Data return for credit firms with limited permission, and all firms with limited permission must submit it. It asks for revenue, transaction and complaint figures for credit-related regulated activities, reported on a calendar-year basis from 2026. Dealers that also submit CCR009 can enter zero in some CCR007 fields.",
+          "reviewedAfter": "8f4244df47c91258c710d4fb4d83a922fae91287b5f182b7bbeb1d6d7d2b2e2e"
+        },
+        {
+          "path": [
+            "feeNote",
+            "checked"
+          ],
+          "before": "2026-11-21",
+          "reviewedAfter": "661df755a6fb12fe02c26c036e7f26e1958b88fe84e39ad3156c4a67968ecf2e"
+        },
+        {
+          "path": [
+            "feeNote",
+            "href"
+          ],
+          "before": "https://www.fca.org.uk/firms/ccr007-consumer-credit-data",
+          "reviewedAfter": "6a995857c2fa8d47bf44ff8f757197db79d2617ed976fb35d926aa72e21cbac1"
+        },
+        {
+          "path": [
+            "feeNote",
+            "label"
+          ],
+          "before": "FCA: completing CCR007",
+          "reviewedAfter": "8f7164e59c248306698e9592adceb503e2f8aa459ffccaaee0bfbf9e214f34d4"
+        },
+        {
+          "path": [
+            "feeNote",
+            "prefix"
+          ],
+          "before": "FCA guidance checked",
+          "reviewedAfter": "1b3834a289f18957afcae3c87cc5a8fdf7dd3fb853c3a5e8b02ccba1e4c0200e"
+        },
+        {
+          "path": [
+            "sections",
+            2,
+            "sources",
+            3
+          ],
+          "reviewedAfter": "9bfdf9e4a5a6a27fb9d40cbab5c9ceafab9c9bc3d210edba89557e784d473f5f"
+        },
+        {
+          "path": [
+            "sections",
+            5
+          ],
+          "reviewedAfter": "68cf7cd360e8e3ace33c6849c366bcbca9adbaafd364a1858dda4e8130645ef6"
+        },
+        {
+          "path": [
+            "sources",
+            5
+          ],
+          "reviewedAfter": "9bfdf9e4a5a6a27fb9d40cbab5c9ceafab9c9bc3d210edba89557e784d473f5f"
+        },
+        {
+          "path": [
+            "sources",
+            6
+          ],
+          "reviewedAfter": "16f0dbf646354a7e48c625117589aa5947eea2afb45caa5f197769085a39600a"
+        },
+        {
+          "path": [
+            "organisationByline"
+          ],
+          "reviewedAfter": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+        },
+        {
+          "path": [
+            "updateSummary"
+          ],
+          "reviewedAfter": "cef38e0c9a58832f1ec39dab2ed49be5b8843fc1dfebe7c8083c57e95e0082b6"
+        }
+      ]
+    },
+    "/van-commercial-vehicle-dealers-fca-permissions": {
+      "topics": [
+        "A076"
+      ],
+      "sources": [
+        "https://www.meridian-finance.co.uk/commercial-vehicle-finance",
+        "https://www.legislation.gov.uk/uksi/2001/544/article/60C",
+        "https://www.legislation.gov.uk/uksi/2001/544/article/36A",
+        "https://www.ford.co.uk/content/dam/guxeu/uk/documents/brochures/commercial-vehicle-finance/BTO-Ford_Credit_CVF.pdf"
+      ],
+      "changes": [
+        {
+          "path": [
+            "modified"
+          ],
+          "before": "2026-11-21",
+          "reviewedAfter": "661df755a6fb12fe02c26c036e7f26e1958b88fe84e39ad3156c4a67968ecf2e"
+        },
+        {
+          "path": [
+            "answer"
+          ],
+          "before": "Often, yes. Finance for a sole trader, a partnership of two or three partners (not all of them companies) or another unincorporated body can still be regulated consumer credit, so introducing those customers to finance needs FCA credit broking permission. Finance for a limited company is outside these rules, and some business agreements over £25,000 are exempt, although introducing them can still be credit broking.",
+          "reviewedAfter": "db2910d1c25ae8e78c4bb7419966a0c06283812384cd78b66fcc82dcb2390e61"
+        },
+        {
+          "path": [
+            "sections",
+            5
+          ],
+          "reviewedAfter": "ab53a473d66d3410127874014cd06e77df929b94358c4a32ff87c09690c281c8"
+        },
+        {
+          "path": [
+            "sources",
+            9
+          ],
+          "reviewedAfter": "591ba4d9e266644edbcba911113502c18cff20f798b872477f2326477d7e5825"
+        },
+        {
+          "path": [
+            "sources",
+            10
+          ],
+          "reviewedAfter": "c9105dfc4e4884c9f89a2f07053fbfc4fc2c274091b72add4bd13d19a80e3d0d"
+        },
+        {
+          "path": [
+            "organisationByline"
+          ],
+          "reviewedAfter": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+        },
+        {
+          "path": [
+            "updateSummary"
+          ],
+          "reviewedAfter": "0fbfa2b119f733196a8e5c158c63cdd343f746eaa5ab9e15e06d1aeb67272772"
+        }
+      ]
+    }
+  }
+}

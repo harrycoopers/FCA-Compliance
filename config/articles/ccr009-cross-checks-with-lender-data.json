@@ -1,0 +1,102 @@
+{
+  "group": "reporting",
+  "title": "Will the FCA compare your CCR009 with your lenders' data?",
+  "metaTitle": "Will the FCA compare CCR009 with lenders’ data?",
+  "description": "Understand what the FCA says about using CCR009 and Product Sales Data together, and how to reconcile differences without inventing an FCA matching rule.",
+  "opening": "Yes, the FCA says it will use CCR009 data alongside Product Sales Data and other sources to supervise consumer credit. It has not published a rule saying that every dealer’s individual entries will be matched to each lender field by field, or a tolerance for differences. Report what your own fields require and keep a reconciliation you can explain.",
+  "sections": [
+    {
+      "id": "published",
+      "title": "What has the FCA actually said?",
+      "paragraphs": [
+        "Paragraph 1.2 of [FCA Policy Statement PS25/3](https://www.fca.org.uk/publication/policy/ps25-3.pdf) explains that the new consumer credit returns will be used with Product Sales Data (PSD) and sources such as the Financial Lives Survey. The aim is to improve the FCA’s understanding of consumer experience and supervision. The [FCA’s consumer credit reporting page](https://www.fca.org.uk/firms/regulatory-reporting/consumer-credit-reporting) describes PSD as detailed information about individual credit agreements, subject to its own reporting requirements.",
+        "CCR009 asks relevant ancillary credit firms about their actual activities and relationships. Some sections ask for introductions regardless of outcome, others for income or named counterparties. Lender data about agreements entered into and a dealer’s aggregate credit introductions therefore need not have the same numerical totals. The [CCR009 field guidance](https://handbook.fca.org.uk/handbook/sup16/sup16s153) defines what each answer means. A regulator using different sources together is not evidence of a published one-to-one comparison procedure.",
+        "For a dealer, the sensible decision is to understand its own figures and explain differences with a partner's evidence. There is no published safe margin in the cited sources enabling a dealership to round away unexplained discrepancies. Equally, there is no basis here for a claim that one different figure automatically triggers enforcement. Keep the work proportionate to the actual reporting question and business model."
+      ]
+    },
+    {
+      "id": "example",
+      "title": "One dealer, a broker and a lender see different events",
+      "paragraphs": [
+        "Imagine the dealer introduces three different people to Broker B. One withdraws before B sends the case on, a second is declined and one eventually signs an agreement with Lender L. The dealer has three introductions to the broker, subject to the field definitions. The lender may have one completed agreement in the resulting sales records. Neither party can establish the other's exact reporting figure by counting the rows in its own completed-sales export.",
+        "Now add a [commission payment due to the dealer](/articles/dealer-commission-paid-through-a-broker#chain). B pays after the funded agreement completes. If the dealer’s bank receipt falls in a later month than the introduction, a date-filtered comparison can show activity with no payment in one month and a payment with no new activity in the next. The [guide to reporting through a broker](/articles/ccr009-through-a-finance-broker) explains how to distinguish recipient, ultimate funder and payer. The [commission and clawback guide](/articles/ccr009-commission-clawbacks-revenue) explains the further differences that arise when adjustments are netted.",
+        "Do a like-for-like comparison before escalating. Use the same legal entity, partner, reporting dates, product, outcome and unit of measure. Then investigate whatever remains unexplained. The [introduction counting guide](/articles/ccr009-introductions-declines-multiple-lenders) illustrates why one individual sent to two lenders can produce multiple event records without becoming two people."
+      ]
+    },
+    {
+      "id": "check",
+      "title": "What would a useful internal comparison contain?",
+      "paragraphs": [
+        "Request a partner report that specifies what is included, not just a yearly total. Preserve the dealer-level reference and ask whether the export covers accepted applications, all submissions or only funded agreements. Identify whether a broker is describing its whole panel rather than your particular dealership. Read the [broker agreement checklist](/articles/dealer-broker-and-lender-agreement-checklist) for the contract terms that govern access to reporting records.",
+        "Record the FCA field alongside the [source report and the adjustments](/what-information-is-needed-for-ccr009#guide-section-2) needed to produce the dealership's answer. Keep a list of unknowns distinct from reasons already verified. “Different systems” alone is not an explanation for a discrepancy; “the lender export excludes three cases the broker received and declined before referral” identifies a difference that can be tested."
+      ],
+      "table": {
+        "caption": "Checks before saying two numbers disagree",
+        "columns": [
+          "Possible difference",
+          "Evidence to compare"
+        ],
+        "rows": [
+          [
+            "Legal person or site",
+            "Firm reference and dealer account; check whether a [group-level report spans several companies](/articles/ccr009-for-dealer-groups#figures)."
+          ],
+          [
+            "Unit of measure",
+            "[Introductions, individuals, concluded agreements or payments](/articles/ccr009-introductions-declines-multiple-lenders#unit); match the field definition."
+          ],
+          [
+            "Timing",
+            "Introduction date, payout date, reversal date and specified reporting period."
+          ],
+          [
+            "Recipient",
+            "Direct lender, broker or consumer hire owner; distinguish the [actual recipient](/articles/ccr009-through-a-finance-broker#recipient) from the ultimate provider."
+          ],
+          [
+            "Revenue",
+            "[Gross commission, customer fees, merchant fees and later adjustments](/articles/ccr009-commission-clawbacks-revenue#gross); identify the payer and the amount actually requested."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fca-query",
+      "title": "How would we answer a query from the FCA?",
+      "paragraphs": [
+        "For [an FCA query about a supported figure](/articles/responding-to-ccr009-queries), pull the filed return and exact field first. Use the [official CCR009 data elements workbook](https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx) to identify the reporting unit, then reproduce the calculation from the retained source records. Where a correction is needed, establish [the amendment route with the FCA](/articles/correcting-a-submitted-ccr009). Keep the original and revised figures, explanation, dates and correspondence. If the original figure was supportable, explain the difference with a small anonymised reconciliation and offer the relevant underlying evidence through the appropriate secure channel. If what the team needs is help assembling that comparison, check [which partner and commission records 009 can help organise](/ccr009-return-assistance-motor-dealers#how-we-help) before assigning the review internally.",
+        "The [CCR009 source checklist](/ccr009-reporting-checklist-motor-dealers) and [missing records recovery guide](/articles/rebuild-missing-ccr009-records) can help before a query arrives, particularly when a partner relationship is ending. Use [009 Compliance’s administrative reporting assistance](/ccr009-return-assistance-motor-dealers) if the job is collecting documents or building a repeatable working file. The objective is an accurate dealer return that can be explained whether or not anyone asks for a comparison."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does the FCA publish a lender-by-lender matching tolerance?",
+      "answer": "The cited FCA publications do not specify a dealer matching tolerance. Investigate and document unexplained differences rather than relying on a guessed percentage."
+    },
+    {
+      "question": "Should we force our introductions to equal the lender’s funded contracts?",
+      "answer": "No. An introduction and a completed agreement are different units. Use the applicable CCR009 definition and reconcile any meaningful difference."
+    },
+    {
+      "question": "Does using a broker prevent the FCA using lender information alongside CCR009?",
+      "answer": "No. The FCA describes using multiple data sources. Your own return must still accurately describe the broker relationship and activity that the fields request."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/ccr009-through-a-finance-broker",
+      "label": "Map broker and lender relationships"
+    },
+    {
+      "href": "/articles/ccr009-introductions-declines-multiple-lenders",
+      "label": "Compare individual and event counts"
+    },
+    {
+      "href": "/ccr009-reporting-checklist-motor-dealers",
+      "label": "Compile an evidence trail for CCR009"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

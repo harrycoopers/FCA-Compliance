@@ -1,0 +1,104 @@
+{
+  "group": "reporting",
+  "title": "Firm Details Attestation: what it is, and what happens if a dealer misses it",
+  "metaTitle": "FCA Firm Details Attestation for a motor dealer",
+  "description": "Check the annual Connect task, 60-business-day deadline, evidence and consequences of an overdue Firm Details Attestation.",
+  "opening": "Firm Details Attestation is the annual confirmation in Connect that the FCA’s information about an in-scope authorised firm is correct. A dealer in scope must check, amend where necessary and confirm its firm details within 60 business days of its financial year end. An overdue confirmation leads to a late notice, an administrative fee and a public non-compliance banner, and the FCA may take enforcement action.",
+  "sections": [
+    {
+      "id": "task",
+      "title": "Identify the correct firm and the correct annual task",
+      "paragraphs": [
+        "Use [the FCA’s firm information instructions](https://www.fca.org.uk/firms/firm-information) and [SUP 16.10](https://handbook.fca.org.uk/handbook/sup16/sup16s29) to confirm the obligation for the legal entity. Read the financial year end on record. An accountant’s tax calendar, the anniversary of authorisation and the year-end date of a parent company can all be different. The FCA’s instructions for an in-scope dealer concern the firm’s own financial year end, with sixty business days to check and confirm the details.",
+        "The confirmation is made through Connect, accessible through My FCA. The person carrying it out needs access to edit or submit the Firm Details Attestation form. A [Connect user](/articles/dealer-fca-connect-access-and-submission) able to work on some other application may not have those rights. An external reporting provider having a RegData role does not prove it can submit the attestation in Connect. For the year’s other deadlines, put the attestation on the [dealership responsibility calendar](/fca-compliance-motor-dealers-guide#guide-section-4) under its own name.",
+        "Separate this task from CCR009 or CCR007 returns and any separate Directory Persons confirmation. The [CCR009 and CCR007 comparison](/ccr009-vs-ccr007) explains the two reporting jobs. The FCA’s [firm details and Directory guidance](https://www.fca.org.uk/firms/firm-information) gives a separate cycle for Directory Persons, where applicable. Do not mark the attestation complete because one of those other tasks has a receipt."
+      ]
+    },
+    {
+      "id": "compare",
+      "title": "Which details should a dealership actually check?",
+      "paragraphs": [
+        "Compare FCA records with the dealer’s registered name, genuine trading names, actual offices, website, contact details and complaints route. Check the entity, FRN and financial year end against company records where applicable. Review which email and telephone numbers reach the person responsible, not just whether an old address still forwards mail. Check the details of the right firm if [several companies trade under a single brand](/articles/fca-authorisation-for-dealer-groups).",
+        "The FCA asks firms registered at Companies House to make sure relevant company details are up to date there. Follow the specific change process for a registered name, registered office, legal status or financial year end before attesting as instructed. Changes to appointed representatives, if applicable to a principal, may require separate Connect forms. Do not tick a confirmation that conflicts with company records simply to make a red task disappear.",
+        "As an illustration, a dealer moved its sales office in the spring, kept the former site as a preparation unit and moved invoice correspondence to its accountant. Three address fields might now have different correct answers. Use the [new site and trading name guide](/articles/report-new-dealer-site-or-trading-name) to distinguish the principal place of business, other outlet and registered office. Reasonable advance notice for certain changes under [SUP 15.5](https://handbook.fca.org.uk/handbook/sup15/sup15s5) is a separate obligation; annual confirmation is not a reason to defer an event-driven notification."
+      ],
+      "table": {
+        "caption": "A dealer’s attestation evidence sheet",
+        "columns": [
+          "Field",
+          "Source to check"
+        ],
+        "rows": [
+          [
+            "Legal entity and year end",
+            "Companies House record where applicable and current firm paperwork."
+          ],
+          [
+            "Names and locations",
+            "Genuine trading brands, principal business address and registered office."
+          ],
+          [
+            "Contacts",
+            "Working business, complaints and regulatory communications channels."
+          ],
+          [
+            "Completion",
+            "Correct Connect form, authorised user, confirmation date and receipt."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "overdue",
+      "title": "What happens if the deadline is missed?",
+      "paragraphs": [
+        "The [FCA firm information page](https://www.fca.org.uk/firms/firm-information) says an overdue firm details confirmation leads to a late return notification and an administrative fee under SUP 16.3.14R. It says the Financial Services Register and FCA Firm Checker display a non-compliant banner, and the FCA may take enforcement action. Distinguish this consequence from automatic cancellation of permission. Read and respond to the actual notice, payment instructions and dates.",
+        "Start by confirming whether a submission was made and which firm received the receipt. A saved draft, approval email from an adviser or screenshot of an in-progress task is not proof of completed submission. If someone else submitted, obtain the final confirmation. If a change is awaiting a response, check whether the firm should take further action rather than assuming the annual task is complete.",
+        "If access is lost or a former user has left, contact the current Connect Principal User or [FCA Connect help](https://www.fca.org.uk/firms/connect/help), with the firm reference and task details. Keep a record of attempted recovery and contact the FCA before a deadline where possible. A technical fault does not automatically grant an extension. Review any fee invoice separately from the overdue form, and verify payment instructions through the official service."
+      ]
+    },
+    {
+      "id": "after",
+      "title": "How do we know the correction worked?",
+      "paragraphs": [
+        "After submitting, save the final confirmation, date, person and evidence of amendments. Check the [public Register entry](/articles/dealer-fca-register-entry-check) and Firm Checker. If an incorrect detail or non-compliant banner persists, use the FCA’s official contact route with the reference. Avoid telling a lender that a correction is live until the available evidence supports that statement.",
+        "Rebuild the annual diary around the firm’s actual year end. Give someone named responsibility for checking the task and make sure authorised cover is available. Test whether the relevant person can log in before the busy sales period or holiday absence. The [post-authorisation responsibilities guide](/after-fca-approval-motor-dealers) and [reporting checklist](/ccr009-reporting-checklist-motor-dealers) can help identify which responsibilities belong in Connect, RegData or the invoicing account. If the correction reveals a recurring record-keeping gap, compare [which periodic compliance reviews 009 can help organise](/motor-dealer-compliance#included) with the checks the dealer already runs.",
+        "If [a former compliance firm handled the process](/articles/dealer-reporting-provider-handover), obtain the previous submission record, the year end it used, updated contacts and the scope of its work. Where a dealer also needs practical help compiling a regulatory return, [009’s CCR009 administrative service](/ccr009-return-assistance-motor-dealers) describes that separate work. Agree explicitly who will complete any Connect attestation instead of assuming it is included in a return service."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do we have to confirm if every field is still correct?",
+      "answer": "Yes, an in-scope firm must check and confirm its firm details even when no amendment is needed. Keep the submission evidence."
+    },
+    {
+      "question": "Is the deadline sixty calendar days?",
+      "answer": "No. The ordinary annual deadline described by the FCA is within sixty business days of the firm’s financial year end."
+    },
+    {
+      "question": "Does a late attestation immediately cancel our permission?",
+      "answer": "No. The FCA describes a late notification, administrative fee, public non-compliance banner and possible enforcement. Read the actual notice and correct the overdue task promptly."
+    },
+    {
+      "question": "Can submitting CCR009 clear the attestation task?",
+      "answer": "No. CCR009 is a regulatory return. Complete the separate Firm Details Attestation in Connect and retain its own confirmation."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/dealer-fca-register-entry-check",
+      "label": "Check the public record after submitting"
+    },
+    {
+      "href": "/articles/report-new-dealer-site-or-trading-name",
+      "label": "Report a site or trading name change"
+    },
+    {
+      "href": "/ccr009-vs-ccr007",
+      "label": "Separate CCR009 from CCR007"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

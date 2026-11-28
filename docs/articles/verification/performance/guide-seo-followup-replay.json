@@ -1,0 +1,3011 @@
+{
+  "observedAt": "2026-11-25T18:55:39.284Z",
+  "baseline": "Original pre-task rendered-before.json.gz, unchanged original fingerprinted assets",
+  "conditions": {
+    "browser": "145.0.7632.6",
+    "os": "win32 10.0.26300",
+    "cpu": "AMD Ryzen 7 7800X3D 8-Core Processor           ",
+    "viewport": "390 x 844; device scale factor 1",
+    "cpuSlowdown": 4,
+    "latencyMs": 150,
+    "downloadBitsPerSecond": 1600000,
+    "uploadBitsPerSecond": 750000,
+    "cache": "disabled; new browser context each run",
+    "runsPerVariant": 5,
+    "order": "alternating before/after each repeat",
+    "delivery": "same local HTTP replay server, gzip HTML/CSS/JS, original/final HTML and matching fingerprinted assets; external traffic blocked",
+    "timing": "3 seconds after load at top, then 1.5 seconds after scrolling the calendar into view if present. Calendar-only measurements are null on layouts without it.",
+    "limitations": "Lab simulation, not field Core Web Vitals, not Lighthouse score. No production TTFB/CDN or third-party latency. Long-task blocking is an observation-window sum, not Lighthouse TBT; no INP claim."
+  },
+  "runs": [
+    {
+      "route": "/limited-permission-fca-authorisation-motor-dealers",
+      "variant": "before",
+      "repeat": 1,
+      "fcpMs": 996,
+      "lcpMs": 1344,
+      "cls": 0,
+      "blockingMs": 218,
+      "calendarBlockingMs": 0,
+      "requests": 18,
+      "encodedBytes": 188139,
+      "htmlBytes": 8387,
+      "resources": [
+        {
+          "name": "/gtag/js",
+          "encodedBodySize": 0,
+          "transferSize": 0
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.13990f4de6f39280.css",
+          "encodedBodySize": 14525,
+          "transferSize": 14825
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.00442cbb60e47add.css",
+          "encodedBodySize": 3688,
+          "transferSize": 3988
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/guide-content.2b17dde542de31da.css",
+          "encodedBodySize": 1557,
+          "transferSize": 1857
+        },
+        {
+          "name": "/build/auth-final-cta.5ab6c9bbe26716f0.css",
+          "encodedBodySize": 1461,
+          "transferSize": 1761
+        },
+        {
+          "name": "/build/motor-finance.b5dc913eededb437.css",
+          "encodedBodySize": 3826,
+          "transferSize": 4126
+        },
+        {
+          "name": "/build/auth-final-cta.2ee0b4c29b025183.js",
+          "encodedBodySize": 335,
+          "transferSize": 635
+        },
+        {
+          "name": "/build/motor-finance.f34026e17dce10d1.js",
+          "encodedBodySize": 378,
+          "transferSize": 678
+        },
+        {
+          "name": "/build/main.bad6510c642443ef.js",
+          "encodedBodySize": 1582,
+          "transferSize": 1882
+        },
+        {
+          "name": "/build/site.acba19eac0b86fcf.js",
+          "encodedBodySize": 4221,
+          "transferSize": 4521
+        },
+        {
+          "name": "/fonts/instrument-serif-latin-400-italic.woff2",
+          "encodedBodySize": 22128,
+          "transferSize": 22428
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": true,
+      "errors": []
+    },
+    {
+      "route": "/limited-permission-fca-authorisation-motor-dealers",
+      "variant": "after",
+      "repeat": 1,
+      "fcpMs": 1168,
+      "lcpMs": 1612,
+      "cls": 0,
+      "blockingMs": 292,
+      "calendarBlockingMs": null,
+      "requests": 17,
+      "encodedBytes": 205430,
+      "htmlBytes": 13182,
+      "resources": [
+        {
+          "name": "/build/analytics-disabled.c1fb845076ddb00b.js",
+          "encodedBodySize": 336,
+          "transferSize": 636
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/fonts/instrument-serif-latin-400-italic.woff2",
+          "encodedBodySize": 22128,
+          "transferSize": 22428
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.c961a671577ec71b.css",
+          "encodedBodySize": 15241,
+          "transferSize": 15541
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.dba5dbdf58173db2.css",
+          "encodedBodySize": 3708,
+          "transferSize": 4008
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/guide-premium.52280d40e146c18b.css",
+          "encodedBodySize": 6419,
+          "transferSize": 6719
+        },
+        {
+          "name": "/build/guide-original-offers.568ead562513c96d.css",
+          "encodedBodySize": 7632,
+          "transferSize": 7932
+        },
+        {
+          "name": "/build/guide-enhancements.7e7023f68d562cfc.js",
+          "encodedBodySize": 2166,
+          "transferSize": 2466
+        },
+        {
+          "name": "/build/main.c6438c5da6cbcf56.js",
+          "encodedBodySize": 1252,
+          "transferSize": 1552
+        },
+        {
+          "name": "/build/site.d6a65510a89345e1.js",
+          "encodedBodySize": 4817,
+          "transferSize": 5117
+        },
+        {
+          "name": "/build/campaign.c902a6fab7578b5e.js",
+          "encodedBodySize": 2498,
+          "transferSize": 2798
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": null,
+      "errors": []
+    },
+    {
+      "route": "/limited-permission-fca-authorisation-motor-dealers",
+      "variant": "after",
+      "repeat": 2,
+      "fcpMs": 1192,
+      "lcpMs": 1632,
+      "cls": 0,
+      "blockingMs": 297,
+      "calendarBlockingMs": null,
+      "requests": 17,
+      "encodedBytes": 205430,
+      "htmlBytes": 13182,
+      "resources": [
+        {
+          "name": "/build/analytics-disabled.c1fb845076ddb00b.js",
+          "encodedBodySize": 336,
+          "transferSize": 636
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/fonts/instrument-serif-latin-400-italic.woff2",
+          "encodedBodySize": 22128,
+          "transferSize": 22428
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.c961a671577ec71b.css",
+          "encodedBodySize": 15241,
+          "transferSize": 15541
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.dba5dbdf58173db2.css",
+          "encodedBodySize": 3708,
+          "transferSize": 4008
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/guide-premium.52280d40e146c18b.css",
+          "encodedBodySize": 6419,
+          "transferSize": 6719
+        },
+        {
+          "name": "/build/guide-original-offers.568ead562513c96d.css",
+          "encodedBodySize": 7632,
+          "transferSize": 7932
+        },
+        {
+          "name": "/build/guide-enhancements.7e7023f68d562cfc.js",
+          "encodedBodySize": 2166,
+          "transferSize": 2466
+        },
+        {
+          "name": "/build/main.c6438c5da6cbcf56.js",
+          "encodedBodySize": 1252,
+          "transferSize": 1552
+        },
+        {
+          "name": "/build/site.d6a65510a89345e1.js",
+          "encodedBodySize": 4817,
+          "transferSize": 5117
+        },
+        {
+          "name": "/build/campaign.c902a6fab7578b5e.js",
+          "encodedBodySize": 2498,
+          "transferSize": 2798
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": null,
+      "errors": []
+    },
+    {
+      "route": "/limited-permission-fca-authorisation-motor-dealers",
+      "variant": "before",
+      "repeat": 2,
+      "fcpMs": 984,
+      "lcpMs": 1352,
+      "cls": 0,
+      "blockingMs": 224,
+      "calendarBlockingMs": 0,
+      "requests": 18,
+      "encodedBytes": 188139,
+      "htmlBytes": 8387,
+      "resources": [
+        {
+          "name": "/gtag/js",
+          "encodedBodySize": 0,
+          "transferSize": 0
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.13990f4de6f39280.css",
+          "encodedBodySize": 14525,
+          "transferSize": 14825
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.00442cbb60e47add.css",
+          "encodedBodySize": 3688,
+          "transferSize": 3988
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/guide-content.2b17dde542de31da.css",
+          "encodedBodySize": 1557,
+          "transferSize": 1857
+        },
+        {
+          "name": "/build/auth-final-cta.5ab6c9bbe26716f0.css",
+          "encodedBodySize": 1461,
+          "transferSize": 1761
+        },
+        {
+          "name": "/build/motor-finance.b5dc913eededb437.css",
+          "encodedBodySize": 3826,
+          "transferSize": 4126
+        },
+        {
+          "name": "/build/auth-final-cta.2ee0b4c29b025183.js",
+          "encodedBodySize": 335,
+          "transferSize": 635
+        },
+        {
+          "name": "/build/motor-finance.f34026e17dce10d1.js",
+          "encodedBodySize": 378,
+          "transferSize": 678
+        },
+        {
+          "name": "/build/main.bad6510c642443ef.js",
+          "encodedBodySize": 1582,
+          "transferSize": 1882
+        },
+        {
+          "name": "/build/site.acba19eac0b86fcf.js",
+          "encodedBodySize": 4221,
+          "transferSize": 4521
+        },
+        {
+          "name": "/fonts/instrument-serif-latin-400-italic.woff2",
+          "encodedBodySize": 22128,
+          "transferSize": 22428
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": true,
+      "errors": []
+    },
+    {
+      "route": "/limited-permission-fca-authorisation-motor-dealers",
+      "variant": "before",
+      "repeat": 3,
+      "fcpMs": 980,
+      "lcpMs": 1352,
+      "cls": 0,
+      "blockingMs": 228,
+      "calendarBlockingMs": 0,
+      "requests": 18,
+      "encodedBytes": 188139,
+      "htmlBytes": 8387,
+      "resources": [
+        {
+          "name": "/gtag/js",
+          "encodedBodySize": 0,
+          "transferSize": 0
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.13990f4de6f39280.css",
+          "encodedBodySize": 14525,
+          "transferSize": 14825
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.00442cbb60e47add.css",
+          "encodedBodySize": 3688,
+          "transferSize": 3988
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/guide-content.2b17dde542de31da.css",
+          "encodedBodySize": 1557,
+          "transferSize": 1857
+        },
+        {
+          "name": "/build/auth-final-cta.5ab6c9bbe26716f0.css",
+          "encodedBodySize": 1461,
+          "transferSize": 1761
+        },
+        {
+          "name": "/build/motor-finance.b5dc913eededb437.css",
+          "encodedBodySize": 3826,
+          "transferSize": 4126
+        },
+        {
+          "name": "/build/auth-final-cta.2ee0b4c29b025183.js",
+          "encodedBodySize": 335,
+          "transferSize": 635
+        },
+        {
+          "name": "/build/motor-finance.f34026e17dce10d1.js",
+          "encodedBodySize": 378,
+          "transferSize": 678
+        },
+        {
+          "name": "/build/main.bad6510c642443ef.js",
+          "encodedBodySize": 1582,
+          "transferSize": 1882
+        },
+        {
+          "name": "/build/site.acba19eac0b86fcf.js",
+          "encodedBodySize": 4221,
+          "transferSize": 4521
+        },
+        {
+          "name": "/fonts/instrument-serif-latin-400-italic.woff2",
+          "encodedBodySize": 22128,
+          "transferSize": 22428
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": true,
+      "errors": []
+    },
+    {
+      "route": "/limited-permission-fca-authorisation-motor-dealers",
+      "variant": "after",
+      "repeat": 3,
+      "fcpMs": 1128,
+      "lcpMs": 1652,
+      "cls": 0,
+      "blockingMs": 304,
+      "calendarBlockingMs": null,
+      "requests": 17,
+      "encodedBytes": 205430,
+      "htmlBytes": 13182,
+      "resources": [
+        {
+          "name": "/build/analytics-disabled.c1fb845076ddb00b.js",
+          "encodedBodySize": 336,
+          "transferSize": 636
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/fonts/instrument-serif-latin-400-italic.woff2",
+          "encodedBodySize": 22128,
+          "transferSize": 22428
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.c961a671577ec71b.css",
+          "encodedBodySize": 15241,
+          "transferSize": 15541
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.dba5dbdf58173db2.css",
+          "encodedBodySize": 3708,
+          "transferSize": 4008
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/guide-premium.52280d40e146c18b.css",
+          "encodedBodySize": 6419,
+          "transferSize": 6719
+        },
+        {
+          "name": "/build/guide-original-offers.568ead562513c96d.css",
+          "encodedBodySize": 7632,
+          "transferSize": 7932
+        },
+        {
+          "name": "/build/guide-enhancements.7e7023f68d562cfc.js",
+          "encodedBodySize": 2166,
+          "transferSize": 2466
+        },
+        {
+          "name": "/build/main.c6438c5da6cbcf56.js",
+          "encodedBodySize": 1252,
+          "transferSize": 1552
+        },
+        {
+          "name": "/build/site.d6a65510a89345e1.js",
+          "encodedBodySize": 4817,
+          "transferSize": 5117
+        },
+        {
+          "name": "/build/campaign.c902a6fab7578b5e.js",
+          "encodedBodySize": 2498,
+          "transferSize": 2798
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": null,
+      "errors": []
+    },
+    {
+      "route": "/limited-permission-fca-authorisation-motor-dealers",
+      "variant": "after",
+      "repeat": 4,
+      "fcpMs": 1196,
+      "lcpMs": 1648,
+      "cls": 0,
+      "blockingMs": 312,
+      "calendarBlockingMs": null,
+      "requests": 17,
+      "encodedBytes": 205430,
+      "htmlBytes": 13182,
+      "resources": [
+        {
+          "name": "/build/analytics-disabled.c1fb845076ddb00b.js",
+          "encodedBodySize": 336,
+          "transferSize": 636
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/fonts/instrument-serif-latin-400-italic.woff2",
+          "encodedBodySize": 22128,
+          "transferSize": 22428
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.c961a671577ec71b.css",
+          "encodedBodySize": 15241,
+          "transferSize": 15541
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.dba5dbdf58173db2.css",
+          "encodedBodySize": 3708,
+          "transferSize": 4008
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/guide-premium.52280d40e146c18b.css",
+          "encodedBodySize": 6419,
+          "transferSize": 6719
+        },
+        {
+          "name": "/build/guide-original-offers.568ead562513c96d.css",
+          "encodedBodySize": 7632,
+          "transferSize": 7932
+        },
+        {
+          "name": "/build/guide-enhancements.7e7023f68d562cfc.js",
+          "encodedBodySize": 2166,
+          "transferSize": 2466
+        },
+        {
+          "name": "/build/main.c6438c5da6cbcf56.js",
+          "encodedBodySize": 1252,
+          "transferSize": 1552
+        },
+        {
+          "name": "/build/site.d6a65510a89345e1.js",
+          "encodedBodySize": 4817,
+          "transferSize": 5117
+        },
+        {
+          "name": "/build/campaign.c902a6fab7578b5e.js",
+          "encodedBodySize": 2498,
+          "transferSize": 2798
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": null,
+      "errors": []
+    },
+    {
+      "route": "/limited-permission-fca-authorisation-motor-dealers",
+      "variant": "before",
+      "repeat": 4,
+      "fcpMs": 1000,
+      "lcpMs": 1352,
+      "cls": 0,
+      "blockingMs": 222,
+      "calendarBlockingMs": 0,
+      "requests": 18,
+      "encodedBytes": 188139,
+      "htmlBytes": 8387,
+      "resources": [
+        {
+          "name": "/gtag/js",
+          "encodedBodySize": 0,
+          "transferSize": 0
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.13990f4de6f39280.css",
+          "encodedBodySize": 14525,
+          "transferSize": 14825
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.00442cbb60e47add.css",
+          "encodedBodySize": 3688,
+          "transferSize": 3988
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/guide-content.2b17dde542de31da.css",
+          "encodedBodySize": 1557,
+          "transferSize": 1857
+        },
+        {
+          "name": "/build/auth-final-cta.5ab6c9bbe26716f0.css",
+          "encodedBodySize": 1461,
+          "transferSize": 1761
+        },
+        {
+          "name": "/build/motor-finance.b5dc913eededb437.css",
+          "encodedBodySize": 3826,
+          "transferSize": 4126
+        },
+        {
+          "name": "/build/auth-final-cta.2ee0b4c29b025183.js",
+          "encodedBodySize": 335,
+          "transferSize": 635
+        },
+        {
+          "name": "/build/motor-finance.f34026e17dce10d1.js",
+          "encodedBodySize": 378,
+          "transferSize": 678
+        },
+        {
+          "name": "/build/main.bad6510c642443ef.js",
+          "encodedBodySize": 1582,
+          "transferSize": 1882
+        },
+        {
+          "name": "/build/site.acba19eac0b86fcf.js",
+          "encodedBodySize": 4221,
+          "transferSize": 4521
+        },
+        {
+          "name": "/fonts/instrument-serif-latin-400-italic.woff2",
+          "encodedBodySize": 22128,
+          "transferSize": 22428
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": true,
+      "errors": []
+    },
+    {
+      "route": "/limited-permission-fca-authorisation-motor-dealers",
+      "variant": "before",
+      "repeat": 5,
+      "fcpMs": 984,
+      "lcpMs": 1364,
+      "cls": 0,
+      "blockingMs": 235,
+      "calendarBlockingMs": 0,
+      "requests": 18,
+      "encodedBytes": 188139,
+      "htmlBytes": 8387,
+      "resources": [
+        {
+          "name": "/gtag/js",
+          "encodedBodySize": 0,
+          "transferSize": 0
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.13990f4de6f39280.css",
+          "encodedBodySize": 14525,
+          "transferSize": 14825
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.00442cbb60e47add.css",
+          "encodedBodySize": 3688,
+          "transferSize": 3988
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/guide-content.2b17dde542de31da.css",
+          "encodedBodySize": 1557,
+          "transferSize": 1857
+        },
+        {
+          "name": "/build/auth-final-cta.5ab6c9bbe26716f0.css",
+          "encodedBodySize": 1461,
+          "transferSize": 1761
+        },
+        {
+          "name": "/build/motor-finance.b5dc913eededb437.css",
+          "encodedBodySize": 3826,
+          "transferSize": 4126
+        },
+        {
+          "name": "/build/auth-final-cta.2ee0b4c29b025183.js",
+          "encodedBodySize": 335,
+          "transferSize": 635
+        },
+        {
+          "name": "/build/motor-finance.f34026e17dce10d1.js",
+          "encodedBodySize": 378,
+          "transferSize": 678
+        },
+        {
+          "name": "/build/main.bad6510c642443ef.js",
+          "encodedBodySize": 1582,
+          "transferSize": 1882
+        },
+        {
+          "name": "/build/site.acba19eac0b86fcf.js",
+          "encodedBodySize": 4221,
+          "transferSize": 4521
+        },
+        {
+          "name": "/fonts/instrument-serif-latin-400-italic.woff2",
+          "encodedBodySize": 22128,
+          "transferSize": 22428
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": true,
+      "errors": []
+    },
+    {
+      "route": "/limited-permission-fca-authorisation-motor-dealers",
+      "variant": "after",
+      "repeat": 5,
+      "fcpMs": 1176,
+      "lcpMs": 1612,
+      "cls": 0,
+      "blockingMs": 284,
+      "calendarBlockingMs": null,
+      "requests": 17,
+      "encodedBytes": 205430,
+      "htmlBytes": 13182,
+      "resources": [
+        {
+          "name": "/build/analytics-disabled.c1fb845076ddb00b.js",
+          "encodedBodySize": 336,
+          "transferSize": 636
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/fonts/instrument-serif-latin-400-italic.woff2",
+          "encodedBodySize": 22128,
+          "transferSize": 22428
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.c961a671577ec71b.css",
+          "encodedBodySize": 15241,
+          "transferSize": 15541
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.dba5dbdf58173db2.css",
+          "encodedBodySize": 3708,
+          "transferSize": 4008
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/guide-premium.52280d40e146c18b.css",
+          "encodedBodySize": 6419,
+          "transferSize": 6719
+        },
+        {
+          "name": "/build/guide-original-offers.568ead562513c96d.css",
+          "encodedBodySize": 7632,
+          "transferSize": 7932
+        },
+        {
+          "name": "/build/guide-enhancements.7e7023f68d562cfc.js",
+          "encodedBodySize": 2166,
+          "transferSize": 2466
+        },
+        {
+          "name": "/build/main.c6438c5da6cbcf56.js",
+          "encodedBodySize": 1252,
+          "transferSize": 1552
+        },
+        {
+          "name": "/build/site.d6a65510a89345e1.js",
+          "encodedBodySize": 4817,
+          "transferSize": 5117
+        },
+        {
+          "name": "/build/campaign.c902a6fab7578b5e.js",
+          "encodedBodySize": 2498,
+          "transferSize": 2798
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": null,
+      "errors": []
+    },
+    {
+      "route": "/ccr009-reporting-checklist-motor-dealers",
+      "variant": "before",
+      "repeat": 1,
+      "fcpMs": 996,
+      "lcpMs": 1240,
+      "cls": 0,
+      "blockingMs": 186,
+      "calendarBlockingMs": 0,
+      "requests": 15,
+      "encodedBytes": 160803,
+      "htmlBytes": 7383,
+      "resources": [
+        {
+          "name": "/gtag/js",
+          "encodedBodySize": 0,
+          "transferSize": 0
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.13990f4de6f39280.css",
+          "encodedBodySize": 14525,
+          "transferSize": 14825
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.00442cbb60e47add.css",
+          "encodedBodySize": 3688,
+          "transferSize": 3988
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/guide-content.2b17dde542de31da.css",
+          "encodedBodySize": 1557,
+          "transferSize": 1857
+        },
+        {
+          "name": "/build/auth-final-cta.5ab6c9bbe26716f0.css",
+          "encodedBodySize": 1461,
+          "transferSize": 1761
+        },
+        {
+          "name": "/build/auth-final-cta.2ee0b4c29b025183.js",
+          "encodedBodySize": 335,
+          "transferSize": 635
+        },
+        {
+          "name": "/build/main.bad6510c642443ef.js",
+          "encodedBodySize": 1582,
+          "transferSize": 1882
+        },
+        {
+          "name": "/build/site.acba19eac0b86fcf.js",
+          "encodedBodySize": 4221,
+          "transferSize": 4521
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": true,
+      "errors": []
+    },
+    {
+      "route": "/ccr009-reporting-checklist-motor-dealers",
+      "variant": "after",
+      "repeat": 1,
+      "fcpMs": 1160,
+      "lcpMs": 1436,
+      "cls": 0,
+      "blockingMs": 156,
+      "calendarBlockingMs": null,
+      "requests": 15,
+      "encodedBytes": 192876,
+      "htmlBytes": 10758,
+      "resources": [
+        {
+          "name": "/build/analytics-disabled.c1fb845076ddb00b.js",
+          "encodedBodySize": 336,
+          "transferSize": 636
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/fonts/instrument-serif-latin-400-italic.woff2",
+          "encodedBodySize": 22128,
+          "transferSize": 22428
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.c961a671577ec71b.css",
+          "encodedBodySize": 15241,
+          "transferSize": 15541
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.dba5dbdf58173db2.css",
+          "encodedBodySize": 3708,
+          "transferSize": 4008
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/guide-premium.52280d40e146c18b.css",
+          "encodedBodySize": 6419,
+          "transferSize": 6719
+        },
+        {
+          "name": "/build/guide-enhancements.7e7023f68d562cfc.js",
+          "encodedBodySize": 2166,
+          "transferSize": 2466
+        },
+        {
+          "name": "/build/main.c6438c5da6cbcf56.js",
+          "encodedBodySize": 1252,
+          "transferSize": 1552
+        },
+        {
+          "name": "/build/site.d6a65510a89345e1.js",
+          "encodedBodySize": 4817,
+          "transferSize": 5117
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": null,
+      "errors": []
+    },
+    {
+      "route": "/ccr009-reporting-checklist-motor-dealers",
+      "variant": "after",
+      "repeat": 2,
+      "fcpMs": 1188,
+      "lcpMs": 1392,
+      "cls": 0,
+      "blockingMs": 115,
+      "calendarBlockingMs": null,
+      "requests": 15,
+      "encodedBytes": 192876,
+      "htmlBytes": 10758,
+      "resources": [
+        {
+          "name": "/build/analytics-disabled.c1fb845076ddb00b.js",
+          "encodedBodySize": 336,
+          "transferSize": 636
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/fonts/instrument-serif-latin-400-italic.woff2",
+          "encodedBodySize": 22128,
+          "transferSize": 22428
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.c961a671577ec71b.css",
+          "encodedBodySize": 15241,
+          "transferSize": 15541
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.dba5dbdf58173db2.css",
+          "encodedBodySize": 3708,
+          "transferSize": 4008
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/guide-premium.52280d40e146c18b.css",
+          "encodedBodySize": 6419,
+          "transferSize": 6719
+        },
+        {
+          "name": "/build/guide-enhancements.7e7023f68d562cfc.js",
+          "encodedBodySize": 2166,
+          "transferSize": 2466
+        },
+        {
+          "name": "/build/main.c6438c5da6cbcf56.js",
+          "encodedBodySize": 1252,
+          "transferSize": 1552
+        },
+        {
+          "name": "/build/site.d6a65510a89345e1.js",
+          "encodedBodySize": 4817,
+          "transferSize": 5117
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": null,
+      "errors": []
+    },
+    {
+      "route": "/ccr009-reporting-checklist-motor-dealers",
+      "variant": "before",
+      "repeat": 2,
+      "fcpMs": 992,
+      "lcpMs": 1236,
+      "cls": 0,
+      "blockingMs": 187,
+      "calendarBlockingMs": 0,
+      "requests": 15,
+      "encodedBytes": 160803,
+      "htmlBytes": 7383,
+      "resources": [
+        {
+          "name": "/gtag/js",
+          "encodedBodySize": 0,
+          "transferSize": 0
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.13990f4de6f39280.css",
+          "encodedBodySize": 14525,
+          "transferSize": 14825
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.00442cbb60e47add.css",
+          "encodedBodySize": 3688,
+          "transferSize": 3988
+        },
+        {
+          "name": "/build/guide-content.2b17dde542de31da.css",
+          "encodedBodySize": 1557,
+          "transferSize": 1857
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/auth-final-cta.5ab6c9bbe26716f0.css",
+          "encodedBodySize": 1461,
+          "transferSize": 1761
+        },
+        {
+          "name": "/build/auth-final-cta.2ee0b4c29b025183.js",
+          "encodedBodySize": 335,
+          "transferSize": 635
+        },
+        {
+          "name": "/build/main.bad6510c642443ef.js",
+          "encodedBodySize": 1582,
+          "transferSize": 1882
+        },
+        {
+          "name": "/build/site.acba19eac0b86fcf.js",
+          "encodedBodySize": 4221,
+          "transferSize": 4521
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": true,
+      "errors": []
+    },
+    {
+      "route": "/ccr009-reporting-checklist-motor-dealers",
+      "variant": "before",
+      "repeat": 3,
+      "fcpMs": 980,
+      "lcpMs": 1208,
+      "cls": 0,
+      "blockingMs": 170,
+      "calendarBlockingMs": 0,
+      "requests": 15,
+      "encodedBytes": 160803,
+      "htmlBytes": 7383,
+      "resources": [
+        {
+          "name": "/gtag/js",
+          "encodedBodySize": 0,
+          "transferSize": 0
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.13990f4de6f39280.css",
+          "encodedBodySize": 14525,
+          "transferSize": 14825
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.00442cbb60e47add.css",
+          "encodedBodySize": 3688,
+          "transferSize": 3988
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/guide-content.2b17dde542de31da.css",
+          "encodedBodySize": 1557,
+          "transferSize": 1857
+        },
+        {
+          "name": "/build/auth-final-cta.5ab6c9bbe26716f0.css",
+          "encodedBodySize": 1461,
+          "transferSize": 1761
+        },
+        {
+          "name": "/build/auth-final-cta.2ee0b4c29b025183.js",
+          "encodedBodySize": 335,
+          "transferSize": 635
+        },
+        {
+          "name": "/build/main.bad6510c642443ef.js",
+          "encodedBodySize": 1582,
+          "transferSize": 1882
+        },
+        {
+          "name": "/build/site.acba19eac0b86fcf.js",
+          "encodedBodySize": 4221,
+          "transferSize": 4521
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": true,
+      "errors": []
+    },
+    {
+      "route": "/ccr009-reporting-checklist-motor-dealers",
+      "variant": "after",
+      "repeat": 3,
+      "fcpMs": 1408,
+      "lcpMs": 1408,
+      "cls": 0,
+      "blockingMs": 201,
+      "calendarBlockingMs": null,
+      "requests": 15,
+      "encodedBytes": 192876,
+      "htmlBytes": 10758,
+      "resources": [
+        {
+          "name": "/build/analytics-disabled.c1fb845076ddb00b.js",
+          "encodedBodySize": 336,
+          "transferSize": 636
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/fonts/instrument-serif-latin-400-italic.woff2",
+          "encodedBodySize": 22128,
+          "transferSize": 22428
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.c961a671577ec71b.css",
+          "encodedBodySize": 15241,
+          "transferSize": 15541
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.dba5dbdf58173db2.css",
+          "encodedBodySize": 3708,
+          "transferSize": 4008
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/guide-premium.52280d40e146c18b.css",
+          "encodedBodySize": 6419,
+          "transferSize": 6719
+        },
+        {
+          "name": "/build/guide-enhancements.7e7023f68d562cfc.js",
+          "encodedBodySize": 2166,
+          "transferSize": 2466
+        },
+        {
+          "name": "/build/main.c6438c5da6cbcf56.js",
+          "encodedBodySize": 1252,
+          "transferSize": 1552
+        },
+        {
+          "name": "/build/site.d6a65510a89345e1.js",
+          "encodedBodySize": 4817,
+          "transferSize": 5117
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": null,
+      "errors": []
+    },
+    {
+      "route": "/ccr009-reporting-checklist-motor-dealers",
+      "variant": "after",
+      "repeat": 4,
+      "fcpMs": 1400,
+      "lcpMs": 1400,
+      "cls": 0,
+      "blockingMs": 192,
+      "calendarBlockingMs": null,
+      "requests": 15,
+      "encodedBytes": 192876,
+      "htmlBytes": 10758,
+      "resources": [
+        {
+          "name": "/build/analytics-disabled.c1fb845076ddb00b.js",
+          "encodedBodySize": 336,
+          "transferSize": 636
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/fonts/instrument-serif-latin-400-italic.woff2",
+          "encodedBodySize": 22128,
+          "transferSize": 22428
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.c961a671577ec71b.css",
+          "encodedBodySize": 15241,
+          "transferSize": 15541
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.dba5dbdf58173db2.css",
+          "encodedBodySize": 3708,
+          "transferSize": 4008
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/guide-premium.52280d40e146c18b.css",
+          "encodedBodySize": 6419,
+          "transferSize": 6719
+        },
+        {
+          "name": "/build/guide-enhancements.7e7023f68d562cfc.js",
+          "encodedBodySize": 2166,
+          "transferSize": 2466
+        },
+        {
+          "name": "/build/main.c6438c5da6cbcf56.js",
+          "encodedBodySize": 1252,
+          "transferSize": 1552
+        },
+        {
+          "name": "/build/site.d6a65510a89345e1.js",
+          "encodedBodySize": 4817,
+          "transferSize": 5117
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": null,
+      "errors": []
+    },
+    {
+      "route": "/ccr009-reporting-checklist-motor-dealers",
+      "variant": "before",
+      "repeat": 4,
+      "fcpMs": 1004,
+      "lcpMs": 1232,
+      "cls": 0,
+      "blockingMs": 187,
+      "calendarBlockingMs": 0,
+      "requests": 15,
+      "encodedBytes": 160803,
+      "htmlBytes": 7383,
+      "resources": [
+        {
+          "name": "/gtag/js",
+          "encodedBodySize": 0,
+          "transferSize": 0
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.13990f4de6f39280.css",
+          "encodedBodySize": 14525,
+          "transferSize": 14825
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.00442cbb60e47add.css",
+          "encodedBodySize": 3688,
+          "transferSize": 3988
+        },
+        {
+          "name": "/build/guide-content.2b17dde542de31da.css",
+          "encodedBodySize": 1557,
+          "transferSize": 1857
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/auth-final-cta.5ab6c9bbe26716f0.css",
+          "encodedBodySize": 1461,
+          "transferSize": 1761
+        },
+        {
+          "name": "/build/auth-final-cta.2ee0b4c29b025183.js",
+          "encodedBodySize": 335,
+          "transferSize": 635
+        },
+        {
+          "name": "/build/main.bad6510c642443ef.js",
+          "encodedBodySize": 1582,
+          "transferSize": 1882
+        },
+        {
+          "name": "/build/site.acba19eac0b86fcf.js",
+          "encodedBodySize": 4221,
+          "transferSize": 4521
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": true,
+      "errors": []
+    },
+    {
+      "route": "/ccr009-reporting-checklist-motor-dealers",
+      "variant": "before",
+      "repeat": 5,
+      "fcpMs": 988,
+      "lcpMs": 1236,
+      "cls": 0,
+      "blockingMs": 202,
+      "calendarBlockingMs": 0,
+      "requests": 15,
+      "encodedBytes": 160803,
+      "htmlBytes": 7383,
+      "resources": [
+        {
+          "name": "/gtag/js",
+          "encodedBodySize": 0,
+          "transferSize": 0
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.13990f4de6f39280.css",
+          "encodedBodySize": 14525,
+          "transferSize": 14825
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.00442cbb60e47add.css",
+          "encodedBodySize": 3688,
+          "transferSize": 3988
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/guide-content.2b17dde542de31da.css",
+          "encodedBodySize": 1557,
+          "transferSize": 1857
+        },
+        {
+          "name": "/build/auth-final-cta.5ab6c9bbe26716f0.css",
+          "encodedBodySize": 1461,
+          "transferSize": 1761
+        },
+        {
+          "name": "/build/auth-final-cta.2ee0b4c29b025183.js",
+          "encodedBodySize": 335,
+          "transferSize": 635
+        },
+        {
+          "name": "/build/main.bad6510c642443ef.js",
+          "encodedBodySize": 1582,
+          "transferSize": 1882
+        },
+        {
+          "name": "/build/site.acba19eac0b86fcf.js",
+          "encodedBodySize": 4221,
+          "transferSize": 4521
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": true,
+      "errors": []
+    },
+    {
+      "route": "/ccr009-reporting-checklist-motor-dealers",
+      "variant": "after",
+      "repeat": 5,
+      "fcpMs": 1284,
+      "lcpMs": 1284,
+      "cls": 0,
+      "blockingMs": 252,
+      "calendarBlockingMs": null,
+      "requests": 15,
+      "encodedBytes": 192876,
+      "htmlBytes": 10758,
+      "resources": [
+        {
+          "name": "/build/analytics-disabled.c1fb845076ddb00b.js",
+          "encodedBodySize": 336,
+          "transferSize": 636
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/fonts/instrument-serif-latin-400-italic.woff2",
+          "encodedBodySize": 22128,
+          "transferSize": 22428
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.c961a671577ec71b.css",
+          "encodedBodySize": 15241,
+          "transferSize": 15541
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.dba5dbdf58173db2.css",
+          "encodedBodySize": 3708,
+          "transferSize": 4008
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/guide-premium.52280d40e146c18b.css",
+          "encodedBodySize": 6419,
+          "transferSize": 6719
+        },
+        {
+          "name": "/build/guide-enhancements.7e7023f68d562cfc.js",
+          "encodedBodySize": 2166,
+          "transferSize": 2466
+        },
+        {
+          "name": "/build/main.c6438c5da6cbcf56.js",
+          "encodedBodySize": 1252,
+          "transferSize": 1552
+        },
+        {
+          "name": "/build/site.d6a65510a89345e1.js",
+          "encodedBodySize": 4817,
+          "transferSize": 5117
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": null,
+      "errors": []
+    },
+    {
+      "route": "/consumer-duty-motor-dealers",
+      "variant": "before",
+      "repeat": 1,
+      "fcpMs": 988,
+      "lcpMs": 1216,
+      "cls": 0,
+      "blockingMs": 185,
+      "calendarBlockingMs": 0,
+      "requests": 15,
+      "encodedBytes": 160958,
+      "htmlBytes": 7538,
+      "resources": [
+        {
+          "name": "/gtag/js",
+          "encodedBodySize": 0,
+          "transferSize": 0
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.13990f4de6f39280.css",
+          "encodedBodySize": 14525,
+          "transferSize": 14825
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.00442cbb60e47add.css",
+          "encodedBodySize": 3688,
+          "transferSize": 3988
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/guide-content.2b17dde542de31da.css",
+          "encodedBodySize": 1557,
+          "transferSize": 1857
+        },
+        {
+          "name": "/build/auth-final-cta.5ab6c9bbe26716f0.css",
+          "encodedBodySize": 1461,
+          "transferSize": 1761
+        },
+        {
+          "name": "/build/auth-final-cta.2ee0b4c29b025183.js",
+          "encodedBodySize": 335,
+          "transferSize": 635
+        },
+        {
+          "name": "/build/main.bad6510c642443ef.js",
+          "encodedBodySize": 1582,
+          "transferSize": 1882
+        },
+        {
+          "name": "/build/site.acba19eac0b86fcf.js",
+          "encodedBodySize": 4221,
+          "transferSize": 4521
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": true,
+      "errors": []
+    },
+    {
+      "route": "/consumer-duty-motor-dealers",
+      "variant": "after",
+      "repeat": 1,
+      "fcpMs": 1172,
+      "lcpMs": 1364,
+      "cls": 0,
+      "blockingMs": 123,
+      "calendarBlockingMs": null,
+      "requests": 15,
+      "encodedBytes": 191221,
+      "htmlBytes": 9103,
+      "resources": [
+        {
+          "name": "/build/analytics-disabled.c1fb845076ddb00b.js",
+          "encodedBodySize": 336,
+          "transferSize": 636
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/fonts/instrument-serif-latin-400-italic.woff2",
+          "encodedBodySize": 22128,
+          "transferSize": 22428
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.c961a671577ec71b.css",
+          "encodedBodySize": 15241,
+          "transferSize": 15541
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.dba5dbdf58173db2.css",
+          "encodedBodySize": 3708,
+          "transferSize": 4008
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/guide-premium.52280d40e146c18b.css",
+          "encodedBodySize": 6419,
+          "transferSize": 6719
+        },
+        {
+          "name": "/build/guide-enhancements.7e7023f68d562cfc.js",
+          "encodedBodySize": 2166,
+          "transferSize": 2466
+        },
+        {
+          "name": "/build/main.c6438c5da6cbcf56.js",
+          "encodedBodySize": 1252,
+          "transferSize": 1552
+        },
+        {
+          "name": "/build/site.d6a65510a89345e1.js",
+          "encodedBodySize": 4817,
+          "transferSize": 5117
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": null,
+      "errors": []
+    },
+    {
+      "route": "/consumer-duty-motor-dealers",
+      "variant": "after",
+      "repeat": 2,
+      "fcpMs": 1164,
+      "lcpMs": 1460,
+      "cls": 0,
+      "blockingMs": 192,
+      "calendarBlockingMs": null,
+      "requests": 15,
+      "encodedBytes": 191221,
+      "htmlBytes": 9103,
+      "resources": [
+        {
+          "name": "/build/analytics-disabled.c1fb845076ddb00b.js",
+          "encodedBodySize": 336,
+          "transferSize": 636
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/fonts/instrument-serif-latin-400-italic.woff2",
+          "encodedBodySize": 22128,
+          "transferSize": 22428
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.c961a671577ec71b.css",
+          "encodedBodySize": 15241,
+          "transferSize": 15541
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.dba5dbdf58173db2.css",
+          "encodedBodySize": 3708,
+          "transferSize": 4008
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/guide-premium.52280d40e146c18b.css",
+          "encodedBodySize": 6419,
+          "transferSize": 6719
+        },
+        {
+          "name": "/build/guide-enhancements.7e7023f68d562cfc.js",
+          "encodedBodySize": 2166,
+          "transferSize": 2466
+        },
+        {
+          "name": "/build/main.c6438c5da6cbcf56.js",
+          "encodedBodySize": 1252,
+          "transferSize": 1552
+        },
+        {
+          "name": "/build/site.d6a65510a89345e1.js",
+          "encodedBodySize": 4817,
+          "transferSize": 5117
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": null,
+      "errors": []
+    },
+    {
+      "route": "/consumer-duty-motor-dealers",
+      "variant": "before",
+      "repeat": 2,
+      "fcpMs": 996,
+      "lcpMs": 1260,
+      "cls": 0,
+      "blockingMs": 218,
+      "calendarBlockingMs": 0,
+      "requests": 15,
+      "encodedBytes": 160958,
+      "htmlBytes": 7538,
+      "resources": [
+        {
+          "name": "/gtag/js",
+          "encodedBodySize": 0,
+          "transferSize": 0
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.13990f4de6f39280.css",
+          "encodedBodySize": 14525,
+          "transferSize": 14825
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.00442cbb60e47add.css",
+          "encodedBodySize": 3688,
+          "transferSize": 3988
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/guide-content.2b17dde542de31da.css",
+          "encodedBodySize": 1557,
+          "transferSize": 1857
+        },
+        {
+          "name": "/build/auth-final-cta.5ab6c9bbe26716f0.css",
+          "encodedBodySize": 1461,
+          "transferSize": 1761
+        },
+        {
+          "name": "/build/auth-final-cta.2ee0b4c29b025183.js",
+          "encodedBodySize": 335,
+          "transferSize": 635
+        },
+        {
+          "name": "/build/main.bad6510c642443ef.js",
+          "encodedBodySize": 1582,
+          "transferSize": 1882
+        },
+        {
+          "name": "/build/site.acba19eac0b86fcf.js",
+          "encodedBodySize": 4221,
+          "transferSize": 4521
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": true,
+      "errors": []
+    },
+    {
+      "route": "/consumer-duty-motor-dealers",
+      "variant": "before",
+      "repeat": 3,
+      "fcpMs": 984,
+      "lcpMs": 1232,
+      "cls": 0,
+      "blockingMs": 208,
+      "calendarBlockingMs": 0,
+      "requests": 15,
+      "encodedBytes": 160958,
+      "htmlBytes": 7538,
+      "resources": [
+        {
+          "name": "/gtag/js",
+          "encodedBodySize": 0,
+          "transferSize": 0
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.13990f4de6f39280.css",
+          "encodedBodySize": 14525,
+          "transferSize": 14825
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.00442cbb60e47add.css",
+          "encodedBodySize": 3688,
+          "transferSize": 3988
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/guide-content.2b17dde542de31da.css",
+          "encodedBodySize": 1557,
+          "transferSize": 1857
+        },
+        {
+          "name": "/build/auth-final-cta.5ab6c9bbe26716f0.css",
+          "encodedBodySize": 1461,
+          "transferSize": 1761
+        },
+        {
+          "name": "/build/auth-final-cta.2ee0b4c29b025183.js",
+          "encodedBodySize": 335,
+          "transferSize": 635
+        },
+        {
+          "name": "/build/main.bad6510c642443ef.js",
+          "encodedBodySize": 1582,
+          "transferSize": 1882
+        },
+        {
+          "name": "/build/site.acba19eac0b86fcf.js",
+          "encodedBodySize": 4221,
+          "transferSize": 4521
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": true,
+      "errors": []
+    },
+    {
+      "route": "/consumer-duty-motor-dealers",
+      "variant": "after",
+      "repeat": 3,
+      "fcpMs": 1188,
+      "lcpMs": 1424,
+      "cls": 0,
+      "blockingMs": 161,
+      "calendarBlockingMs": null,
+      "requests": 15,
+      "encodedBytes": 191221,
+      "htmlBytes": 9103,
+      "resources": [
+        {
+          "name": "/build/analytics-disabled.c1fb845076ddb00b.js",
+          "encodedBodySize": 336,
+          "transferSize": 636
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/fonts/instrument-serif-latin-400-italic.woff2",
+          "encodedBodySize": 22128,
+          "transferSize": 22428
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.c961a671577ec71b.css",
+          "encodedBodySize": 15241,
+          "transferSize": 15541
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.dba5dbdf58173db2.css",
+          "encodedBodySize": 3708,
+          "transferSize": 4008
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/guide-premium.52280d40e146c18b.css",
+          "encodedBodySize": 6419,
+          "transferSize": 6719
+        },
+        {
+          "name": "/build/guide-enhancements.7e7023f68d562cfc.js",
+          "encodedBodySize": 2166,
+          "transferSize": 2466
+        },
+        {
+          "name": "/build/main.c6438c5da6cbcf56.js",
+          "encodedBodySize": 1252,
+          "transferSize": 1552
+        },
+        {
+          "name": "/build/site.d6a65510a89345e1.js",
+          "encodedBodySize": 4817,
+          "transferSize": 5117
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": null,
+      "errors": []
+    },
+    {
+      "route": "/consumer-duty-motor-dealers",
+      "variant": "after",
+      "repeat": 4,
+      "fcpMs": 1156,
+      "lcpMs": 1436,
+      "cls": 0,
+      "blockingMs": 162,
+      "calendarBlockingMs": null,
+      "requests": 15,
+      "encodedBytes": 191221,
+      "htmlBytes": 9103,
+      "resources": [
+        {
+          "name": "/build/analytics-disabled.c1fb845076ddb00b.js",
+          "encodedBodySize": 336,
+          "transferSize": 636
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/fonts/instrument-serif-latin-400-italic.woff2",
+          "encodedBodySize": 22128,
+          "transferSize": 22428
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.c961a671577ec71b.css",
+          "encodedBodySize": 15241,
+          "transferSize": 15541
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.dba5dbdf58173db2.css",
+          "encodedBodySize": 3708,
+          "transferSize": 4008
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/guide-premium.52280d40e146c18b.css",
+          "encodedBodySize": 6419,
+          "transferSize": 6719
+        },
+        {
+          "name": "/build/guide-enhancements.7e7023f68d562cfc.js",
+          "encodedBodySize": 2166,
+          "transferSize": 2466
+        },
+        {
+          "name": "/build/main.c6438c5da6cbcf56.js",
+          "encodedBodySize": 1252,
+          "transferSize": 1552
+        },
+        {
+          "name": "/build/site.d6a65510a89345e1.js",
+          "encodedBodySize": 4817,
+          "transferSize": 5117
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": null,
+      "errors": []
+    },
+    {
+      "route": "/consumer-duty-motor-dealers",
+      "variant": "before",
+      "repeat": 4,
+      "fcpMs": 980,
+      "lcpMs": 1244,
+      "cls": 0,
+      "blockingMs": 228,
+      "calendarBlockingMs": 0,
+      "requests": 15,
+      "encodedBytes": 160958,
+      "htmlBytes": 7538,
+      "resources": [
+        {
+          "name": "/gtag/js",
+          "encodedBodySize": 0,
+          "transferSize": 0
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.13990f4de6f39280.css",
+          "encodedBodySize": 14525,
+          "transferSize": 14825
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.00442cbb60e47add.css",
+          "encodedBodySize": 3688,
+          "transferSize": 3988
+        },
+        {
+          "name": "/build/guide-content.2b17dde542de31da.css",
+          "encodedBodySize": 1557,
+          "transferSize": 1857
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/auth-final-cta.5ab6c9bbe26716f0.css",
+          "encodedBodySize": 1461,
+          "transferSize": 1761
+        },
+        {
+          "name": "/build/auth-final-cta.2ee0b4c29b025183.js",
+          "encodedBodySize": 335,
+          "transferSize": 635
+        },
+        {
+          "name": "/build/main.bad6510c642443ef.js",
+          "encodedBodySize": 1582,
+          "transferSize": 1882
+        },
+        {
+          "name": "/build/site.acba19eac0b86fcf.js",
+          "encodedBodySize": 4221,
+          "transferSize": 4521
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": true,
+      "errors": []
+    },
+    {
+      "route": "/consumer-duty-motor-dealers",
+      "variant": "before",
+      "repeat": 5,
+      "fcpMs": 996,
+      "lcpMs": 1224,
+      "cls": 0,
+      "blockingMs": 144,
+      "calendarBlockingMs": 0,
+      "requests": 15,
+      "encodedBytes": 160958,
+      "htmlBytes": 7538,
+      "resources": [
+        {
+          "name": "/gtag/js",
+          "encodedBodySize": 0,
+          "transferSize": 0
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.13990f4de6f39280.css",
+          "encodedBodySize": 14525,
+          "transferSize": 14825
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.00442cbb60e47add.css",
+          "encodedBodySize": 3688,
+          "transferSize": 3988
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/guide-content.2b17dde542de31da.css",
+          "encodedBodySize": 1557,
+          "transferSize": 1857
+        },
+        {
+          "name": "/build/auth-final-cta.5ab6c9bbe26716f0.css",
+          "encodedBodySize": 1461,
+          "transferSize": 1761
+        },
+        {
+          "name": "/build/auth-final-cta.2ee0b4c29b025183.js",
+          "encodedBodySize": 335,
+          "transferSize": 635
+        },
+        {
+          "name": "/build/main.bad6510c642443ef.js",
+          "encodedBodySize": 1582,
+          "transferSize": 1882
+        },
+        {
+          "name": "/build/site.acba19eac0b86fcf.js",
+          "encodedBodySize": 4221,
+          "transferSize": 4521
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": true,
+      "errors": []
+    },
+    {
+      "route": "/consumer-duty-motor-dealers",
+      "variant": "after",
+      "repeat": 5,
+      "fcpMs": 1184,
+      "lcpMs": 1404,
+      "cls": 0,
+      "blockingMs": 148,
+      "calendarBlockingMs": null,
+      "requests": 15,
+      "encodedBytes": 191221,
+      "htmlBytes": 9103,
+      "resources": [
+        {
+          "name": "/build/analytics-disabled.c1fb845076ddb00b.js",
+          "encodedBodySize": 336,
+          "transferSize": 636
+        },
+        {
+          "name": "/fonts/bricolage-grotesque-latin-wght-normal.woff2",
+          "encodedBodySize": 41344,
+          "transferSize": 41644
+        },
+        {
+          "name": "/fonts/figtree-latin-wght-normal.woff2",
+          "encodedBodySize": 20156,
+          "transferSize": 20456
+        },
+        {
+          "name": "/fonts/instrument-serif-latin-400-italic.woff2",
+          "encodedBodySize": 22128,
+          "transferSize": 22428
+        },
+        {
+          "name": "/build/styles.7fd3bdac33087f79.css",
+          "encodedBodySize": 8195,
+          "transferSize": 8495
+        },
+        {
+          "name": "/build/redesign.5a14386ac5502513.css",
+          "encodedBodySize": 9339,
+          "transferSize": 9639
+        },
+        {
+          "name": "/build/site.c961a671577ec71b.css",
+          "encodedBodySize": 15241,
+          "transferSize": 15541
+        },
+        {
+          "name": "/build/campaign.74795516ef4613e7.css",
+          "encodedBodySize": 14356,
+          "transferSize": 14656
+        },
+        {
+          "name": "/build/tailwind.dba5dbdf58173db2.css",
+          "encodedBodySize": 3708,
+          "transferSize": 4008
+        },
+        {
+          "name": "/images/logo1resized.png",
+          "encodedBodySize": 32661,
+          "transferSize": 32961
+        },
+        {
+          "name": "/build/guide-premium.52280d40e146c18b.css",
+          "encodedBodySize": 6419,
+          "transferSize": 6719
+        },
+        {
+          "name": "/build/guide-enhancements.7e7023f68d562cfc.js",
+          "encodedBodySize": 2166,
+          "transferSize": 2466
+        },
+        {
+          "name": "/build/main.c6438c5da6cbcf56.js",
+          "encodedBodySize": 1252,
+          "transferSize": 1552
+        },
+        {
+          "name": "/build/site.d6a65510a89345e1.js",
+          "encodedBodySize": 4817,
+          "transferSize": 5117
+        }
+      ],
+      "overflow": false,
+      "calendarRunning": null,
+      "errors": []
+    }
+  ],
+  "summary": [
+    {
+      "route": "/limited-permission-fca-authorisation-motor-dealers",
+      "variant": "before",
+      "fcpMs": {
+        "median": 984,
+        "min": 980,
+        "max": 1000
+      },
+      "lcpMs": {
+        "median": 1352,
+        "min": 1344,
+        "max": 1364
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "blockingMs": {
+        "median": 224,
+        "min": 218,
+        "max": 235
+      },
+      "calendarBlockingMs": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "requests": {
+        "median": 18,
+        "min": 18,
+        "max": 18
+      },
+      "encodedBytes": {
+        "median": 188139,
+        "min": 188139,
+        "max": 188139
+      }
+    },
+    {
+      "route": "/limited-permission-fca-authorisation-motor-dealers",
+      "variant": "after",
+      "fcpMs": {
+        "median": 1176,
+        "min": 1128,
+        "max": 1196
+      },
+      "lcpMs": {
+        "median": 1632,
+        "min": 1612,
+        "max": 1652
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "blockingMs": {
+        "median": 297,
+        "min": 284,
+        "max": 312
+      },
+      "calendarBlockingMs": null,
+      "requests": {
+        "median": 17,
+        "min": 17,
+        "max": 17
+      },
+      "encodedBytes": {
+        "median": 205430,
+        "min": 205430,
+        "max": 205430
+      }
+    },
+    {
+      "route": "/ccr009-reporting-checklist-motor-dealers",
+      "variant": "before",
+      "fcpMs": {
+        "median": 992,
+        "min": 980,
+        "max": 1004
+      },
+      "lcpMs": {
+        "median": 1236,
+        "min": 1208,
+        "max": 1240
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "blockingMs": {
+        "median": 187,
+        "min": 170,
+        "max": 202
+      },
+      "calendarBlockingMs": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "requests": {
+        "median": 15,
+        "min": 15,
+        "max": 15
+      },
+      "encodedBytes": {
+        "median": 160803,
+        "min": 160803,
+        "max": 160803
+      }
+    },
+    {
+      "route": "/ccr009-reporting-checklist-motor-dealers",
+      "variant": "after",
+      "fcpMs": {
+        "median": 1284,
+        "min": 1160,
+        "max": 1408
+      },
+      "lcpMs": {
+        "median": 1400,
+        "min": 1284,
+        "max": 1436
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "blockingMs": {
+        "median": 192,
+        "min": 115,
+        "max": 252
+      },
+      "calendarBlockingMs": null,
+      "requests": {
+        "median": 15,
+        "min": 15,
+        "max": 15
+      },
+      "encodedBytes": {
+        "median": 192876,
+        "min": 192876,
+        "max": 192876
+      }
+    },
+    {
+      "route": "/consumer-duty-motor-dealers",
+      "variant": "before",
+      "fcpMs": {
+        "median": 988,
+        "min": 980,
+        "max": 996
+      },
+      "lcpMs": {
+        "median": 1232,
+        "min": 1216,
+        "max": 1260
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "blockingMs": {
+        "median": 208,
+        "min": 144,
+        "max": 228
+      },
+      "calendarBlockingMs": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "requests": {
+        "median": 15,
+        "min": 15,
+        "max": 15
+      },
+      "encodedBytes": {
+        "median": 160958,
+        "min": 160958,
+        "max": 160958
+      }
+    },
+    {
+      "route": "/consumer-duty-motor-dealers",
+      "variant": "after",
+      "fcpMs": {
+        "median": 1172,
+        "min": 1156,
+        "max": 1188
+      },
+      "lcpMs": {
+        "median": 1424,
+        "min": 1364,
+        "max": 1460
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "blockingMs": {
+        "median": 161,
+        "min": 123,
+        "max": 192
+      },
+      "calendarBlockingMs": null,
+      "requests": {
+        "median": 15,
+        "min": 15,
+        "max": 15
+      },
+      "encodedBytes": {
+        "median": 191221,
+        "min": 191221,
+        "max": 191221
+      }
+    }
+  ]
+}

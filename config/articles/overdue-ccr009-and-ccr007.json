@@ -1,0 +1,111 @@
+{
+  "group": "reporting",
+  "title": "Behind on CCR009 and CCR007: how to catch up before the FCA moves to cancel your permission",
+  "metaTitle": "What to do when CCR009 and CCR007 are both overdue",
+  "description": "Identify overdue returns and notices, recover the right evidence for each, and respond separately to any FCA direction or threatened cancellation.",
+  "opening": "Check the firm’s live RegData schedule and FCA correspondence today, assign a named owner to each overdue CCR009 and CCR007, and respond separately to any formal notice by its stated deadline. Missing returns can lead the FCA to question whether the dealership uses its permission. Cancellation is a separate process, and filing one overdue return does not clear the other.",
+  "sections": [
+    {
+      "id": "triage",
+      "title": "Which deadlines are already running?",
+      "paragraphs": [
+        "Sign in through [the FCA’s RegData service](https://www.fca.org.uk/firms/regdata). Confirm the legal entity, firm reference number, data item, reporting period, original due date and status. Look at submission history before preparing anything. A saved draft is different from a successful submission; a previous-period receipt is different from a receipt for the item now overdue. Record the relevant dates exactly as the system shows them.",
+        "Check the mailbox and postal address on the regulator’s records, the principal contact and copies held by the former reporting provider. Distinguish a routine reminder, notice about an administrative charge, request for information and formal notice proposing regulatory action. Record the reference, named team, response channel and date specified in each. The [firm details attestation guide](/articles/dealer-firm-details-attestation) and [provider handover checklist](/articles/dealer-reporting-provider-handover) can help uncover missed correspondence.",
+        "Assign separate owners where practical: one person can restore access and contact the regulator while another gathers source records. A sole operator can list the tasks in deadline order and bring in help for data reconstruction. Confirm access to every overdue item and whether the person can submit. If access fails, contact the [FCA firm contact team](https://www.fca.org.uk/contact) promptly and describe the actual error, FRN and due date. An access incident or telephone call does not by itself extend a return deadline."
+      ],
+      "table": {
+        "caption": "A catch-up register for the dealership",
+        "columns": [
+          "Record separately",
+          "Evidence to locate",
+          "Owner’s next action"
+        ],
+        "rows": [
+          [
+            "CCR009, specific reference period",
+            "[Live schedule](/when-is-ccr009-due#guide-section-2), permissions and field evidence",
+            "Reconcile applicable questions and submit through authorised access"
+          ],
+          [
+            "CCR007, separate period",
+            "Schedule, ledger and [fee-tariff working papers](/what-is-ccr007#ccr007-fee-income)",
+            "Reconcile reporting questions under the CCR007 instructions"
+          ],
+          [
+            "FCA letter, notice or invoice",
+            "Reference, date given, operative wording and reply deadline",
+            "Reply to the named team and keep written confirmation"
+          ],
+          [
+            "Cessation or change of business",
+            "Last actual regulated event, permission and plans",
+            "Explain current activity accurately or address [formal cancellation](/articles/final-returns-when-cancelling-permission#dates) separately"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "returns",
+      "title": "Rebuild each return from the evidence it actually needs",
+      "paragraphs": [
+        "[CCR009](https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009) concerns consumer-credit activities in the scope of the return. Identify the sections relevant to the firm, use the [official data-element workbook](https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx), and reconstruct the reporting period using proposals, partner statements, staff and accounting evidence. A return showing no funded vehicles could still include introductions, revenue from earlier business or other data. Use the [source checklist](/ccr009-reporting-checklist-motor-dealers) and [rebuild missing records](/articles/rebuild-missing-ccr009-records) before considering a numerical answer.",
+        "[The FCA’s CCR007 instructions](https://www.fca.org.uk/firms/ccr007-consumer-credit-data) set out the limited-permission consumer-credit data item, including question 6 on regulatory annual income. Do not copy turnover, commission or a group finance figure from CCR009 into that question without performing its own calculation. The [CCR007 fee-income reconciliation](/what-is-ccr007) covers payment and proxy branches and the source evidence the dealer should retain.",
+        "Several years of CCR007 can be overdue. The first CCR009 reporting period for the original cohort was in 2025, as the [SUP 16.12.29CR, Note 12(f)](https://handbook.fca.org.uk/handbook/sup16/sup16s41) explains. Make one folder per entity, data item and actual assigned period rather than creating pre-2025 CCR009 returns. Preserve original exports before filtering. Note any change in entity, permission, source system or partner between periods separately. An adjustment posted this year could relate to commission on a transaction in an earlier period; map it under the field definition and keep the link. [Reconciling with the accounts](/articles/reconciling-ccr009-with-statutory-accounts) and [commission adjustment treatment](/articles/ccr009-commission-clawbacks-revenue) address recurring differences. For help organising the recovery work, [discuss CCR009 preparation with the missing periods to hand](/contact?topic=ccr009#book-meeting). Respond to any FCA notice through the route it specifies.",
+        "Avoid filing invented zeros to get a green status. If a factual gap is material and cannot be resolved before a deadline, contact the FCA, explain what is missing, the steps taken and when you expect an evidence-based answer. Ask for direction and keep the response. If a particular question expressly permits a default value in the specified circumstances, use the [field-specific default guidance](/articles/ccr009-permitted-default-values) and retain the basis. A permission to use one default cannot be applied across the return."
+      ]
+    },
+    {
+      "id": "notice",
+      "title": "When are overdue returns a risk to permission?",
+      "paragraphs": [
+        "[SUP 16.3.14R](https://handbook.fca.org.uk/handbook/sup16/sup16s3) imposes an administrative fee for failing to submit a complete report by its due date. An invoice and the return are separate: pay or resolve the invoice through the official channel and submit the outstanding report. Filing a return cannot establish that the FCA received payment; a paid bill cannot establish that the return was filed.",
+        "The [FCA’s expedited cancellation policy](https://www.fca.org.uk/publication/policy/ps22-5.pdf) explains why unanswered reporting requirements or unpaid periodic fees may indicate that a firm has stopped its regulated business. The FCA may use [Schedule 6A to the Financial Services and Markets Act 2000](https://www.legislation.gov.uk/ukpga/2000/8/schedule/6A) where the statutory conditions are met. The process includes two notices. At least 14 days must elapse from giving the first notice to giving the second, and the proposed action specified in the second must be at least 14 days after it is given. This is not a calendar that starts with an overdue return.",
+        "If the dealer receives [a formal FCA direction about unsubmitted returns](/articles/fca-unsubmitted-return-notice), respond through the stated route and within its terms. Supply the evidence actually required, which may include the firm’s current or intended regulated activity. A website finance banner proves little about what the dealership did. A dated introduction, a partner response, records of staff responsible and a reconciled schedule are more informative where they answer the question. Never present planned future activity as a completed transaction.",
+        "Where the dealership has stopped trading in finance, explain that truthfully and check [whether to cancel or retain permission](/articles/cancel-or-retain-unused-fca-permission) and [the final returns while cancelling](/articles/final-returns-when-cancelling-permission). A voluntary application has its own procedure. If action is proposed or a deadline has already expired, get suitable specialist regulatory legal advice while contacting the named FCA team."
+      ]
+    },
+    {
+      "id": "receipt",
+      "title": "How do you know the backlog is cleared?",
+      "paragraphs": [
+        "For each item, check the submitted status, period, completion evidence, date and reference. Preserve the final answers and the records used to reach them. If the system reports an error, identify which field failed and whether the validation is technical or exposes an incorrect answer. A return that passes a software check can still contain a factual error. A retained draft is insufficient evidence of filing. [Check the submission status and receipt](/ccr009-reporting-checklist-motor-dealers#guide-section-3) for each item.",
+        "Send a separate response to the contact handling any notice. State which actual data items were filed, their dates and references, what remains unresolved and what the dealer has done about the underlying cause. If you need more time to answer a direction, ask promptly with reasons and supporting evidence. Work to the existing deadline unless the regulator confirms otherwise. If the backlog is cleared but the monthly process is still unowned, [compare one-off return preparation with ongoing administration](/services).",
+        "Finally, repair the missed control. For example, put the relevant mailbox under a named owner, test the replacement [RegData user](/articles/regdata-access-after-principal-user-leaves#transfer), set a review several weeks before the next due date and keep a backup export outside the former provider’s account. The [monthly versus year-end preparation comparison](/articles/ccr009-monthly-or-year-end-records) helps choose a routine the dealership can maintain. [009’s reporting assistance](/ccr009-return-assistance-motor-dealers) can support administrative preparation; a formal threat to permission needs its own response."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does missing one filing automatically cancel the dealer’s permission?",
+      "answer": "No. A missed return can trigger a fee, follow-up and questions about use of permission, but a cancellation or variation requires its own basis and procedure."
+    },
+    {
+      "question": "Should we file the easier return first?",
+      "answer": "File each complete, checked item promptly while protecting the earliest formal deadline. Keep the regulator informed about the other overdue item if it is specifically requested."
+    },
+    {
+      "question": "Does paying a late-return invoice resolve the filing?",
+      "answer": "No. Paying resolves the relevant amount if correctly allocated. The dealership still needs to submit the overdue item and respond to any outstanding direction."
+    },
+    {
+      "question": "Can we submit zeros and fix the numbers later?",
+      "answer": "Use zero or a permitted default only where the field definition and evidence support it. If critical records are missing, contact the FCA and document the recovery plan rather than inventing answers."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/ccr009-vs-ccr007",
+      "label": "Compare CCR009 and CCR007 questions"
+    },
+    {
+      "href": "/articles/rebuild-missing-ccr009-records",
+      "label": "Recover a year of missing finance data"
+    },
+    {
+      "href": "/articles/final-returns-when-cancelling-permission",
+      "label": "Check final returns if cancelling permission"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

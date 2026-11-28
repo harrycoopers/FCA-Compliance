@@ -1,0 +1,521 @@
+{
+  "stableID": "A042",
+  "captured": "2026-11-25T20:57:02.692648+00:00",
+  "route": "/articles/dealer-variation-of-permission",
+  "sourceSha256": "d8fdef977cf8e46a59633f13e070c5baaa6b2c430a00556cc82e344f5da6edca",
+  "renderedSha256": "2afeafc47aa19c91b419eabc402ef3078b9c521809f404a6a7f0ffb016acccbf",
+  "visibleText": "H1 Already authorised but need another permission: adding it by variation of permission\n\nP An already authorised dealership normally applies for a variation of permission if the same legal entity wants to add a regulated activity it does not hold or change a limitation that prevents its proposed work. Identify the exact gap first and wait until the variation is effective before carrying on the added activity.\n\nH2 Compare what the firm can do now with the proposed transaction\n\nP Print the current permission notice and check the Financial Services Register. Record the firm reference number, permitted activities, limitations and any requirements. Describe the new customer journey in plain language. For example, “we introduce customers to an HP provider and now want to lend our own money” identifies a different role. “We want another lender on our panel” may only mean a commercial agreement if the same activities and restrictions already cover the arrangement.\n\nP The FCA variation of permission process explains how an authorised firm can add or remove a regulated activity, change a limitation or address a requirement as appropriate. Check whether the firm is the same legal person. A sole trader whose business is now carried on by a limited company faces a change of legal status, and a purchaser of shares may face a change in control. Neither becomes a straightforward variation simply because the site still uses the same trading name.\n\nP Identify the branch in the FCA motor dealer table that fits what is changing. Common examples include taking part exchanges with outstanding finance, moving from stock owned by the dealer to customer-owned stock, or starting to provide regulated credit directly. Document how the new business differs from the case the FCA originally approved. The part-exchange settlement guide and own lending example can help turn a general request into a specific activity description.\n\nH2 Check whether the present restriction or the business model is the issue\n\nP List each step the dealer wants staff to take, the existing activity covering it and any limitation. If staff can already make the introduction but a new lender will not onboard the firm, establish the lender’s actual reason before applying for wider regulatory permission. The lender onboarding checklist distinguishes company identity, commercial criteria and regulatory scope. A partner may ask for evidence of a permission that the firm already has.\n\nP For example, a company currently introduces customers to finance for cars it owns and now wants to add hire arrangements. If it introduces a customer to a third-party owner, that is a different fact from hiring its own vehicles out for an extended term. Follow the personal contract hire decision and the dealer-owned hire example before choosing a permission name in Connect.\n\nP If the firm already has direct insurance permission, assess the effect on its credit category with the insurance-authorised dealer guide. If it is only an appointed representative, its authority derives from its principal’s appointment. An AR cannot apply to vary its principal’s permission as though it were its own. Ask the principal about the actual activity, permitted providers and responsibilities, and consider the direct authorisation comparison if the desired model is outside the arrangement.\n\nH2 Prepare a short change case, with evidence of delivery\n\nP Set out the current and proposed customer journey alongside each other. Mark new actions, who performs them and what controls change. Include updated projections if the new activity changes income, costs or risk. Provide evidence of staff competence, monitoring, complaints handling and any external providers involved. The FCA credit supporting material identifies requirements by firm type and the official variation page explains which pack and forms apply to the proposed change.\n\nP Take the proposed policy into the showroom. Can the team identify exactly when it should stop an out-of-scope introduction? Who will approve a new finance promotion? Where will the company record newly introduced hire contracts or settlement activity for reporting? Use the dealer document tracker to link an artefact, owner and status to each change. A current policy marked “reviewed” is less convincing if it still describes only the old business.\n\nP Set a commercial launch date that can move. Do not describe an anticipated effective date as approved to a lender, employee or customer. Put in place a private test environment, training and draft material if useful, with the live functionality disabled until the appropriate decision and any partner permissions are in force.\n\nCAPTION QUESTIONS TO RESOLVE BEFORE SUBMITTING THE VARIATION\n\nTH Issue\n\nTH Decision or evidence\n\nTH Current firm\n\nTD Correct legal name, FRN, activities, limitations and requirements.\n\nTH Proposed work\n\nTD A customer journey showing new responsibilities.\n\nTH Controls\n\nTD Trained staff, approved documents, financial and operational capacity.\n\nTH Go-live\n\nTD Decision notice, any conditions, activation owner and first case check.\n\nH2 What should happen when the FCA replies?\n\nP Answer a request for evidence against its specific questions and deadline. If the FCA says the application is incomplete, distinguish the missing item from an invitation to change the business proposal. The application delays guide distinguishes preparation time, a published processing target and a statutory decision period. If the FCA proposes a narrower permission or conditions, compare the actual words with the transaction you intend to run. Ask for clarification while the scenario and evidence are still in front of the case team.\n\nP When the decision arrives, check the effective date and limits before changing customer-facing material. Send the correct evidence to the partner onboarding team, update the website disclosures, brief staff and assign the relevant ongoing compliance tasks. Review an early case to see whether staff follow the journey the application described.\n\nP 009’s administrative and clerical assistance can help organise an application pack and follow up missing facts. The FCA decides whether to grant the variation. Take specialist advice if the firm may already have carried on an activity outside its current scope.\n\nH2 Frequently asked questions\n\nH3 Do we need a variation for every new lender?\n\nP Only if the proposed business falls outside the firm’s existing permission or limitations. Commercial onboarding with another provider can be a separate issue.\n\nH3 Can we trade while the variation is pending?\n\nP Continue only activity already within a lawful existing scope. Wait for the variation to be effective before carrying on the new work it is intended to authorise.\n\nH3 Can a replacement company use a variation of the former company’s permission?\n\nP A change of legal entity needs its own assessment and often a new authorisation process. Establish the correct applicant before choosing the variation form.\n\nH3 Does a grant remove every condition on the old permission?\n\nP Read the decision and the resulting scope. A grant can be limited to specified changes, with other limitations or requirements continuing.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 160,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Already authorised but need another permission: adding it by variation of permission"
+    ],
+    "opening": "An already authorised dealership normally applies for a variation of permission if the same legal entity wants to add a regulated activity it does not hold or change a limitation that prevents its proposed work. Identify the exact gap first and wait until the variation is effective before carrying on the added activity.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Adding a dealer activity by FCA variation of permission",
+    "description": "Compare current permissions with the proposed activity, prepare the correct variation and keep staff within the existing scope until it takes effect.",
+    "canonical": [
+      "https://009compliance.com/articles/dealer-variation-of-permission"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://register.fca.org.uk/",
+        "anchor": "Financial Services Register",
+        "context": "before",
+        "host": "register.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/variation-permission",
+        "anchor": "FCA variation of permission process",
+        "context": "before",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/change-legal-status",
+        "anchor": "change of legal status",
+        "context": "before",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/change-control",
+        "anchor": "change in control",
+        "context": "before",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA motor dealer table",
+        "context": "before",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+        "anchor": "part-exchange settlement guide",
+        "context": "before",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-lending-own-money",
+        "anchor": "own lending example",
+        "context": "before",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/documents-to-join-a-lender-panel",
+        "anchor": "lender onboarding checklist",
+        "context": "gap",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/adding-personal-contract-hire",
+        "anchor": "personal contract hire decision",
+        "context": "gap",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/long-term-dealer-consumer-hire",
+        "anchor": "dealer-owned hire example",
+        "context": "gap",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/credit-permission-after-insurance-authorisation",
+        "anchor": "insurance-authorised dealer guide",
+        "context": "gap",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/appointed-representative-or-direct-authorisation",
+        "anchor": "direct authorisation comparison",
+        "context": "gap",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+        "anchor": "FCA credit supporting material",
+        "context": "evidence",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+        "anchor": "dealer document tracker",
+        "context": "evidence",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/incomplete-fca-dealer-application",
+        "anchor": "the FCA says the application is incomplete",
+        "context": "decision",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/why-fca-applications-get-delayed",
+        "anchor": "application delays guide",
+        "context": "decision",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "website disclosures",
+        "context": "decision",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "anchor": "ongoing compliance tasks",
+        "context": "decision",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009’s administrative and clerical assistance",
+        "context": "decision",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/credit-broking-permission-motor-dealers",
+        "anchor": "Check the credit broking activity",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-lending-own-money",
+        "anchor": "Consider a move into lending",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "anchor": "Allocate ongoing responsibilities",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Do we need a variation for every new lender?",
+        "Only if the proposed business falls outside the firm’s existing permission or limitations. Commercial onboarding with another provider can be a separate issue."
+      ],
+      [
+        "Can we trade while the variation is pending?",
+        "Continue only activity already within a lawful existing scope. Wait for the variation to be effective before carrying on the new work it is intended to authorise."
+      ],
+      [
+        "Can a replacement company use a variation of the former company’s permission?",
+        "A change of legal entity needs its own assessment and often a new authorisation process. Establish the correct applicant before choosing the variation form."
+      ],
+      [
+        "Does a grant remove every condition on the old permission?",
+        "Read the decision and the resulting scope. A grant can be limited to specified changes, with other limitations or requirements continuing."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 8
+        },
+        "total": 8,
+        "per1000": 7.33
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Already authorised but need another permission: adding it by variation of permission": 1
+        },
+        "total": 1,
+        "per1000": 0.92
+      },
+      "variation of permission": {
+        "matches": {
+          "variation of permission": 3,
+          "variations of permission": 0
+        },
+        "total": 3,
+        "per1000": 2.75
+      },
+      "permission": {
+        "matches": {
+          "permission": 14
+        },
+        "total": 14,
+        "per1000": 12.83
+      },
+      "variation": {
+        "matches": {
+          "variation": 13
+        },
+        "total": 13,
+        "per1000": 11.92
+      }
+    },
+    "metrics": {
+      "words": 1091,
+      "bodyLinks": 19,
+      "uniqueDestinations": 19,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 12,
+      "external": 6,
+      "relatedGuidesArticles": 11,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "register.fca.org.uk": 1,
+        "www.fca.org.uk": 5,
+        "009compliance.com": 13
+      },
+      "faqs": 4,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "variation of permission",
+      "primary": 3,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Already authorised but need another permission: adding it by variation of permission",
+    "breadcrumbGroup": "/articles#authorisation"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/adding-personal-contract-hire",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/adding-personal-contract-hire",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/appointed-representative-or-direct-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/appointed-representative-or-direct-authorisation",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/credit-permission-after-insurance-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/credit-permission-after-insurance-authorisation",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-lending-own-money",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-lending-own-money",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/documents-to-join-a-lender-panel",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/documents-to-join-a-lender-panel",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/incomplete-fca-dealer-application",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/incomplete-fca-dealer-application",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/long-term-dealer-consumer-hire",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/long-term-dealer-consumer-hire",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "status": 200,
+      "finalURL": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/website-compliance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/website-compliance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/why-fca-applications-get-delayed",
+      "status": 200,
+      "finalURL": "https://009compliance.com/why-fca-applications-get-delayed",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://register.fca.org.uk/",
+      "status": 200,
+      "finalURL": "https://register.fca.org.uk/s/",
+      "redirects": [
+        301
+      ],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/change-control",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/change-control",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/change-legal-status",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/change-legal-status",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/variation-permission",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/variation-permission",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

@@ -1,0 +1,411 @@
+{
+  "stableID": "A033",
+  "captured": "2026-11-25T20:54:48.762770+00:00",
+  "route": "/articles/part-exchange-settlement-permissions",
+  "sourceSha256": "f5b174f3f7966e3384d59176ad63e1b82b3d76ea2abe3477936684dbc4396ff9",
+  "renderedSha256": "8ebcd0c45398b9fcef68c9b1455a7d1587b4805df8a6e8fdaeee7569519c3df1",
+  "visibleText": "H1 Settling finance on part exchanges: do we need debt adjusting and debt counselling permission?\n\nP Yes, a dealership that helps settle outstanding vehicle finance on a part exchange is likely to need both debt adjusting and debt counselling permissions, limited to the relevant settlement activity, alongside any credit broking permission. Whether the route is limited or full depends on whether you own the vehicles you sell, sell for another owner or supply a sourcing service.\n\nH2 Trace the old agreement separately from the new sale\n\nP Take a completed part-exchange file and draw two lines on paper. The first follows the outstanding agreement from the customer’s request for a settlement figure through to payment and confirmation. The second follows the proposed purchase and any new credit. Label the business and person doing each piece of work. A new credit introduction and work on an existing debt are separate questions.\n\nP Look for activity that sales staff regard as routine. Does the salesperson obtain a lender settlement letter, discuss how much is outstanding, arrange for that balance to be paid or explain the difference between the car’s value and the settlement? These details help your adviser understand the transaction. The fact a lender provides the final figure does not describe everything your dealership does. Use the guide to credit broking permission for the new introduction. Check the FCA’s motor dealer tables for the settlement activities.\n\nH2 Which FCA branch fits the dealer?\n\nP For dealers selling motor vehicles they own, the FCA’s owned-stock and non-owner tables identify limited-permission debt adjusting and debt counselling, limited to relevant credit activities, when the dealer offers part exchange on vehicles with outstanding finance. Read across your whole business model. A dealership which also carries on full-permission activity needs to assess the combined position.\n\nP The result can change for sale-or-return dealers. In the non-owner examples, a dealer introducing to lenders that only ever provide hire purchase or consumer hire but also offering part exchanges with outstanding finance is on the full-permission branch. The table includes credit broking and debt adjusting and debt counselling restricted to vehicle-finance settlement. The table also addresses lenders offering other credit.\n\nP For a vehicle sourcing agent, look at whether introductions arise only from supplying the sourcing service and whether most revenue comes from sourcing. The FCA distinguishes sourcing businesses that help settle existing finance from those that do not. Do not transfer the answer from a dealership selling its own stock to an unrelated agency arrangement.\n\nH2 Example: the settlement figure changes before handover\n\nP A buyer offers a car in part exchange and gives the salesperson a settlement letter. By the time the replacement vehicle is ready, the figure has expired. Write down what happens next. Who can ask for a replacement figure? Who will obtain the customer’s instructions? Who will verify the amount and date before releasing any payment? Who checks the old agreement has been dealt with and records the confirmation?\n\nP A process that works for a straightforward balance may break down when the customer owes more than the vehicle is worth. Identify who can explain the position and what the dealer has actually agreed to do. Never build a promised lender outcome into the example. If the firm lacks an appropriate route, tell staff to stop and refer the case to the nominated manager before agreeing a settlement or proposing finance.\n\nP Compare the customer-facing explanation with the paperwork. If an agreement allocates the task to a partner but the sales team undertakes it in practice, record and resolve that discrepancy. The broker and lender agreement checklist can help you ask the right counterparty about responsibilities, records and access after a deal closes.\n\nH2 What evidence should accompany a permission check?\n\nP Collect a blank valuation form, the standard settlement documents, staff instructions, the draft customer explanation and an anonymised closed file. Include deals where finance was outstanding but the proposed sale did not complete. Set out which steps are done directly by the customer or another firm and what the dealership retains. Once reporting is due, the CCR009 settlement reconciliation shows how those payment records support the event count and amount. List the standard documents in the application document tracker, naming who will obtain the original settlement letter and by when.\n\nP If an authorised dealer is proposing a change, start with its current permission and limitations. The FCA explains when to apply for a variation. For a new application, set out the activity in the business plan and use the application documents checklist to coordinate the evidence. 009’s administrative assistance can organise those records; get qualified advice if the scope of the activity is disputed. Where the current wording is narrower than the proposed process, use the variation-of-permission steps.\n\nH2 Frequently asked questions\n\nH3 Does credit broking permission automatically cover settlement work?\n\nP No. Assess the work on outstanding finance separately and check for both debt adjusting and debt counselling activities and any limits on them.\n\nH3 What if there is no finance outstanding on the part exchange?\n\nP Then there is no outstanding finance to settle on that transaction. Consider the other transactions the business offers and the separate position on any new credit introduction.\n\nH3 Does the name on the settlement letter decide which activities we perform?\n\nP No. It is one piece of evidence. Trace the instructions, discussions and payment steps actually handled by the dealership.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 160,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Settling finance on part exchanges: do we need debt adjusting and debt counselling permission?"
+    ],
+    "opening": "Yes, a dealership that helps settle outstanding vehicle finance on a part exchange is likely to need both debt adjusting and debt counselling permissions, limited to the relevant settlement activity, alongside any credit broking permission. Whether the route is limited or full depends on whether you own the vehicles you sell, sell for another owner or supply a sourcing service.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Settling Part-Exchange Finance: Which Permissions?",
+    "description": "Check whether your dealership’s settlement work needs debt adjusting and debt counselling permissions, and how vehicle ownership changes the route.",
+    "canonical": [
+      "https://009compliance.com/articles/part-exchange-settlement-permissions"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://009compliance.com/credit-broking-permission-motor-dealers",
+        "anchor": "guide to credit broking permission",
+        "context": "existing-debt",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA’s motor dealer tables",
+        "context": "existing-debt",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA’s owned-stock and non-owner tables",
+        "context": "model",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+        "anchor": "sale-or-return dealers",
+        "context": "model",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/vehicle-sourcing-credit-permission",
+        "anchor": "vehicle sourcing agent",
+        "context": "model",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/negative-equity-part-exchange-finance",
+        "anchor": "the customer owes more than the vehicle is worth",
+        "context": "case",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+        "anchor": "broker and lender agreement checklist",
+        "context": "case",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-part-exchange-debt-adjusting",
+        "anchor": "CCR009 settlement reconciliation",
+        "context": "evidence",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+        "anchor": "application document tracker",
+        "context": "evidence",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/variation-permission",
+        "anchor": "apply for a variation",
+        "context": "evidence",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "application documents checklist",
+        "context": "evidence",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009’s administrative assistance",
+        "context": "evidence",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-variation-of-permission",
+        "anchor": "variation-of-permission steps",
+        "context": "evidence",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/credit-broking-permission-motor-dealers",
+        "anchor": "Credit broking permission for dealers",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "Documents for a permission application",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "anchor": "Limited permission and the dealership’s activities",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Does credit broking permission automatically cover settlement work?",
+        "No. Assess the work on outstanding finance separately and check for both debt adjusting and debt counselling activities and any limits on them."
+      ],
+      [
+        "What if there is no finance outstanding on the part exchange?",
+        "Then there is no outstanding finance to settle on that transaction. Consider the other transactions the business offers and the separate position on any new credit introduction."
+      ],
+      [
+        "Does the name on the settlement letter decide which activities we perform?",
+        "No. It is one piece of evidence. Trace the instructions, discussions and payment steps actually handled by the dealership."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 5
+        },
+        "total": 5,
+        "per1000": 5.66
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 1
+        },
+        "total": 1,
+        "per1000": 1.13
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 1
+        },
+        "total": 1,
+        "per1000": 1.13
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Settling finance on part exchanges: do we need debt adjusting and debt counselling permission": 1
+        },
+        "total": 1,
+        "per1000": 1.13
+      },
+      "settlement": {
+        "matches": {
+          "settlement": 14,
+          "settlements": 0
+        },
+        "total": 14,
+        "per1000": 15.84
+      },
+      "debt adjusting": {
+        "matches": {
+          "debt adjusting": 5
+        },
+        "total": 5,
+        "per1000": 5.66
+      },
+      "debt counselling": {
+        "matches": {
+          "debt counselling": 5
+        },
+        "total": 5,
+        "per1000": 5.66
+      }
+    },
+    "metrics": {
+      "words": 884,
+      "bodyLinks": 13,
+      "uniqueDestinations": 12,
+      "ownedPracticalHelp": 2,
+      "otherOwned": 8,
+      "external": 3,
+      "relatedGuidesArticles": 8,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "009compliance.com": 10,
+        "www.fca.org.uk": 3
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "settlement",
+      "primary": 14,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Settling finance on part exchanges: do we need debt adjusting and debt counselling permission?",
+    "breadcrumbGroup": "/articles#authorisation"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/ccr009-part-exchange-debt-adjusting",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-part-exchange-debt-adjusting",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-variation-of-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-variation-of-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/negative-equity-part-exchange-finance",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/negative-equity-part-exchange-finance",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/vehicle-sourcing-credit-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/vehicle-sourcing-credit-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "status": 200,
+      "finalURL": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/variation-permission",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/variation-permission",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

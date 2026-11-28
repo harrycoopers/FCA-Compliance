@@ -1,7 +1,7 @@
 'use strict';
 const fs = require('node:fs');
 const path = require('node:path');
-const pages = require('../config/seo-pages.json');
+const pages = require('../utils/public-pages');
 const origin = 'https://009compliance.com';
 const keyFile = '36341005a716865fb5c566c8d7418ce1.txt';
 

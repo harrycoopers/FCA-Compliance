@@ -1,0 +1,228 @@
+{
+  "batch": "19",
+  "checked": "2026-11-25",
+  "sources": [
+    {
+      "url": "https://www.fca.org.uk/firms/my-fca",
+      "application": "My FCA system and underlying permissions",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/regdata/how-register",
+      "application": "New firm registration versus transfer",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/multi-factor-authentication-fca-systems",
+      "application": "Authentication recovery options",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/publication/systems-information/regdata-user-guide-reassigning-principal-user-role.pdf",
+      "application": "Principal User role reassignment",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/fees/online-invoices",
+      "application": "Online Invoicing portal",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/fees/pay-annual-fee",
+      "application": "Current annual-fee late payment effects",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/fees2/fees2s2",
+      "application": "FEES 2.2 late fee and daily interest",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/sup15",
+      "application": "SUP 15.6.4R and 15.6.5R immediate notification and corrections",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/publication/systems-information/regdata-user-guide-requesting-resubmission.pdf",
+      "application": "Submission History request, reason and reopened data item",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/sup16/sup16s3",
+      "application": "SUP 16.3 reporting",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "application": "Permission and principal-specific schedule",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "application": "Specific activity and general revenue questions",
+      "date": "Checked 25 November 2026"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2000/8/schedule/6A",
+      "application": "Formal statutory cancellation stages",
+      "date": "Checked 25 November 2026"
+    }
+  ],
+  "articles": {
+    "regdata-access-after-principal-user-leaves": {
+      "id": "A106",
+      "primary": "RegData",
+      "question": "Locked out of RegData, or our Principal User has left: getting access before the CCR009 window",
+      "supporting": {
+        "CCR009": [
+          "CCR009"
+        ],
+        "return": [
+          "return",
+          "returns"
+        ],
+        "RegData": [
+          "RegData"
+        ],
+        "Principal User": [
+          "Principal User",
+          "Principal Users"
+        ],
+        "access": [
+          "access"
+        ],
+        "permission": [
+          "permission",
+          "permissions"
+        ]
+      }
+    },
+    "unpaid-dealer-fca-fee-invoice": {
+      "id": "A108",
+      "primary": "invoice",
+      "question": "Unpaid FCA fee invoice: how close is a dealer to losing its permission?",
+      "supporting": {
+        "invoice": [
+          "invoice",
+          "invoices"
+        ],
+        "fee": [
+          "fee",
+          "fees"
+        ],
+        "permission": [
+          "permission",
+          "permissions"
+        ],
+        "payment": [
+          "payment",
+          "payments"
+        ]
+      }
+    },
+    "correcting-a-submitted-ccr009": {
+      "id": "A109",
+      "primary": "CCR009",
+      "question": "Found a mistake after submitting CCR009: how to correct it",
+      "supporting": {
+        "CCR009": [
+          "CCR009"
+        ],
+        "return": [
+          "return",
+          "returns"
+        ],
+        "resubmission": [
+          "resubmission",
+          "resubmissions"
+        ],
+        "correction": [
+          "correction",
+          "corrections"
+        ],
+        "field": [
+          "field",
+          "fields"
+        ]
+      }
+    },
+    "responding-to-ccr009-queries": {
+      "id": "A110",
+      "primary": "CCR009",
+      "question": "The FCA has queried our CCR009 figures: how to respond",
+      "supporting": {
+        "CCR009": [
+          "CCR009"
+        ],
+        "return": [
+          "return",
+          "returns"
+        ],
+        "query": [
+          "query",
+          "queries"
+        ],
+        "evidence": [
+          "evidence"
+        ],
+        "reconciliation": [
+          "reconciliation",
+          "reconciliations"
+        ]
+      }
+    },
+    "ccr009-no-finance-deals": {
+      "id": "A111",
+      "primary": "CCR009",
+      "question": "No finance deals this year: do we still submit CCR009?",
+      "supporting": {
+        "CCR009": [
+          "CCR009"
+        ],
+        "return": [
+          "return",
+          "returns"
+        ],
+        "zero": [
+          "zero",
+          "zeros",
+          "zeroes"
+        ],
+        "introduction": [
+          "introduction",
+          "introductions"
+        ],
+        "permission": [
+          "permission",
+          "permissions"
+        ]
+      }
+    },
+    "ccr009-appointed-representative-or-principal": {
+      "id": "A112",
+      "primary": "CCR009",
+      "question": "Appointed representatives and CCR009: does the dealer or the principal report?",
+      "supporting": {
+        "CCR009": [
+          "CCR009"
+        ],
+        "return": [
+          "return",
+          "returns"
+        ],
+        "appointed representative": [
+          "appointed representative",
+          "appointed representatives"
+        ],
+        "principal": [
+          "principal",
+          "principals"
+        ],
+        "revenue": [
+          "revenue",
+          "revenues"
+        ]
+      }
+    }
+  }
+}

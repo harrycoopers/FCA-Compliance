@@ -1,0 +1,110 @@
+{
+  "group": "reporting",
+  "title": "The FCA has queried our CCR009 figures: how to respond",
+  "metaTitle": "How to answer an FCA query about your CCR009 figures",
+  "description": "Trace the FCA’s query to the filed CCR009 field, explain the difference and identify when to notify the regulator and correct your return.",
+  "opening": "Answer the FCA’s specific CCR009 question by its stated deadline with the filed field, reporting period, definition, source and reconciliation. If the evidence suggests the submission may have been inaccurate, notify the FCA immediately under the applicable rule and correct the return. If the original figure is right, show why the comparison differs.",
+  "sections": [
+    {
+      "id": "read",
+      "title": "What is the FCA asking you to explain?",
+      "paragraphs": [
+        "Make a copy of the query and any attachment. Identify the legal entity, firm reference number, CCR009 period, field identifier and original submitted version. Record who sent it, the response channel and date specified. Use your [RegData submission history](https://www.fca.org.uk/firms/regdata) to retrieve the return that the regulator actually saw. An unfinished workbook marked “latest” may contain later amendments. If the dispute concerns the lender’s totals, [match the unit, recipient and dates first](/articles/ccr009-cross-checks-with-lender-data#check) before treating a difference as an error.",
+        "Separate a request to explain an apparent difference from a direction to correct a field, a formal information requirement and an overdue-return notice. A query may refer to a number that looks inconsistent with another period, return or source. Ask for clarification promptly if it is unclear which field, firm or period is meant. Keep the deadline in view and give the known facts while resolving ambiguity. [The dealer guide to FCA notices](/articles/fca-unsubmitted-return-notice) explains the additional steps if the letter also names formal action.",
+        "Name one person to coordinate the response and one dealer decision-maker to confirm the facts. A bookkeeper may own the accounts, a finance manager the proposals and a broker the commission statement. Set an internal date for collecting each item. An entire DMS export is unlikely to answer a short field query unless you can point to the relevant rows, filters and totals."
+      ]
+    },
+    {
+      "id": "bridge",
+      "title": "Build a reconciliation from the filed number to the evidence",
+      "paragraphs": [
+        "Read the [FCA’s field guidance and definitions](https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx). Write down the unit being counted, time basis, firm or appointed representative, product and payment type. Identify the question that drove a particular form branch. Find the original source extracts with their reporting dates, which dealer sites they covered, who prepared them and any adjustments. The [reporting checklist](/ccr009-reporting-checklist-motor-dealers) gives examples of proposal, portal and bank or ledger evidence.",
+        "For an introductions query, compare the DMS proposal log, broker submissions and lender acknowledgements using stable case references. A referral, proposal status update, funded agreement and individual are distinct. Use [the CCR009 field-count examples](/articles/ccr009-introductions-declines-multiple-lenders) and the [broker-chain explanation](/articles/ccr009-through-a-finance-broker) to identify precisely why the figures differ. Do not presume the FCA is applying a published customer-by-customer cross-match. The FCA’s [policy statement on consumer credit data](https://www.fca.org.uk/publication/policy/ps25-3.pdf) describes the supervisory use of data; [the lender comparison guide](/articles/ccr009-cross-checks-with-lender-data) explains where the published detail ends.",
+        "For a revenue query, bridge the source statement, adjustments, cash settlement, ledger and reporting-period total. If the statutory accounts use a March year-end and CCR009 uses the calendar period, the totals may legitimately differ. Use [the reporting to accounts bridge](/articles/reconciling-ccr009-with-statutory-accounts) and [the breakdown of vehicle revenue, commissions and add-ons](/articles/ccr009-splitting-dealership-revenue). Label any assumptions and give each adjustment a source reference.",
+        "Where records are missing, identify the file, system and date range searched, any alternative evidence and the step still outstanding. A bank deposit may establish receipt but leave the lender, product or originating transaction unresolved. [Reconstructing missing CCR009 data](/articles/rebuild-missing-ccr009-records) sets out recovery options. Be clear whether a difference has been explained, corrected or is still being investigated."
+      ],
+      "table": {
+        "caption": "Five columns for a short FCA response schedule",
+        "columns": [
+          "Column",
+          "What to include"
+        ],
+        "rows": [
+          [
+            "Filed figure",
+            "FRN, field ID, return period, amount/count and submission date"
+          ],
+          [
+            "Definition",
+            "Relevant workbook question and the [unit or category requested](/what-information-is-needed-for-ccr009#guide-section-2)"
+          ],
+          [
+            "Evidence",
+            "Source name, period, version, case reference or ledger extract"
+          ],
+          [
+            "Bridge",
+            "[Specific numerical steps](/articles/reconciling-ccr009-with-statutory-accounts#worksheet) and reasons for differences"
+          ],
+          [
+            "Conclusion and action",
+            "Confirmed figure, [possible error notified](/articles/correcting-a-submitted-ccr009#notify) or remaining evidence and delivery date"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "example",
+      "title": "Worked example: 38 introductions and 24 funded deals",
+      "paragraphs": [
+        "Suppose a dealer’s report shows 38 relevant introductions while its sales accounts show 24 funded vehicle sales. These two figures need not agree. Start by checking whether the regulator is actually querying the introductions field, the count of individuals or a funded-activity question. Then identify the precise firm, activity, period and field definition. The illustrative difference of 14 is a prompt to investigate, not a preset answer.",
+        "The dealer might find 24 funded introductions, nine [declined introductions](/articles/ccr009-introductions-declines-multiple-lenders#example) and five where the customer did not proceed. If all 38 meet the exact introduction definition, no rows overlap and the source evidence supports each, show that reconciliation. If two of the five are duplicate status updates for one prior introduction, the apparent 38 may instead be wrong. Check all related totals and explain which question counts individual people, repeat introductions or transactions. Retain evidence for each inclusion and exclusion.",
+        "A useful written response starts with the conclusion on the specific field, then gives the short numerical bridge and a description of supporting evidence. For instance, “The filed figure is supported by the [proposal register](/articles/rebuild-missing-ccr009-records#activity) for the stated period. The sales ledger excludes declined and withdrawn introductions.” Only use that explanation after verifying the actual records. Attach the relevant schedule through the agreed secure channel and explain how further details can be supplied.",
+        "If a third party’s report cannot be reconciled because it uses a different cut-off or legal entity, state what you know and what confirmation you requested from the provider. Do not change a supported dealer figure merely to make it match a different dataset. Equally, a lender discrepancy should be investigated rather than dismissed as inevitable."
+      ]
+    },
+    {
+      "id": "action",
+      "title": "What if the query reveals a reporting error?",
+      "paragraphs": [
+        "[SUP 15.6.4R and 15.6.5R](https://handbook.fca.org.uk/handbook/sup15) require immediate notification when the firm becomes aware or has information reasonably suggesting it provided, or may have provided, false, misleading, incomplete or inaccurate information, or the information has or may have changed in a material particular. Give the details and explanation, with correct information where available. If a corrected figure is not immediately available, supply it as soon as possible afterwards. Do not wait for a finished spreadsheet before notifying once the rule is engaged.",
+        "Use the [CCR009 resubmission guide](/articles/correcting-a-submitted-ccr009) to identify the original item, request resubmission in RegData and file the checked replacement. A reply to the case officer, a notification and a revised system return are different actions. Tell the officer which ones the firm has completed and give the receipt or reference that proves each.",
+        "After responding, keep the original query, sent response and attachments, any follow-up, corrected versions where relevant and the change made to prevent recurrence. If the business needs administrative help organising the supporting records, [009’s CCR009 assistance](/ccr009-return-assistance-motor-dealers) sets out its scope. Escalate a formal direction, contested legal classification or potential supervisory action to a suitably qualified adviser while keeping the FCA’s dates in view."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does an FCA query prove our figure is wrong?",
+      "answer": "No. It can identify an apparent discrepancy or request an explanation. Check the field and return version against the underlying records, then explain or correct it."
+    },
+    {
+      "question": "Should our CCR009 figures always match the lender’s figures?",
+      "answer": "Only figures with the same definition, role, period and population can be compared directly. Reconcile differences and investigate unexplained cases."
+    },
+    {
+      "question": "Can we wait for missing evidence before telling the FCA about a possible error?",
+      "answer": "No, once the immediate notification rule is triggered. Explain what is known now and provide the corrected information as soon as possible if it is not immediately available."
+    },
+    {
+      "question": "What if we cannot answer the entire query by the stated deadline?",
+      "answer": "Contact the named team promptly, give the supported information, identify the outstanding evidence and request clear instructions on timing. Keep working to the stated deadline until a change is confirmed."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/correcting-a-submitted-ccr009",
+      "label": "Correct an inaccurate submitted return"
+    },
+    {
+      "href": "/articles/ccr009-cross-checks-with-lender-data",
+      "label": "Understand FCA use of dealer and lender data"
+    },
+    {
+      "href": "/articles/reconciling-ccr009-with-statutory-accounts",
+      "label": "Build an accounts reconciliation"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

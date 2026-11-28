@@ -1,0 +1,167 @@
+{
+  "batch": "13",
+  "checked": "2026-11-25",
+  "sources": [
+    {
+      "url": "https://handbook.fca.org.uk/handbook/fit2",
+      "application": "FIT 2.1–2.3 personal conduct, competence and financial soundness",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/sup10c",
+      "application": "SUP 10C approval and record checks",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/publication/consumer-credit-information/5-disclosure-of-significant-events-authorisation-application-guides.pdf",
+      "application": "Historical FCA consumer credit guide to disclosing significant events, current forms govern",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/validation-orders",
+      "application": "FCA firm routes for validation, conditional consequences, customers and lenders",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/financial-promotions-and-adverts/approving-financial-promotions",
+      "application": "Section 21 approval gateway and exceptions",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/publication/finalised-guidance/fg24-1.pdf",
+      "application": "FG24/1 financial promotions on social media",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2000/8/section/21",
+      "application": "Section 21 restriction",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2000/8/section/27",
+      "application": "Section 27 agreements from unauthorised introductions, conditions/exceptions",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/contact",
+      "application": "Supervision Hub and appropriate contact route",
+      "date": "Reviewed 25 November 2026"
+    }
+  ],
+  "articles": {
+    "dealer-director-adverse-financial-history": {
+      "id": "A050",
+      "primary": "CCJ",
+      "question": "Director with a CCJ, insolvency or past regulatory problem: will it affect our FCA application?",
+      "supporting": {
+        "CCJ": [
+          "CCJ"
+        ],
+        "judgment": [
+          "judgment"
+        ],
+        "insolvency": [
+          "insolvency"
+        ],
+        "fitness and propriety": [
+          "fitness and propriety"
+        ]
+      }
+    },
+    "criminal-record-checks-dealer-application": {
+      "id": "A051",
+      "primary": "criminal records check",
+      "question": "Criminal record checks for an FCA application: who needs one and when to start",
+      "supporting": {
+        "criminal records check": [
+          "criminal records check"
+        ],
+        "DBS": [
+          "DBS"
+        ],
+        "controller": [
+          "controller"
+        ],
+        "senior manager": [
+          "senior manager"
+        ]
+      }
+    },
+    "previous-lender-panel-removal": {
+      "id": "A053",
+      "primary": "panel removal",
+      "question": "Removed from a lender's panel in the past: how to disclose it on an FCA application",
+      "supporting": {
+        "panel removal": [
+          "panel removal"
+        ],
+        "lender panel": [
+          "lender panel"
+        ],
+        "application": [
+          "application"
+        ],
+        "disclosure": [
+          "disclosure"
+        ]
+      }
+    },
+    "disclosing-dealer-finance-complaints": {
+      "id": "A054",
+      "primary": "complaints",
+      "question": "Past finance complaints or commission claims against the dealership: what to disclose when applying",
+      "supporting": {
+        "complaints": [
+          "complaints"
+        ],
+        "commission": [
+          "commission"
+        ],
+        "claim": [
+          "claim"
+        ],
+        "disclosure": [
+          "disclosure"
+        ]
+      }
+    },
+    "previously-arranged-finance-without-permission": {
+      "id": "A055",
+      "primary": "permission",
+      "question": "Arranged finance without the right permission: how to get authorised and put things right",
+      "supporting": {
+        "permission": [
+          "permission"
+        ],
+        "unauthorised": [
+          "unauthorised"
+        ],
+        "credit broking": [
+          "credit broking"
+        ],
+        "customer": [
+          "customer"
+        ]
+      }
+    },
+    "advertising-finance-before-fca-authorisation": {
+      "id": "A057",
+      "primary": "finance promotion",
+      "question": "Can we advertise finance on our website or social media while our FCA application is pending?",
+      "supporting": {
+        "finance promotion": [
+          "finance promotion"
+        ],
+        "financial promotion": [
+          "financial promotion"
+        ],
+        "social media": [
+          "social media"
+        ],
+        "approval": [
+          "approval"
+        ]
+      }
+    }
+  }
+}

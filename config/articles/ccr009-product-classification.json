@@ -1,0 +1,101 @@
+{
+  "group": "reporting",
+  "title": "PCP, HP or PCH: classifying introductions by product on CCR009",
+  "metaTitle": "How to classify PCP, HP and PCH in CCR009",
+  "description": "Use the finance terms and actual introductions to classify PCP, HP and personal contract hire in field 113A and the relevant CCR009 tables.",
+  "opening": "For CCR009, classify personal contract purchase (PCP) separately from other hire purchase (HP). Personal contract hire (PCH) goes through the consumer hire branch when the underlying agreement is regulated consumer hire. Use the agreement terms and the dealership’s actual introduction, because similar monthly prices can describe different products.",
+  "sections": [
+    {
+      "id": "products",
+      "title": "What does the FCA mean by each product?",
+      "paragraphs": [
+        "In Credit Broking field 113A, the [FCA workbook](https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx) distinguishes PCP, HP other than PCP, conditional sale, other credit and consumer hire. [PCP is a species of hire purchase](/how-to-offer-car-finance-dealers#guide-section-1) with a guaranteed minimum future value set as an optional additional repayment at the end and an option to return the vehicle instead. Because the return provides its own PCP category, do not count that agreement again in the other HP category.",
+        "For HP without that PCP structure, check the actual contract type. A document described by the lender as conditional sale has a separate option. A large final payment on its own does not prove the arrangement meets the PCP description. For PCH, establish whether the customer hires the vehicle under a regulated consumer hire agreement. A marketing label such as “lease” does not determine the legal terms or whether the introduction is in scope.",
+        "The [CCR009 data item](https://handbook.fca.org.uk/handbook/sup16/sup16s152) and [credit broking flow diagram](https://www.fca.org.uk/publication/consumer-credit-information/ccr009-credit-broking-data-flow-diagram.pdf) take motor vehicle credit agreements and motor vehicle consumer hire down different branches. Fields 114A–W cover own-firm motor credit introductions and 116A–W cover the corresponding own-firm consumer hire introductions. The correct product and branch depend on the legal agreement and actual activity. The [dealer guide on hiring vehicles](/articles/long-term-dealer-consumer-hire) addresses a different case where the dealership itself is the owner hiring out its stock. For introductions to a different hire provider, [check what changes when adding personal contract hire](/articles/adding-personal-contract-hire)."
+      ]
+    },
+    {
+      "id": "look-inside",
+      "title": "What can we check when a DMS product code is vague?",
+      "paragraphs": [
+        "Obtain the lender or hire owner’s product specification and the contract or proposal confirmation for the period. Identify the provider, whether the proposal concerned purchase or hire, whether there was an ownership option, the arrangement at the end and the exact lender classification. If the DMS has one “HP/PCP” field, map it to the partner’s underlying product codes rather than treating every agreement with a final payment as PCP.",
+        "Take three illustrative records. In the first, the provider confirms a PCP agreement meeting the workbook's optional payment and return definition. In the second, the signed agreement is hire purchase without that PCP structure. In the third, an owner hires a vehicle under a regulated consumer hire agreement and the customer is expected to return it. The first two belong under distinct product selections in the credit route; the third belongs in consumer hire. Preserve each original agreement reference and product label alongside the chosen category. For an agreement described as halal, [identify the supplier, owner and finance provider](/articles/offering-halal-car-finance#structure) from the documents before assigning a product code.",
+        "A declined introduction may never produce a signed agreement. Use the proposal and partner’s product evidence to identify what the customer was introduced for. Do not omit it merely because your product report only contains funded sales. The [introduction counting guide](/articles/ccr009-introductions-declines-multiple-lenders) explains how to keep the event, the person and the outcome separately. If the proposal was changed from one product to another, trace the genuine events before counting two introductions."
+      ]
+    },
+    {
+      "id": "matrix",
+      "title": "Build an explicit product mapping",
+      "paragraphs": [
+        "A broker’s panel may use different labels from a direct lender. A one-page mapping lets the next preparer see which terms were checked and when. Keep a dated copy of reference material because providers may revise products. The [guide to broker introductions](/articles/ccr009-through-a-finance-broker) explains why the person to whom the dealer introduces a customer may differ from the ultimate lender or owner."
+      ],
+      "table": {
+        "caption": "What each product row needs before you classify it",
+        "columns": [
+          "Working field",
+          "What to retain"
+        ],
+        "rows": [
+          [
+            "Dealer and partner code",
+            "DMS label, original partner code, product name, legal provider and agreement or proposal reference."
+          ],
+          [
+            "Product facts",
+            "Credit or hire; [ownership terms, final payment and return provisions](/articles/adding-personal-contract-hire#customer) where relevant."
+          ],
+          [
+            "CCR009 mapping",
+            "Applicable 113A selection and the relevant credit or consumer hire introduction table."
+          ],
+          [
+            "Population",
+            "Firm’s own events or [AR activity](/articles/ccr009-appointed-representative-or-principal#fields) where relevant, [actual reporting dates](/when-is-ccr009-due#guide-section-2) and source report."
+          ],
+          [
+            "Exceptions",
+            "Unresolved product terms, rejected duplicates, changed proposals and who confirmed the final classification."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reconcile",
+      "title": "Check the mapped product counts against partner records",
+      "paragraphs": [
+        "Take a [sample from each product category](/common-ccr009-reporting-mistakes#guide-section-2) and reconcile the application export to the working table. Ask why a funded personal contract purchase appeared as HP in one report and PCP in another, or why a hire owner appears in a list labelled “lenders”. The [CCR009 source checklist](/ccr009-reporting-checklist-motor-dealers) and [missing record recovery guide](/articles/rebuild-missing-ccr009-records) show which exports can resolve those questions. A category selected in 113A does not tell you how many introductions occurred.",
+        "Check for business customers too. [Classify van business proposals for CCR009](/articles/ccr009-business-van-finance) before including them in the motor credit or hire counts. The [van dealer permissions guide](/van-commercial-vehicle-dealers-fca-permissions) explains why vehicle use alone does not classify every customer as regulated or unregulated. Isolate the relevant population before counting products. Where labels remain unclear, ask the provider and obtain field guidance as needed. [009 Compliance’s CCR009 service](/ccr009-return-assistance-motor-dealers) can organise the reconciliation and a draft that the dealership can explain."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is PCP reported under PCP and hire purchase because it is a type of HP?",
+      "answer": "No. Field 113A separates PCP from hire purchase that is not PCP. Apply the specific definition and do not double count the same agreement."
+    },
+    {
+      "question": "Is any plan with a balloon payment a PCP?",
+      "answer": "No. Check the terms against the FCA description, including the guaranteed minimum future value and the option to return instead of making the optional final repayment."
+    },
+    {
+      "question": "Should PCH count as a motor credit introduction?",
+      "answer": "Use the consumer hire route when the introduction concerns a regulated consumer hire agreement. A monthly payment or dealer marketing label is insufficient to decide this."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/ccr009-introductions-declines-multiple-lenders",
+      "label": "Work out the correct unit for each count"
+    },
+    {
+      "href": "/articles/ccr009-through-a-finance-broker",
+      "label": "Identify the lender, broker or hire owner"
+    },
+    {
+      "href": "/ccr009-reporting-checklist-motor-dealers",
+      "label": "Review the source evidence for CCR009"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

@@ -1,0 +1,85 @@
+{
+  "id": "A050",
+  "captured": "2026-11-25T19:45:00.998470+00:00",
+  "contentEvidence": "evidence/A050/b1d767ebeb35121c-ab1088ab73b5.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "A county court judgment, insolvency or past regulatory problem can affect an FCA application, but its existence alone does not decide the outcome.",
+      "technicalSha256": "56ebad88fccbe2b959e6b36cc676f01e22311d08463fe409090fc10cc64c4709",
+      "top": 441,
+      "bottom": 494,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#person",
+          "targets": 1
+        },
+        {
+          "href": "#facts",
+          "targets": 1
+        },
+        {
+          "href": "#assessment",
+          "targets": 1
+        },
+        {
+          "href": "#submission",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 17,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "A county court judgment, insolvency or past regulatory problem can affect an FCA application, but its existence alone does not decide the outcome.",
+      "technicalSha256": "56ebad88fccbe2b959e6b36cc676f01e22311d08463fe409090fc10cc64c4709",
+      "top": 429,
+      "bottom": 559,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#person",
+          "targets": 1
+        },
+        {
+          "href": "#facts",
+          "targets": 1
+        },
+        {
+          "href": "#assessment",
+          "targets": 1
+        },
+        {
+          "href": "#submission",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 17,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ]
+}

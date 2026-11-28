@@ -1,0 +1,85 @@
+{
+  "id": "A128",
+  "captured": "2026-11-25T18:58:46.968935+00:00",
+  "contentEvidence": "evidence/A128/f5f430d1a3638c8b-1831b1010266.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "For CCR009, classify personal contract purchase (PCP) separately from other hire purchase (HP).",
+      "technicalSha256": "052b4225692e99a33bd8dee6db741e2b5940ea5388909578192922b0b93cd655",
+      "top": 441,
+      "bottom": 494,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#products",
+          "targets": 1
+        },
+        {
+          "href": "#look-inside",
+          "targets": 1
+        },
+        {
+          "href": "#matrix",
+          "targets": 1
+        },
+        {
+          "href": "#reconcile",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 14,
+      "visibleTables": [
+        {
+          "rows": 6,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "For CCR009, classify personal contract purchase (PCP) separately from other hire purchase (HP).",
+      "technicalSha256": "052b4225692e99a33bd8dee6db741e2b5940ea5388909578192922b0b93cd655",
+      "top": 376,
+      "bottom": 451,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#products",
+          "targets": 1
+        },
+        {
+          "href": "#look-inside",
+          "targets": 1
+        },
+        {
+          "href": "#matrix",
+          "targets": 1
+        },
+        {
+          "href": "#reconcile",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 14,
+      "visibleTables": [
+        {
+          "rows": 6,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ]
+}

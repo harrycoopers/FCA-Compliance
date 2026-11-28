@@ -1,0 +1,77 @@
+{
+  "id": "A106",
+  "captured": "2026-11-25T21:02:22.909367+00:00",
+  "contentEvidence": "evidence/A106/ff0394dcbb958089-f9d6ed972c97.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "If your own sign-in fails, recover your individual FCA access.",
+      "technicalSha256": "974ef324a7c992dc7735f11c5d4df8380effa24f47a117de57a0b5f7073d0b56",
+      "top": 500,
+      "bottom": 523,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#diagnose",
+          "targets": 1
+        },
+        {
+          "href": "#transfer",
+          "targets": 1
+        },
+        {
+          "href": "#active",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 13,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "If your own sign-in fails, recover your individual FCA access.",
+      "technicalSha256": "974ef324a7c992dc7735f11c5d4df8380effa24f47a117de57a0b5f7073d0b56",
+      "top": 443,
+      "bottom": 491,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#diagnose",
+          "targets": 1
+        },
+        {
+          "href": "#transfer",
+          "targets": 1
+        },
+        {
+          "href": "#active",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 13,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ]
+}

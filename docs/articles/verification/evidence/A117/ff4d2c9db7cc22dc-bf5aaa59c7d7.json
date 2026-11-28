@@ -1,0 +1,512 @@
+{
+  "stableID": "A117",
+  "captured": "2026-11-25T20:28:04.290257+00:00",
+  "route": "/articles/ccr009-after-dealer-ownership-change",
+  "sourceSha256": "ff4d2c9db7cc22dc60f478b8094934785e09940c14f1ced78b8dcbb0ec27c285",
+  "renderedSha256": "bf5aaa59c7d777ea7e63060102625147e249040930a07cf06b24f9536ace79dd",
+  "visibleText": "H1 Ownership changed mid-year: who reports CCR009, and for which period?\n\nP If the shareholders change but the same authorised company continues, that company normally reports CCR009 for its applicable full reporting period, including the time before the sale. If the trade moves to another legal person, check each firm’s permission, effective dates and assigned returns separately. Do not cut the reporting year at completion or combine both firms merely because the forecourt kept the same name.\n\nH2 Did the buyer acquire the shares or the trading assets?\n\nP Begin with the sale documents, company numbers, firm reference numbers (FRNs), FCA decisions, lender agreements and date the activities changed. In a share sale, a company may remain the same borrower-facing or broking legal person after ownership changes. In an asset sale, vehicles, lease, employees and trading name may transfer while the selling company remains a separate reporting person. Identify the reality of the transaction before opening a spreadsheet.\n\nP The FCA’s change in control guidance explains when acquiring or increasing control requires prior approval. A change of shareholder and a change of regulated legal entity are separate questions. For a switch from sole trader to company or another legal-status change, the FCA’s legal status table distinguishes the need for a new authorisation from a notification according to the old and new structures. Do not treat completion of a business sale as automatic transfer of permission.\n\nP Where a family owns the dealership, the same distinction applies. A gift of shares and a child starting a new company to purchase stock are different structures. The dealership acquisition guide, family succession checks and sole trader incorporation guide explain the permission decision. The reporting question is then whose regulated activity, income or appointment is evidenced in the period.\n\nCAPTION HOW COMMON OWNERSHIP CHANGES AFFECT THE REPORTING STARTING POINT\n\nTH What changed\n\nTH Reporting starting point\n\nTH Critical evidence\n\nTH Shares in one authorised company sold\n\nTD Same firm checks and files its assigned period\n\nTD Company identity and FRN, previous working papers and continuing permissions\n\nTH Assets or trading business move between two companies\n\nTD Each relevant firm checks its own assigned items and periods\n\nTD Effective permissions, contracting parties and actual transactions\n\nTH Branches change name within the same company\n\nTD Retain the entity’s full relevant activity under the correct FRN\n\nTD Old/new trading names, branch codes and complete ledger\n\nTH A separate principal/AR arrangement starts or ends\n\nTD Allocate activity by the appointment and direct authority in force\n\nTD Signed appointment, effective date and case-level transition log\n\nH2 What dates belong in each firm’s return?\n\nP SUP 16.12.29CR, Note 12 sets calendar reporting periods for relevant ancillary credit firms, with particular first-period and frequency rules. For the continuing company in a straightforward share sale, the acquisition date is a valuable audit cut-off but does not create a new reporting firm or restart the CCR009 year. The buyer should secure pre-completion evidence needed to support the company’s full assigned period.\n\nP For an asset transfer, list the seller’s final or remaining returns and the buyer’s own status. Has the seller merely stopped new finance, applied to cancel or received a written cancellation with an effective date and directions? Has the buyer already been authorised for years, just become directly authorised, or become an appointed representative? The final returns on cancellation, new firm’s first-period guide and appointed representative reporting route cover the different questions.\n\nP Use RegData under each correct FRN. A single director with access to both accounts may see two separate tasks; a newly appointed director with incomplete access might see neither. Verify instructions, start and end dates, status and who can submit. If a schedule appears inconsistent with the effective permission dates, retain both records, ask the FCA firm contact team for clarification and protect the nearest deadline.\n\nP Do not apportion the sale year by months if field records are available. A dealer selling the business on 30 June might have earned most introductions before April, and commission settlements may arrive after completion. An allocation of half the annual total to each owner ignores the actual entity and events. For a share sale there may be no division of the entity’s regulator-facing total at all, although buyer and seller may have separate commercial accounting arrangements.\n\nH2 Worked examples: a proposed deal before completion, payment afterwards\n\nP Assume a single authorised company introduces a customer in May. Its shares change hands in June and the lender pays in July. The continuing company retrieves the May proposal and July remittance, maps each to the relevant CCR009 question and includes the appropriate evidence for its assigned period. The seller’s management accounts up to June and the purchaser’s reports from July may need combining and reconciling because they describe different management periods of the same entity. The accounts reconciliation guide explains that bridge.\n\nP Now assume Company A introduced the customer and subsequently sold assets to Company B. A’s name and lender code remain on the original proposal. A July payment lands in B’s account because the parties changed collection arrangements. Check the sale, commission and agency agreements to identify the party entitled to the money and whether B genuinely undertook any new regulated activity. A bank payment to B cannot retrospectively show that B made the May introduction. Use the broker and payment chain example and reconcile commission and clawbacks.\n\nP Log each open case with original company, current contact, acceptance or funding status, customer communication, supporting record and whether the counterparty agrees. Keep exceptions and any later correction visible. If the sale involved an appointed finance business or movement to direct permission, the appointed-to-direct cut-off sets out why an old proposal can produce records in the new period without becoming a new direct introduction.\n\nP Fix access to the underlying data before the old system or provider account closes. Obtain prior submission copies, receipt references, full DMS proposal history, lender and broker statements, period bridge, open FCA letters and named owners. The reporting provider handover and reporting checklist can form the handover schedule. Use the authorised record-transfer channel and provide only the source information each firm is entitled to receive.\n\nP Before filing, the correct company approves the figures and saves the final receipt, unresolved correspondence and basis for allocating transactions. 009’s CCR009 preparation assistance can organise the working records. Questions over control approval, ownership of contracts or authority to continue business need suitably qualified advice on the actual sale.\n\nH2 Frequently asked questions\n\nH3 Does a share sale require two half-year CCR009 returns?\n\nP No, a change of shareholders alone does not split the returning company’s calendar period. Check its normal schedule, including any independently applicable twice-yearly reporting requirement.\n\nH3 Does transferring the dealer’s trading name transfer its return?\n\nP No. Identify the regulated legal person and its actual activity; the same public trading name can appear before and after an asset sale.\n\nH3 Can the buyer submit the seller’s final return under the buyer’s FRN?\n\nP No. Handle the seller’s applicable item under the seller’s firm identity and authorised access. The buyer separately checks its own obligations.\n\nH3 Who reports an introduction if commission arrives after the sale?\n\nP The introduction follows the firm and capacity that actually made it, subject to the field definition. Determine any income answer separately from the underlying entitlement, timing and records.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 159,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Ownership changed mid-year: who reports CCR009, and for which period?"
+    ],
+    "opening": "If the shareholders change but the same authorised company continues, that company normally reports CCR009 for its applicable full reporting period, including the time before the sale. If the trade moves to another legal person, check each firm’s permission, effective dates and assigned returns separately. Do not cut the reporting year at completion or combine both firms merely because the forecourt kept the same name.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Who files CCR009 after a mid-year dealership sale?",
+    "description": "Decide whether ownership changed within the same company or the trade moved to a new entity, then map reporting periods, records and open returns.",
+    "canonical": [
+      "https://009compliance.com/articles/ccr009-after-dealer-ownership-change"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/change-control",
+        "anchor": "FCA’s change in control guidance",
+        "context": "sale",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/change-legal-status",
+        "anchor": "FCA’s legal status table",
+        "context": "sale",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/buying-an-authorised-dealership",
+        "anchor": "dealership acquisition guide",
+        "context": "sale",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/family-dealership-succession-and-permission",
+        "anchor": "family succession checks",
+        "context": "sale",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/sole-trader-to-company-fca-permission",
+        "anchor": "sole trader incorporation guide",
+        "context": "sale",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s41",
+        "anchor": "SUP 16.12.29CR, Note 12",
+        "context": "calendar",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/final-returns-when-cancelling-permission",
+        "anchor": "final returns on cancellation",
+        "context": "calendar",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/first-ccr009-part-year-annualisation",
+        "anchor": "new firm’s first-period guide",
+        "context": "calendar",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-appointed-representative-or-principal",
+        "anchor": "appointed representative reporting route",
+        "context": "calendar",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/regdata",
+        "anchor": "RegData",
+        "context": "calendar",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/contact",
+        "anchor": "FCA firm contact team",
+        "context": "calendar",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/reconciling-ccr009-with-statutory-accounts",
+        "anchor": "The accounts reconciliation guide",
+        "context": "crossing",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-commission-paid-through-a-broker",
+        "anchor": "the broker and payment chain example",
+        "context": "crossing",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+        "anchor": "reconcile commission and clawbacks",
+        "context": "crossing",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/first-ccr009-after-appointed-representative",
+        "anchor": "appointed-to-direct cut-off",
+        "context": "crossing",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-reporting-provider-handover",
+        "anchor": "reporting provider handover",
+        "context": "crossing",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "reporting checklist",
+        "context": "crossing",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+        "anchor": "009’s CCR009 preparation assistance",
+        "context": "crossing",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/articles/buying-an-authorised-dealership",
+        "anchor": "Check a share acquisition and control approval",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/final-returns-when-cancelling-permission",
+        "anchor": "Check the seller’s final returns",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-for-dealer-groups",
+        "anchor": "Identify reporting firms in a dealer group",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Does a share sale require two half-year CCR009 returns?",
+        "No, a change of shareholders alone does not split the returning company’s calendar period. Check its normal schedule, including any independently applicable twice-yearly reporting requirement."
+      ],
+      [
+        "Does transferring the dealer’s trading name transfer its return?",
+        "No. Identify the regulated legal person and its actual activity; the same public trading name can appear before and after an asset sale."
+      ],
+      [
+        "Can the buyer submit the seller’s final return under the buyer’s FRN?",
+        "No. Handle the seller’s applicable item under the seller’s firm identity and authorised access. The buyer separately checks its own obligations."
+      ],
+      [
+        "Who reports an introduction if commission arrives after the sale?",
+        "The introduction follows the firm and capacity that actually made it, subject to the field definition. Determine any income answer separately from the underlying entitlement, timing and records."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 5
+        },
+        "total": 5,
+        "per1000": 4.2
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 6
+        },
+        "total": 6,
+        "per1000": 5.04
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Ownership changed mid-year: who reports CCR009, and for which period": 1
+        },
+        "total": 1,
+        "per1000": 0.84
+      },
+      "return": {
+        "matches": {
+          "return": 3,
+          "returns": 4
+        },
+        "total": 7,
+        "per1000": 5.88
+      },
+      "ownership": {
+        "matches": {
+          "ownership": 4
+        },
+        "total": 4,
+        "per1000": 3.36
+      },
+      "company": {
+        "matches": {
+          "company": 19,
+          "companies": 1
+        },
+        "total": 20,
+        "per1000": 16.81
+      },
+      "period": {
+        "matches": {
+          "period": 11,
+          "periods": 3
+        },
+        "total": 14,
+        "per1000": 11.76
+      }
+    },
+    "metrics": {
+      "words": 1190,
+      "bodyLinks": 18,
+      "uniqueDestinations": 18,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 12,
+      "external": 5,
+      "relatedGuidesArticles": 12,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 4,
+        "009compliance.com": 13,
+        "handbook.fca.org.uk": 1
+      },
+      "faqs": 4,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "CCR009",
+      "primary": 6,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Ownership changed mid-year: who reports CCR009, and for which period?",
+    "breadcrumbGroup": "/articles#reporting"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 4,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/buying-an-authorised-dealership",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/buying-an-authorised-dealership",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-appointed-representative-or-principal",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-appointed-representative-or-principal",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-for-dealer-groups",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-for-dealer-groups",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-commission-paid-through-a-broker",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-commission-paid-through-a-broker",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-reporting-provider-handover",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-reporting-provider-handover",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/family-dealership-succession-and-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/family-dealership-succession-and-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/final-returns-when-cancelling-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/final-returns-when-cancelling-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/first-ccr009-after-appointed-representative",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/first-ccr009-after-appointed-representative",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/first-ccr009-part-year-annualisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/first-ccr009-part-year-annualisation",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/reconciling-ccr009-with-statutory-accounts",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/reconciling-ccr009-with-statutory-accounts",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/sole-trader-to-company-fca-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/sole-trader-to-company-fca-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup16/sup16s41",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup16/sup16s41",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/contact",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/contact",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/change-control",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/change-control",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/change-legal-status",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/change-legal-status",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/regdata",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/regdata",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

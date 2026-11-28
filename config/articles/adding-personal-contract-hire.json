@@ -1,0 +1,112 @@
+{
+  "group": "finance",
+  "title": "Adding personal contract hire alongside PCP and HP: what changes for the dealership?",
+  "metaTitle": "Adding personal contract hire to a dealer’s finance range",
+  "description": "Check the dealer’s role, permissions, quote wording, lease partner and reporting before introducing personal contract hire alongside HP or PCP.",
+  "opening": "Add personal contract hire when customers want to use a car and return it, and your team can explain the initial rental, mileage and return charges. Keep PCP or HP for buyers looking for a route to ownership. Before offering hire, establish whether another company owns the car and you introduce the customer, or the dealership will hire out its own stock.",
+  "sections": [
+    {
+      "id": "contract",
+      "title": "Start with the contract the customer will sign",
+      "paragraphs": [
+        "Personal contract hire (PCH) lets the customer use a vehicle for agreed rentals over a term. The customer normally returns it at the end. With [personal contract purchase (PCP)](/how-to-offer-car-finance-dealers#guide-section-1), the customer may have an optional final payment to acquire the vehicle. Hire purchase (HP) has its own route to ownership. A similar first payment and monthly figure can describe quite different obligations. Ask the proposed leasing company for the actual agreement and end-of-term schedule before briefing sales staff.",
+        "For consumer hire, look at the agreement’s capability to run beyond three months, the individual hirer and the distinction from hire purchase in [section 15 of the Consumer Credit Act 1974](https://www.legislation.gov.uk/ukpga/1974/39/section/15). Check the agreement and any exemptions against your actual model. A spreadsheet column called “lease” is a weak basis for classifying a contract. The [product classification guide](/articles/ccr009-product-classification) explains how to keep hire and credit introductions distinct when preparing reporting records.",
+        "Start the partner discussion with three names on one sheet. Who supplies the vehicle? Who is the owner under the hire agreement? Which legal entity introduces the customer? Where two of those answers change by deal, draw both arrangements. A sale from your stock to a leasing company is a different chain from placing a customer with a leasing company for a vehicle another dealer supplies."
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "Check what your existing permission or appointment covers",
+      "paragraphs": [
+        "Under the [FCA’s motor dealer permissions table](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers), a dealer selling its own vehicles and introducing customers to third-party finance providers will usually look at secondary credit broking. The table treats leasing a vehicle that the dealer owns for longer than three months separately. Read the [dealer-owned consumer hire example](/articles/long-term-dealer-consumer-hire) if customers will pay your firm directly for use of its vehicles.",
+        "[Dealers who do not own the vehicles they sell](/articles/sale-or-return-dealer-credit-permission) need the appropriate branch of the FCA table. It distinguishes providers who only ever offer consumer hire or HP from firms that also offer other credit, and treats part exchanges with outstanding finance separately. The products your salesperson chooses to display may be narrower than the provider’s business. Obtain a clear description from the provider and check the firm’s [credit broking permission](/credit-broking-permission-motor-dealers) before assuming the existing site can offer the new option.",
+        "If [your firm sources vehicles as a service](/articles/vehicle-sourcing-credit-permission), consider the sourcing branch of the same table. Record how introductions connect to the service, where revenue comes from and whether you assist with [settling finance on part exchanges](/articles/part-exchange-settlement-permissions). An appointed representative should also check the legal entity, product and staff activities against the written scope agreed with its principal. The [direct authorisation and appointment comparison](/articles/appointed-representative-or-direct-authorisation) explains who controls that scope. If the finance desk operates through a different company from the vehicle supplier, [map the two companies’ roles](/articles/separate-dealership-finance-and-insurance-company) before agreeing the lease handover."
+      ]
+    },
+    {
+      "id": "customer",
+      "title": "Compare the full use and return conditions with PCP and HP",
+      "paragraphs": [
+        "Imagine a customer expecting to buy the car after three years. A low personal contract hire rental may fit today's budget yet fail that basic objective. Ask what the customer wants to do at the end, how far they expect to drive and whether their needs may change. Show figures from comparable current quotes for the same vehicle, mileage, term and initial payment pattern.",
+        "A personal contract hire quote may express the initial rental as several monthly rentals. Write the cash value and the number of remaining rentals side by side. Check whether maintenance is included, as well as the mileage allowance, excess mileage price, condition requirements and early termination arrangements. Use the actual contract for amounts. Staff should be able to show the customer where the partner defines acceptable wear and how to request a return inspection. The [Consumer Duty guide](/consumer-duty-motor-dealers) gives examples of checking whether a customer understood an explanation."
+      ],
+      "table": {
+        "caption": "Questions to answer from the provider’s own documents",
+        "columns": [
+          "Customer asks",
+          "Read before answering"
+        ],
+        "rows": [
+          [
+            "Can I keep the car?",
+            "Identify any contractual right or option to acquire it. Describe the PCH return obligation."
+          ],
+          [
+            "What does the first payment cover?",
+            "Check the initial rental, deposit on a purchase product and subsequent payment schedule separately."
+          ],
+          [
+            "What if I drive more than planned?",
+            "Find the mileage basis, any change procedure and charge per excess mile."
+          ],
+          [
+            "Can I stop if my job changes?",
+            "Look up the correct early termination process and the provider contact."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "workflow",
+      "title": "Run a sample order from advert to vehicle return",
+      "paragraphs": [
+        "Start with a sample vehicle your staff would actually offer. Record the lease provider’s full legal name, who sets the rentals, [who handles a quotation error](/articles/dealer-lender-compliance-responsibilities#stages), what information may be passed on and how the dealer is paid. A broker introducing you to several leasing companies creates another handover. Agree who contacts the customer at each stage and which provider appears on the quote.",
+        "Use the [agreement review questions](/articles/dealer-broker-and-lender-agreement-checklist) for restrictions on alternative providers, advertising approvals, complaints, customer records and termination. Ask for a written answer on pre-orders that never arrive and orders cancelled after a vehicle has been registered. Use the [dealer onboarding document list](/articles/documents-to-join-a-lender-panel) if the leasing company requires a separate appointment even though another finance provider already approved the business.",
+        "Give a colleague a practice enquiry. Can they send a current PCH illustration without overwriting a PCP quote? Does a saved PDF identify the owner, customer mileage and initial rental? Does the mobile page display the conditions that accompany the main rental? Review the [dealer website checks](/website-compliance-motor-dealers) with the person who can actually change the advert. Correct the approved copy and the source feed together so a nightly import cannot restore the old wording."
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Build the hire route into reporting and the launch decision",
+      "paragraphs": [
+        "Add a [product identifier](/articles/ccr009-product-classification#matrix), provider, agreement reference and the introduction date to your proposal record. Record whether the recipient is a prospective owner under a hire agreement or a prospective lender under a credit agreement. The FCA’s [CCR009 data elements](https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx) distinguish those activities in the credit broking sections. A customer taking a hire car and a customer borrowing to acquire a vehicle can appear under different questions. Compare the [reporting evidence checklist](/ccr009-reporting-checklist-motor-dealers) with the data you can actually export from the leasing portal. For commercial vans, [classify the business borrower and CCR009 field](/articles/ccr009-business-van-finance) before treating a business lease as outside every reporting question.",
+        "For example, a small dealer might have a PCP code already used for every monthly-payment transaction. Creating a PCH product in the quoting tool alone would leave the monthly management report unchanged. Trace one dummy record into the export, check the customer records and remove the dummy before live reporting. Nominate a person to reconcile the [first real return](/how-to-prepare-for-ccr009-return#guide-section-1) and check which legal entity received any introduction payment.",
+        "If buyers regularly ask to use a car for a fixed term and return it, test one such enquiry with the proposed leasing partner. Proceed when the product covers that use, the permissions or appointment cover your role, and staff can show the full rental and return costs. Keep the existing range if your buyers want to own their cars or a hire quote would add another portal without serving a distinct need. For help organising a partner handover, compare [009’s motor finance service](/motor-finance-for-dealerships) with the work you need."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does offering personal contract hire mean we own the cars?",
+      "answer": "Only if the dealership is the owner under the hire arrangement. Identify the owner named in the agreement and establish whether your firm merely introduces the customer."
+    },
+    {
+      "question": "Can staff quote the same way as PCP?",
+      "answer": "Use the hire provider’s approved quote and explain the return, initial rental, mileage and condition terms. A PCP optional final payment does not describe the end of a personal contract hire agreement."
+    },
+    {
+      "question": "Does our broker account automatically cover a leasing company?",
+      "answer": "Check the named entity and product in the written appointment. Ask which quoting and handover steps it authorises before taking a live proposal."
+    },
+    {
+      "question": "Where should we record PCH introductions?",
+      "answer": "Record the product and prospective owner when the introduction is made. Use the relevant consumer hire questions in the FCA workbook when assembling the return."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/long-term-dealer-consumer-hire",
+      "label": "Hiring out vehicles your dealership owns"
+    },
+    {
+      "href": "/articles/ccr009-product-classification",
+      "label": "Classify PCP, HP and hire introductions"
+    },
+    {
+      "href": "/articles/finance-broker-panel-or-direct-lenders",
+      "label": "Choose a direct agreement or a panel"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

@@ -1,0 +1,113 @@
+{
+  "group": "finance",
+  "title": "Volume bonuses and overrides from lenders: what dealers need to disclose",
+  "metaTitle": "Volume bonuses and lender overrides: dealer disclosure",
+  "description": "Identify who earns each incentive, what changes the payment and how to explain the actual commission arrangement and manage its effect on customers.",
+  "opening": "Keep a volume bonus only if the extra work justifies it and your team can demonstrate that customers still reach an appropriate lender near the target. If staff steer unsuitable cases to reach the threshold, change or decline the incentive. Explain the payment where it could affect impartiality or materially influence the customer’s decision, including how it may affect what they pay.",
+  "sections": [
+    {
+      "id": "amount",
+      "title": "Find the real arrangement behind the word override",
+      "paragraphs": [
+        "Obtain the lender or broker schedule, any side letter, qualification period, eligible business and payment recipient. A volume bonus might be a fixed amount for reaching a target, extra commission on subsequent agreements, or a retrospective uplift applying to every qualifying deal in a period. It could accrue to the dealership, finance broker or another business. A salesperson’s separate internal incentive raises further questions. Map the parties and conditions before deciding what to say to a customer.",
+        "Work out what management can know on the sale date. The individual base commission may be known while an annual override is contingent on agreements yet to complete. A later cancellation or contractual reversal may affect whether the threshold is met. Record the current basis and what is still genuinely uncertain. Do not describe a known entitlement as speculative simply because payment arrives quarterly.",
+        "For example, suppose an imaginary provider pays £180 per funded case and an additional £300 if a dealership completes ten eligible agreements in a month. The tenth agreement can change the dealer’s month-end remuneration by £480 before expenses and reversals. The customer is not necessarily charged £480, and these are illustrative figures. The calculation shows the incentive staff may face close to the threshold. A percentage uplift on all ten cases would require different arithmetic. Compare the [flat versus percentage commission guide](/articles/flat-or-percentage-dealer-commission) for the simpler base payment."
+      ]
+    },
+    {
+      "id": "rules",
+      "title": "When is disclosure required and what should it cover?",
+      "paragraphs": [
+        "Use [CONC 4.5](https://handbook.fca.org.uk/handbook/conc4/conc4s5) for relevant commission, fees or other remuneration payable to the broker by a lender, owner or third party. Under the applicable rule, disclosure of existence and nature is required where the existence or amount could actually or potentially affect impartiality or have a material impact on the customer’s decision to enter the agreement. When disclosure is required, explain how it may affect amounts the customer pays, prominently and in good time. A firm receiving no direct bank transfer from the lender may still receive relevant remuneration via a [finance broker](/articles/dealer-commission-paid-through-a-broker).",
+        "The [FCA’s current motor finance commission guidance](https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission) emphasises what customers receive and understand. “We may receive commission” can tell the buyer very little about an actual extra payment tied to volume. Explain the relevant incentive plainly without implying every customer will pay the bonus as a separate charge. If the customer asks, give the amount under the applicable rule, or the likely amount where the precise sum is not known. Check what can reasonably be calculated in the actual case rather than treating total uncertainty as standard.",
+        "Corporate bonuses and individual staff rewards are distinct. [Check the CCR009 staff and incentive fields](/articles/ccr009-dealer-staff-incentives) against the dealership’s actual pay plan. If the dealership pays a salesperson for finance introductions, understand whether and how the dealer’s commercial incentive reaches the person talking to customers. Use [CONC 2.11 on staff pay and performance management](https://handbook.fca.org.uk/handbook/conc2/conc2s14) to check how the dealership rewards and supervises its own staff. Check the lender’s commercial bonus and what the customer is told against CONC 4.5. A return field about incentives does not determine the exact wording that one customer should receive."
+      ],
+      "table": {
+        "caption": "Understand the incentive before writing the explanation",
+        "columns": [
+          "Feature",
+          "Questions for the dealer and partner"
+        ],
+        "rows": [
+          [
+            "Who receives it?",
+            "Dealer company, broker, [employee or another party](/articles/ccr009-dealer-staff-incentives#pay)?"
+          ],
+          [
+            "What changes it?",
+            "Number of deals, [amount financed](/articles/flat-or-percentage-dealer-commission#arithmetic), product, quality measures or another condition?"
+          ],
+          [
+            "When is it known?",
+            "Known per deal, likely estimate or contingent on a later event?"
+          ],
+          [
+            "What might it influence?",
+            "Provider, advance, timing or whether staff present an alternative?"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "control",
+      "title": "How can the firm check whether a bonus is influencing sales?",
+      "paragraphs": [
+        "Look at cases near the threshold and cases where the dealer is unlikely to qualify. Do staff submit first to the bonus-paying lender even where it cannot accommodate the customer or stock? Are larger amounts financed without a clear customer reason? Do explanations about alternatives change late in the period? Review genuine samples and record their selection and limitations. A pattern can justify investigation without proving every case unsuitable.",
+        "Use the [first-refusal agreement guide](/articles/dealer-first-refusal-lender-clause) where the same lender also has priority rights. An agreed routing obligation and a commercial bonus can reinforce one another. Map both, including exclusions and any ability to steer customers. Check the terms against the [dealer’s Consumer Duty responsibilities](/consumer-duty-motor-dealers) and the FCA’s [distribution guidance for credit brokers](https://www.fca.org.uk/publication/correspondence/consumer-duty-letter-credit-brokers.pdf). Where regular file checks are the missing task, [check which periodic reviews 009 can help organise](/motor-dealer-compliance#included) before changing the commission calculation itself.",
+        "For a practical exercise, give a salesperson two fictional cases one deal short of a target. The first is eligible for the usual provider; the second is outside its documented vehicle-use criteria. Staff should follow the customer and eligibility facts in each case. Ask what the system lets them do, what they would record and whom they would approach if the sales manager asked them to submit the second case anyway. Review the answer with the person who sets incentives."
+      ]
+    },
+    {
+      "id": "communication",
+      "title": "Choose a customer explanation that fits the actual case",
+      "paragraphs": [
+        "Agree which firm explains the base commission, the relevant performance-related element and the customer’s options. The [lender disclosure form guide](/articles/dealer-lender-commission-disclosure) explains why a provider’s generic form may need additional or corrected material. If the provider only explains a standard per-agreement payment while the dealer receives an extra volume-related amount under a separate contract, assess the gap on the actual facts.",
+        "Consider a customer who asks “Would you be paid differently if I used another lender?” A truthful answer should reflect available providers, relevant differences and any specific contingent payment without claiming to know the future. Staff need access to approved, current information and an escalation route if the precise amount or calculation is unclear. They should not assure customers that a bonus cannot affect price or choice without evidence. Use the [customer disclosure file test](/articles/dealer-lender-commission-disclosure#audit) to check when the explanation is given as well as what the script says.",
+        "Test the explanation on telephone, showroom and [remote journeys](/articles/remote-dealer-finance-applications). Record the version, date and product. If the dealership cannot explain the arrangement without technical terms such as override or volume rebate, start with what triggers extra payment and who receives it. Keep the meaning of any formal contract term in the file for staff who need to check it."
+      ]
+    },
+    {
+      "id": "decision",
+      "title": "What if the incentive is too difficult to manage fairly?",
+      "paragraphs": [
+        "Ask whether the payment reflects actual extra work. [CONC 4.5.2G](https://handbook.fca.org.uk/handbook/conc4/conc4s5) gives lenders specific guidance on differential commission rates and payments based on volume and profitability: the payments should be justified by the extra work of the firm involved. Ask what work justifies the proposed arrangements and how both parties can demonstrate it. Compare the actual broker relationship against the [panel agreement checklist](/articles/dealer-broker-and-lender-agreement-checklist) and [finance broker selection criteria](/articles/selecting-a-dealer-finance-broker). Consider negotiating a simpler model, changing internal targets, introducing controls or declining the incentive. Do not rely on disclosure alone to solve a remuneration structure that produces poor outcomes. If customers with similar needs are being steered to different routes, [compare two cases for fair value](/articles/dealer-commission-fair-value#compare) before renewing the incentive.",
+        "Reconcile earned and paid bonuses with the provider statements and commission ledger, retaining the period and any reversal. The [commission reporting guide](/articles/ccr009-commission-clawbacks-revenue) helps avoid treating a bulk bank receipt as a specific customer amount. If [several firms share remuneration](/articles/dealer-commission-paid-through-a-broker#chain), keep the contractual allocation and distinguish it from the ultimate payer.",
+        "Review after a contract change or clear evidence of harm. If historical customer cases may have been affected, preserve the original terms and seek an appropriate assessment. [009’s motor finance service](/motor-finance-for-dealerships) can discuss proposed broker support and commercial arrangements. Actual rates, incentives and criteria must come from the relevant counterparty in writing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does an override have to be a percentage?",
+      "answer": "No. The term can describe different additional payments. Read the agreement for the trigger, calculation, eligible business and recipient."
+    },
+    {
+      "question": "Does paying it quarterly make it irrelevant to the sale?",
+      "answer": "No. A later payment can influence which lender receives a proposal today. Assess the actual commercial incentive and disclosure rules."
+    },
+    {
+      "question": "Can we quote an amount that is still genuinely unknown?",
+      "answer": "Use the applicable rule for a likely amount where the precise sum is unknown and the customer requests it. Explain the actual basis and seek accurate information from the partner."
+    },
+    {
+      "question": "Is disclosure alone enough to manage a damaging incentive?",
+      "answer": "No. Review the arrangement and customer outcomes, and change or remove incentives where necessary."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/dealer-lender-commission-disclosure",
+      "label": "Check the original commission disclosure"
+    },
+    {
+      "href": "/articles/dealer-first-refusal-lender-clause",
+      "label": "Review provider priority and customer choice"
+    },
+    {
+      "href": "/articles/flat-or-percentage-dealer-commission",
+      "label": "Compare the underlying payment models"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

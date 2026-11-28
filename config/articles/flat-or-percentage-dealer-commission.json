@@ -1,0 +1,118 @@
+{
+  "group": "finance",
+  "title": "Flat fee or percentage commission: which arrangement should a dealer choose?",
+  "metaTitle": "Flat fee or percentage motor finance commission?",
+  "description": "Compare flat and percentage commission with worked advances, customer impact, disclosures, conflicts and clawbacks. Distinguish prohibited rate discretion.",
+  "opening": "A flat fee can suit a dealer doing similar work on each agreement; a percentage can suit a documented arrangement where payment scales with the amount advanced and the customer outcome remains defensible. Compare the incentives, actual amounts, disclosure and fair value. Neither label makes a commission arrangement automatically lawful or good for customers.",
+  "sections": [
+    {
+      "id": "basis",
+      "title": "Establish exactly what the partner means by flat or percentage",
+      "paragraphs": [
+        "Obtain the written commission schedule and a specimen statement. A flat fee might be one sum per completed agreement, a fixed amount that varies by product, or a base payment with an extra volume bonus. A percentage may be calculated on the amount of credit, vehicle price or another agreed base. Check whether add-ons, deposits, [negative equity](/articles/negative-equity-part-exchange-finance#numbers) or fees enter the calculation. Two providers quoting the same percentage can pay different sums on the same vehicle. If the money passes through a broker, [trace what the dealer is actually due](/articles/dealer-commission-paid-through-a-broker#chain) before applying either formula.",
+        "Distinguish the payment from customer costs. Who funds the commission, who receives it, does a broker retain a share and could the arrangement affect what the customer pays? The [FCA commission communications guidance](https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission) asks for the existence and nature of remuneration to be explained where required and identifies how it can affect the price paid. Avoid saying a payment has no impact on the customer merely because the customer does not receive a commission invoice.",
+        "A flat fee paid to the dealer by the lender is different from [a fee the dealer charges the customer for arranging finance](/articles/charging-a-customer-credit-broking-fee). A broker paying the dealer for an introduction adds another contractual and payment layer. Use the [dealer agreement checklist](/articles/dealer-broker-and-lender-agreement-checklist) and [dealer-lender responsibilities guide](/articles/dealer-lender-compliance-responsibilities) to identify the payer, beneficiary, trigger, any repayment obligation and the customer explanation."
+      ]
+    },
+    {
+      "id": "arithmetic",
+      "title": "Work out where the two commission offers cross over",
+      "paragraphs": [
+        "For illustration only, compare a £180 flat fee on a completed agreement with 2% of the amount financed. On £6,000 of credit the percentage gives £120. On £9,000 it gives £180. On £15,000 it gives £300. The break-even amount is £180 divided by 0.02, or £9,000. These figures describe two imaginary offers, not market rates or 009 pricing. Replace them with your [written terms and actual case mix](/articles/dealer-broker-and-lender-agreement-checklist#money).",
+        "Now compare three completed agreements, one at each advance above. The flat option totals £540; the percentage option totals £600. The £60 difference tells you nothing about whether the dealer did more work or the customer got a better product. Check staff time, any broker deduction, cancellation or early settlement clawbacks and the impact of a larger advance on the customer. Record the gross commission separately from what cash ultimately reaches the bank.",
+        "If the finance provider offers tiered rates or [a bonus for hitting a target](/articles/lender-volume-bonuses-and-commission), calculate effective remuneration with and without that last agreement. A scheme described as flat may create a significant marginal incentive if one extra proposal qualifies every deal for a retrospective uplift. Ask for examples from the provider and monitor the circumstances in which staff might steer a customer toward more credit or a particular lender."
+      ],
+      "table": {
+        "caption": "Illustrative comparison before deductions and reversals",
+        "columns": [
+          "Amount financed",
+          "£180 per agreement",
+          "2% of amount financed"
+        ],
+        "rows": [
+          [
+            "£6,000",
+            "£180",
+            "£120"
+          ],
+          [
+            "£9,000",
+            "£180",
+            "£180"
+          ],
+          [
+            "£15,000",
+            "£180",
+            "£300"
+          ],
+          [
+            "Three agreements together",
+            "£540",
+            "£600"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rules",
+      "title": "Separate the commission base from discretion over interest rates",
+      "paragraphs": [
+        "The FCA’s [motor finance discretionary commission ban](https://www.fca.org.uk/news/press-releases/fca-ban-motor-finance-discretionary-commission-models) took effect on 28 January 2021. The relevant [CONC 4.5 rules](https://handbook.fca.org.uk/handbook/conc4/conc4s5) address arrangements that allow a broker to affect the interest rate and its remuneration through that rate. A percentage of a fixed advance is not necessarily that type of rate-linked discretion. Conversely, calling a scheme “flat” does not cure an arrangement that in substance gives the dealer prohibited discretion.",
+        "Ask the provider who sets the interest rate, whether staff can change it and what changes any commission. Check rates, bands, incentives and overrides together. If staff can increase the rate offered to the customer and earn more as a result, stop and obtain a specific regulatory assessment. A different percentage by product, total borrowing or lender can also create a conflict requiring attention even where it is not a discretionary commission arrangement of the prohibited kind.",
+        "Under [CONC 4.5 and the FCA’s current expectations](https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission), a broker must disclose the existence and nature of remuneration where its existence or amount could actually or potentially affect impartiality or have a material impact on the customer’s decision. Where that disclosure is required, explain how it may affect amounts the customer pays, prominently and in good time. On request disclose the amount, or the likely amount if the precise amount is unknown, under the applicable rule. Agree how staff will answer for the actual product before they present an illustration."
+      ]
+    },
+    {
+      "id": "customers",
+      "title": "Check the incentives using two plausible customer decisions",
+      "paragraphs": [
+        "One buyer has a deposit and is considering how much to borrow. Another is choosing between two similar cars at different prices. Under percentage commission the dealership stands to earn more where the advance is higher. Under a flat fee the dealership can still have an incentive to complete any deal rather than let a buyer pay cash or take time to decide. Compare what information the salesperson gives in each case and when the customer is told how the dealer is paid.",
+        "Think about a buyer needing extra support. Will the staff member spend time explaining a smaller, less profitable agreement on the same terms as a larger one? Do any targets cause applications to go to the highest-paying provider before eligibility or a suitable product is considered? The [broker selection questions](/articles/selecting-a-dealer-finance-broker) and [first-refusal clause guide](/articles/dealer-first-refusal-lender-clause) help examine restrictions that reinforce the incentive. A [worked comparison of two customer outcomes](/articles/dealer-commission-fair-value#compare) can help test whether the larger payment is affecting which product staff describe.",
+        "Use the [Consumer Duty guide](/consumer-duty-motor-dealers) and the FCA’s [credit broker distribution letter](https://www.fca.org.uk/publication/correspondence/consumer-duty-letter-credit-brokers.pdf) to consider the relationship between remuneration, work done and customer outcomes. Compare a sample of deals by amount, provider and customer circumstances. Investigate unusual differences without assuming correlation proves misconduct. Ask for evidence of how the customer understood the dealer’s explanation. Record what will change if the arrangement produces poor outcomes."
+      ]
+    },
+    {
+      "id": "document",
+      "title": "Agree the reporting and review before signing",
+      "paragraphs": [
+        "Get clear statements showing amount financed, rate or flat payment, gross commission, adjustments, broker share if applicable and payment date. Agree how the provider treats cancellations, early settlements and clawbacks. The [commission and clawback reporting guide](/articles/ccr009-commission-clawbacks-revenue) explains why a net bank deposit does not answer every reporting question. Check that the dealer can recover past records after leaving the panel.",
+        "Set a review date and interim triggers: a changed rate card, new [volume target](/articles/lender-volume-bonuses-and-commission#control), customer complaints about disclosure, or staff routinely moving customers into larger advances. Make revised documents accessible in the showroom and telephone process. Compare [dealer and broker-led conversations](/articles/dealer-or-broker-finance-conversations) when deciding which firm explains remuneration and who tests the result. For the next return, [map the commission and deductions to their CCR009 fields](/articles/ccr009-commission-clawbacks-revenue#field) while the new schedule is available. If the dealer wants help maintaining the return file, [check which finance and commission records 009 can organise](/ccr009-return-assistance-motor-dealers#how-we-help) while the new partner can still supply a sample.",
+        "Select the commission arrangement you can accurately describe, consistently operate and defend against evidence of customer outcomes. [009’s motor finance service](/motor-finance-for-dealerships) can discuss a proposed partner arrangement. The actual commission and conditions should come from the relevant business in writing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is percentage commission the same as prohibited discretionary commission?",
+      "answer": "No. The prohibited motor finance arrangement concerns the broker’s ability to adjust the customer’s rate in a way linked to remuneration. Check the actual mechanism and other conflicts."
+    },
+    {
+      "question": "Is a flat fee always better for customers?",
+      "answer": "No. A flat fee still creates an incentive to complete an agreement and may vary with other conditions. Assess the product, remuneration and customer outcomes."
+    },
+    {
+      "question": "Do we have to tell a customer the amount if asked?",
+      "answer": "Under the relevant CONC rule, a credit broker must disclose the amount on request in good time before the agreement, or the likely amount if the precise amount is unknown."
+    },
+    {
+      "question": "What is the simplest comparison to show management?",
+      "answer": "Use the actual flat fee, percentage base and your genuine mix of advances. Show gross, adjustments, net income, potential conflicts and the customer explanation side by side."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/dealer-broker-and-lender-agreement-checklist",
+      "label": "Check how the agreement defines commission"
+    },
+    {
+      "href": "/articles/ccr009-commission-clawbacks-revenue",
+      "label": "Separate earned commission and adjustments"
+    },
+    {
+      "href": "/consumer-duty-motor-dealers",
+      "label": "Assess customer outcomes and value"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

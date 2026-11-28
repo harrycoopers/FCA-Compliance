@@ -1,0 +1,85 @@
+{
+  "id": "A048",
+  "captured": "2026-11-25T20:58:58.723465+00:00",
+  "contentEvidence": "evidence/A048/1c6070bc34ccd457-db673bc25f9a.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Answer the case officer’s actual questions in the dealership’s own words, supported by the records and people who operate the process.",
+      "technicalSha256": "2cc7a41bbc78225d747e9163f13e604b835c1e0cdf872e59418c0450d1ac1307",
+      "top": 500,
+      "bottom": 554,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#invitation",
+          "targets": 1
+        },
+        {
+          "href": "#walkthrough",
+          "targets": 1
+        },
+        {
+          "href": "#people",
+          "targets": 1
+        },
+        {
+          "href": "#followup",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 16,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Answer the case officer’s actual questions in the dealership’s own words, supported by the records and people who operate the process.",
+      "technicalSha256": "2cc7a41bbc78225d747e9163f13e604b835c1e0cdf872e59418c0450d1ac1307",
+      "top": 463,
+      "bottom": 593,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#invitation",
+          "targets": 1
+        },
+        {
+          "href": "#walkthrough",
+          "targets": 1
+        },
+        {
+          "href": "#people",
+          "targets": 1
+        },
+        {
+          "href": "#followup",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 16,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ]
+}

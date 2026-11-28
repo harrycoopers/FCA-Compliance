@@ -1,0 +1,79 @@
+{
+  "group": "authorisation",
+  "title": "Trading under a name a previous company used: why it can derail an FCA application",
+  "metaTitle": "Using a previous dealership’s trading name on an application",
+  "description": "Check whether you can use the name, separate old and new companies, explain the history and identify any restrictions after insolvent liquidation.",
+  "opening": "A previous company’s trading name can cause problems if it hides who is applying, suggests an old FCA permission still applies or is legally restricted after insolvency. Identify both companies, establish your right to use the name and make the change clear wherever a customer or lender encounters it.",
+  "sections": [
+    {
+      "id": "identity",
+      "title": "Identify the old and new businesses before choosing the name",
+      "paragraphs": [
+        "A trading name is the name a firm uses to do business, which may differ from the legal name at Companies House. Start by recording the legal names, company numbers, [firm reference numbers](/articles/dealer-fca-register-entry-check#identity), directors, ownership and dates the relevant businesses used the name. A change of sign above the door is a different event from a [new limited company buying stock](/articles/incorporate-before-dealer-fca-application#when) and customer telephone numbers. The [legal entity change example](/articles/sole-trader-to-company-fca-permission) and the [dealership purchase comparison](/articles/buying-an-authorised-dealership) show why that distinction matters.",
+        "The [FCA trading names guidance](https://www.fca.org.uk/firms/firm-details/trading-names), updated in June 2026, says that a registered trading name should genuinely describe the authorised firm’s own business. Adding a name has no legal effect on another person’s regulatory status. It must not imply that a separate person has the right to carry on regulated work. The [Financial Services Register](https://register.fca.org.uk/) gives you an independent view of both firms and any historical status. Keep a dated copy for the application file.",
+        "Distinguish a genuine acquisition or documented licence of the name from an unrelated company adopting a familiar identity. Save the sale agreement, licence or other evidence of ownership as relevant and ask a solicitor about rights in the name or mark. A company registration, domain purchase or conversation with the old owner proves only that particular fact. It does not establish every right or permission you need."
+      ]
+    },
+    {
+      "id": "insolvency",
+      "title": "Did the previous company enter insolvent liquidation?",
+      "paragraphs": [
+        "This needs separate investigation if a [former director](/articles/dealer-director-adverse-financial-history#facts) wants to use the same or a very similar name. The [Insolvency Service’s director guidance](https://www.gov.uk/guidance/director-information-hub-restrictions-on-reusing-an-insolvent-company-name) explains that restrictions can apply where the previous company entered insolvent liquidation and the person was a director in the twelve months before liquidation. A prohibited name can include one so similar that the new business appears associated with the old. Trading styles can matter as well as the registered company name.",
+        "The restriction generally lasts five years following liquidation, subject to the statutory provisions and applicable exceptions. Read [section 216 of the Insolvency Act 1986](https://www.legislation.gov.uk/ukpga/1986/45/section/216) alongside the Insolvency Service’s guidance for Great Britain. If the predecessor or director is in Northern Ireland, obtain advice specific to that jurisdiction. Do not assume a business purchase, altered spelling or a director who was never formally appointed takes you outside the rules. An exception can have conditions and time limits. Ask an insolvency solicitor before using the name if these circumstances apply.",
+        "In an application, distinguish what happened from what you have inferred. For example, “Company A entered liquidation on this date, Company B purchased specified vehicle assets on that date, and we are taking advice on how it may present the name” is more useful than “same business, new paperwork”. Record whether the old company’s creditors, finance customers or [outstanding complaints](/articles/dealer-lender-compliance-responsibilities#complaints) may still contact the showroom and how staff will route those enquiries."
+      ]
+    },
+    {
+      "id": "application",
+      "title": "Show how a customer will identify the applicant",
+      "paragraphs": [
+        "Build a timeline of the old firm’s trading, its FCA status, the acquisition or handover and the proposed applicant’s launch. Mark when the telephone number, web domain, vehicle stock, staff and finance relationships moved. Add the new applicant’s proposed activity and the point at which it will need authorisation. Under the [general prohibition](https://www.legislation.gov.uk/ukpga/2000/8/section/19), the old authorised person’s status cannot simply be borrowed. A recognised dealer name on a lender portal can outlast the agreement it originally identified. The [application document tracker](/downloads/fca-application-document-tracker.xlsx) can record the legal owner and date of each document where both firms used the same name.",
+        "Gather a worked customer journey showing the legal entity from advert and enquiry through finance proposal and handover. The [FCA’s motor dealer application guidance](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) asks for an end-to-end customer journey and an explanation of how communications identify the broker. Use the [supporting documents guide](/fca-application-documents-motor-dealers) to index the relevant contracts, disclosures and sample screens. Name the new company on the documents used for its own business and tell the reader which activities still belong to the former firm.",
+        "Suppose a former company ran “Hill Road Cars” and the applicant owns the new showroom but still receives messages about last year’s finance agreements. The applicant should have an agreed way to identify a historical enquiry and direct it appropriately without pretending to be the former lender or accepting obligations it has not assessed. Ask who has lawful access to the previous records and how customers can contact the right business. Test this script with staff before changing the public listing."
+      ]
+    },
+    {
+      "id": "launch",
+      "title": "Check the places where the old status can survive",
+      "paragraphs": [
+        "Search for the trading name and old reference number on the website, downloadable forms, email templates, vehicle marketplaces, social accounts, booking pages and lender calculators. Compare mobile and desktop views using the [dealer website checklist](/website-compliance-motor-dealers). Look inside pre-filled PDFs and automated finance quotes as well as the footer. Once the new route is lawfully ready, a quote should identify the firm that actually gives it. If the existing authorised business is adopting the name, [check the trading-name notification process](/articles/report-new-dealer-site-or-trading-name) before updating customer material.",
+        "Ask each [lender or broker onboarding team](/articles/documents-to-join-a-lender-panel) to confirm the company and [bank details on its own appointment](/articles/first-dealer-finance-transaction-after-authorisation#pack). A seller transferring a web address cannot transfer a lender’s approval by handing over login credentials. If several group entities use the same brand, use the [group company decision sheet](/articles/fca-authorisation-for-dealer-groups) to check every separate route. Give customer service a list of old and current trading periods rather than a blanket statement that one firm has replaced another.",
+        "Where legal restrictions are unresolved, hold the affected name or trading activity until you have an answer. [009 can organise FCA application evidence](/fca-authorisation-motor-dealers) for the dealer. Legal advice on prohibited names, rights in a brand or liabilities assumed under a sale agreement belongs with a suitably qualified adviser."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Will the FCA automatically refuse an application using an old name?",
+      "answer": "The name alone does not decide the application. Explain its genuine use, previous history, legal basis and how the applicant avoids misleading customers."
+    },
+    {
+      "question": "Does Companies House approval settle the matter?",
+      "answer": "No. Company registration does not establish FCA permission or resolve rights in a trading name or insolvency restrictions."
+    },
+    {
+      "question": "Can a small change to the spelling solve the insolvency problem?",
+      "answer": "A similar name can still be restricted if it suggests an association. Get advice on the actual name and insolvency circumstances before using it."
+    },
+    {
+      "question": "Should we remove the old company from our application history?",
+      "answer": "Give accurate answers about the entities, connections and history the application asks about. Include the evidence needed to explain continuity and changes."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/buying-an-authorised-dealership",
+      "label": "Distinguish shares from a business purchase"
+    },
+    {
+      "href": "/articles/fca-authorisation-for-dealer-groups",
+      "label": "Identify the firm actually trading"
+    },
+    {
+      "href": "/website-compliance-motor-dealers",
+      "label": "Check dealer website disclosures"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

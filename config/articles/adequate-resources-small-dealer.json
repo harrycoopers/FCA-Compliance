@@ -1,0 +1,110 @@
+{
+  "group": "authorisation",
+  "title": "Showing the FCA adequate resources: what a small dealership needs to evidence",
+  "metaTitle": "What resources must a small motor dealer show the FCA?",
+  "description": "Prepare evidence of money, people, systems and oversight proportionate to a dealer’s credit activities, including a simple stress test.",
+  "opening": "A small dealership should show it has enough financial and non-financial resources for the regulated business it proposes. Evidence the cash, people, competence, systems and contingency arrangements that will make the customer journey work. The amount and type of evidence depend on the activities and risks, including whether the dealer is a broker or a lender.",
+  "sections": [
+    {
+      "id": "condition",
+      "title": "What is the FCA assessing?",
+      "paragraphs": [
+        "The statutory condition for a relevant FCA-regulated firm is appropriate resources under [Schedule 6 to the Financial Services and Markets Act, paragraph 2D](https://www.legislation.gov.uk/ukpga/2000/8/schedule/6). [COND 2.4](https://handbook.fca.org.uk/handbook/cond2/cond2s5) explains how the FCA assesses resources in relation to the business. A small secondary broker introducing finance on its own stock has a different risk profile from a dealer lending its own money, collecting repayments and dealing with arrears. Determine which activities the applicant will carry on before producing a forecast.",
+        "The [FCA credit broker application material](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers) sets out documents appropriate to limited and full permission cases, including financial forecasts. Its [dealer-specific guidance](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) looks at the whole customer journey, risks, partners and controls. The applicant should explain why its actual resources are sufficient for this business. A large bank balance by itself does not show someone can [handle customer complaints](/articles/dealer-lender-compliance-responsibilities#complaints). An experienced manager by themselves does not fund a new site or keep systems available.",
+        "Start with a one-page account of the firm’s current position. Identify the legal entity, trading history, sites, vehicles, sales model, planned finance volumes and people responsible. If the company uses group finance or a related company’s staff, show the terms, availability and practical reliance. The [dealer group application guide](/articles/fca-authorisation-for-dealer-groups) distinguishes a genuine resource-sharing agreement from an assumption that the parent will provide anything needed."
+      ]
+    },
+    {
+      "id": "cash",
+      "title": "Build a cash forecast that can survive a slower start",
+      "paragraphs": [
+        "Use bank statements and accounts for what has actually happened, then add forecasts clearly labelled as forecasts. Explain available funds, stock and premises costs, payroll, IT, optional support, expected vehicle-sale margins and finance commission. Stock value is not the same as cash available for the next payroll. Money expected from a lender is not available merely because the customer has received an indicative acceptance.",
+        "An illustration: a dealer starts a month with £18,000 of available business cash and expects £11,000 of unavoidable outgoings before any further sales receipts. It has £7,000 left on those assumptions. If a stock payment of £5,500 falls due earlier than forecast, the margin falls to £1,500. Ask what would happen to customer support, refunds and business continuity [if receipts also arrived late](/articles/dealer-finance-payout-timing#example). Use the dealership’s actual forecast rather than treating those illustrative figures as a required balance.",
+        "Prepare a normal scenario and a credible downside. [Delay partner activation](/articles/first-dealer-finance-transaction-after-authorisation#clocks), reduce the number of finance transactions or model a longer [lender payout](/articles/dealer-finance-payout-timing). Document what management would do, which costs can really be deferred and what committed funding it could draw. The [first-year dealer cost worksheet](/fca-authorisation-cost-car-dealers) helps distinguish one-off costs from repeating ones. A vague promise from an uncommitted investor is weaker than an available facility with documented terms."
+      ]
+    },
+    {
+      "id": "people",
+      "title": "Show who can do the work, and who can cover absence",
+      "paragraphs": [
+        "Map staff to real tasks: [vehicle advert approval](/website-compliance-motor-dealers#guide-section-1), customer discussion, identity checks, finance introduction, partner handover, complaints, monitoring, [regulatory reporting](/how-to-prepare-for-ccr009-return#guide-section-4) and updates to the FCA. A small firm may allocate several responsibilities to one person. Explain their competence, decision authority, time available and practical cover. A dealership owner who sells most of the cars cannot also claim unlimited time for file checks.",
+        "Run a short absence exercise. If the only finance-trained employee is away when a customer complains, who can retrieve the file, check the disclosure and contact the appropriate partner? If the regulatory inbox fails, who can see the [reporting schedule](/when-is-ccr009-due) and follow up? The [post-approval task list](/after-fca-approval-motor-dealers) and [senior manager handover example](/articles/replace-smf29-at-a-dealership) help identify fragile dependencies.",
+        "Look at outside providers with the same care. An accountant may prepare accounts without monitoring vehicle adverts. A broker may manage proposals without handling the dealer’s own staff or complaint records. Ask what the service contract covers, what access the dealer retains and what happens if the relationship ends. The [administrative help scope](/articles/scope-of-dealer-application-help) and [broker agreement questions](/articles/dealer-broker-and-lender-agreement-checklist) show how to document those boundaries. If your broker also offers compliance support, [check which work belongs to each contract](/articles/finance-and-compliance-one-provider-or-two#map) before counting the same people twice as cover."
+      ],
+      "table": {
+        "caption": "Match resource claims to something the FCA can check",
+        "columns": [
+          "Resource",
+          "Evidence",
+          "Challenge question"
+        ],
+        "rows": [
+          [
+            "Cash and liquidity",
+            "Bank records, forecasts and funding terms.",
+            "What happens if receipts arrive late?"
+          ],
+          [
+            "People and competence",
+            "Role records, time allocation and training.",
+            "Who can take over a live complaint?"
+          ],
+          [
+            "Technology and access",
+            "System access controls and tested recovery.",
+            "Can the firm recover a proposal record?"
+          ],
+          [
+            "Oversight",
+            "[File review plan](/articles/dealer-lender-compliance-audit#pack), issues log and [reporting calendar](/fca-compliance-motor-dealers-guide#guide-section-4).",
+            "Who can stop a failing customer process?"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "evidence",
+      "title": "Test the systems against one transaction",
+      "paragraphs": [
+        "Take a sample sale through the actual software. Can staff issue a correctly identified quote, preserve what the customer saw, pass information to the right provider and find the file after delivery? Check user permissions, access removal, backups and a fallback where the system is unavailable. The [online dealer guide](/articles/online-only-dealer-fca-application) is useful even for a forecourt that uses an online proposal widget.",
+        "If the dealer proposes its own credit agreements, add evidence for funding, creditworthiness assessments, arrears handling and ongoing servicing. The [dealer lending example](/articles/dealer-lending-own-money) explains why these resources differ from broking. A more involved model may have specific prudential or reporting requirements. Check the permissions and the current FCA material before assuming a capital figure used by another business applies.",
+        "Link the core evidence into the [dealer application file](/fca-application-documents-motor-dealers) and [document tracker](/downloads/fca-application-document-tracker.xlsx). Give the reviewer a date, source and owner for each claim. If there is a gap, show the action required before the application can be described as ready. The [case officer interview guide](/articles/dealer-fca-case-officer-interview) offers a way to practise explaining the assumptions without inventing a trading history.",
+        "[009 can organise administrative application material](/fca-authorisation-motor-dealers) for a dealership. The firm makes the commercial decisions, advisers with appropriate expertise should assess specialist financial or legal issues, and the FCA decides whether the applicant meets its conditions."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is there one cash balance every small dealer must show?",
+      "answer": "The appropriate-resources condition is assessed against the business. Check any specific financial requirements for the proposed permission and supply evidence suited to the actual risks."
+    },
+    {
+      "question": "Can group funds count?",
+      "answer": "Evidence what money is genuinely available to the applicant, on what terms and when. A related company’s bank balance alone does not establish access."
+    },
+    {
+      "question": "Can a new dealership use forecasts?",
+      "answer": "Yes. Use credible forecasts with documented assumptions and distinguish them from actual current resources and historical trading."
+    },
+    {
+      "question": "Can outsourced compliance cover a shortage of staff?",
+      "answer": "An external provider can perform agreed work, but the firm still needs competent oversight, access to records and a workable contingency plan."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/new-dealership-fca-application",
+      "label": "Prepare a new dealership application"
+    },
+    {
+      "href": "/articles/dealer-lending-own-money",
+      "label": "Compare lending with broking resources"
+    },
+    {
+      "href": "/fca-application-documents-motor-dealers",
+      "label": "Gather application evidence"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

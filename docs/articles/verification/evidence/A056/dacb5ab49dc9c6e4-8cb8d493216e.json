@@ -1,0 +1,589 @@
+{
+  "stableID": "A056",
+  "captured": "2026-11-25T19:55:02.877493+00:00",
+  "route": "/after-fca-approval-motor-dealers",
+  "sourceSha256": "dacb5ab49dc9c6e4362972c73b7cfc0c96bc57ab3b165851089af390b475a522",
+  "renderedSha256": "8cb8d493216e3331d6dad50860d0987aac160d7ee450e1e710f4e3da41691c1c",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 132,
+  "status": 200,
+  "checks": {
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA: applying for authorisation",
+        "context": "guide-section-1",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA: applying for authorisation",
+        "context": "guide-section-2",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers",
+        "anchor": "FCA: regulatory guide for credit brokers",
+        "context": "guide-section-2",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/who-needs-to-submit-ccr009",
+        "anchor": "whether CCR009 applies",
+        "context": "guide-section-3",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/when-is-ccr009-due",
+        "anchor": "applicable reporting cycle",
+        "context": "guide-section-3",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/who-needs-to-submit-ccr009",
+        "anchor": "Who needs CCR009?",
+        "context": "guide-section-3",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/when-is-ccr009-due",
+        "anchor": "Reporting periods and deadlines",
+        "context": "guide-section-3",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/what-is-ccr007",
+        "anchor": "CCR007 key data return",
+        "context": "guide-section-3",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+        "anchor": "FCA: CCR009 reporting, scope and submission",
+        "context": "guide-section-3",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/consumer-duty-motor-dealers",
+        "anchor": "Monitor customer outcomes",
+        "context": "guide-section-4",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "Review customer facing wording",
+        "context": "guide-section-4",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers",
+        "anchor": "FCA: regulatory guide for credit brokers",
+        "context": "guide-section-4",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/motor-dealer-compliance",
+        "anchor": "Check the scope of ongoing administrative assistance",
+        "context": "ongoing-owners",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "Use the final reporting checklist",
+        "context": "ongoing-owners",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA: applying for authorisation",
+        "context": "ongoing-owners",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers",
+        "anchor": "FCA: regulatory guide for credit brokers",
+        "context": "ongoing-owners",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+        "anchor": "FCA: CCR009 reporting, scope and submission",
+        "context": "ongoing-owners",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA: applying for authorisation",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers",
+        "anchor": "FCA: regulatory guide for credit brokers",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+        "anchor": "FCA: CCR009 reporting, scope and submission",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/who-needs-to-submit-ccr009",
+        "anchor": "Who Needs to Submit CCR009? A Motor Dealer Guide",
+        "context": "opening"
+      },
+      {
+        "href": "https://009compliance.com/consumer-duty-motor-dealers",
+        "anchor": "Consumer Duty for Motor Dealers: Outcomes and Practical Checks",
+        "context": "opening"
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "Website Compliance for Motor Dealers: A Practical Checklist",
+        "context": "opening"
+      }
+    ],
+    "faqs": [
+      [
+        "Does FCA approval complete broker onboarding?",
+        "No. Motor finance broker arrangements and onboarding are separate from authorisation. Both the required permissions and the commercial arrangement need to be in place."
+      ],
+      [
+        "Is monthly data collection a monthly CCR009 filing?",
+        "No. Internal collection frequency and the FCA reporting schedule are different. Check the firm’s actual return schedule."
+      ],
+      [
+        "Does 009 Compliance support authorised dealerships?",
+        "Yes. Our ongoing compliance and CCR009 services provide administrative support within the agreed scope. The authorised firm retains responsibility for its obligations."
+      ]
+    ],
+    "h1": [
+      "After FCA Approval: A Motor Dealer’s Next Steps"
+    ],
+    "byline": "By 009 Compliance",
+    "opening": "A limited permission dealer needs someone to own the permission, staff conduct, customer records, complaints and the reporting calendar after approval. Use the FCA decision letter to identify scope and dates, then decide which administration you can delegate and who in the dealership will check it.",
+    "date": "2026-11-25",
+    "title": "Just Got FCA Approval? Car Dealer Next Steps",
+    "description": "Approved by the FCA? Check permission limits, brief staff, update website wording and review your reporting schedule, including whether CCR009 applies.",
+    "canonical": [
+      "https://009compliance.com/after-fca-approval-motor-dealers"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "currentBreadcrumb": "After FCA Approval: A Motor Dealer’s Next Steps",
+    "breadcrumbGroup": null,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://009compliance.com/#organization",
+        "name": "009 Compliance",
+        "legalName": "009 Compliance Ltd",
+        "url": "https://009compliance.com",
+        "logo": "https://009compliance.com/images/logo1resized.png",
+        "description": "Administrative assistance for UK motor dealers with FCA authorisation, regulatory reporting and ongoing compliance.",
+        "foundingDate": "2025-12-15",
+        "areaServed": {
+          "@type": "Country",
+          "name": "GB"
+        },
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "Companies House company number",
+          "value": "16910484"
+        },
+        "sameAs": [
+          "https://find-and-update.company-information.service.gov.uk/company/16910484"
+        ],
+        "email": "info@009compliance.com",
+        "telephone": "03300432377",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Hilton Jones Hollinwood Business Centre, Albert Street",
+          "addressLocality": "Oldham",
+          "postalCode": "OL8 3QL",
+          "addressCountry": "GB"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "@id": "https://009compliance.com/after-fca-approval-motor-dealers#article",
+        "headline": "After FCA Approval: A Motor Dealer’s Next Steps",
+        "description": "Approved by the FCA? Check permission limits, brief staff, update website wording and review your reporting schedule, including whether CCR009 applies.",
+        "author": {
+          "@type": "Organization",
+          "@id": "https://009compliance.com/#organization",
+          "name": "009 Compliance"
+        },
+        "image": "https://009compliance.com/images/logo1resized.png",
+        "datePublished": "2026-06-01",
+        "dateModified": "2026-11-25",
+        "mainEntityOfPage": {
+          "@id": "https://009compliance.com/after-fca-approval-motor-dealers#webpage"
+        },
+        "inLanguage": "en-GB",
+        "publisher": {
+          "@id": "https://009compliance.com/#organization"
+        },
+        "citation": [
+          "https://www.fca.org.uk/firms/authorisation/apply",
+          "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers",
+          "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does FCA approval complete broker onboarding?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Motor finance broker arrangements and onboarding are separate from authorisation. Both the required permissions and the commercial arrangement need to be in place."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is monthly data collection a monthly CCR009 filing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Internal collection frequency and the FCA reporting schedule are different. Check the firm’s actual return schedule."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does 009 Compliance support authorised dealerships?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Our ongoing compliance and CCR009 services provide administrative support within the agreed scope. The authorised firm retains responsibility for its obligations."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://009compliance.com/after-fca-approval-motor-dealers#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://009compliance.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Motor dealer guides",
+            "item": "https://009compliance.com/guides"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "After FCA Approval: A Motor Dealer’s Next Steps",
+            "item": "https://009compliance.com/after-fca-approval-motor-dealers"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://009compliance.com/after-fca-approval-motor-dealers#webpage",
+        "url": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "name": "Just Got FCA Approval? Car Dealer Next Steps",
+        "description": "Approved by the FCA? Check permission limits, brief staff, update website wording and review your reporting schedule, including whether CCR009 applies.",
+        "inLanguage": "en-GB",
+        "isPartOf": {
+          "@id": "https://009compliance.com/#website"
+        },
+        "publisher": {
+          "@id": "https://009compliance.com/#organization"
+        }
+      }
+    ],
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "insideArticles": [],
+    "readMoreHeading": "Read more",
+    "sourceCount": 3,
+    "xRobotsTag": null,
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 22
+        },
+        "total": 22,
+        "per1000": 22.7
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 1,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 1,
+        "per1000": 1.03
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 8
+        },
+        "total": 8,
+        "per1000": 8.26
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 2
+        },
+        "total": 2,
+        "per1000": 2.06
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 1,
+          "motor-finance": 0
+        },
+        "total": 1,
+        "per1000": 1.03
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 1,
+          "finance brokers": 0
+        },
+        "total": 1,
+        "per1000": 1.03
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "What ongoing FCA support does a limited-permission dealer actually need after approval": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "permission": {
+        "matches": {
+          "permission": 4,
+          "permissions": 3
+        },
+        "total": 7,
+        "per1000": 7.22
+      },
+      "permissions": {
+        "matches": {
+          "permissions": 3
+        },
+        "total": 3,
+        "per1000": 3.1
+      },
+      "support": {
+        "matches": {
+          "support": 4
+        },
+        "total": 4,
+        "per1000": 4.13
+      },
+      "reporting": {
+        "matches": {
+          "reporting": 11
+        },
+        "total": 11,
+        "per1000": 11.35
+      }
+    },
+    "metrics": {
+      "words": 969,
+      "bodyLinks": 20,
+      "uniqueDestinations": 10,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 8,
+      "external": 11,
+      "relatedGuidesArticles": 8,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 11,
+        "009compliance.com": 9
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "permission",
+      "primary": 7,
+      "brand": 2
+    }
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 2,
+    "contents": 7,
+    "templatePromotion": 6,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/consumer-duty-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/consumer-duty-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/motor-dealer-compliance",
+      "status": 200,
+      "finalURL": "https://009compliance.com/motor-dealer-compliance",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/website-compliance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/website-compliance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/what-is-ccr007",
+      "status": 200,
+      "finalURL": "https://009compliance.com/what-is-ccr007",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/when-is-ccr009-due",
+      "status": 200,
+      "finalURL": "https://009compliance.com/when-is-ccr009-due",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/who-needs-to-submit-ccr009",
+      "status": 200,
+      "finalURL": "https://009compliance.com/who-needs-to-submit-ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/apply",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/apply",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ],
+  "visibleText": "H1 After FCA Approval: A Motor Dealer’s Next Steps\n\nP A limited permission dealer needs someone to own the permission, staff conduct, customer records, complaints and the reporting calendar after approval. Use the FCA decision letter to identify scope and dates, then decide which administration you can delegate and who in the dealership will check it.\n\nH2 Read the decision before starting activity\n\nP The FCA confirms the activities, start date and any requirements or limitations in its decision. Make a practical record of these and share the relevant boundaries with staff. Do not assume an activity is permitted because it appeared in an early draft of the application.\n\nP Official sources: FCA: applying for authorisation\n\nH2 Suggested first month organisation checklist\n\nP This is an administrative plan, not a universal FCA rule requiring every item to be completed within 30 days. Follow any actual deadlines or conditions in the FCA’s correspondence.\n\nCAPTION Suggested first month organisation checklist\n\nTH Area\n\nTH Action\n\nTH Useful evidence\n\nTH Permission and Register\n\nTD Check the approval and the published firm entry.\n\nTD Decision letter and a record of the check.\n\nTH People and procedures\n\nTD Brief staff on their roles, disclosures and escalation routes.\n\nTD Training record and approved procedures.\n\nTH Website and documents\n\nTD Update status wording to match the authorised entity and scope.\n\nTD Approved versions and review notes.\n\nTH FCA systems\n\nTD Arrange access for the people who need to use the relevant systems.\n\nTD Named users and access responsibilities.\n\nTH Reporting\n\nTD Check the firm’s task list and schedule; assign owners.\n\nTD Calendar containing the actual return deadlines.\n\nTH Customer outcomes\n\nTD Decide what evidence will show whether processes work.\n\nTD Monitoring results, actions and follow up.\n\nP Official sources: FCA: applying for authorisation · FCA: regulatory guide for credit brokers\n\nH2 Understand your CCR009 reporting position\n\nP Check whether CCR009 applies to the permissions held and review the schedule. Do not confuse collecting information each month with submitting the FCA return each month. A monthly internal process can help prepare for the applicable reporting cycle.\n\nLI Who needs CCR009?\n\nLI Reporting periods and deadlines\n\nLI CCR007 key data return\n\nP Official sources: FCA: CCR009 reporting, scope and submission\n\nH2 Keep changes under review\n\nP A new trading model, ownership change, additional finance activity or a different principal relationship may require action before it takes effect. Check the relevant FCA requirements rather than relying on the original application indefinitely.\n\nP Maintain a record of what changed, who checked its implications and what action was taken. This is a practical way to keep responsibility clear.\n\nLI Monitor customer outcomes\n\nLI Review customer facing wording\n\nP Official sources: FCA: regulatory guide for credit brokers\n\nH2 Which ongoing jobs can we hand over?\n\nP Use actual names where the table says owner or preparer. The following division of work is an example for a small dealer. One person may hold several roles, especially in a sole-trader business. Keep an alternative contact or recoverable record so a change of staff does not take the firm’s reporting access or evidence with it.\n\nP A provider can keep a calendar, organise documents and compile a draft from the evidence you supply. Ask who tells the provider about a new lender, website change or complaint, who supplies missing records, and how you get the file back when the contract ends. Your firm needs to understand its own activity, approve the facts and be able to explain what it did when something went wrong. A monthly invoice for support does not by itself show that any file has been checked.\n\nP Try the arrangement against a real event. A salesperson begins using a new monthly-payment banner before a bank holiday. The named website owner should be able to find the approved version, check the change with the responsible person, and preserve or remove the banner as appropriate. The office administrator should be able to find any affected customer enquiries. An outside clerk can help organise the evidence; the dealer needs a named decision-maker who can act on it.\n\nCAPTION Which ongoing jobs can we hand over?\n\nTH Job\n\nTH What help can prepare\n\nTH What the dealership keeps\n\nTH Permission and change log\n\nTD Maintain a copy of the decision and a list of proposed changes.\n\nTD Check a new activity, entity or finance route before it starts.\n\nTH Staff and customer journey\n\nTD Prepare training records and collect sample files.\n\nTD Observe actual practice, address gaps and check whether the change worked.\n\nTH Complaints and problems\n\nTD Keep the log, correspondence and calendar.\n\nTD Identify the issue, ensure an appropriate response and act on recurring causes.\n\nTH Regulatory returns\n\nTD Organise partner statements, reconcile data and prepare drafts.\n\nTD Own the figures, authorise access, check the submission and keep evidence.\n\nTH Management review\n\nTD Compile a short pack of issues, owners and dates.\n\nTD Record decisions and check that open actions close.\n\nLI Check the scope of ongoing administrative assistance\n\nLI Use the final reporting checklist\n\nP Official sources: FCA: applying for authorisation · FCA: regulatory guide for credit brokers · FCA: CCR009 reporting, scope and submission\n\nH2 Frequently asked questions\n\nSUMMARY Does FCA approval complete broker onboarding?\n\nP No. Motor finance broker arrangements and onboarding are separate from authorisation. Both the required permissions and the commercial arrangement need to be in place.\n\nSUMMARY Is monthly data collection a monthly CCR009 filing?\n\nP No. Internal collection frequency and the FCA reporting schedule are different. Check the firm’s actual return schedule.\n\nSUMMARY Does 009 Compliance support authorised dealerships?\n\nP Yes. Our ongoing compliance and CCR009 services provide administrative support within the agreed scope. The authorised firm retains responsibility for its obligations.\n\nH2 Sources and scope\n\nP The original regulatory explanations were checked on 1 November 2026. Ongoing ownership and support decisions added on 25 November 2026. Suggested checklists and fictional examples are identified separately. Requirements depend on the firm and activity; check the current rules and your firm’s actual permissions and schedule.\n\nLI FCA: applying for authorisation\n\nLI FCA: regulatory guide for credit brokers\n\nLI FCA: CCR009 reporting, scope and submission\n\nP 009 Compliance provides administrative assistance, not legal or regulatory advice. The applicant or authorised firm remains responsible for its information, activities and obligations. The FCA makes authorisation decisions."
+}

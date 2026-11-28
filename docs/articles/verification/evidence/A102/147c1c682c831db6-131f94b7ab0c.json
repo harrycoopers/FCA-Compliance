@@ -1,0 +1,517 @@
+{
+  "stableID": "A102",
+  "captured": "2026-11-25T21:03:33.099022+00:00",
+  "route": "/articles/dealer-reporting-provider-handover",
+  "sourceSha256": "147c1c682c831db66f7c504d5300e2bfa02521947b3bef0bf43141dd66ac1a17",
+  "renderedSha256": "131f94b7ab0c92f6f608ed359203e4055e05316a8d152c43c877b24740ce565e",
+  "visibleText": "H1 Taking over FCA reporting from a previous compliance firm: what records to ask for\n\nP Ask the previous compliance firm for the submitted returns and receipts, calculations and source files behind them, outstanding FCA correspondence, and a dated list of duties and account permissions to transfer. The handover succeeds when someone at the dealership can see the live schedule, reproduce a material figure and identify who handles the next deadline.\n\nH2 What should be in the handover request?\n\nP Address the request to an identified person and specify the legal entity, firm reference number (FRN), dates and reporting services. A trading name or forecourt address may cover several companies. Ask which work the previous agreement included, who approved entries and whether any files or claims remain with another accountant, broker or lender. Give an agreed secure destination and an owner for queries.\n\nP Request the actual filed version of each return, timestamp or receipt, submission history, fee or regulator correspondence and all outstanding deadlines. For CCR009 and CCR007, collect the precise reporting periods and data-item codes. A PDF headed “final” on a shared drive might be the draft sent to the director, not the version submitted. Compare it with the RegData submission history and schedule. The CCR009 versus CCR007 comparison explains why one return cannot stand in for the other.\n\nP Ask for enough material to reproduce each number. Obtain the raw source exports, reconciliations, field mapping, period adjustments, explanations of exceptions, reconciliation to prior filings, and approval record. Identify which files are contractually deliverable and how access or export will be arranged. If a provider retains its proprietary template, agree an accessible output which still shows the evidence and calculation for the dealership’s answer.\n\nCAPTION WHAT TO REQUEST AND HOW TO CHECK IT\n\nTH Handover item\n\nTH Evidence to receive\n\nTH Acceptance test\n\nTH Completed submissions\n\nTD Data-item code, FRN, period, version and receipt\n\nTD Match a named filing to submission history\n\nTH Source and calculations\n\nTD Dated exports, field mapping, working papers and exception notes\n\nTD Reproduce one figure from original records\n\nTH Open work\n\nTD Live due dates, drafts, correspondence and commitments\n\nTD Name the owner, next action and actual deadline for each\n\nTH Access and contacts\n\nTD User list, roles, approved contact and provider access\n\nTD Appropriate dealer user can see the right firm and task\n\nH2 Which records are most easily lost between providers?\n\nP Lender and broker statements can sit in a former provider’s inbox while the dealer has only net bank credits. Ask for the dated remittances and their relationship to each lender, gross commission and adjustments. The commission and clawback guide and broker-route reporting example help identify whether the finance partner, customer-facing broker and name on the bank payment are the same firm.\n\nP Proposal data are often less complete than the accounts. Request the dealer management system export covering all proposals, outcomes and dates, along with any portal or manual log used to count introductions. The CCR009 introduction-count decision shows how field definitions can differ. Ask how duplicate proposals, joint applicants, abandoned enquiries and successful deals were treated under the specific question. Keep a record of the definition relied on.\n\nP Where the provider used statutory accounts, ask for the bridge from accounts year to report period, legal-entity allocation and explanations of amounts excluded from finance revenue. Get the actual calendar reconciliation, rather than just its end total. If a statement remains unavailable, log who can supply it and which field is affected. Use the missing CCR009 records recovery plan for independent replacement evidence.\n\nP Do not assume that last year’s answer or blank field stays appropriate. Compare the working papers with the current FCA workbook and current reporting guidance. A change of partner, permission, staff incentive or product may change both the evidence needed and the person who has it.\n\nH2 How should RegData access move?\n\nP Check who holds the RegData Principal User role and how to reassign it. Identify which users can maintain accounts, input data or submit the relevant items. Use the FCA’s official RegData resources to plan the changes. If the current Principal User is available, follow the FCA’s role reassignment instructions. If the person has already left, take the access problem to the FCA firm contact team using the firm and user details requested. Avoid relying on a former employee’s password or email.\n\nP Have the new authorised user demonstrate access to the correct FRN and relevant schedule, review available roles and document who will approve and submit. Transfer neither shared passwords nor personal authentication codes. For an outgoing user with unneeded access, the FCA’s guide to disabling a RegData user identifies the permitted Principal User or Firm Administrator and relevant menu. Coordinate the change with the filing timetable to avoid locking out the only person who can complete an urgent task.\n\nP Check related systems separately. Connect contact details, the reporting account, the FCA invoicing account and lender portals can have different users or contacts. Record the named owner and test each necessary account independently. The Firm Details Attestation guide explains why an accurate regulator contact matters. A successful RegData login alone does not prove the firm will receive or respond to all regulatory correspondence.\n\nH2 Run a handover test before calling the work complete\n\nP Choose a real filed answer, such as a commission revenue field for a particular period. Ask the incoming preparer to locate the filed amount, original statements, any clawback adjustment, ledger and working calculation. Then choose a different kind of answer, such as an introduction count, whose evidence should come from the proposal records. Record any step that still depends on the outgoing person explaining it verbally.\n\nP For example, assume the outgoing provider reports no outstanding tasks, but a submitted return receipt relates to the preceding calendar year and the current schedule lists a different item as due. Copy both entries into the handover log with dates, contact the provider about the mismatch and assign the open return to a named person. A past receipt does not settle a later obligation. Confirm whether there is any regulator correspondence requiring a separate response and obtain the actual message.\n\nP Close the handover with an agreed exception list: what is outstanding, who will obtain it, when the dealer will review it and who decides what to do if it cannot be recovered. The return preparation sequence can anchor the next filing; 009’s administrative assistance can organise evidence within a written scope. The dealership should retain access to its own submissions and enough documentation to check the work after the next change of provider.\n\nH2 Frequently asked questions\n\nH3 Should the former provider send us its RegData password?\n\nP No. Transfer authorised roles through the FCA’s account process and use individual credentials. Confirm that the intended people can access the right firm and data items.\n\nH3 Is a copy of the filed return enough?\n\nP A filed return records the answers but may not show how they were established. Ask for source files, calculations, decisions and evidence of submission.\n\nH3 What if the previous provider is unresponsive?\n\nP Check the dealership’s RegData schedule and submission history immediately, then recover source data from its own systems and finance partners. Record missing items, protect live deadlines and use the contractual contact route.\n\nH3 Who is responsible during the changeover?\n\nP The dealership remains responsible for its reporting. Assign the individual tasks and sign-off dates explicitly between the firm, outgoing provider and incoming preparer.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 160,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Taking over FCA reporting from a previous compliance firm: what records to ask for"
+    ],
+    "opening": "Ask the previous compliance firm for the submitted returns and receipts, calculations and source files behind them, outstanding FCA correspondence, and a dated list of duties and account permissions to transfer. The handover succeeds when someone at the dealership can see the live schedule, reproduce a material figure and identify who handles the next deadline.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Taking over FCA reporting from a compliance provider",
+    "description": "Recover filed returns, working papers, correspondence and access from the outgoing provider. Test that the dealership can reproduce its figures.",
+    "canonical": [
+      "https://009compliance.com/articles/dealer-reporting-provider-handover"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/regdata",
+        "anchor": "RegData submission history and schedule",
+        "context": "request",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-vs-ccr007",
+        "anchor": "CCR009 versus CCR007 comparison",
+        "context": "request",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+        "anchor": "commission and clawback guide",
+        "context": "sources",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+        "anchor": "broker-route reporting example",
+        "context": "sources",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+        "anchor": "CCR009 introduction-count decision",
+        "context": "sources",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/reconciling-ccr009-with-statutory-accounts",
+        "anchor": "calendar reconciliation",
+        "context": "sources",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+        "anchor": "missing CCR009 records recovery plan",
+        "context": "sources",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+        "anchor": "current FCA workbook",
+        "context": "sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+        "anchor": "current reporting guidance",
+        "context": "sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/regdata-access-after-principal-user-leaves",
+        "anchor": "Check who holds the RegData Principal User role and how to reassign it",
+        "context": "access",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/regdata/resources",
+        "anchor": "FCA’s official RegData resources",
+        "context": "access",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/systems-information/regdata-user-guide-reassigning-principal-user-role.pdf",
+        "anchor": "role reassignment instructions",
+        "context": "access",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/contact",
+        "anchor": "FCA firm contact team",
+        "context": "access",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/systems-information/regdata-user-guide-disabling-user.pdf",
+        "anchor": "guide to disabling a RegData user",
+        "context": "access",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-firm-details-attestation",
+        "anchor": "Firm Details Attestation guide",
+        "context": "access",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/how-to-prepare-for-ccr009-return",
+        "anchor": "The return preparation sequence",
+        "context": "test",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+        "anchor": "009’s administrative assistance",
+        "context": "test",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "Check the original source files needed for CCR009",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-accountant-specialist-or-in-house",
+        "anchor": "Allocate preparation and dealer approval",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+        "anchor": "Reconstruct missing evidence",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Should the former provider send us its RegData password?",
+        "No. Transfer authorised roles through the FCA’s account process and use individual credentials. Confirm that the intended people can access the right firm and data items."
+      ],
+      [
+        "Is a copy of the filed return enough?",
+        "A filed return records the answers but may not show how they were established. Ask for source files, calculations, decisions and evidence of submission."
+      ],
+      [
+        "What if the previous provider is unresponsive?",
+        "Check the dealership’s RegData schedule and submission history immediately, then recover source data from its own systems and finance partners. Record missing items, protect live deadlines and use the contractual contact route."
+      ],
+      [
+        "Who is responsible during the changeover?",
+        "The dealership remains responsible for its reporting. Assign the individual tasks and sign-off dates explicitly between the firm, outgoing provider and incoming preparer."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 9
+        },
+        "total": 9,
+        "per1000": 7.46
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 4
+        },
+        "total": 4,
+        "per1000": 3.31
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Taking over FCA reporting from a previous compliance firm: what records to ask for": 1
+        },
+        "total": 1,
+        "per1000": 0.83
+      },
+      "return": {
+        "matches": {
+          "return": 7,
+          "returns": 1
+        },
+        "total": 8,
+        "per1000": 6.63
+      },
+      "reporting": {
+        "matches": {
+          "reporting": 7
+        },
+        "total": 7,
+        "per1000": 5.8
+      },
+      "record": {
+        "matches": {
+          "record": 5,
+          "records": 6
+        },
+        "total": 11,
+        "per1000": 9.11
+      },
+      "handover": {
+        "matches": {
+          "handover": 6,
+          "handovers": 0
+        },
+        "total": 6,
+        "per1000": 4.97
+      },
+      "RegData": {
+        "matches": {
+          "RegData": 8
+        },
+        "total": 8,
+        "per1000": 6.63
+      },
+      "provider": {
+        "matches": {
+          "provider": 10,
+          "providers": 1
+        },
+        "total": 11,
+        "per1000": 9.11
+      }
+    },
+    "metrics": {
+      "words": 1207,
+      "bodyLinks": 17,
+      "uniqueDestinations": 17,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 9,
+      "external": 7,
+      "relatedGuidesArticles": 9,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 7,
+        "009compliance.com": 10
+      },
+      "faqs": 4,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "handover",
+      "primary": 6,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Taking over FCA reporting from a previous compliance firm: what records to ask for",
+    "breadcrumbGroup": "/articles#reporting"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/ccr009-accountant-specialist-or-in-house",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-accountant-specialist-or-in-house",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-firm-details-attestation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-firm-details-attestation",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/reconciling-ccr009-with-statutory-accounts",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/reconciling-ccr009-with-statutory-accounts",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/regdata-access-after-principal-user-leaves",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/regdata-access-after-principal-user-leaves",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-vs-ccr007",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-vs-ccr007",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/how-to-prepare-for-ccr009-return",
+      "status": 200,
+      "finalURL": "https://009compliance.com/how-to-prepare-for-ccr009-return",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/contact",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/contact",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/regdata",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/regdata",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/regdata/resources",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/regdata/resources",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/systems-information/regdata-user-guide-disabling-user.pdf",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/systems-information/regdata-user-guide-disabling-user.pdf",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/systems-information/regdata-user-guide-reassigning-principal-user-role.pdf",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/systems-information/regdata-user-guide-reassigning-principal-user-role.pdf",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

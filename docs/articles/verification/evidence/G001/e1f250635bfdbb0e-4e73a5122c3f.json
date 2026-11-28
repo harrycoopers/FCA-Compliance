@@ -1,0 +1,584 @@
+{
+  "stableID": "G001",
+  "captured": "2026-11-25T20:23:24.893056+00:00",
+  "route": "/what-is-ccr009",
+  "sourceSha256": "e1f250635bfdbb0e044a2f3fec8a7b8963d796b8d88ddf53bb014fa236987b06",
+  "renderedSha256": "4e73a5122c3f680c7e137cb221278b26f2256487a630a0e7969d80a1d398d3db",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 154,
+  "status": 200,
+  "checks": {
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+        "anchor": "FCA: CCR009 reporting, scope and submission",
+        "context": "guide-section-1",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s152",
+        "anchor": "FCA Handbook: SUP 16 Annex 38C: CCR009 data items",
+        "context": "guide-section-1",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+        "anchor": "FCA Handbook: SUP 16 Annex 38D: completion notes",
+        "context": "guide-section-1",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-vs-ccr007",
+        "anchor": "CCR007 with reduced information",
+        "context": "guide-section-2",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-vs-ccr007",
+        "anchor": "See how CCR009 and CCR007 differ",
+        "context": "guide-section-2",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/what-is-ccr007",
+        "anchor": "CCR007 key data return",
+        "context": "guide-section-2",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+        "anchor": "FCA: CCR009 reporting, scope and submission",
+        "context": "guide-section-2",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/what-information-is-needed-for-ccr009",
+        "anchor": "source records you need",
+        "context": "guide-section-3",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/who-needs-to-submit-ccr009",
+        "anchor": "Check whether your firm is in scope",
+        "context": "guide-section-3",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/what-information-is-needed-for-ccr009",
+        "anchor": "Map the information needed",
+        "context": "guide-section-3",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/how-to-prepare-for-ccr009-return",
+        "anchor": "Plan the preparation workflow",
+        "context": "guide-section-3",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "Run the final readiness checklist",
+        "context": "guide-section-3",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/when-is-ccr009-due",
+        "anchor": "Read the reporting cycle and deadline guide",
+        "context": "guide-section-4",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s41",
+        "anchor": "FCA Handbook reporting periods in SUP 16.12.29CR, Note 12",
+        "context": "guide-section-4",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+        "anchor": "FCA: CCR009 reporting, scope and submission",
+        "context": "guide-section-4",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+        "anchor": "FCA: CCR009 reporting, scope and submission",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s152",
+        "anchor": "FCA Handbook: SUP 16 Annex 38C: CCR009 data items",
+        "context": "guide-sources",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+        "anchor": "FCA Handbook: SUP 16 Annex 38D: completion notes",
+        "context": "guide-sources",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s41",
+        "anchor": "FCA Handbook reporting periods in SUP 16.12.29CR, Note 12",
+        "context": "guide-sources",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/who-needs-to-submit-ccr009",
+        "anchor": "Who Needs to Submit CCR009? A Motor Dealer Guide",
+        "context": "opening"
+      },
+      {
+        "href": "https://009compliance.com/what-information-is-needed-for-ccr009",
+        "anchor": "What Information Is Needed for CCR009?",
+        "context": "opening"
+      },
+      {
+        "href": "https://009compliance.com/when-is-ccr009-due",
+        "anchor": "When Is CCR009 Due? Reporting Periods and Deadlines",
+        "context": "opening"
+      }
+    ],
+    "faqs": [
+      [
+        "Is CCR009 a tax return?",
+        "No. It is an FCA regulatory return about relevant consumer credit activities, separate from tax filings and company accounts."
+      ],
+      [
+        "Does every firm see the same questions?",
+        "No. The return uses the firm’s activities and answers to determine which questions are relevant."
+      ],
+      [
+        "Does CCR009 replace all other FCA reporting?",
+        "No. Check each return on your schedule. CCR009 replaces specified returns and information, not every reporting obligation."
+      ]
+    ],
+    "h1": [
+      "What Is CCR009? FCA Reporting for Motor Dealers"
+    ],
+    "byline": "By 009 Compliance",
+    "opening": "CCR009 is the FCA return for firms with permission for credit broking, debt adjusting, debt counselling or providing credit information services, including relevant limited permission dealers. Most report for January to December. Above £5 million annual credit related regulated revenue, an established firm also reports for January to June. Check the Handbook and your FCA schedule at exactly £5 million or in your first reporting year.",
+    "date": "2026-11-25",
+    "title": "What Is CCR009? The FCA Return for Car Dealers",
+    "description": "CCR009 is the FCA return for relevant ancillary credit firms, including credit brokers. See what it asks and how to prepare your dealership’s records.",
+    "canonical": [
+      "https://009compliance.com/what-is-ccr009"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "currentBreadcrumb": "What Is CCR009? FCA Reporting for Motor Dealers",
+    "breadcrumbGroup": null,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://009compliance.com/#organization",
+        "name": "009 Compliance",
+        "legalName": "009 Compliance Ltd",
+        "url": "https://009compliance.com",
+        "logo": "https://009compliance.com/images/logo1resized.png",
+        "description": "Administrative assistance for UK motor dealers with FCA authorisation, regulatory reporting and ongoing compliance.",
+        "foundingDate": "2025-12-15",
+        "areaServed": {
+          "@type": "Country",
+          "name": "GB"
+        },
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "Companies House company number",
+          "value": "16910484"
+        },
+        "sameAs": [
+          "https://find-and-update.company-information.service.gov.uk/company/16910484"
+        ],
+        "email": "info@009compliance.com",
+        "telephone": "03300432377",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Hilton Jones Hollinwood Business Centre, Albert Street",
+          "addressLocality": "Oldham",
+          "postalCode": "OL8 3QL",
+          "addressCountry": "GB"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "@id": "https://009compliance.com/what-is-ccr009#article",
+        "headline": "What Is CCR009? FCA Reporting for Motor Dealers",
+        "description": "CCR009 is the FCA return for relevant ancillary credit firms, including credit brokers. See what it asks and how to prepare your dealership’s records.",
+        "author": {
+          "@type": "Organization",
+          "@id": "https://009compliance.com/#organization",
+          "name": "009 Compliance"
+        },
+        "image": "https://009compliance.com/images/logo1resized.png",
+        "datePublished": "2026-06-01",
+        "dateModified": "2026-11-25",
+        "mainEntityOfPage": {
+          "@id": "https://009compliance.com/what-is-ccr009#webpage"
+        },
+        "inLanguage": "en-GB",
+        "publisher": {
+          "@id": "https://009compliance.com/#organization"
+        },
+        "citation": [
+          "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+          "https://handbook.fca.org.uk/handbook/sup16/sup16s152",
+          "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+          "https://handbook.fca.org.uk/handbook/sup16/sup16s41"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is CCR009 a tax return?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It is an FCA regulatory return about relevant consumer credit activities, separate from tax filings and company accounts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does every firm see the same questions?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The return uses the firm’s activities and answers to determine which questions are relevant."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does CCR009 replace all other FCA reporting?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Check each return on your schedule. CCR009 replaces specified returns and information, not every reporting obligation."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://009compliance.com/what-is-ccr009#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://009compliance.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Motor dealer guides",
+            "item": "https://009compliance.com/guides"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "What Is CCR009? FCA Reporting for Motor Dealers",
+            "item": "https://009compliance.com/what-is-ccr009"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://009compliance.com/what-is-ccr009#webpage",
+        "url": "https://009compliance.com/what-is-ccr009",
+        "name": "What Is CCR009? The FCA Return for Car Dealers",
+        "description": "CCR009 is the FCA return for relevant ancillary credit firms, including credit brokers. See what it asks and how to prepare your dealership’s records.",
+        "inLanguage": "en-GB",
+        "isPartOf": {
+          "@id": "https://009compliance.com/#website"
+        },
+        "publisher": {
+          "@id": "https://009compliance.com/#organization"
+        }
+      }
+    ],
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "insideArticles": [],
+    "readMoreHeading": "Read more",
+    "sourceCount": 4,
+    "xRobotsTag": null,
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 22
+        },
+        "total": 22,
+        "per1000": 26.57
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 2,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 2,
+        "per1000": 2.42
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 16
+        },
+        "total": 16,
+        "per1000": 19.32
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 1
+        },
+        "total": 1,
+        "per1000": 1.21
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "What is CCR009 and which periods does a dealer report near the threshold": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "return": {
+        "matches": {
+          "return": 12,
+          "returns": 2
+        },
+        "total": 14,
+        "per1000": 16.91
+      },
+      "revenue": {
+        "matches": {
+          "revenue": 5,
+          "revenues": 0
+        },
+        "total": 5,
+        "per1000": 6.04
+      },
+      "threshold": {
+        "matches": {
+          "threshold": 0,
+          "thresholds": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      }
+    },
+    "metrics": {
+      "words": 828,
+      "bodyLinks": 19,
+      "uniqueDestinations": 11,
+      "ownedPracticalHelp": 4,
+      "otherOwned": 5,
+      "external": 10,
+      "relatedGuidesArticles": 9,
+      "serviceOrContactPricing": 0,
+      "hosts": {
+        "www.fca.org.uk": 4,
+        "handbook.fca.org.uk": 6,
+        "009compliance.com": 9
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "CCR009",
+      "primary": 16,
+      "brand": 1
+    }
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 2,
+    "contents": 6,
+    "templatePromotion": 7,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-vs-ccr007",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-vs-ccr007",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/how-to-prepare-for-ccr009-return",
+      "status": 200,
+      "finalURL": "https://009compliance.com/how-to-prepare-for-ccr009-return",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/what-information-is-needed-for-ccr009",
+      "status": 200,
+      "finalURL": "https://009compliance.com/what-information-is-needed-for-ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/what-is-ccr007",
+      "status": 200,
+      "finalURL": "https://009compliance.com/what-is-ccr007",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/when-is-ccr009-due",
+      "status": 200,
+      "finalURL": "https://009compliance.com/when-is-ccr009-due",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/who-needs-to-submit-ccr009",
+      "status": 200,
+      "finalURL": "https://009compliance.com/who-needs-to-submit-ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup16/sup16s152",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup16/sup16s152",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup16/sup16s41",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup16/sup16s41",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ],
+  "visibleText": "H1 What Is CCR009? FCA Reporting for Motor Dealers\n\nP CCR009 is the FCA return for firms with permission for credit broking, debt adjusting, debt counselling or providing credit information services, including relevant limited permission dealers. Most report for January to December. Above £5 million annual credit related regulated revenue, an established firm also reports for January to June. Check the Handbook and your FCA schedule at exactly £5 million or in your first reporting year.\n\nH2 What the return covers\n\nP The return covers permissions, the business model, marketing, revenue and staff. Questions are tailored to the activities and answers entered, so there is no single identical questionnaire that every dealership completes.\n\nP Start with the current form and completion notes. Use the FCA’s data flow diagrams to understand the route through the questions that applies to your business.\n\nP Official sources: FCA: CCR009 reporting, scope and submission · FCA Handbook: SUP 16 Annex 38C: CCR009 data items · FCA Handbook: SUP 16 Annex 38D: completion notes\n\nH2 What changed when CCR009 was introduced\n\nDT 7 May 2025\n\nDD CCR009 took effect, replacing CCR004 and CCR005\n\nDT 40\n\nDD business days to submit once the reporting window opens\n\nP CCR009 took effect on 7 May 2025. It replaced CCR004 and CCR005 and some information previously collected through CCR002 and CCR007. That does not mean every other scheduled return can be ignored.\n\nP Relevant limited permission firms still submit CCR007 with reduced information alongside CCR009. Follow the current instructions for each scheduled return.\n\nLI See how CCR009 and CCR007 differ\n\nLI CCR007 key data return\n\nP Official sources: FCA: CCR009 reporting, scope and submission\n\nH2 Choose the next guide for your task\n\nP Use the questions to identify the source records you need, rather than guessing figures from total vehicle sales. Keep a note of the period, definitions and any calculations used. The return should describe the actual firm and the activity covered by the question.\n\nCAPTION Choose the next guide for your task\n\nTH Your question\n\nTH Next task\n\nTH Does our firm need to report?\n\nTD Check the legal entity, permissions and principal arrangements.\n\nTH What information will answer the questions?\n\nTD Map applicable fields to source records and definitions.\n\nTH How do we organise the work?\n\nTD Assign preparation, review and submission responsibilities.\n\nTH Is the return ready to submit?\n\nTD Use the final readiness checks and confirm submission.\n\nLI Check whether your firm is in scope\n\nLI Map the information needed\n\nLI Plan the preparation workflow\n\nLI Run the final readiness checklist\n\nH2 Which periods do we file, and when?\n\nP Under SUP 16.12.29CR Note 12(c) to (e), an established relevant ancillary credit firm with annual revenue of £5 million or less from credit related regulated activities reports for 1 January to 31 December. Above £5 million, report twice: 1 January to 30 June, then 1 January to 31 December. The second submission contains the full calendar year. The FCA describes a 40 business day submission window. Check the dates on the firm’s own schedule in My FCA.\n\nP At exactly £5 million, the public FCA overview describes twice yearly reporting from £5 million upwards, while the ongoing Handbook rule includes equality in the annual band. For firms first becoming relevant on or after 1 January 2026 during January to June, Note 12(g) and (h) both include equality. Seek written FCA clarification for the particular firm and protect every scheduled deadline.\n\nP For the first reporting period, Note 12(f) gives the original pre-2026 cohort the 2025 calendar year. A firm first becoming relevant from January to June 2026 or in that part of a subsequent year follows the applicable revenue branch. A firm first becoming relevant from July to December has a calendar-year first period under Note 12(i). Keeping records monthly can help prepare these returns.\n\nLI Read the reporting cycle and deadline guide\n\nP Official sources: FCA Handbook reporting periods in SUP 16.12.29CR, Note 12 · FCA: CCR009 reporting, scope and submission\n\nH2 Frequently asked questions\n\nSUMMARY Is CCR009 a tax return?\n\nP No. It is an FCA regulatory return about relevant consumer credit activities, separate from tax filings and company accounts.\n\nSUMMARY Does every firm see the same questions?\n\nP No. The return uses the firm’s activities and answers to determine which questions are relevant.\n\nSUMMARY Does CCR009 replace all other FCA reporting?\n\nP No. Check each return on your schedule. CCR009 replaces specified returns and information, not every reporting obligation.\n\nH2 Sources and scope\n\nP The original regulatory explanations were checked on 1 November 2026. Clarified the continuing and first reporting periods and the exact revenue boundary against the current FCA Handbook on 25 November 2026. Suggested checklists and fictional examples are identified separately. Requirements depend on the firm and activity; check the current rules and your firm’s actual permissions and schedule.\n\nLI FCA: CCR009 reporting, scope and submission\n\nLI FCA Handbook: SUP 16 Annex 38C: CCR009 data items\n\nLI FCA Handbook: SUP 16 Annex 38D: completion notes\n\nLI FCA Handbook reporting periods in SUP 16.12.29CR, Note 12\n\nP 009 Compliance provides administrative assistance, not legal or regulatory advice. The applicant or authorised firm remains responsible for its information, activities and obligations. The FCA makes authorisation decisions."
+}

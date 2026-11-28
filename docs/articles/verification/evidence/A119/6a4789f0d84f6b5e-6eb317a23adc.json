@@ -1,0 +1,504 @@
+{
+  "stableID": "A119",
+  "captured": "2026-11-25T20:29:08.330112+00:00",
+  "route": "/articles/ccr009-business-van-finance",
+  "sourceSha256": "6a4789f0d84f6b5ee9dbb6190b7f66cfbb35c58146425dfb9bfa7fffc71f34a6",
+  "renderedSha256": "6eb317a23adc6b8383dc0b18dc824754ca758110f14ed81f5f6cc1fcebe024d1",
+  "visibleText": "H1 Van dealers with business finance deals: what stays out of CCR009\n\nP Exclude a straightforward loan to a limited company from a CCR009 motor-credit field asking for introductions of individuals, but do not exclude a sole trader just because the van is for business. Check the borrower, agreement, dealership’s broking activity and exact field. An exemption for the underlying business credit agreement does not necessarily exempt the dealer’s introduction.\n\nH2 Who is borrowing, and on what agreement?\n\nP Identify the contracting borrower from the signed documents and proposal. “Smith Plumbing” could be a sole trader’s trading name, a partnership or a limited company. An individual director signing for Smith Plumbing Ltd does not become the personal borrower solely by signing in that representative capacity. Check for a genuinely separate personal agreement or co-borrower before deciding who is involved. An invoice addressed to a trading style alone is insufficient.\n\nP Article 60B of the Regulated Activities Order defines credit agreements by reference to an individual or relevant recipient of credit. Article 60L includes a partnership of two or three persons not all bodies corporate and an unincorporated body that is neither a partnership nor composed entirely of bodies corporate in the relevant recipient definition. This is why an ordinary limited company borrowing in its own right is different from a sole trader buying a work van. The existing van dealer permissions guide covers lender and provider types as well as the activity analysis.\n\nP Identify credit, hire purchase, conditional sale or consumer hire as appropriate. A business lease and a credit agreement used to buy the same model of van require different analysis. For hire, use the applicable consumer-hire provisions, including article 60O, rather than importing a credit threshold into what might be a differently defined exemption. The CCR009 product classification examples and personal contract hire guide illustrate the different event and provider terminology.\n\nH2 Does a business loan above £25,000 drop out automatically?\n\nP For the business-purpose credit exemption in article 60C(3), the amount of credit must exceed £25,000 and the agreement must be wholly or predominantly for a business that the borrower carries on or intends to carry on. Compare the credit amount, not the retail price of the vehicle including a deposit. Exactly £25,000 does not exceed the threshold. Consider the actual purpose and any prescribed declaration and limits on relying on it under the article.\n\nP Even if that credit agreement is exempt under article 60C, article 36A(1) and (4) includes specified introductions concerning agreements that would be regulated but for relevant provisions, including article 60C. The scope of the dealer’s credit broking can therefore be wider than the scope of the lender’s regulated credit agreement. Do not set the dealer’s entire CCR009 row to “excluded” solely because a lender’s product code says “unregulated business finance”.\n\nP Record the actual activity. Did the firm introduce an individual to a prospective lender, introduce them to a broker, supply the vehicle without an introduction, or deal with a company as the sole borrower? Follow the field definition and applicable form branch as well as the legal perimeter. The FCA motor-dealer permission matrix and reporting through a broker help establish the role. Where facts are disputed or legally complex, obtain competent perimeter advice before filing a guess.\n\nCAPTION FOUR VAN DEALS THAT NEED DIFFERENT CHECKS\n\nTH Example\n\nTH Question for the reporting file\n\nTH Avoid this shortcut\n\nTH Limited company borrows for its own fleet\n\nTD Is the company the sole borrower and does the field ask for individuals?\n\nTD Counting a director’s signature as a personal introduction\n\nTH Sole trader borrows £18,000 for a work van\n\nTD Was the individual actually introduced under the relevant activity?\n\nTD Excluding every customer who uses a van for work\n\nTH Sole trader borrows £29,000 wholly for business\n\nTD Check the agreement exemption and separately the article 36A introduction\n\nTD Treating exempt underlying credit as automatically exempt broking\n\nTH Van sold for cash, with no referral\n\nTD Was any broking activity carried on or related revenue received?\n\nTD Counting the vehicle sale price as finance commission\n\nH2 Which CCR009 questions actually ask about business finance?\n\nP The official data-element workbook distinguishes the identity of the customer, the activity and the measure. Credit Broking question 104A asks whether the dealer engages in credit broking in respect of individuals seeking agreements wholly or predominantly for business purposes. Its options distinguish solely, mostly, sometimes or never. The notes specify actual activity over the past 12 months where applicable or intended activity over the next 12 months if not applicable. This question would be meaningless if every business-purpose introduction were simply discarded.\n\nP Motor-credit fields 114A–W concern the firm’s own introductions of individuals to prospective lenders regardless of outcome, with appointed representative activity excluded from this own-firm line. Consumer-hire fields 116A–W refer to prospective owners. Read the introduction-count guide and principal/AR field split before aggregating. Where the statutory activity concerns a non-individual relevant recipient but the specific field or data dictionary uses “individuals”, preserve the distinction and obtain FCA clarification for that field if necessary, rather than altering the customer’s legal identity to fit a spreadsheet.\n\nP General 402A–C asks for the firm’s relevant credit-related regulated revenue, excluding its representatives’ activity as specified; 403A–C covers the appointed activity in the stated case. The van’s sale proceeds are not credit-broking income simply because finance paid for the vehicle. Equally, where the regulated broking of an exempt underlying credit agreement generated commission, assess that commission under the actual revenue question. Use the revenue split example and commission working papers.\n\nP Other fields can ask questions about the business, goods, marketing or extras, with their own scope. Leaving a limited-company loan out of a field counting introductions of individuals is not an instruction to delete its sale, remittance or accounting trail from the dealership’s books. Retain the original records, a transaction classification and the reason for treatment in each affected return field.\n\nH2 How to work through a mixed van sales ledger\n\nP Suppose a dealer’s month contains a privately purchased van on hire purchase, a sole trader introduced for £29,000 of business credit, an ordinary limited company purchasing a fleet van on a company loan, and a cash sale. Start with four transaction rows. Record borrower name and legal type, contracting role, agreement, amount financed, use, lender or owner, dates and commission. Keep any signed business-purpose documentation with its case.\n\nP The first may be an ordinary introduction of an individual; the second requires both the credit-exemption and separate dealer-broking checks. The third is not an introduction of the director personally merely because they discussed the company purchase. The fourth has no finance introduction on the stated facts. The vehicle sales ledger may properly contain all four while a motor-broking field covers a different population and the income answer is different again. Check actual introductions and outcomes rather than deriving a count from this list of completed vehicle sales.\n\nP At year-end, reconcile the selected rows with the DMS, portal and bank reporting checklist and accounts bridge. Ask the provider for evidence of borrower identity or contract type where incomplete. Keep the resolution if an accountant, lender, principal or FCA contact confirms a disputed point. 009’s return assistance can help organise evidence and identified questions, while the dealership retains responsibility for checking the classification and approving the return.\n\nH2 Frequently asked questions\n\nH3 Is finance for every business van outside CCR009?\n\nP No. The borrower, agreement, regulated broking activity and specific reporting question decide the answer. A sole trader can be an individual for these purposes.\n\nH3 Is the £25,000 test based on the price of the van?\n\nP No. Article 60C(3) looks at the amount of credit and the wholly or predominantly business purpose. Its threshold is credit exceeding £25,000.\n\nH3 Can a dealer’s broking still be regulated if the business credit agreement is exempt?\n\nP Yes. Article 36A includes certain introductions involving agreements that would be regulated but for specified exemptions, including article 60C. Check what activity the dealer actually performed.\n\nH3 Should the full price paid by a van finance company become credit-broking revenue?\n\nP No. Keep vehicle-sale proceeds separate from commission or other income attributable to the relevant regulated activity. Reconcile the source payment to the field it actually answers.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 160,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Van dealers with business finance deals: what stays out of CCR009"
+    ],
+    "opening": "Exclude a straightforward loan to a limited company from a CCR009 motor-credit field asking for introductions of individuals, but do not exclude a sole trader just because the van is for business. Check the borrower, agreement, dealership’s broking activity and exact field. An exemption for the underlying business credit agreement does not necessarily exempt the dealer’s introduction.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Which business van finance deals belong in CCR009?",
+    "description": "Check the van borrower, credit agreement, broking activity and specific CCR009 field before excluding business customers or counting vehicle-sale income.",
+    "canonical": [
+      "https://009compliance.com/articles/ccr009-business-van-finance"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.legislation.gov.uk/uksi/2001/544/article/60B",
+        "anchor": "Article 60B of the Regulated Activities Order",
+        "context": "borrower",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/uksi/2001/544/article/60L",
+        "anchor": "Article 60L",
+        "context": "borrower",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/van-commercial-vehicle-dealers-fca-permissions",
+        "anchor": "existing van dealer permissions guide",
+        "context": "borrower",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/uksi/2001/544/article/60O",
+        "anchor": "article 60O",
+        "context": "borrower",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-product-classification",
+        "anchor": "CCR009 product classification examples",
+        "context": "borrower",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/adding-personal-contract-hire",
+        "anchor": "personal contract hire guide",
+        "context": "borrower",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/uksi/2001/544/article/60C",
+        "anchor": "article 60C(3)",
+        "context": "exempt",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.legislation.gov.uk/uksi/2001/544/article/36A",
+        "anchor": "article 36A(1) and (4)",
+        "context": "exempt",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA motor-dealer permission matrix",
+        "context": "exempt",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+        "anchor": "reporting through a broker",
+        "context": "exempt",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+        "anchor": "official data-element workbook",
+        "context": "fields",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+        "anchor": "the introduction-count guide",
+        "context": "fields",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-appointed-representative-or-principal",
+        "anchor": "principal/AR field split",
+        "context": "fields",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-splitting-dealership-revenue",
+        "anchor": "revenue split example",
+        "context": "fields",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+        "anchor": "commission working papers",
+        "context": "fields",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "DMS, portal and bank reporting checklist",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/reconciling-ccr009-with-statutory-accounts",
+        "anchor": "accounts bridge",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+        "anchor": "009’s return assistance",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/van-commercial-vehicle-dealers-fca-permissions",
+        "anchor": "Classify van finance and provider types",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-product-classification",
+        "anchor": "Check whether the agreement is credit or hire",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-splitting-dealership-revenue",
+        "anchor": "Separate vehicle proceeds from credit revenue",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Is finance for every business van outside CCR009?",
+        "No. The borrower, agreement, regulated broking activity and specific reporting question decide the answer. A sole trader can be an individual for these purposes."
+      ],
+      [
+        "Is the £25,000 test based on the price of the van?",
+        "No. Article 60C(3) looks at the amount of credit and the wholly or predominantly business purpose. Its threshold is credit exceeding £25,000."
+      ],
+      [
+        "Can a dealer’s broking still be regulated if the business credit agreement is exempt?",
+        "Yes. Article 36A includes certain introductions involving agreements that would be regulated but for specified exemptions, including article 60C. Check what activity the dealer actually performed."
+      ],
+      [
+        "Should the full price paid by a van finance company become credit-broking revenue?",
+        "No. Keep vehicle-sale proceeds separate from commission or other income attributable to the relevant regulated activity. Reconcile the source payment to the field it actually answers."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 3
+        },
+        "total": 3,
+        "per1000": 2.21
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 6
+        },
+        "total": 6,
+        "per1000": 4.42
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Van dealers with business finance deals: what stays out of CCR009": 1
+        },
+        "total": 1,
+        "per1000": 0.74
+      },
+      "return": {
+        "matches": {
+          "return": 3,
+          "returns": 0
+        },
+        "total": 3,
+        "per1000": 2.21
+      },
+      "business finance": {
+        "matches": {
+          "business finance": 3
+        },
+        "total": 3,
+        "per1000": 2.21
+      },
+      "credit broking": {
+        "matches": {
+          "credit broking": 3
+        },
+        "total": 3,
+        "per1000": 2.21
+      },
+      "van": {
+        "matches": {
+          "van": 16,
+          "vans": 0
+        },
+        "total": 16,
+        "per1000": 11.78
+      }
+    },
+    "metrics": {
+      "words": 1358,
+      "bodyLinks": 18,
+      "uniqueDestinations": 18,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 10,
+      "external": 7,
+      "relatedGuidesArticles": 10,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.legislation.gov.uk": 5,
+        "009compliance.com": 11,
+        "www.fca.org.uk": 2
+      },
+      "faqs": 4,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "CCR009",
+      "primary": 6,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Van dealers with business finance deals: what stays out of CCR009",
+    "breadcrumbGroup": "/articles#reporting"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/adding-personal-contract-hire",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/adding-personal-contract-hire",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-appointed-representative-or-principal",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-appointed-representative-or-principal",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-product-classification",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-product-classification",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-splitting-dealership-revenue",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-splitting-dealership-revenue",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/reconciling-ccr009-with-statutory-accounts",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/reconciling-ccr009-with-statutory-accounts",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/van-commercial-vehicle-dealers-fca-permissions",
+      "status": 200,
+      "finalURL": "https://009compliance.com/van-commercial-vehicle-dealers-fca-permissions",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/uksi/2001/544/article/36A",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/uksi/2001/544/article/36A",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/uksi/2001/544/article/60B",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/uksi/2001/544/article/60B",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/uksi/2001/544/article/60C",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/uksi/2001/544/article/60C",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/uksi/2001/544/article/60L",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/uksi/2001/544/article/60L",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/uksi/2001/544/article/60O",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/uksi/2001/544/article/60O",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

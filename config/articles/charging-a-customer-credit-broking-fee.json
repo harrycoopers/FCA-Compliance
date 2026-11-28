@@ -1,0 +1,113 @@
+{
+  "group": "finance",
+  "title": "Charging customers a fee for arranging finance: what the rules require and whether it pays",
+  "metaTitle": "Charging a dealer finance broking fee: rules and value",
+  "description": "Check the broker information notice, written fee agreement, lender APR calculation, refund rights and the economics of charging customers.",
+  "opening": "Keep introductions free to the customer if commission already pays for the work and you cannot identify a benefit that justifies an extra charge. Consider a fee only if the partner permits it, the combined cost represents fair value and the dealership can handle notices, confirmations and refunds. Run the numbers on unsuccessful cases as well as completed deals.",
+  "sections": [
+    {
+      "id": "fee",
+      "title": "Identify what the buyer is paying for",
+      "paragraphs": [
+        "Is the proposed sum a fee for arranging finance, a reservation payment applied to the car, a delivery charge or payment for an independent, optional service? Record what triggers it, whether a cash buyer pays it, what happens if an application is declined and who keeps it. Renaming a finance charge a “processing fee” does not necessarily change its treatment. A broker fee charged to the customer and commission paid by a lender or [finance broker](/articles/dealer-commission-paid-through-a-broker) need separate analysis.",
+        "Read the [dealer’s permission](/articles/dealer-fca-register-entry-check#scope), any appointment and the lender or broker agreement. Some commercial agreements may restrict charging customers even where regulation allows a properly handled fee. Get written confirmation for the actual structure rather than inferring permission from a line on someone else’s invoice. The [dealer agreement review](/articles/dealer-broker-and-lender-agreement-checklist) helps check who can approve charges and what information the provider needs.",
+        "Explain precisely what the dealership will do. Gathering a customer’s basic details, referring them to a lender and arranging a complicated specialist case are different services. A customer might reasonably ask why they must pay the dealer as well as fund a credit agreement for which the dealer receives commission. Use the [Consumer Duty guide](/consumer-duty-motor-dealers) to assess the price and benefit for different groups of retail customer, including cases that do not result in a completed sale."
+      ]
+    },
+    {
+      "id": "before",
+      "title": "What must happen before payment details or a fee are taken?",
+      "paragraphs": [
+        "The [FCA credit broking rules overview](https://www.fca.org.uk/firms/credit-broking-rules) says a broker must not charge a customer or request payment details for that purpose without satisfying the information notice and customer confirmation requirements. Read [CONC 4.4](https://handbook.fca.org.uk/handbook/conc4/conc4s4), particularly 4.4.2R and 4.4.3R. Provide the notice on paper or another durable medium, with the required identity, broker status, fee or likely amount and how and when it is payable. Obtain the customer’s confirmation of receiving the notice and awareness of its contents in the prescribed manner.",
+        "The applicable pre-contract requirements also include disclosing the fee and agreeing and recording it with the customer in writing or another durable medium before the regulated credit agreement is entered into. Explain when and how a refund may be due. Tell the lender the customer’s broking fee so it can calculate the correct annual percentage rate of charge. An invoice produced after the customer signed does not satisfy an earlier information requirement.",
+        "Never take a fee from a bank account using details supplied only for underwriting or direct debit instalments without the customer’s express authorisation for the fee. The FCA’s [credit broker rules](https://www.fca.org.uk/firms/credit-broking-rules) distinguish these permissions. For an [online application](/articles/remote-dealer-finance-applications), check what the customer receives, what reply is retained and how the firm prevents payment before confirmation. A pre-ticked box on a different purpose tells you little about whether the specified notice was received and understood."
+      ],
+      "table": {
+        "caption": "Checks before introducing a customer fee",
+        "columns": [
+          "Stage",
+          "What the file should establish"
+        ],
+        "rows": [
+          [
+            "[Agreement with provider](/articles/dealer-broker-and-lender-agreement-checklist#parties)",
+            "Fee allowed, provider informed, APR input and responsibilities agreed."
+          ],
+          [
+            "Customer notice",
+            "Actual amount or relevant basis, payment timing, broker identity and service."
+          ],
+          [
+            "Customer response",
+            "Required confirmation and agreement retained before the relevant action."
+          ],
+          [
+            "Failure or cancellation",
+            "Refund rights, dates, owner of the request and payment evidence."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "refund",
+      "title": "What if the customer never takes the finance?",
+      "paragraphs": [
+        "[Section 155 of the Consumer Credit Act 1974](https://www.legislation.gov.uk/ukpga/1974/39/section/155) provides a conditional right where the introduction does not lead to a relevant agreement within six months. For an individual and introduction within its scope, the part above £5 ceases to be payable or can be recovered. Check the statutory scope and exceptions. The £5 here is a statutory limit in this refund calculation, not an FCA application or regulatory fee.",
+        "For instance, if a dealer charged an illustrative £75 for an introduction and section 155 applies after six months without a relevant agreement, the excess above £5 is £70. A different circumstance may give a different right sooner. The [CONC 11.1 cancellation rules](https://handbook.fca.org.uk/handbook/conc11/conc11s1) cover the separate fourteen-calendar-day right for applicable credit broking distance contracts, subject to scope and exceptions, including the treatment of consumer hire. Distinguish cancellation of broking from withdrawal from credit and cancellation of the underlying vehicle sale.",
+        "Do not wait for a customer to ask. For a qualifying case, [CONC 6.8.4AR](https://handbook.fca.org.uk/handbook/conc6/conc6s8) requires the broker to contact the customer as soon as reasonably practicable after the six-month period, explaining the right to request a refund and how to request it. The associated guidance gives five working days as a benchmark. Also build a process for customers who contact you after a decline or change of mind. Verify the contract, dates, whether a relevant agreement resulted, and which statutory or contractual rights apply. Reply promptly, record the decision and pay any refund due. Do not tell a customer to wait six months without considering an existing cancellation right or a more generous refund term. Review the [broker-handled conversation guide](/articles/dealer-or-broker-finance-conversations) where more than one firm had contact with the customer."
+      ]
+    },
+    {
+      "id": "value",
+      "title": "Will the charge still be worthwhile after costs and refunds?",
+      "paragraphs": [
+        "Work with genuine dealer figures. For an illustration, suppose ten eligible customers pay £75, and two later receive refunds of £70 on the stated section 155 assumption. Gross fees of £750 become £610 before processing, support, complaints, additional customer explanations and any other reversals. If staff spend twelve hours across the ten cases, value those hours using your actual costs. Include any business lost when customers choose another provider or buy for cash. The example is a model for arithmetic, not a typical charge.",
+        "The [FCA Consumer Duty price and value rules](https://handbook.fca.org.uk/handbook/prin2a/prin2as4) require in-scope firms to consider whether their distribution arrangements support fair value. A potentially profitable fee can still be inappropriate if it buys little additional benefit, duplicates costs already covered or bears particularly heavily on a group of customers. Record which work the fee pays for and why that is proportionate. Compare charging a customer with a [flat or percentage provider commission](/articles/flat-or-percentage-dealer-commission), assessing conflicts and disclosures separately. For a file where the dealer also receives commission, [test what value the customer receives for the combined distribution cost](/articles/dealer-commission-fair-value).",
+        "If an [alternative arrangement with a broker](/articles/dealer-or-broker-finance-conversations#choose) would reduce work, compare its customer service, commission, data access and support scope. The [finance broker selection guide](/articles/selecting-a-dealer-finance-broker) helps test what the customer would actually receive. A policy of charging no fee can be a reasonable commercial decision where the controls and possible refunds cost more than the service adds."
+      ]
+    },
+    {
+      "id": "launch",
+      "title": "How should the dealership launch and review a fee?",
+      "paragraphs": [
+        "Have someone who knows the rules review the intended documents and layout, the dealer agreement, customer email and lender APR workflow. Test a normal funded case, a customer who declines the fee after receiving the notice and a case that qualifies for repayment. Confirm staff know who can approve refunds and how to give the customer a usable record. The [dealer document review guide](/articles/reviewing-dealer-compliance-documents) explains how to assess changes on the actual sales channels. If the new charge requires revised staff instructions, [check the documentation work available under ongoing support](/motor-dealer-compliance#included) before instructing somebody to draft them.",
+        "Separate cash sales, customer fees, lender commission and refunds in the finance records. Use the [CCR009 income reconciliation guide](/articles/ccr009-splitting-dealership-revenue) where the firm has multiple types of revenue. If the arrangement changes wording in advertisements or a quotation, check the [dealer website guide](/website-compliance-motor-dealers) and the provider’s approval process before going live.",
+        "[009’s motor finance service](/motor-finance-for-dealerships) can discuss a proposed arrangement for a dealership. The dealer must obtain the actual provider terms and appropriate specialist input on the legal basis, documents and customer treatment of any proposed fee."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can we call it an admin fee and ignore credit broker rules?",
+      "answer": "No. The actual service, charge and trigger determine the applicable rules. Changing the label does not remove them."
+    },
+    {
+      "question": "Should we tell the lender that the customer pays us a fee?",
+      "answer": "Yes. Disclose the applicable customer fee to the lender so it can calculate the correct APR."
+    },
+    {
+      "question": "Is the six-month refund always the customer’s only right?",
+      "answer": "No. Check applicable distance cancellation rights and contractual terms as well as section 155. Different rights can arise earlier."
+    },
+    {
+      "question": "If we receive lender commission, can we also charge the customer?",
+      "answer": "Assess the actual contract, regulatory requirements, combined price, disclosures and fair value. A commission payment does not make a separate customer fee automatically appropriate."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/flat-or-percentage-dealer-commission",
+      "label": "Compare a provider-paid commission model"
+    },
+    {
+      "href": "/articles/dealer-lender-commission-disclosure",
+      "label": "Check the customer’s commission explanation"
+    },
+    {
+      "href": "/articles/dealer-broker-and-lender-agreement-checklist",
+      "label": "Check whether the partner permits fees"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

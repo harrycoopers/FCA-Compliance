@@ -1,0 +1,73 @@
+{
+  "id": "A022",
+  "captured": "2026-11-25T18:37:55.909011+00:00",
+  "contentEvidence": "evidence/A022/53c3bb0c5346e679-96f93171d338.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Buying shares in an authorised dealership can require prior FCA approval for acquiring or increasing control.",
+      "technicalSha256": "d9da9ccca02504f329d013d1127fedaeee7b26c2db8ad1aafdde3bf33399d318",
+      "top": 441,
+      "bottom": 494,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#deal",
+          "targets": 1
+        },
+        {
+          "href": "#controllers",
+          "targets": 1
+        },
+        {
+          "href": "#approval",
+          "targets": 1
+        },
+        {
+          "href": "#completion",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 12,
+      "visibleTables": []
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Buying shares in an authorised dealership can require prior FCA approval for acquiring or increasing control.",
+      "technicalSha256": "d9da9ccca02504f329d013d1127fedaeee7b26c2db8ad1aafdde3bf33399d318",
+      "top": 429,
+      "bottom": 532,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#deal",
+          "targets": 1
+        },
+        {
+          "href": "#controllers",
+          "targets": 1
+        },
+        {
+          "href": "#approval",
+          "targets": 1
+        },
+        {
+          "href": "#completion",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 12,
+      "visibleTables": []
+    }
+  ]
+}

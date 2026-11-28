@@ -1,0 +1,339 @@
+{
+  "stableID": "A034",
+  "captured": "2026-11-25T18:13:44.771880+00:00",
+  "route": "/articles/finance-for-repairs-and-servicing",
+  "sourceSha256": "bebc196d01381f6cf4c0c0492ae735da119d80cddfa4b5d58f47e2b1f7b1dcbc",
+  "renderedSha256": "b56d39f565fe6c07edd7d79009cb6487be60a2e75f9f36708103ea8edaa3679f",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 53,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Offering finance on servicing, repairs or tyres: does it change our dealership's FCA permission?"
+    ],
+    "opening": "It can change the permission your dealership needs. An introduction used only to finance repairs your business supplies may be secondary credit broking, but a permission limited to vehicle-sale finance should not be assumed to cover workshop work. If customers repay the dealership itself, assess the agreement as possible lending rather than a third-party introduction.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Finance for Repairs and Tyres: Dealer Permission Checks",
+    "description": "Separate workshop credit introductions from vehicle-sale finance and your own instalments before adding a “spread the cost” option to a repair invoice.",
+    "canonical": [
+      "https://009compliance.com/articles/finance-for-repairs-and-servicing"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/ccr007-consumer-credit-data",
+        "anchor": "consumer credit reporting guidance",
+        "context": "broking",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+        "anchor": "credit broker applicant guidance",
+        "context": "broking",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA motor dealer page",
+        "context": "broking",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "anchor": "limited-permission guide",
+        "context": "broking",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+        "anchor": "dealer agreement checklist",
+        "context": "offer",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "website compliance guide",
+        "context": "offer",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/variation-permission",
+        "anchor": "variation of permission guidance",
+        "context": "decision",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "application assistance discussion",
+        "context": "decision",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/credit-broking-permission-motor-dealers",
+        "anchor": "Credit broking and how the dealer operates",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "anchor": "Limited permission for motor dealers",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "Checking finance wording on your website",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Are tyres different from mechanical repairs for this decision?",
+        "The item alone does not decide it. Identify the supplier, who provides the credit, what it funds and the scope of the actual permission."
+      ],
+      [
+        "Can our sales company introduce finance for a workshop run by another company?",
+        "Check that structure separately. The company making the introduction may not supply the repair, even if both companies share the same owner or trade name."
+      ],
+      [
+        "What if the customer wants extra cash over the repair bill?",
+        "Treat it as a separate purpose and check the permissions before proceeding. The link to financing a service your business supplied may no longer cover the whole introduction."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 7
+        },
+        "total": 7,
+        "per1000": 8.39
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 2
+        },
+        "total": 2,
+        "per1000": 2.4
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Offering finance on servicing, repairs or tyres: does it change our dealership's FCA permission": 1
+        },
+        "total": 1,
+        "per1000": 1.2
+      },
+      "repair": {
+        "matches": {
+          "repair": 7,
+          "repairs": 4
+        },
+        "total": 11,
+        "per1000": 13.19
+      },
+      "workshop": {
+        "matches": {
+          "workshop": 10,
+          "workshops": 0
+        },
+        "total": 10,
+        "per1000": 11.99
+      },
+      "credit broking": {
+        "matches": {
+          "credit broking": 2
+        },
+        "total": 2,
+        "per1000": 2.4
+      }
+    },
+    "metrics": {
+      "words": 834,
+      "bodyLinks": 8,
+      "uniqueDestinations": 8,
+      "ownedPracticalHelp": 0,
+      "otherOwned": 4,
+      "external": 4,
+      "relatedGuidesArticles": 3,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 4,
+        "009compliance.com": 4
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "repair",
+      "primary": 11,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Offering finance on servicing, repairs or tyres: does it change our dealership's FCA permission?",
+    "breadcrumbGroup": "/articles#authorisation"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/website-compliance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/website-compliance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/ccr007-consumer-credit-data",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/ccr007-consumer-credit-data",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/variation-permission",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/variation-permission",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ],
+  "visibleText": "H1 Offering finance on servicing, repairs or tyres: does it change our dealership's FCA permission?\n\nP It can change the permission your dealership needs. An introduction used only to finance repairs your business supplies may be secondary credit broking, but a permission limited to vehicle-sale finance should not be assumed to cover workshop work. If customers repay the dealership itself, assess the agreement as possible lending rather than a third-party introduction.\n\nH2 Who is doing the repair and who provides the credit?\n\nP Take a job card and write down the names on the workshop invoice, the credit agreement and the bank receipt. The company selling the cars might be different from the company operating the workshop. A shared receptionist, brand or building does not turn those companies into one supplier. Ask who pays the workshop when the customer agrees to finance and who the customer repays.\n\nP Compare three ordinary conversations. An owner wants to pay for replacement tyres fitted by your workshop. Another asks for a loan for work at a different garage. A third asks you to take a deposit now and the balance in several payments directly. They may all use the words “pay monthly”, but the purpose, supplier and creditor differ. Keep the proposed handling of each as a separate application or permission-check question.\n\nH2 When might a repair introduction be secondary broking?\n\nP The FCA describes secondary credit broking in its consumer credit reporting guidance as broking secondary to supplying goods or non-financial services, used to finance those goods or services, subject to conditions. For the workshop example, explain who supplies the repair, how broking relates to that work and what the firm’s principal business is. Check the FCA’s credit broker applicant guidance for the applicable permission route.\n\nP Do not assume that the same answer applies merely because the customer once bought a car from you. The FCA motor dealer page says that for an owned-stock dealership, introductions outside the purchase or lease of vehicles sold can take the motor dealer activity outside its limited-permission route. A workshop introducing credit for its own services needs a separate assessment as a supplier of those services. Present both activities together where one firm runs both.\n\nP Check for restrictions in your existing permission, including descriptions of activities you may carry on. If the dealership’s permission and the proposed repair business do not clearly align, ask the FCA or a qualified adviser before taking customer applications. The limited-permission guide explains why the label “limited” on its own is insufficient.\n\nH2 Put the real payment product in front of the reviewer\n\nP Obtain the provider’s current dealer agreement, the form the customer signs, an example invoice and any customer-facing payment explanation. Identify whether the deal is credit, who is the lender and which agreements the provider expects you to introduce. Where a provider says an exemption applies, ask for its specific basis and check it against the current law and your role. A product described as interest-free still needs that analysis.\n\nP If the customer pays your workshop over time, explain the repayment periods, charges, legal parties and whether a separate lender is involved. Do not use an answer about broking another firm’s finance to approve your own lending. Give the reviewer the actual terms rather than a general description of a goodwill arrangement.\n\nP For a useful trial, follow a repair that costs more than the first estimate. Does the customer need a revised quote or application? Who confirms the work can go ahead? Who deals with a cancellation? The dealer agreement checklist helps frame those operational questions, while the website compliance guide helps you review the wording on an online booking form.\n\nH2 What do we do before offering it at the service desk?\n\nP Write a short instruction for the receptionist covering the repairs inside the approved process and the enquiries that need a manager. Include a stop point for customers seeking cash or unrelated borrowing. If a separate workshop company issues the invoice, identify which business is permitted to make the introduction and which firm supplies the goods or services.\n\nP An authorised dealer can consult the FCA’s variation of permission guidance before adding an activity outside its existing scope. Bring the permission details, job card and example finance documents to any application assistance discussion. Administrative help can organise the facts for the FCA or a qualified adviser to consider.\n\nH2 Frequently asked questions\n\nH3 Are tyres different from mechanical repairs for this decision?\n\nP The item alone does not decide it. Identify the supplier, who provides the credit, what it funds and the scope of the actual permission.\n\nH3 Can our sales company introduce finance for a workshop run by another company?\n\nP Check that structure separately. The company making the introduction may not supply the repair, even if both companies share the same owner or trade name.\n\nH3 What if the customer wants extra cash over the repair bill?\n\nP Treat it as a separate purpose and check the permissions before proceeding. The link to financing a service your business supplied may no longer cover the whole introduction."
+}

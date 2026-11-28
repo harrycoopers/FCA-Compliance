@@ -19,6 +19,11 @@
     "description": "Fair-priced help with FCA paperwork for UK motor dealers. Our team brings 30+ years in the motor trade. See who we are, how we work and who we support.",
     "lastmod": "2026-11-21"
   },
+  "/ai-info": {
+    "title": "Company Facts, Services and Pricing | 009 Compliance",
+    "description": "Company details, services for UK motor dealers and current subscription terms for 009 Compliance, including who prepares, checks and approves the work.",
+    "lastmod": "2026-11-28"
+  },
   "/testimonials": {
     "title": "Motor Dealer Reviews | 009 Compliance",
     "description": "Read what dealers say about getting FCA authorised and receiving ongoing compliance support from 009 Compliance, in their own words.",
@@ -128,10 +133,10 @@
     "description": "New to FCA rules? Find the right guide for your stage: getting authorised, choosing permissions, CCR009 reporting and staying compliant after approval."
   },
   "/fca-authorisation-motor-dealers": {
-    "title": "FCA Authorisation for Motor Dealers | Get Started for {startPayment}",
+    "title": "FCA Authorisation Motor Dealers | Get Started For {startPayment}",
     "description": "Stuck on your FCA application? We organise your documents and help you answer the FCA. {startPayment} to start, then {monthlyPayment}/month, {minimumTermMonths}-month minimum. FCA fee separate.",
     "service": "FCA Authorisation Assistance",
-    "lastmod": "2026-11-21",
+    "lastmod": "2026-11-28",
     "withoutPrice": {
       "title": "FCA Authorisation for Motor Dealers | 009 Compliance",
       "description": "FCA authorisation assistance for car, motorcycle, van and commercial vehicle dealers. Help with applications, documents and FCA information requests."

@@ -1,0 +1,73 @@
+{
+  "id": "A020",
+  "captured": "2026-11-25T18:37:07.659160+00:00",
+  "contentEvidence": "evidence/A020/6695f91c52ec10c7-5cc268bd3370.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Yes.",
+      "technicalSha256": "1b08475569fd9434576fa29e8c1d62890fd3a3eec69a8907196c6743340f5229",
+      "top": 500,
+      "bottom": 523,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#route",
+          "targets": 1
+        },
+        {
+          "href": "#process",
+          "targets": 1
+        },
+        {
+          "href": "#pending-cases",
+          "targets": 1
+        },
+        {
+          "href": "#restart",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 12,
+      "visibleTables": []
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Yes.",
+      "technicalSha256": "1b08475569fd9434576fa29e8c1d62890fd3a3eec69a8907196c6743340f5229",
+      "top": 463,
+      "bottom": 483,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#route",
+          "targets": 1
+        },
+        {
+          "href": "#process",
+          "targets": 1
+        },
+        {
+          "href": "#pending-cases",
+          "targets": 1
+        },
+        {
+          "href": "#restart",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 12,
+      "visibleTables": []
+    }
+  ]
+}

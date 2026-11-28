@@ -1,0 +1,2670 @@
+{
+  "checked": "2026-11-25T21:04:22.379158+00:00",
+  "published": 119,
+  "sourceOrder": [
+    "A002",
+    "A003",
+    "A004",
+    "A005",
+    "A006",
+    "A008",
+    "A009",
+    "A010",
+    "A012",
+    "A013",
+    "A015",
+    "A016",
+    "A017",
+    "A018",
+    "A019",
+    "A020",
+    "A021",
+    "A022",
+    "A023",
+    "A024",
+    "A025",
+    "A026",
+    "A027",
+    "A028",
+    "A029",
+    "A030",
+    "A031",
+    "A032",
+    "A033",
+    "A034",
+    "A035",
+    "A036",
+    "A037",
+    "A038",
+    "A039",
+    "A040",
+    "A041",
+    "A042",
+    "A044",
+    "A045",
+    "A047",
+    "A048",
+    "A049",
+    "A050",
+    "A051",
+    "A053",
+    "A054",
+    "A055",
+    "A057",
+    "A058",
+    "A059",
+    "A060",
+    "A061",
+    "A062",
+    "A063",
+    "A064",
+    "A065",
+    "A066",
+    "A068",
+    "A069",
+    "A070",
+    "A071",
+    "A072",
+    "A073",
+    "A074",
+    "A075",
+    "A077",
+    "A078",
+    "A079",
+    "A080",
+    "A081",
+    "A082",
+    "A083",
+    "A084",
+    "A085",
+    "A086",
+    "A087",
+    "A088",
+    "A089",
+    "A090",
+    "A091",
+    "A092",
+    "A093",
+    "A094",
+    "A095",
+    "A096",
+    "A098",
+    "A099",
+    "A101",
+    "A102",
+    "A103",
+    "A104",
+    "A105",
+    "A106",
+    "A107",
+    "A108",
+    "A109",
+    "A110",
+    "A111",
+    "A112",
+    "A113",
+    "A114",
+    "A115",
+    "A116",
+    "A117",
+    "A118",
+    "A119",
+    "A121",
+    "A122",
+    "A124",
+    "A125",
+    "A126",
+    "A127",
+    "A128",
+    "A129",
+    "A130",
+    "A131",
+    "A132",
+    "A134"
+  ],
+  "unpublishedTitleProbes": 15,
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "status": 200,
+      "errors": [],
+      "unpublishedTitleMatches": [],
+      "groups": [
+        {
+          "id": "authorisation",
+          "name": "FCA authorisation application assistance for motor dealers",
+          "labelled": true,
+          "sections": [
+            {
+              "name": "Cost and value",
+              "size": {
+                "x": 572.4375,
+                "width": 723.5625,
+                "height": 32.5
+              },
+              "cards": [
+                {
+                  "title": "How much do FCA application consultants charge car dealers?",
+                  "route": "/articles/dealer-fca-application-consultant-costs",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Can I do the FCA application myself, or is it worth paying for help?",
+                  "route": "/articles/fca-application-diy-or-paid-help",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Is FCA authorisation worth it if we only sell a few cars a month on finance?",
+                  "route": "/articles/fca-authorisation-low-volume-dealer",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "What should FCA application help include for a motor dealer, and what costs extra?",
+                  "route": "/articles/scope-of-dealer-application-help",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "One-off fee, monthly subscription or appointed representative fees: ways to pay for FCA set-up compared",
+                  "route": "/articles/compare-payment-models-fca-setup",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Choosing a route or provider",
+              "size": {
+                "x": 572.4375,
+                "width": 723.5625,
+                "height": 32.5
+              },
+              "cards": [
+                {
+                  "title": "Appointed representative or our own FCA authorisation: which suits our dealership?",
+                  "route": "/articles/appointed-representative-or-direct-authorisation",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "FCA compliance software or a compliance support service: what does a dealer actually need?",
+                  "route": "/articles/fca-compliance-software-or-support",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Compliance consultant, solicitor, trade association or lender: who should help with our FCA application?",
+                  "route": "/articles/choosing-fca-application-advisers",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Introducer appointed representative or full appointed representative: what can a dealer do under each?",
+                  "route": "/articles/introducer-or-full-appointed-representative",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Our appointed representative principal is ending our agreement: how do we keep offering finance?",
+                  "route": "/articles/ending-an-appointed-representative-agreement",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Waiting for FCA approval: can we operate as an appointed representative in the meantime?",
+                  "route": "/articles/appointed-representative-during-fca-application",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Directly authorised for finance but selling GAP as someone else's appointed representative: can a dealer do both?",
+                  "route": "/articles/gap-insurance-appointment-and-credit-authorisation",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Already FCA authorised for insurance: why limited permission may not be open to your dealership",
+                  "route": "/articles/credit-permission-after-insurance-authorisation",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Business structure and ownership",
+              "size": {
+                "x": 572.4375,
+                "width": 723.5625,
+                "height": 32.5
+              },
+              "cards": [
+                {
+                  "title": "Our approved person is leaving: how do we replace the SMF29 holder without putting our permission at risk?",
+                  "route": "/articles/replace-smf29-at-a-dealership",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Applying as a sole trader car dealer: should we incorporate before we apply?",
+                  "route": "/articles/incorporate-before-dealer-fca-application",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Changing from sole trader to limited company after authorisation: do we need a new FCA application?",
+                  "route": "/articles/sole-trader-to-company-fca-permission",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Partnership dealerships: what happens to FCA permission when a partner joins or leaves?",
+                  "route": "/articles/dealer-partnership-change-fca-permission",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Buying a dealership that's already FCA authorised: how change in control affects the deal",
+                  "route": "/articles/buying-an-authorised-dealership",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Handing the dealership to a son or daughter: does our FCA permission go with it?",
+                  "route": "/articles/family-dealership-succession-and-permission",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Silent partner or investor in the dealership: do they need to be named on our FCA application?",
+                  "route": "/articles/dealer-investors-and-fca-application",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "One FCA authorisation or several? Applying for a dealer group with more than one company",
+                  "route": "/articles/fca-authorisation-for-dealer-groups",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Should finance and insurance sit in a separate company? Structuring a dealership for FCA authorisation",
+                  "route": "/articles/separate-dealership-finance-and-insurance-company",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Trading under a name a previous company used: why it can derail an FCA application",
+                  "route": "/articles/dealer-application-previous-trading-name",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Our previous firm lost its FCA permission over missed returns: can we apply again?",
+                  "route": "/articles/reapplying-after-missed-returns",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Director based overseas: can our dealership still meet the FCA's UK location conditions?",
+                  "route": "/articles/overseas-director-uk-dealer-fca-application",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Business model and permissions",
+              "size": {
+                "x": 572.4375,
+                "width": 723.5625,
+                "height": 32.5
+              },
+              "cards": [
+                {
+                  "title": "We don't own the cars we sell: which FCA permission does a sale-or-return dealer need?",
+                  "route": "/articles/sale-or-return-dealer-credit-permission",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Vehicle sourcing or car broking business: can we still apply for limited permission?",
+                  "route": "/articles/vehicle-sourcing-credit-permission",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "We introduce customers to personal loans as well as HP and PCP: does that mean full permission?",
+                  "route": "/articles/broking-personal-loans-alongside-hp-pcp",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Settling finance on part exchanges: do we need debt adjusting and debt counselling permission?",
+                  "route": "/articles/part-exchange-settlement-permissions",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Offering finance on servicing, repairs or tyres: does it change our dealership's FCA permission?",
+                  "route": "/articles/finance-for-repairs-and-servicing",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Offering our own interest-free instalments: when a dealer can stay on limited permission",
+                  "route": "/articles/dealer-interest-free-instalments",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Lending our own money to customers: what changes in a dealer's FCA application",
+                  "route": "/articles/dealer-lending-own-money",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Hiring or leasing our own vehicles for more than three months: adding consumer hire to the application",
+                  "route": "/articles/long-term-dealer-consumer-hire",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Do motor dealers need credit information services permission?",
+                  "route": "/articles/dealer-credit-information-services",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Motorcycle dealers: own FCA permission, appointed representative or a manufacturer's finance scheme?",
+                  "route": "/articles/motorcycle-dealer-fca-authorisation-routes",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Caravan and motorhome dealers: getting authorised to offer leisure vehicle finance",
+                  "route": "/articles/caravan-motorhome-finance-authorisation",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Online-only car dealers: what the FCA expects to see when there's no forecourt",
+                  "route": "/articles/online-only-dealer-fca-application",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Already authorised but need another permission: adding it by variation of permission",
+                  "route": "/articles/dealer-variation-of-permission",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Problems during the application",
+              "size": {
+                "x": 572.4375,
+                "width": 723.5625,
+                "height": 32.5
+              },
+              "cards": [
+                {
+                  "title": "The FCA says our application is incomplete: what do we send, and how quickly?",
+                  "route": "/articles/incomplete-fca-dealer-application",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Stuck on FCA Connect: who can set up and submit the application for our dealership?",
+                  "route": "/articles/dealer-fca-connect-access-and-submission",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "We've only just started trading: can a new dealership apply for FCA authorisation straight away?",
+                  "route": "/articles/new-dealership-fca-application",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "The FCA case officer has questions about our dealership: how to answer them, and prepare for an interview",
+                  "route": "/articles/dealer-fca-case-officer-interview",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Showing the FCA adequate resources: what a small dealership needs to evidence",
+                  "route": "/articles/adequate-resources-small-dealer",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Director with a CCJ, insolvency or past regulatory problem: will it affect our FCA application?",
+                  "route": "/articles/dealer-director-adverse-financial-history",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Criminal record checks for an FCA application: who needs one and when to start",
+                  "route": "/articles/criminal-record-checks-dealer-application",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Removed from a lender's panel in the past: how to disclose it on an FCA application",
+                  "route": "/articles/previous-lender-panel-removal",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Past finance complaints or commission claims against the dealership: what to disclose when applying",
+                  "route": "/articles/disclosing-dealer-finance-complaints",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Arranged finance without the right permission: how to get authorised and put things right",
+                  "route": "/articles/previously-arranged-finance-without-permission",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                }
+              ]
+            },
+            {
+              "name": "After authorisation",
+              "size": {
+                "x": 572.4375,
+                "width": 723.5625,
+                "height": 32.5
+              },
+              "cards": [
+                {
+                  "title": "Can we advertise finance on our website or social media while our FCA application is pending?",
+                  "route": "/articles/advertising-finance-before-fca-authorisation",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Checking our own FCA register entry: what should a dealer confirm before lenders do?",
+                  "route": "/articles/dealer-fca-register-entry-check",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Stopped offering finance: should we cancel our FCA permission or keep paying for it?",
+                  "route": "/articles/cancel-or-retain-unused-fca-permission",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Authorised years ago and nobody has looked at our documents since: when should a dealer review them?",
+                  "route": "/articles/reviewing-dealer-compliance-documents",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Adding a new site or trading name after authorisation: what to tell the FCA",
+                  "route": "/articles/report-new-dealer-site-or-trading-name",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "finance",
+          "name": "Motor finance for dealerships",
+          "labelled": true,
+          "sections": [
+            {
+              "name": "Choosing a route or partner",
+              "size": {
+                "x": 572.4375,
+                "width": 723.5625,
+                "height": 32.5
+              },
+              "cards": [
+                {
+                  "title": "Who handles compliance when a dealer offers finance through a lender?",
+                  "route": "/articles/dealer-lender-compliance-responsibilities",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Finance broker panel or direct lender agreements: which suits an independent dealer?",
+                  "route": "/articles/finance-broker-panel-or-direct-lenders",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "How to choose a motor finance broker for your dealership: the criteria that matter",
+                  "route": "/articles/selecting-a-dealer-finance-broker",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Compliance and finance from one provider, or separate firms?",
+                  "route": "/articles/finance-and-compliance-one-provider-or-two",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Dealer-handled or broker-handled finance conversations: which suits a small forecourt?",
+                  "route": "/articles/dealer-or-broker-finance-conversations",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Getting set up with lenders",
+              "size": {
+                "x": 572.4375,
+                "width": 723.5625,
+                "height": 32.5
+              },
+              "cards": [
+                {
+                  "title": "Just FCA authorised: how long until we can actually offer finance?",
+                  "route": "/articles/first-dealer-finance-transaction-after-authorisation",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "What lenders and brokers ask for when a dealer applies to join their panel",
+                  "route": "/articles/documents-to-join-a-lender-panel",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "A lender turned down our dealer application: what are the alternatives?",
+                  "route": "/articles/lender-declined-dealer-onboarding",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Will lenders work with a dealer selling only a handful of cars on finance each month?",
+                  "route": "/articles/low-volume-dealer-lender-eligibility",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Customers and products",
+              "size": {
+                "x": 572.4375,
+                "width": 723.5625,
+                "height": 32.5
+              },
+              "cards": [
+                {
+                  "title": "Adding a near-prime or sub-prime lender: should our dealership offer finance to customers with poor credit?",
+                  "route": "/articles/dealer-specialist-finance-poor-credit",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Customers new to the UK or with no credit history: adding a specialist lender",
+                  "route": "/articles/dealer-finance-limited-uk-credit-history",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Offering halal car finance at your dealership",
+                  "route": "/articles/offering-halal-car-finance",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Customers with negative equity on their part exchange: which lenders, and what must the dealer explain?",
+                  "route": "/articles/negative-equity-part-exchange-finance",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Adding personal contract hire alongside PCP and HP: what changes for the dealership?",
+                  "route": "/articles/adding-personal-contract-hire",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Motorcycle manufacturer finance schemes or your own lender panel?",
+                  "route": "/articles/motorcycle-manufacturer-or-independent-panel",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Tools and sales channels",
+              "size": {
+                "x": 572.4375,
+                "width": 723.5625,
+                "height": 32.5
+              },
+              "cards": [
+                {
+                  "title": "Finance quoting software: pay for it yourself or take the lender-funded version?",
+                  "route": "/articles/dealer-funded-or-lender-funded-quoting",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Showing monthly finance prices on Autotrader: what a dealer needs in place first",
+                  "route": "/articles/monthly-finance-prices-on-autotrader",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Taking finance applications online when customers buy remotely",
+                  "route": "/articles/remote-dealer-finance-applications",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "How quickly do lenders pay dealers out, and what holds payouts up?",
+                  "route": "/articles/dealer-finance-payout-timing",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Contracts and commission",
+              "size": {
+                "x": 572.4375,
+                "width": 723.5625,
+                "height": 32.5
+              },
+              "cards": [
+                {
+                  "title": "Broker and lender agreements: the clauses a dealer should check before signing",
+                  "route": "/articles/dealer-broker-and-lender-agreement-checklist",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Our lender wants first refusal on every deal: what does that mean after the redress scheme?",
+                  "route": "/articles/dealer-first-refusal-lender-clause",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Franchised dealers using the manufacturer's finance house: does it count as a tied arrangement?",
+                  "route": "/articles/franchise-finance-tied-arrangements",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Flat fee or percentage commission: which arrangement should a dealer choose?",
+                  "route": "/articles/flat-or-percentage-dealer-commission",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Paid by a broker rather than the lender: how dealer commission works through a broker panel",
+                  "route": "/articles/dealer-commission-paid-through-a-broker",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Commission disclosure: does the lender's form cover us, or do we need our own wording?",
+                  "route": "/articles/dealer-lender-commission-disclosure",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Volume bonuses and overrides from lenders: what dealers need to disclose",
+                  "route": "/articles/lender-volume-bonuses-and-commission",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Charging customers a fee for arranging finance: what the rules require and whether it pays",
+                  "route": "/articles/charging-a-customer-credit-broking-fee",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Is our finance commission fair value under the Consumer Duty?",
+                  "route": "/articles/dealer-commission-fair-value",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Reviewing, switching and the redress scheme",
+              "size": {
+                "x": 572.4375,
+                "width": 723.5625,
+                "height": 32.5
+              },
+              "cards": [
+                {
+                  "title": "Switching finance broker: how to move without losing deals in progress",
+                  "route": "/articles/switch-finance-broker-live-deals",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Motor finance redress scheme: what lenders will ask our dealership for, and how to get ready",
+                  "route": "/articles/dealer-records-motor-finance-redress",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Can a lender pass redress costs back to our dealership? What to check in your broker agreement",
+                  "route": "/articles/dealer-indemnities-and-finance-redress",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "A lender paused lending to dealers: building a back-up finance panel",
+                  "route": "/articles/backup-dealer-lender-panel",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Lender compliance audits: what lenders check at a dealership, and how to prepare",
+                  "route": "/articles/dealer-lender-compliance-audit",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reporting",
+          "name": "CCR009 return assistance for motor dealers",
+          "labelled": true,
+          "sections": [
+            {
+              "name": "Getting help and what it costs",
+              "size": {
+                "x": 572.4375,
+                "width": 723.5625,
+                "height": 32.5
+              },
+              "cards": [
+                {
+                  "title": "CCR009 help: accountant, compliance specialist or do it yourself?",
+                  "route": "/articles/ccr009-accountant-specialist-or-in-house",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "How much does help with a CCR009 return cost a small dealer?",
+                  "route": "/articles/cost-of-ccr009-return-help",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Monthly finance records or a year-end scramble: three ways to prepare CCR009",
+                  "route": "/articles/ccr009-monthly-or-year-end-records",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Taking over FCA reporting from a previous compliance firm: what records to ask for",
+                  "route": "/articles/dealer-reporting-provider-handover",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Urgent problems",
+              "size": {
+                "x": 572.4375,
+                "width": 723.5625,
+                "height": 32.5
+              },
+              "cards": [
+                {
+                  "title": "No finance records kept this year: rebuilding the data for CCR009 from your DMS and bank statements",
+                  "route": "/articles/rebuild-missing-ccr009-records",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Behind on CCR009 and CCR007: how to catch up before the FCA moves to cancel your permission",
+                  "route": "/articles/overdue-ccr009-and-ccr007",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "An FCA notice about unsubmitted returns: what happens next, and how fast to act",
+                  "route": "/articles/fca-unsubmitted-return-notice",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Locked out of RegData, or our Principal User has left: getting access before the CCR009 window",
+                  "route": "/articles/regdata-access-after-principal-user-leaves",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Firm Details Attestation: what it is, and what happens if a dealer misses it",
+                  "route": "/articles/dealer-firm-details-attestation",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Unpaid FCA fee invoice: how close is a dealer to losing its permission?",
+                  "route": "/articles/unpaid-dealer-fca-fee-invoice",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Found a mistake after submitting CCR009: how to correct it",
+                  "route": "/articles/correcting-a-submitted-ccr009",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "The FCA has queried our CCR009 figures: how to respond",
+                  "route": "/articles/responding-to-ccr009-queries",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Your dealership's circumstances",
+              "size": {
+                "x": 572.4375,
+                "width": 723.5625,
+                "height": 32.5
+              },
+              "cards": [
+                {
+                  "title": "No finance deals this year: do we still submit CCR009?",
+                  "route": "/articles/ccr009-no-finance-deals",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Appointed representatives and CCR009: does the dealer or the principal report?",
+                  "route": "/articles/ccr009-appointed-representative-or-principal",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Dealer groups and CCR009: one return per company, or one for the group?",
+                  "route": "/articles/ccr009-for-dealer-groups",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Approaching £5 million credit-related revenue: preparing for twice-yearly CCR009",
+                  "route": "/articles/ccr009-revenue-threshold-and-frequency",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Authorised part-way through the year: annualising figures on your first CCR009",
+                  "route": "/articles/first-ccr009-part-year-annualisation",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Moved from appointed representative to direct authorisation: your first CCR009 on your own",
+                  "route": "/articles/first-ccr009-after-appointed-representative",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Ownership changed mid-year: who reports CCR009, and for which period?",
+                  "route": "/articles/ccr009-after-dealer-ownership-change",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Cancelling FCA permission: are final returns still due?",
+                  "route": "/articles/final-returns-when-cancelling-permission",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Van dealers with business finance deals: what stays out of CCR009",
+                  "route": "/articles/ccr009-business-van-finance",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Getting the figures right",
+              "size": {
+                "x": 572.4375,
+                "width": 723.5625,
+                "height": 32.5
+              },
+              "cards": [
+                {
+                  "title": "What counts as an \"introduction\" on CCR009 when customers are declined or sent to several lenders?",
+                  "route": "/articles/ccr009-introductions-declines-multiple-lenders",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Commission received, paid out or clawed back: getting CCR009 revenue right",
+                  "route": "/articles/ccr009-commission-clawbacks-revenue",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Introduced through a finance broker instead of direct to lenders: how your CCR009 answers change",
+                  "route": "/articles/ccr009-through-a-finance-broker",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Paying for finance leads, marketplaces or introducers: where those costs go on CCR009",
+                  "route": "/articles/ccr009-paid-leads-introducer-costs",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Salespeople earn finance bonuses: answering the CCR009 staff and incentive questions",
+                  "route": "/articles/ccr009-dealer-staff-incentives",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Part exchange settlements: completing the CCR009 debt adjusting section",
+                  "route": "/articles/ccr009-part-exchange-debt-adjusting",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "PCP, HP or PCH: classifying introductions by product on CCR009",
+                  "route": "/articles/ccr009-product-classification",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "When can a dealer use default values on CCR009?",
+                  "route": "/articles/ccr009-permitted-default-values",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Will the FCA compare your CCR009 with your lenders' data?",
+                  "route": "/articles/ccr009-cross-checks-with-lender-data",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Reconciling CCR009 with your statutory accounts",
+                  "route": "/articles/reconciling-ccr009-with-statutory-accounts",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 107.9375
+                  }
+                },
+                {
+                  "title": "Vehicle sales, finance commission and add-ons: splitting dealership revenue for CCR009",
+                  "route": "/articles/ccr009-splitting-dealership-revenue",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                },
+                {
+                  "title": "Finance complaints and commission claims: what a dealer reports to the FCA, and on which return",
+                  "route": "/articles/which-return-for-dealer-finance-complaints",
+                  "size": {
+                    "x": 572.4375,
+                    "width": 723.5625,
+                    "height": 130.875
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "shortcuts": [
+        "authorisation",
+        "finance",
+        "reporting"
+      ],
+      "duplicateIds": [],
+      "allCards": 119,
+      "overflow": 0,
+      "canonical": "https://009compliance.com/articles",
+      "robots": "index,follow,max-image-preview:large"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "errors": [],
+      "unpublishedTitleMatches": [],
+      "groups": [
+        {
+          "id": "authorisation",
+          "name": "FCA authorisation application assistance for motor dealers",
+          "labelled": true,
+          "sections": [
+            {
+              "name": "Cost and value",
+              "size": {
+                "x": 34,
+                "width": 322,
+                "height": 25
+              },
+              "cards": [
+                {
+                  "title": "How much do FCA application consultants charge car dealers?",
+                  "route": "/articles/dealer-fca-application-consultant-costs",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 196.1875
+                  }
+                },
+                {
+                  "title": "Can I do the FCA application myself, or is it worth paying for help?",
+                  "route": "/articles/fca-application-diy-or-paid-help",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 196.1875
+                  }
+                },
+                {
+                  "title": "Is FCA authorisation worth it if we only sell a few cars a month on finance?",
+                  "route": "/articles/fca-authorisation-low-volume-dealer",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "What should FCA application help include for a motor dealer, and what costs extra?",
+                  "route": "/articles/scope-of-dealer-application-help",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "One-off fee, monthly subscription or appointed representative fees: ways to pay for FCA set-up compared",
+                  "route": "/articles/compare-payment-models-fca-setup",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Choosing a route or provider",
+              "size": {
+                "x": 34,
+                "width": 322,
+                "height": 25
+              },
+              "cards": [
+                {
+                  "title": "Appointed representative or our own FCA authorisation: which suits our dealership?",
+                  "route": "/articles/appointed-representative-or-direct-authorisation",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "FCA compliance software or a compliance support service: what does a dealer actually need?",
+                  "route": "/articles/fca-compliance-software-or-support",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Compliance consultant, solicitor, trade association or lender: who should help with our FCA application?",
+                  "route": "/articles/choosing-fca-application-advisers",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 239.375
+                  }
+                },
+                {
+                  "title": "Introducer appointed representative or full appointed representative: what can a dealer do under each?",
+                  "route": "/articles/introducer-or-full-appointed-representative",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Our appointed representative principal is ending our agreement: how do we keep offering finance?",
+                  "route": "/articles/ending-an-appointed-representative-agreement",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Waiting for FCA approval: can we operate as an appointed representative in the meantime?",
+                  "route": "/articles/appointed-representative-during-fca-application",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Directly authorised for finance but selling GAP as someone else's appointed representative: can a dealer do both?",
+                  "route": "/articles/gap-insurance-appointment-and-credit-authorisation",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 215.375
+                  }
+                },
+                {
+                  "title": "Already FCA authorised for insurance: why limited permission may not be open to your dealership",
+                  "route": "/articles/credit-permission-after-insurance-authorisation",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Business structure and ownership",
+              "size": {
+                "x": 34,
+                "width": 322,
+                "height": 25
+              },
+              "cards": [
+                {
+                  "title": "Our approved person is leaving: how do we replace the SMF29 holder without putting our permission at risk?",
+                  "route": "/articles/replace-smf29-at-a-dealership",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 239.375
+                  }
+                },
+                {
+                  "title": "Applying as a sole trader car dealer: should we incorporate before we apply?",
+                  "route": "/articles/incorporate-before-dealer-fca-application",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Changing from sole trader to limited company after authorisation: do we need a new FCA application?",
+                  "route": "/articles/sole-trader-to-company-fca-permission",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Partnership dealerships: what happens to FCA permission when a partner joins or leaves?",
+                  "route": "/articles/dealer-partnership-change-fca-permission",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                },
+                {
+                  "title": "Buying a dealership that's already FCA authorised: how change in control affects the deal",
+                  "route": "/articles/buying-an-authorised-dealership",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Handing the dealership to a son or daughter: does our FCA permission go with it?",
+                  "route": "/articles/family-dealership-succession-and-permission",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Silent partner or investor in the dealership: do they need to be named on our FCA application?",
+                  "route": "/articles/dealer-investors-and-fca-application",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                },
+                {
+                  "title": "One FCA authorisation or several? Applying for a dealer group with more than one company",
+                  "route": "/articles/fca-authorisation-for-dealer-groups",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                },
+                {
+                  "title": "Should finance and insurance sit in a separate company? Structuring a dealership for FCA authorisation",
+                  "route": "/articles/separate-dealership-finance-and-insurance-company",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Trading under a name a previous company used: why it can derail an FCA application",
+                  "route": "/articles/dealer-application-previous-trading-name",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                },
+                {
+                  "title": "Our previous firm lost its FCA permission over missed returns: can we apply again?",
+                  "route": "/articles/reapplying-after-missed-returns",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Director based overseas: can our dealership still meet the FCA's UK location conditions?",
+                  "route": "/articles/overseas-director-uk-dealer-fca-application",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Business model and permissions",
+              "size": {
+                "x": 34,
+                "width": 322,
+                "height": 25
+              },
+              "cards": [
+                {
+                  "title": "We don't own the cars we sell: which FCA permission does a sale-or-return dealer need?",
+                  "route": "/articles/sale-or-return-dealer-credit-permission",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                },
+                {
+                  "title": "Vehicle sourcing or car broking business: can we still apply for limited permission?",
+                  "route": "/articles/vehicle-sourcing-credit-permission",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "We introduce customers to personal loans as well as HP and PCP: does that mean full permission?",
+                  "route": "/articles/broking-personal-loans-alongside-hp-pcp",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                },
+                {
+                  "title": "Settling finance on part exchanges: do we need debt adjusting and debt counselling permission?",
+                  "route": "/articles/part-exchange-settlement-permissions",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Offering finance on servicing, repairs or tyres: does it change our dealership's FCA permission?",
+                  "route": "/articles/finance-for-repairs-and-servicing",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Offering our own interest-free instalments: when a dealer can stay on limited permission",
+                  "route": "/articles/dealer-interest-free-instalments",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Lending our own money to customers: what changes in a dealer's FCA application",
+                  "route": "/articles/dealer-lending-own-money",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                },
+                {
+                  "title": "Hiring or leasing our own vehicles for more than three months: adding consumer hire to the application",
+                  "route": "/articles/long-term-dealer-consumer-hire",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                },
+                {
+                  "title": "Do motor dealers need credit information services permission?",
+                  "route": "/articles/dealer-credit-information-services",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 172.1875
+                  }
+                },
+                {
+                  "title": "Motorcycle dealers: own FCA permission, appointed representative or a manufacturer's finance scheme?",
+                  "route": "/articles/motorcycle-dealer-fca-authorisation-routes",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Caravan and motorhome dealers: getting authorised to offer leisure vehicle finance",
+                  "route": "/articles/caravan-motorhome-finance-authorisation",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Online-only car dealers: what the FCA expects to see when there's no forecourt",
+                  "route": "/articles/online-only-dealer-fca-application",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Already authorised but need another permission: adding it by variation of permission",
+                  "route": "/articles/dealer-variation-of-permission",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Problems during the application",
+              "size": {
+                "x": 34,
+                "width": 322,
+                "height": 25
+              },
+              "cards": [
+                {
+                  "title": "The FCA says our application is incomplete: what do we send, and how quickly?",
+                  "route": "/articles/incomplete-fca-dealer-application",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                },
+                {
+                  "title": "Stuck on FCA Connect: who can set up and submit the application for our dealership?",
+                  "route": "/articles/dealer-fca-connect-access-and-submission",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "We've only just started trading: can a new dealership apply for FCA authorisation straight away?",
+                  "route": "/articles/new-dealership-fca-application",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                },
+                {
+                  "title": "The FCA case officer has questions about our dealership: how to answer them, and prepare for an interview",
+                  "route": "/articles/dealer-fca-case-officer-interview",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Showing the FCA adequate resources: what a small dealership needs to evidence",
+                  "route": "/articles/adequate-resources-small-dealer",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                },
+                {
+                  "title": "Director with a CCJ, insolvency or past regulatory problem: will it affect our FCA application?",
+                  "route": "/articles/dealer-director-adverse-financial-history",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                },
+                {
+                  "title": "Criminal record checks for an FCA application: who needs one and when to start",
+                  "route": "/articles/criminal-record-checks-dealer-application",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Removed from a lender's panel in the past: how to disclose it on an FCA application",
+                  "route": "/articles/previous-lender-panel-removal",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Past finance complaints or commission claims against the dealership: what to disclose when applying",
+                  "route": "/articles/disclosing-dealer-finance-complaints",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 239.375
+                  }
+                },
+                {
+                  "title": "Arranged finance without the right permission: how to get authorised and put things right",
+                  "route": "/articles/previously-arranged-finance-without-permission",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                }
+              ]
+            },
+            {
+              "name": "After authorisation",
+              "size": {
+                "x": 34,
+                "width": 322,
+                "height": 25
+              },
+              "cards": [
+                {
+                  "title": "Can we advertise finance on our website or social media while our FCA application is pending?",
+                  "route": "/articles/advertising-finance-before-fca-authorisation",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Checking our own FCA register entry: what should a dealer confirm before lenders do?",
+                  "route": "/articles/dealer-fca-register-entry-check",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                },
+                {
+                  "title": "Stopped offering finance: should we cancel our FCA permission or keep paying for it?",
+                  "route": "/articles/cancel-or-retain-unused-fca-permission",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Authorised years ago and nobody has looked at our documents since: when should a dealer review them?",
+                  "route": "/articles/reviewing-dealer-compliance-documents",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                },
+                {
+                  "title": "Adding a new site or trading name after authorisation: what to tell the FCA",
+                  "route": "/articles/report-new-dealer-site-or-trading-name",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "finance",
+          "name": "Motor finance for dealerships",
+          "labelled": true,
+          "sections": [
+            {
+              "name": "Choosing a route or partner",
+              "size": {
+                "x": 34,
+                "width": 322,
+                "height": 25
+              },
+              "cards": [
+                {
+                  "title": "Who handles compliance when a dealer offers finance through a lender?",
+                  "route": "/articles/dealer-lender-compliance-responsibilities",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Finance broker panel or direct lender agreements: which suits an independent dealer?",
+                  "route": "/articles/finance-broker-panel-or-direct-lenders",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "How to choose a motor finance broker for your dealership: the criteria that matter",
+                  "route": "/articles/selecting-a-dealer-finance-broker",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                },
+                {
+                  "title": "Compliance and finance from one provider, or separate firms?",
+                  "route": "/articles/finance-and-compliance-one-provider-or-two",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 196.1875
+                  }
+                },
+                {
+                  "title": "Dealer-handled or broker-handled finance conversations: which suits a small forecourt?",
+                  "route": "/articles/dealer-or-broker-finance-conversations",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Getting set up with lenders",
+              "size": {
+                "x": 34,
+                "width": 322,
+                "height": 25
+              },
+              "cards": [
+                {
+                  "title": "Just FCA authorised: how long until we can actually offer finance?",
+                  "route": "/articles/first-dealer-finance-transaction-after-authorisation",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 196.1875
+                  }
+                },
+                {
+                  "title": "What lenders and brokers ask for when a dealer applies to join their panel",
+                  "route": "/articles/documents-to-join-a-lender-panel",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "A lender turned down our dealer application: what are the alternatives?",
+                  "route": "/articles/lender-declined-dealer-onboarding",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                },
+                {
+                  "title": "Will lenders work with a dealer selling only a handful of cars on finance each month?",
+                  "route": "/articles/low-volume-dealer-lender-eligibility",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Customers and products",
+              "size": {
+                "x": 34,
+                "width": 322,
+                "height": 25
+              },
+              "cards": [
+                {
+                  "title": "Adding a near-prime or sub-prime lender: should our dealership offer finance to customers with poor credit?",
+                  "route": "/articles/dealer-specialist-finance-poor-credit",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 239.375
+                  }
+                },
+                {
+                  "title": "Customers new to the UK or with no credit history: adding a specialist lender",
+                  "route": "/articles/dealer-finance-limited-uk-credit-history",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Offering halal car finance at your dealership",
+                  "route": "/articles/offering-halal-car-finance",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 196.1875
+                  }
+                },
+                {
+                  "title": "Customers with negative equity on their part exchange: which lenders, and what must the dealer explain?",
+                  "route": "/articles/negative-equity-part-exchange-finance",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                },
+                {
+                  "title": "Adding personal contract hire alongside PCP and HP: what changes for the dealership?",
+                  "route": "/articles/adding-personal-contract-hire",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                },
+                {
+                  "title": "Motorcycle manufacturer finance schemes or your own lender panel?",
+                  "route": "/articles/motorcycle-manufacturer-or-independent-panel",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 196.1875
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Tools and sales channels",
+              "size": {
+                "x": 34,
+                "width": 322,
+                "height": 25
+              },
+              "cards": [
+                {
+                  "title": "Finance quoting software: pay for it yourself or take the lender-funded version?",
+                  "route": "/articles/dealer-funded-or-lender-funded-quoting",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Showing monthly finance prices on Autotrader: what a dealer needs in place first",
+                  "route": "/articles/monthly-finance-prices-on-autotrader",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Taking finance applications online when customers buy remotely",
+                  "route": "/articles/remote-dealer-finance-applications",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 196.1875
+                  }
+                },
+                {
+                  "title": "How quickly do lenders pay dealers out, and what holds payouts up?",
+                  "route": "/articles/dealer-finance-payout-timing",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 196.1875
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Contracts and commission",
+              "size": {
+                "x": 34,
+                "width": 322,
+                "height": 25
+              },
+              "cards": [
+                {
+                  "title": "Broker and lender agreements: the clauses a dealer should check before signing",
+                  "route": "/articles/dealer-broker-and-lender-agreement-checklist",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Our lender wants first refusal on every deal: what does that mean after the redress scheme?",
+                  "route": "/articles/dealer-first-refusal-lender-clause",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                },
+                {
+                  "title": "Franchised dealers using the manufacturer's finance house: does it count as a tied arrangement?",
+                  "route": "/articles/franchise-finance-tied-arrangements",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Flat fee or percentage commission: which arrangement should a dealer choose?",
+                  "route": "/articles/flat-or-percentage-dealer-commission",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Paid by a broker rather than the lender: how dealer commission works through a broker panel",
+                  "route": "/articles/dealer-commission-paid-through-a-broker",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Commission disclosure: does the lender's form cover us, or do we need our own wording?",
+                  "route": "/articles/dealer-lender-commission-disclosure",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Volume bonuses and overrides from lenders: what dealers need to disclose",
+                  "route": "/articles/lender-volume-bonuses-and-commission",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Charging customers a fee for arranging finance: what the rules require and whether it pays",
+                  "route": "/articles/charging-a-customer-credit-broking-fee",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                },
+                {
+                  "title": "Is our finance commission fair value under the Consumer Duty?",
+                  "route": "/articles/dealer-commission-fair-value",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 196.1875
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Reviewing, switching and the redress scheme",
+              "size": {
+                "x": 34,
+                "width": 322,
+                "height": 50
+              },
+              "cards": [
+                {
+                  "title": "Switching finance broker: how to move without losing deals in progress",
+                  "route": "/articles/switch-finance-broker-live-deals",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Motor finance redress scheme: what lenders will ask our dealership for, and how to get ready",
+                  "route": "/articles/dealer-records-motor-finance-redress",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Can a lender pass redress costs back to our dealership? What to check in your broker agreement",
+                  "route": "/articles/dealer-indemnities-and-finance-redress",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "A lender paused lending to dealers: building a back-up finance panel",
+                  "route": "/articles/backup-dealer-lender-panel",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 196.1875
+                  }
+                },
+                {
+                  "title": "Lender compliance audits: what lenders check at a dealership, and how to prepare",
+                  "route": "/articles/dealer-lender-compliance-audit",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reporting",
+          "name": "CCR009 return assistance for motor dealers",
+          "labelled": true,
+          "sections": [
+            {
+              "name": "Getting help and what it costs",
+              "size": {
+                "x": 34,
+                "width": 322,
+                "height": 25
+              },
+              "cards": [
+                {
+                  "title": "CCR009 help: accountant, compliance specialist or do it yourself?",
+                  "route": "/articles/ccr009-accountant-specialist-or-in-house",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "How much does help with a CCR009 return cost a small dealer?",
+                  "route": "/articles/cost-of-ccr009-return-help",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 196.1875
+                  }
+                },
+                {
+                  "title": "Monthly finance records or a year-end scramble: three ways to prepare CCR009",
+                  "route": "/articles/ccr009-monthly-or-year-end-records",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Taking over FCA reporting from a previous compliance firm: what records to ask for",
+                  "route": "/articles/dealer-reporting-provider-handover",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Urgent problems",
+              "size": {
+                "x": 34,
+                "width": 322,
+                "height": 25
+              },
+              "cards": [
+                {
+                  "title": "No finance records kept this year: rebuilding the data for CCR009 from your DMS and bank statements",
+                  "route": "/articles/rebuild-missing-ccr009-records",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Behind on CCR009 and CCR007: how to catch up before the FCA moves to cancel your permission",
+                  "route": "/articles/overdue-ccr009-and-ccr007",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                },
+                {
+                  "title": "An FCA notice about unsubmitted returns: what happens next, and how fast to act",
+                  "route": "/articles/fca-unsubmitted-return-notice",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Locked out of RegData, or our Principal User has left: getting access before the CCR009 window",
+                  "route": "/articles/regdata-access-after-principal-user-leaves",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                },
+                {
+                  "title": "Firm Details Attestation: what it is, and what happens if a dealer misses it",
+                  "route": "/articles/dealer-firm-details-attestation",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                },
+                {
+                  "title": "Unpaid FCA fee invoice: how close is a dealer to losing its permission?",
+                  "route": "/articles/unpaid-dealer-fca-fee-invoice",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 196.1875
+                  }
+                },
+                {
+                  "title": "Found a mistake after submitting CCR009: how to correct it",
+                  "route": "/articles/correcting-a-submitted-ccr009",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 172.1875
+                  }
+                },
+                {
+                  "title": "The FCA has queried our CCR009 figures: how to respond",
+                  "route": "/articles/responding-to-ccr009-queries",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 172.1875
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Your dealership's circumstances",
+              "size": {
+                "x": 34,
+                "width": 322,
+                "height": 25
+              },
+              "cards": [
+                {
+                  "title": "No finance deals this year: do we still submit CCR009?",
+                  "route": "/articles/ccr009-no-finance-deals",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 196.1875
+                  }
+                },
+                {
+                  "title": "Appointed representatives and CCR009: does the dealer or the principal report?",
+                  "route": "/articles/ccr009-appointed-representative-or-principal",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Dealer groups and CCR009: one return per company, or one for the group?",
+                  "route": "/articles/ccr009-for-dealer-groups",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Approaching £5 million credit-related revenue: preparing for twice-yearly CCR009",
+                  "route": "/articles/ccr009-revenue-threshold-and-frequency",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Authorised part-way through the year: annualising figures on your first CCR009",
+                  "route": "/articles/first-ccr009-part-year-annualisation",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                },
+                {
+                  "title": "Moved from appointed representative to direct authorisation: your first CCR009 on your own",
+                  "route": "/articles/first-ccr009-after-appointed-representative",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 215.375
+                  }
+                },
+                {
+                  "title": "Ownership changed mid-year: who reports CCR009, and for which period?",
+                  "route": "/articles/ccr009-after-dealer-ownership-change",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Cancelling FCA permission: are final returns still due?",
+                  "route": "/articles/final-returns-when-cancelling-permission",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 172.1875
+                  }
+                },
+                {
+                  "title": "Van dealers with business finance deals: what stays out of CCR009",
+                  "route": "/articles/ccr009-business-van-finance",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 196.1875
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Getting the figures right",
+              "size": {
+                "x": 34,
+                "width": 322,
+                "height": 25
+              },
+              "cards": [
+                {
+                  "title": "What counts as an \"introduction\" on CCR009 when customers are declined or sent to several lenders?",
+                  "route": "/articles/ccr009-introductions-declines-multiple-lenders",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Commission received, paid out or clawed back: getting CCR009 revenue right",
+                  "route": "/articles/ccr009-commission-clawbacks-revenue",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                },
+                {
+                  "title": "Introduced through a finance broker instead of direct to lenders: how your CCR009 answers change",
+                  "route": "/articles/ccr009-through-a-finance-broker",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                },
+                {
+                  "title": "Paying for finance leads, marketplaces or introducers: where those costs go on CCR009",
+                  "route": "/articles/ccr009-paid-leads-introducer-costs",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 193.78125
+                  }
+                },
+                {
+                  "title": "Salespeople earn finance bonuses: answering the CCR009 staff and incentive questions",
+                  "route": "/articles/ccr009-dealer-staff-incentives",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Part exchange settlements: completing the CCR009 debt adjusting section",
+                  "route": "/articles/ccr009-part-exchange-debt-adjusting",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "PCP, HP or PCH: classifying introductions by product on CCR009",
+                  "route": "/articles/ccr009-product-classification",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 172.1875
+                  }
+                },
+                {
+                  "title": "When can a dealer use default values on CCR009?",
+                  "route": "/articles/ccr009-permitted-default-values",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 196.1875
+                  }
+                },
+                {
+                  "title": "Will the FCA compare your CCR009 with your lenders' data?",
+                  "route": "/articles/ccr009-cross-checks-with-lender-data",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 196.1875
+                  }
+                },
+                {
+                  "title": "Reconciling CCR009 with your statutory accounts",
+                  "route": "/articles/reconciling-ccr009-with-statutory-accounts",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 172.1875
+                  }
+                },
+                {
+                  "title": "Vehicle sales, finance commission and add-ons: splitting dealership revenue for CCR009",
+                  "route": "/articles/ccr009-splitting-dealership-revenue",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                },
+                {
+                  "title": "Finance complaints and commission claims: what a dealer reports to the FCA, and on which return",
+                  "route": "/articles/which-return-for-dealer-finance-complaints",
+                  "size": {
+                    "x": 34,
+                    "width": 322,
+                    "height": 217.78125
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "shortcuts": [
+        "authorisation",
+        "finance",
+        "reporting"
+      ],
+      "duplicateIds": [],
+      "allCards": 119,
+      "overflow": 0,
+      "canonical": "https://009compliance.com/articles",
+      "robots": "index,follow,max-image-preview:large"
+    }
+  ]
+}

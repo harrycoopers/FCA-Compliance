@@ -1,0 +1,51 @@
+{
+  "checked": "2026-11-25",
+  "reason": "After rendering, independent review identified missing natural plurals in original singular-only plans. Retain the original plans, union these with shared and article-specific terms, and report exact subtotals for each variant.",
+  "additive": {
+    "lender": [
+      "lenders"
+    ],
+    "dealer": [
+      "dealers"
+    ],
+    "credit broker": [
+      "credit brokers"
+    ],
+    "responsibility": [
+      "responsibilities"
+    ],
+    "finance broker": [
+      "finance brokers"
+    ],
+    "broker panel": [
+      "broker panels"
+    ],
+    "provider": [
+      "providers"
+    ],
+    "principal": [
+      "principals"
+    ],
+    "finance conversation": [
+      "finance conversations"
+    ],
+    "handover": [
+      "handovers"
+    ],
+    "finance advert": [
+      "finance adverts"
+    ],
+    "representative example": [
+      "representative examples"
+    ],
+    "APR": [
+      "APRs"
+    ],
+    "online application": [
+      "online applications"
+    ],
+    "distance contract": [
+      "distance contracts"
+    ]
+  }
+}

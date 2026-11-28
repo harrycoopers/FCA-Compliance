@@ -1,0 +1,109 @@
+{
+  "group": "authorisation",
+  "title": "The FCA says our application is incomplete: what do we send, and how quickly?",
+  "metaTitle": "The FCA says our dealer application is incomplete",
+  "description": "Reply to the specific missing items and deadline, separate a filing error from a substantive gap and keep a record of what the FCA received.",
+  "opening": "Send the documents or explanations the FCA has actually requested by the date in its message. If you cannot meet that date, contact your case officer before it expires, explain the gap and propose a realistic delivery date. A general application target is not the time allowed for your reply.",
+  "sections": [
+    {
+      "id": "request",
+      "title": "First identify what the FCA means by incomplete",
+      "paragraphs": [
+        "Read the entire message and any attached notice. Is the FCA unable to access an attachment, missing a required form, or asking how your dealership intends to run finance? A missing signature, an [inconsistent controller chart](/articles/dealer-investors-and-fca-application#maps) and a failure to establish the correct permission are separate problems. Record the application reference, applicant, date received, stated deadline and requested method of response.",
+        "The [FCA’s authorisation guide](https://www.fca.org.uk/firms/authorisation/apply) asks applicants to respond within requested dates and anticipates further questions, calls and documents. Under [section 55U of the Financial Services and Markets Act](https://www.legislation.gov.uk/ukpga/2000/8/section/55U) the FCA can require further information it reasonably considers necessary to determine the application. The communication governs what is being asked of you now. Do not infer an extra week from a colleague’s application or assume the regulator can read files uploaded to somebody else’s account.",
+        "Check whether a formal warning or decision notice has arrived instead of an ordinary information request. A notice can give specific rights and deadlines. Use the [dealer guide to proposed refusal and withdrawal](/fca-application-refused-motor-dealers) and obtain specialist legal advice promptly if that is the situation. Do not turn a routine request for better evidence into a withdrawal decision without understanding the issue."
+      ]
+    },
+    {
+      "id": "schedule",
+      "title": "Build a response that someone else can check",
+      "paragraphs": [
+        "Copy each question into a response schedule. Add the legal entity, answer, evidence filename and date, internal owner, and status. Ask the person who actually operates each process to review it. If the FCA asks about the [steps in handling a finance enquiry](/articles/dealer-or-broker-finance-conversations#handover), attaching a generic policy does not explain who on your forecourt obtains consent, sends the proposal or deals with a declined application. If the deadline is clear but the files are scattered, [discuss administrative help assembling the response](/contact?topic=authorisation#book-meeting) with the FCA’s list of missing items in front of you.",
+        "For example, the case officer may ask who owns the vehicles introduced for finance, why a second company appears on the invoicing and how staff deal with outstanding finance on a part exchange. Provide an anonymised invoice and stock record for the first point, a group structure and explanation of contracts for the second, and an actual process description for the third. Compare the [dealer group application guide](/articles/fca-authorisation-for-dealer-groups) and [settlement permission guide](/articles/part-exchange-settlement-permissions) when those questions reveal an underlying scope issue.",
+        "If a file already supplied contains the answer, identify the exact page and paragraph and reattach only as instructed. For a changed policy, label the new and superseded versions, describe the change and check neighbouring documents for inconsistencies. Use the [application document tracker](/downloads/fca-application-document-tracker.xlsx) for version dates, the [dealer documents list](/fca-application-documents-motor-dealers) for likely missing items and the [FCA supporting material](https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance) for the specific application type."
+      ],
+      "table": {
+        "caption": "A practical reply schedule",
+        "columns": [
+          "What the FCA needs",
+          "What to include",
+          "Check before sending"
+        ],
+        "rows": [
+          [
+            "Missing file",
+            "Correct file, current version and the question it answers.",
+            "It opens, is signed where required and has usable permissions."
+          ],
+          [
+            "Unclear answer",
+            "Plain answer first, followed by the supporting facts.",
+            "Names, products and permission match the application."
+          ],
+          [
+            "[Changed business plan](/fca-application-documents-motor-dealers#guide-section-2)",
+            "Revised section and explanation of what changed.",
+            "Other documents, site wording and financial assumptions agree."
+          ],
+          [
+            "Evidence still outstanding",
+            "What is missing, why and a realistic delivery date.",
+            "Request received before the deadline, response recorded."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "time",
+      "title": "Separate your reply deadline from the FCA decision clock",
+      "paragraphs": [
+        "For an ordinary Part 4A application, [section 55V](https://www.legislation.gov.uk/ukpga/2000/8/section/55V) generally provides for determination within six months of receipt of a complete application and, in any event, within twelve months from receipt of an incomplete application. Check the applicable statutory case. The dealer [processing-time and delay guide](/why-fca-applications-get-delayed) distinguishes that legislation from the FCA’s operational targets and reported cohorts. Those periods are not entitlements to wait before responding or guarantees of approval.",
+        "If a lender, director or accountant has not supplied a document, tell the case officer exactly what you already hold, why the outstanding item matters and how you are obtaining it. Ask whether a clearly identified alternative is acceptable or a revised date can be agreed. Keep the response. Until you have agreement, work to the original date. Provide an accurate account of any uncertainty rather than describing an unsigned agreement as a live appointment.",
+        "If a [partner agreement remains unsigned](/articles/dealer-broker-and-lender-agreement-checklist#sign), say so and ask what evidence the case officer wants for that specific question. The FCA’s guidance calls for final signed-off application documents and says it does not review draft documents. Partner correspondence describing progress is no replacement for required final evidence. Do not submit a fabricated letter, future-dated approval or stock record from an unrelated business to fill a gap."
+      ]
+    },
+    {
+      "id": "send",
+      "title": "Confirm the response and organise any follow-up",
+      "paragraphs": [
+        "Check the case officer’s direction for the proper channel. If the issue is a Connect form or attachment, use [FCA Connect help](https://www.fca.org.uk/firms/connect/help). Review the response with the owner, partner or director who understands it. An administrator can assemble supporting files, but the applicant needs to explain the answers, including any changes made on its behalf. For a missing form or account permission, [identify who can access and submit the Connect application](/articles/dealer-fca-connect-access-and-submission) without sharing login details.",
+        "Save the sent message, signed documents, attachment list and acknowledgement against the application reference. Update the [dealer application steps](/how-to-apply-fca-limited-permission-car-dealers) record with the next date and person responsible. If more evidence arrives later, send it through the agreed channel with a clear explanation rather than silently replacing the saved copy.",
+        "If the request exposes a more serious problem, such as a wrong legal applicant or management unable to run the proposed lending activity, assess the consequences before giving a cosmetic answer. [009’s administrative application assistance](/fca-authorisation-motor-dealers) can organise factual material. A substantive perimeter, refusal or past-conduct issue may require specialist regulatory advice."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How many days do we have to respond?",
+      "answer": "Use the date in the actual request or notice. If it has no clear deadline, clarify it promptly with the FCA and keep the reply."
+    },
+    {
+      "question": "Can we ask for more time?",
+      "answer": "Yes. Ask before the stated date, explain the reason and propose a specific alternative. Do not assume an extension has been granted."
+    },
+    {
+      "question": "Does an incomplete application mean refusal?",
+      "answer": "No. An information request can be resolved. Check whether the FCA has issued a formal notice and respond to the actual issues raised."
+    },
+    {
+      "question": "Should we submit a new application if an attachment was missing?",
+      "answer": "Follow the instructions for the existing application and reference. Do not create another submission unless the FCA directs you to do so."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/why-fca-applications-get-delayed",
+      "label": "Compare FCA timelines and a dealer’s reply deadline"
+    },
+    {
+      "href": "/fca-application-documents-motor-dealers",
+      "label": "Review the application evidence list"
+    },
+    {
+      "href": "/fca-application-refused-motor-dealers",
+      "label": "Respond to a possible refusal"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

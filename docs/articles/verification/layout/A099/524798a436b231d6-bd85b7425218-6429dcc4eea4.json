@@ -1,0 +1,85 @@
+{
+  "id": "A099",
+  "captured": "2026-11-28T00:05:22.619661+00:00",
+  "contentEvidence": "evidence/A099/524798a436b231d6-bd85b7425218.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "There is no published fixed 009 price for a standalone CCR009 return.",
+      "technicalSha256": "6429dcc4eea46c484371187c31c7f1591198c0381760d9b663fcea8a2059070f",
+      "top": 441,
+      "bottom": 464,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#fee",
+          "targets": 1
+        },
+        {
+          "href": "#scope",
+          "targets": 1
+        },
+        {
+          "href": "#compare",
+          "targets": 1
+        },
+        {
+          "href": "#brief",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 14,
+      "visibleTables": [
+        {
+          "rows": 4,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "There is no published fixed 009 price for a standalone CCR009 return.",
+      "technicalSha256": "6429dcc4eea46c484371187c31c7f1591198c0381760d9b663fcea8a2059070f",
+      "top": 376,
+      "bottom": 451,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#fee",
+          "targets": 1
+        },
+        {
+          "href": "#scope",
+          "targets": 1
+        },
+        {
+          "href": "#compare",
+          "targets": 1
+        },
+        {
+          "href": "#brief",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 14,
+      "visibleTables": [
+        {
+          "rows": 4,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ]
+}

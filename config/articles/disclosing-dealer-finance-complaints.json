@@ -1,0 +1,104 @@
+{
+  "group": "authorisation",
+  "title": "Past finance complaints or commission claims against the dealership: what to disclose when applying",
+  "metaTitle": "Disclosing dealer finance complaints in an FCA application",
+  "description": "Separate complaints, commission claims and findings, apply the current disclosure question and show the outcome, customer impact and action taken.",
+  "opening": "Disclose finance complaints and commission matters that fall within the application’s questions, giving their status, material facts and what the dealership did. The FCA’s limited-permission notes identify specified material written complaints from a five-year period, including those accepted by the firm or upheld or still before an ombudsman. A letter making a claim is not by itself an upheld complaint.",
+  "sections": [
+    {
+      "id": "scope",
+      "title": "Which complaints does the application ask about?",
+      "paragraphs": [
+        "Read the current form for the actual applicant and the notes supplied with it. Page 24 of the [FCA limited consumer credit applicant notes](https://www.fca.org.uk/publication/forms/limited-consumer-credit-firm-notes.pdf) identifies material written complaints made by current or former clients during the last five years which the applicant accepted, or which an ombudsman upheld or has yet to determine. The November 2023 notes say this significant-events section displays only when the applicant has previously traded. They separately list material litigation during the five-year period. A commission claim outside the complaints limb may therefore still be relevant as material litigation. Identify the applicant’s trading history and the questions its actual form displays. The section asks for additional details where an answer needs explanation. The exact current question, the firm and the period matter. Different authorisation packs or individual forms can ask different questions.",
+        "The scope of one application question is not your definition of every complaint for day-to-day complaint handling. Keep the full underlying complaints record and review which matters belong in the application or another disclosure. The [FCA application guidance](https://www.fca.org.uk/firms/authorisation/apply) expects applicants to be open and accurate about information requested. If a significant matter falls outside a narrow question but bears on the firm’s ongoing ability to meet its obligations, get appropriate advice on how to explain it.",
+        "Separate the applicant’s own history from [complaints addressed to a lender](/articles/dealer-lender-compliance-responsibilities#complaints), supplier, pre-acquisition business or individual. A customer may copy several businesses into one message. Identify who received it, what conduct is alleged, whether the dealer played a part and who holds the evidence. In a [dealer group](/articles/fca-authorisation-for-dealer-groups), match the named business against the legal seller and the company that actually brokered the finance."
+      ]
+    },
+    {
+      "id": "register",
+      "title": "Build one case record without double-counting stages",
+      "paragraphs": [
+        "Reconcile the complaints inbox, dealership management system, solicitor’s correspondence, finance provider requests, ombudsman records and payments. Assign a stable reference to each underlying case. A customer approaching the dealer, then the lender and then the ombudsman can create several messages about one agreement. Preserve their dates and stages without describing them as three separate findings.",
+        "Record what is alleged and what has been established. “A claims representative alleges that pre-contract commission disclosure was inadequate” is a description of a claim. “We upheld the complaint on this issue and paid the customer on this date” is a different factual statement. Record a court or ombudsman outcome as such, including any pending stage. Keep amounts claimed, amounts offered and amounts actually paid on separate lines. A generic claims letter can still merit an appropriate complaint response even if it provides no proof of an underlying failure.",
+        "For example, suppose the log contains a written complaint accepted after the dealer found the [wrong disclosure was used](/articles/dealer-lender-commission-disclosure#audit), a lender’s request for the customer file where the dealer received no direct allegation, and an ombudsman case still awaiting a decision. Classify each against the actual application question. Obtain the original documents and stage dates. If a material question remains, say what is unresolved rather than inferring the lender or ombudsman outcome."
+      ],
+      "table": {
+        "caption": "Facts that help an assessor understand a complaint",
+        "columns": [
+          "Case information",
+          "Evidence or distinction"
+        ],
+        "rows": [
+          [
+            "Identity",
+            "Applicant, customer reference, provider and relevant sales period."
+          ],
+          [
+            "Status",
+            "Alleged, under review, accepted, upheld, rejected or awaiting determination."
+          ],
+          [
+            "Financial effect",
+            "Claimed, offered, paid or unresolved amounts with dates."
+          ],
+          [
+            "Control response",
+            "Affected population, investigated issue, change and how it was tested."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "commission",
+      "title": "Describe the commission arrangement in force at the time",
+      "paragraphs": [
+        "Locate the actual dealer and provider agreement, commission statement, pre-contract explanation and customer communication from the relevant date. A revised script proves what the firm uses now, not what last year’s customer received. The [dealer agreement review](/articles/dealer-broker-and-lender-agreement-checklist) helps establish which company set and paid the commission. The [broker-chain reporting example](/articles/ccr009-through-a-finance-broker) helps distinguish a broker-paid amount from one received directly from a lender where the records are complex.",
+        "For current sales, the FCA’s [communication guidance on commission](https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission) discusses the customer journey, the broker’s use of lender-produced information and the need to establish what customers receive and understand. Use it to assess current controls without rewriting a historical file. For existing motor finance redress work, the [FCA’s October 2026 legal challenge update](https://www.fca.org.uk/news/statements/motor-finance-legal-challenge-be-heard-february-2027) explains the scheme’s current procedural position. Avoid telling the FCA that every letter leads to compensation or that every case has been disposed of. Check the live scheme position separately. For the customer file, [check what the lender’s commission form actually told the buyer](/articles/dealer-lender-commission-disclosure).",
+        "If a root cause is identified, explain the population checked, who did the review, [what the firm corrected](/articles/reviewing-dealer-compliance-documents#test) and what remains under investigation. Use genuine figures from the dealership, with the period and denominator identified. Do not turn an untested suspicion into a numerical estimate of affected customers. If a [lender removed the dealer from its panel](/articles/previous-lender-panel-removal), document that relationship event separately and cross-reference any genuinely shared facts. Once the historic issue has been dealt with, [periodic reviews of complaints and customer feedback](/motor-dealer-compliance#included) can help the named manager check whether the same issue recurs."
+      ]
+    },
+    {
+      "id": "file",
+      "title": "What should the director be ready to explain?",
+      "paragraphs": [
+        "Prepare a short summary linked to the evidence: how the firm receives and identifies complaints, what happened in the material cases, why any problems arose, how they were resolved and how the current process is monitored. Keep personal data restricted and transmit customer records only as requested through proper channels. The [application document list](/fca-application-documents-motor-dealers) can index the evidence and the [case officer interview guide](/articles/dealer-fca-case-officer-interview) helps managers prepare to explain their role.",
+        "Compare complaints and claims since the reporting cut-off with what has been stated. If a material ombudsman decision arrives during assessment, [update the FCA through the application contact](/why-fca-applications-get-delayed#guide-section-3) as appropriate. Distinguish this application exercise from complaints regulatory reporting. The [dealer complaints and CCR009 guide](/articles/which-return-for-dealer-finance-complaints) works through different returns and reporting periods. One submission should never be assumed to correct the other.",
+        "Seek specialist advice on contentious, litigated or widespread matters and preserve original correspondence and agreements. [009’s administrative assistance](/fca-authorisation-motor-dealers) can arrange a factual disclosure schedule for review. The applicant remains responsible for its information and the FCA decides what weight the history has in its application."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is every commission claim a finding against the dealer?",
+      "answer": "No. Record the allegation, current stage and any actual determination. A solicitor’s letter and an upheld complaint are different evidence."
+    },
+    {
+      "question": "Should a complaint still with the ombudsman be considered?",
+      "answer": "Yes. The FCA’s limited-permission application notes specifically include relevant material written complaints awaiting ombudsman determination. Check the current form and period."
+    },
+    {
+      "question": "Can we use the lender’s complaints log as our own?",
+      "answer": "Use it as one source and reconcile it with the dealer’s own records, role and direct communications. Identify who received, investigated or accepted each complaint."
+    },
+    {
+      "question": "Should our disclosure change if a decision arrives during assessment?",
+      "answer": "Update the FCA where a material change affects information supplied, using the application reference and the case officer’s channel. Keep the original disclosure and the dated update."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/dealer-broker-and-lender-agreement-checklist",
+      "label": "Identify the original commission arrangement"
+    },
+    {
+      "href": "/articles/previous-lender-panel-removal",
+      "label": "Disclose a separate panel action"
+    },
+    {
+      "href": "/articles/dealer-fca-case-officer-interview",
+      "label": "Prepare the people who will answer questions"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

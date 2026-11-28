@@ -18,11 +18,12 @@
     <h1 id="guide-title"><%= guideText(guide.title) %></h1>
     <div class="gx-answer" id="quick-answer">
       <p class="gx-answer__label"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" focusable="false"><path d="M11 2 4 11h5l-1 7 7-9h-5z" fill="currentColor"/></svg>Quick answer</p>
-      <p class="gx-answer__text guide-answer"><%= guideText(guide.answer) %></p>
+      <p class="gx-answer__text guide-answer"><%= guideText(guide.answer) %></p><% if (guide.openingSource) { %>
+      <p class="gx-section-sources"><a href="<%= guide.openingSource.href %>"><%= guideText(guide.openingSource.label) %></a></p><% } %>
       <% const openingNote = guide.openingFeeNote || (guide.feeNote && guide.feeNote.inOpening !== false ? guide.feeNote : null); if (openingNote) { %><%- include('partials/guide_fee_note', { note: openingNote }) %><% } %>
     </div>
     <% if (guide.siblings && guide.siblings.length) { %><ul class="gx-siblings"><% guide.siblings.forEach(item => { %><li>If you need <%= guideText(item.need) %> instead, see <a href="<%= item.href %>"><%= guideText(item.title || guideTitles[item.href]) %></a>.</li><% }); %></ul><% } %>
-    <% if (author) { %><p class="guide-byline">Written by <a href="<%= author.url %>"><%= author.name %></a><% if (author.jobTitle) { %>, <%= author.jobTitle %><% } %></p><% } %>
+    <% if (guide.organisationByline) { %><p class="guide-byline">By 009 Compliance</p><% } else if (author) { %><p class="guide-byline">Written by <a href="<%= author.url %>"><%= author.name %></a><% if (author.jobTitle) { %>, <%= author.jobTitle %><% } %></p><% } %>
     <p class="gx-meta">Published by 009 Compliance <span aria-hidden="true">·</span> Original sources checked <time datetime="<%= guide.reviewed %>"><%= guideReviewedLabel %></time><% if (guide.modified) { %> <span aria-hidden="true">·</span> Guide updated <time datetime="<%= guideModified %>"><%= guideModifiedLabel %></time><% } %></p>
   </header>
 
@@ -87,7 +88,7 @@
       </section>
 
       <nav class="gx-related" id="related-guides" aria-labelledby="related-title">
-        <p class="gx-related__title" id="related-title">Continue with a related guide</p>
+        <p class="gx-related__title" id="related-title"><%= guide.organisationByline ? 'Read more' : 'Continue with a related guide' %></p>
         <ul><% guide.related.forEach(url => { %><li><a href="<%= url %>"><span><%= guideText(guideTitles[url]) %></span> <span aria-hidden="true">→</span></a></li><% }); %></ul>
       </nav>
     </article>

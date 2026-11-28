@@ -1,0 +1,114 @@
+{
+  "group": "authorisation",
+  "title": "One FCA authorisation or several? Applying for a dealer group with more than one company",
+  "metaTitle": "FCA authorisation for a group of motor dealerships",
+  "description": "Map the companies, staff and customer journeys in a dealer group to decide which entities need permission or a lawful appointment.",
+  "opening": "One permission can cover several sites if the same authorised company carries on the finance work at each within its scope. A central team suits that model. If sister companies make their own introductions, each needs a lawful route for its part. Trace who speaks to the customer and sends the proposal before choosing applicants.",
+  "sections": [
+    {
+      "id": "entities",
+      "title": "Begin with the names on a real transaction",
+      "paragraphs": [
+        "A dealer group can have one logo, one owner and one accounts team while trading through several companies. Draw the route that a finance customer follows, starting with the website or site that takes the enquiry. Identify who owns the vehicle, which company employs or directs the salesperson, whose name the proposal carries, [who has the lender agreement](/articles/dealer-broker-and-lender-agreement-checklist#parties) and who earns the commission. Repeat the exercise for each distinct route. A spreadsheet of company names and directors alone will not show you who introduces the customer.",
+        "The basic legal starting point is the [general prohibition in section 19 of the Financial Services and Markets Act 2000](https://www.legislation.gov.uk/ukpga/2000/8/section/19). Assess the person carrying on the regulated activity by way of business and its actual basis to do so. An entity providing only premises, payroll processing or stock funding may have a quite different role from a company giving finance information and introducing customers. Check substance with someone who has watched the transaction.",
+        "Take one order and compare the name on the vehicle invoice, [initial disclosure](/articles/dealer-lender-commission-disclosure#audit), [lender payout](/articles/dealer-finance-payout-timing#worksheet), customer email footer and commission statement. A group accounts team may receive funds as agent, so a bank entry alone does not decide which firm brokered the deal. Resolve discrepancies against contracts and staff instructions. [How to identify the broking permission](/credit-broking-permission-motor-dealers) sets out the activities to look for."
+      ]
+    },
+    {
+      "id": "branches",
+      "title": "Distinguish branches from separate trading companies",
+      "paragraphs": [
+        "Suppose one limited company owns two forecourts and the stock, employs the staff and signs both sites’ finance agreements. If its permission and operating arrangements cover the activity, the second forecourt does not become a second legal applicant merely because it uses a different sign. Record [which sites and names customers actually see](/articles/report-new-dealer-site-or-trading-name#name). The FCA’s [trading name guidance](https://www.fca.org.uk/firms/firm-details/trading-names) says a name should be one the firm genuinely uses for its own business.",
+        "Now consider a dealer group where East Cars Ltd and West Cars Ltd each own and invoice their own stock and their staff take finance proposals for their respective companies. If only East appears on the Register, adding West as an East trading name gives West no new permission. Check each company against [the FCA’s motor dealer matrix](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers), including any settlement or sourcing activities. A second company may require its own application or a genuine [appointed representative arrangement](https://www.fca.org.uk/firms/principals-appointed-representatives/become) with a principal accepting responsibility for the defined activity.",
+        "A third design has a dedicated group finance company. Follow the customer from the showroom into that entity. What is said by the showroom employee before transfer? Who fills in the form? Does the company that handles the regulated introduction own the goods it sells? The [sale-or-return and non-owner analysis](/articles/sale-or-return-dealer-credit-permission) illustrates why a sister company’s ownership does not turn the finance company into the supplier. Obtain specialist perimeter advice where the answer depends on a finely drawn introduction or agency arrangement."
+      ],
+      "table": {
+        "caption": "A two-site evidence sheet to complete before choosing applicants",
+        "columns": [
+          "Evidence",
+          "East site",
+          "West site"
+        ],
+        "rows": [
+          [
+            "Vehicle sale",
+            "Company on invoice and stock record",
+            "Company on invoice and stock record"
+          ],
+          [
+            "Finance conversation",
+            "[Employer, capacity and script](/articles/dealer-or-broker-finance-conversations#handover)",
+            "Employer, capacity and script"
+          ],
+          [
+            "Introduction",
+            "Firm and reference on proposal",
+            "Firm and reference on proposal"
+          ],
+          [
+            "Payment and aftercare",
+            "Commission recipient and complaint owner",
+            "Commission recipient and complaint owner"
+          ],
+          [
+            "Lawful route",
+            "Permission, appointment or reason outside scope",
+            "Permission, appointment or reason outside scope"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "control",
+      "title": "Identify the group relationships the FCA needs to see",
+      "paragraphs": [
+        "Prepare a dated structure chart with the parent, subsidiaries, intermediate holdings and ultimate owners. Include ownership, [voting rights](/articles/dealer-investors-and-fca-application#maps) and unusual rights over management. Show the entities that will actually do regulated work and how regulated functions are supervised across sites. The [FCA’s supporting material for credit applicants](https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance) identifies the relevant forms and evidence according to the application type. The [controller guidance](https://www.fca.org.uk/firms/change-control) is a separate reference if buying or increasing control of an already authorised company.",
+        "If the dealer group is negotiating an acquisition, distinguish buying shares in the authorised company from buying its trading assets. The [authorised dealership purchase guide](/articles/buying-an-authorised-dealership) explains the difference. If a sole trader is incorporating alongside the group restructure, read the [change of legal entity example](/articles/sole-trader-to-company-fca-permission) before naming the applicant. Do not ask a lender to activate a replacement company under the old registration details.",
+        "Keep an evidence bundle for each applicant. A group-wide finance policy can provide a starting point, but [each company should identify its own accountable person](/articles/separate-dealership-finance-and-insurance-company#test), customer journey, partner list and [complaints route](/articles/dealer-lender-compliance-responsibilities#complaints). Use the [dealer document checklist](/fca-application-documents-motor-dealers) and the [application evidence tracker](/downloads/fca-application-document-tracker.xlsx) to show which group documents are shared and which still need facts from each site."
+      ]
+    },
+    {
+      "id": "operations",
+      "title": "Decide whether one central team will work in practice",
+      "paragraphs": [
+        "A central team may suit a group whose paperwork, finance conversations, provider appointments and supervision really can sit in one legal entity. Several directly authorised firms may suit genuinely separate local operations that need independent control. A principal arrangement has its own contractual scope and oversight. Compare the [authorisation and appointment options](/articles/appointed-representative-or-direct-authorisation) against your staffing and contracts before asking a solicitor to document the intended arrangement. Where one group office handles both proposals and paperwork, [distinguish broker support from compliance administration](/services) before commissioning either.",
+        "Test the model with three enquiries. The first arrives at a branch that owns the car, the second arrives through the shared website and the third involves [finance on a part exchange](/articles/part-exchange-settlement-permissions). At each stage ask a salesperson which company is speaking, where the proposal goes and who will answer a complaint. Read the answer on a mobile screen and compare it with the written policy. A website that says only “our group is FCA authorised” can leave the customer guessing who they are dealing with.",
+        "Record the decision and any changes needed before launch. Keep lender appointments, regulatory applications and marketing sign-off on separate lines. [009’s dealer application assistance](/fca-authorisation-motor-dealers) can organise documents and descriptions for an applicant. The FCA decides its application. Any decision about restructuring liabilities, employment or tax needs appropriate professional advice on the actual companies. For the later reporting timetable, [match each company to its own RegData tasks](/articles/ccr009-for-dealer-groups) even where one accounts team prepares the figures."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can every company in a dealer group use the parent’s FCA number?",
+      "answer": "No. The reference identifies a particular firm. Check which legal entity performs each activity and the basis on which it can do so."
+    },
+    {
+      "question": "Does each physical forecourt need a separate authorisation?",
+      "answer": "A site alone is not a separate legal person. Check whether the same company operates it, whether the activity is within scope and which firm details and partner agreements need updating."
+    },
+    {
+      "question": "Can we add another limited company as a trading name?",
+      "answer": "A trading name records the authorised firm’s own genuine business name. It cannot give a separate group company permission to broker finance."
+    },
+    {
+      "question": "What should we take to a group-structure review?",
+      "answer": "Take the ownership chart, customer journeys, sample invoices, proposals and disclosures, staff roles, lender appointments and payment records. Use these to identify gaps between the diagram and daily practice."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/buying-an-authorised-dealership",
+      "label": "Buying shares or buying a dealership’s assets"
+    },
+    {
+      "href": "/articles/appointed-representative-or-direct-authorisation",
+      "label": "Compare direct authorisation with an appointment"
+    },
+    {
+      "href": "/fca-application-documents-motor-dealers",
+      "label": "Prepare the applicant’s evidence"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

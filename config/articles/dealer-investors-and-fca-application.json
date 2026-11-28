@@ -1,0 +1,95 @@
+{
+  "group": "authorisation",
+  "title": "Silent partner or investor in the dealership: do they need to be named on our FCA application?",
+  "metaTitle": "Must a dealer name a silent investor in its FCA application?",
+  "description": "Check shares, votes, parent companies and influence to decide how to identify a silent investor in a motor dealer’s FCA application.",
+  "opening": "Name an investor wherever the FCA application asks for their ownership, influence or funding, and assess separately whether they are a controller requiring the relevant information or form. “Silent” describes day-to-day involvement. It tells you nothing conclusive about shares, votes, indirect holdings or influence over the dealership.",
+  "sections": [
+    {
+      "id": "paper",
+      "title": "What rights does the investor actually have?",
+      "paragraphs": [
+        "Collect the shareholder register, articles, [partnership agreement](/articles/dealer-partnership-change-fca-permission#scenarios) where relevant, any shareholder or investment agreement and the terms of loans or convertible funding. Draw the ownership chain from the applicant to the people who ultimately own it. Put percentages for shares and voting rights on separate lines. Write down any person who can appoint a director, block an important decision or change the way the finance business is run.",
+        "For a limited-permission applicant, the [FCA’s limited consumer credit notes](https://www.fca.org.uk/publication/forms/limited-consumer-credit-firm-notes.pdf) explain that controllers can include those holding 33% or more of shares or voting power in the applicant or its parent, or otherwise meeting the relevant influence tests. Check the correct firm category in the [FCA control thresholds guide](https://www.fca.org.uk/firms/change-control/control-thresholds-bands). Other categories can have different thresholds. A check based only on an ordinary share percentage can miss rights attached to a different class of shares, indirect ownership or people acting together.",
+        "As an example, a silent shareholder owns half of the ordinary voting shares but has never visited the showroom. That absence does not remove the ownership and voting facts. Conversely, a family friend making an ordinary arm’s-length loan without shares or control rights is not necessarily a controller because money changed hands. The loan may still need to be explained as funding in the application and forecast. Read the forms for what they actually request."
+      ]
+    },
+    {
+      "id": "maps",
+      "title": "How do we separate funding, ownership and management?",
+      "paragraphs": [
+        "Make three lists. The first shows who provides cash and on what terms. The second shows who owns shares, votes or interests in the business or its parent. The third shows who makes regulated business decisions and who supervises staff. Names may appear on more than one list; the point is to explain why. Do not assign a [senior management function](/articles/replace-smf29-at-a-dealership#handover) to someone merely to acknowledge an investment, or leave an influential investor out because another person handles customer calls.",
+        "The [FCA’s guidance on assessing control](https://www.fca.org.uk/publication/finalised-guidance/fg24-5.pdf) discusses indirect controllers, aggregation and significant influence. Read agreements as well as the company chart. An investor who can block changes to the whole business plan raises a different question from a lender entitled to receive ordinary financial reports. Obtain specialist advice where rights are unusual, disputed or exercised through a trust or holding company. Keep a note of the question, the document that created it and how it was resolved.",
+        "Compare this material with the [FCA supporting documents for motor dealers](https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance). The [dealer application document guide](/fca-application-documents-motor-dealers) explains how corporate controllers, trust controllers and owners or influencers may require distinct information in the application pack. Answer each relevant question even if the same individual has already been mentioned elsewhere. A name in the business plan alone does not complete a required controller form.",
+        "For each person on the chart, note the legal entity where they hold rights, the class of shares, actual voting rights, a relevant clause or schedule and whether the information describes today or a [proposed completion](/articles/buying-an-authorised-dealership#controllers). Keep a separate line for funding that gives no ownership on its stated terms. The [document tracker](/downloads/fca-application-document-tracker.xlsx) can identify who will obtain the missing agreement or verify a percentage before sign-off. Once the adviser has confirmed the control rights, a dealer without anyone to draw the group structure can request [help preparing the organisational chart for the application](/fca-authorisation-motor-dealers#included)."
+      ]
+    },
+    {
+      "id": "example",
+      "title": "Three contrasting arrangements",
+      "paragraphs": [
+        "The examples below are illustrations for planning a conversation with an adviser. They do not determine an investor’s status without the actual documents. In each case, record the basis for the conclusion and which part of the application uses that evidence."
+      ],
+      "table": {
+        "caption": "Facts to verify about a commercially “silent” investor",
+        "columns": [
+          "Arrangement",
+          "What to check and record"
+        ],
+        "rows": [
+          [
+            "An investor takes 40% of ordinary votes in a qualifying limited-permission applicant",
+            "Compare voting rights and shares with the applicable 33% test. Prepare the relevant controller information even if the investor has no showroom duties."
+          ],
+          [
+            "An investor holds a [minority interest in a parent company](/articles/fca-authorisation-for-dealer-groups#entities) with special rights",
+            "Trace the parent chain, what is controlled, reserved decisions and any other holdings or agreements. Ask whether indirect control or significant influence arises."
+          ],
+          [
+            "A relative makes a repayable loan without shares",
+            "Record terms and source of funds, test conditions for control or influence, and explain funding separately from any controller conclusion."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "timing",
+      "title": "What if the investment is only proposed?",
+      "paragraphs": [
+        "Prepare current and proposed diagrams. Date each one and state whether the investment is signed, conditional, completed or only being discussed. If the proposed cash forms part of [the evidence of adequate resources for the forecast](/articles/adequate-resources-small-dealer), explain its status. A conditional promise cannot be presented as cash in the company's bank account. If ownership changes during assessment, [contact the assigned case officer](/why-fca-applications-get-delayed#guide-section-3) so they can explain what updated information is needed. The [FCA application process](https://www.fca.org.uk/firms/authorisation/apply) places responsibility for an accurate description on the applicant.",
+        "For an already authorised company, a qualifying new investment can trigger the [FCA change in control notification process](https://www.fca.org.uk/firms/change-control/submit-notification). Deal with the assessment before any transfer that requires prior approval, including changes agreed as part of a succession plan. The [dealer acquisition guide](/articles/buying-an-authorised-dealership) shows how to plan the deal timetable; the [family handover guide](/articles/family-dealership-succession-and-permission) covers cases where relatives divide ownership and management.",
+        "For the application file, retain the dated ownership chart, extracts of supporting agreements, evidence of funding and the forms actually supplied. Record who verified the figures. If the work is administrative, the [009 application service](/fca-authorisation-motor-dealers) can help collect and organise it. Advice on interpreting control rights should come from a qualified professional with the documents in front of them. Before ordering background documents simply because someone is an investor, [check the specific controller and individual-role evidence](/articles/criminal-record-checks-dealer-application). Once the adviser has identified the controllers, you can [discuss help assembling their application evidence](/contact?topic=authorisation#book-meeting) using that chart."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does avoiding a director appointment keep a shareholder off the FCA application?",
+      "answer": "No. Ownership, voting power, indirect control and influence are separate from being a director. Answer the relevant application questions and complete any required controller forms."
+    },
+    {
+      "question": "Is every person lending money to the dealership a controller?",
+      "answer": "No. Check their actual rights and influence, and still explain the loan wherever the application asks about funding and financial resources."
+    },
+    {
+      "question": "Should we list an investor who has not yet completed the deal?",
+      "answer": "Describe the current and proposed positions accurately where relevant. Distinguish completed holdings or funding from conditional commitments and report material changes during assessment."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/fca-application-documents-motor-dealers",
+      "label": "Identify the forms and evidence needed"
+    },
+    {
+      "href": "/articles/buying-an-authorised-dealership",
+      "label": "When acquiring control needs approval"
+    },
+    {
+      "href": "/articles/family-dealership-succession-and-permission",
+      "label": "Check family share transfers and management changes"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

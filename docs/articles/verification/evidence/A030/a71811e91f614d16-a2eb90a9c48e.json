@@ -1,0 +1,374 @@
+{
+  "stableID": "A030",
+  "captured": "2026-11-25T20:52:14.135885+00:00",
+  "route": "/articles/sale-or-return-dealer-credit-permission",
+  "sourceSha256": "a71811e91f614d16ce8f273bad66ab32e51ddb9b795dce06ca4f61d74fe4beec",
+  "renderedSha256": "a2eb90a9c48e98d7cd185c6ee316e05f7e25245332d6c769dfbbe98f253cf511",
+  "visibleText": "H1 We don't own the cars we sell: which FCA permission does a sale-or-return dealer need?\n\nP A dealer selling someone else’s cars cannot assume it qualifies for limited permission as the supplier of the vehicle. The FCA’s route for non-owners depends on what the lenders offer and whether the dealer helps settle outstanding finance on part exchanges. There is a narrow limited-permission route for certain hire purchase or consumer hire introductions.\n\nH2 Whose car is it when the customer buys?\n\nP Start with the sales agreement between the owner and the dealership. Who has title to the car when it is marketed and sold? Who issues the sales invoice? Who receives the proceeds and accounts to the owner? A car can sit on the forecourt under your branding for weeks without becoming your stock. A stocking finance arrangement also needs to be understood on its actual terms. Ask your solicitor about ownership if the documentation is unclear.\n\nP The FCA's motor dealer tables distinguish dealers who own the vehicles they sell from those who do not. Pick the table using the facts of the particular model. The explanation in credit broking permission for motor dealers is a starting point if the sales manager has only dealt with owned stock before. Keep the ownership agreement and an anonymised invoice together so the person preparing the application can explain the distinction.\n\nH2 What is the limited-permission branch?\n\nP For a non-owner the FCA identifies a limited credit broking permission, restricted to consumer hire and hire purchase, where lenders only ever offer those agreement types and the dealer does not offer part exchanges involving outstanding finance. Check the products the lender offers. A salesperson choosing an HP product on one deal does not establish that the lender only provides hire purchase or consumer hire.\n\nP If the lender offers another form of credit, such as unsecured personal loans, the FCA’s non-owner table points to full permission for credit broking. If you help settle outstanding finance on part exchange, it points to full permission with the relevant debt adjusting and debt counselling permissions, including on the hire-purchase-only branch. The motor dealer permission table is the place to check the complete combination. Use the limited-permission guide to prepare follow-up questions.\n\nP Ask a broker what you can establish about the actual lender and products in the proposed chain. A generic product leaflet or the phrase “dealer finance” on a website will not settle the question. Keep the written answer with the proposal for the business model.\n\nH2 Example: identical cars, different permission questions\n\nP Imagine two cars on the same pitch. The dealership bought the first at auction. The second belongs to a customer who has signed a sale-or-return agreement. The salesperson offers the same finance introduction on both cars, but the firm needs to test the owned and non-owned models separately. An application written only around the auction car leaves the second transaction unexplained.\n\nP Now give the buyer of the second car a part exchange with finance outstanding. Who obtains the settlement figure? Who communicates with the existing lender? What happens if the sale falls through? Describe the actual steps and include them with the proposed activities. Do the same for after-hours enquiries through the website. Our guide to offering HP and PCP can help staff map who enters the conversation at each stage.\n\nP A useful internal control is a stock flag that staff can see before discussing finance. Record why a vehicle is classified as owned or sale or return and who checks exceptions. If the correct route is unresolved, provide a named escalation contact rather than letting a salesperson infer it from the advert.\n\nH2 What should go into the file before the first introduction?\n\nP Collect the ownership contract, example sales documents, finance-partner product information, the proposed customer journey and any settlement procedure. Record which legal entity performs each step. Link the documents to the application evidence checklist and describe any other model you operate, including paid sourcing for a customer.\n\nP Give the stock record a field for the owner on the date of the proposed introduction. Keep the signed consignment or purchase document beside it. For one anonymised case, ask the salesperson to identify the owner, the manager to identify the lender’s available products and the accountant to identify who receives the proceeds. If the three accounts cannot be reconciled, mark the case for review before staff use the ordinary stock finance button. If the customer engaged you to find a vehicle in the first place, check the vehicle-sourcing test instead.\n\nP Already authorised? Compare the proposed activity with the actual scope and limitations of your permission; the FCA explains the variation of permission process. If the position remains unclear, take the documents to an appropriately qualified adviser or the FCA before arranging the sale on finance. 009’s application assistance can help organise a factual pack once the work and responsibilities are agreed.\n\nH2 Frequently asked questions\n\nH3 Does keeping the car on our premises make us its owner?\n\nP Possession alone does not show ownership. Check the agreement and transaction documents, and obtain legal advice where title is uncertain.\n\nH3 Does an HP sale automatically qualify us for limited permission?\n\nP No. For the non-owner route the FCA considers the lenders’ product range as well as whether the dealership offers part exchange with existing finance.\n\nH3 Can we keep selling our own stock as well?\n\nP Describe the two business models separately and check the permissions needed across both. Make sure staff can identify which model applies to a particular car.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 160,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "We don't own the cars we sell: which FCA permission does a sale-or-return dealer need?"
+    ],
+    "opening": "A dealer selling someone else’s cars cannot assume it qualifies for limited permission as the supplier of the vehicle. The FCA’s route for non-owners depends on what the lenders offer and whether the dealer helps settle outstanding finance on part exchanges. There is a narrow limited-permission route for certain hire purchase or consumer hire introductions.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Sale-or-Return Cars: Which FCA Permission Do Dealers Need?",
+    "description": "Check how stock ownership, the lender’s products and part exchange change the credit permission a sale-or-return motor dealer may need.",
+    "canonical": [
+      "https://009compliance.com/articles/sale-or-return-dealer-credit-permission"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA's motor dealer tables",
+        "context": "who-owns-it",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/credit-broking-permission-motor-dealers",
+        "anchor": "credit broking permission for motor dealers",
+        "context": "who-owns-it",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/broking-personal-loans-alongside-hp-pcp",
+        "anchor": "unsecured personal loans",
+        "context": "tests",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "motor dealer permission table",
+        "context": "tests",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "anchor": "limited-permission guide",
+        "context": "tests",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+        "anchor": "a part exchange with finance outstanding",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/how-to-offer-car-finance-dealers",
+        "anchor": "guide to offering HP and PCP",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "application evidence checklist",
+        "context": "prepare",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/vehicle-sourcing-credit-permission",
+        "anchor": "the vehicle-sourcing test",
+        "context": "prepare",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/variation-permission",
+        "anchor": "variation of permission process",
+        "context": "prepare",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009’s application assistance",
+        "context": "prepare",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/credit-broking-permission-motor-dealers",
+        "anchor": "Credit broking permission for motor dealers",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "anchor": "When limited permission fits a dealership",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "Documents for your FCA application",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Does keeping the car on our premises make us its owner?",
+        "Possession alone does not show ownership. Check the agreement and transaction documents, and obtain legal advice where title is uncertain."
+      ],
+      [
+        "Does an HP sale automatically qualify us for limited permission?",
+        "No. For the non-owner route the FCA considers the lenders’ product range as well as whether the dealership offers part exchange with existing finance."
+      ],
+      [
+        "Can we keep selling our own stock as well?",
+        "Describe the two business models separately and check the permissions needed across both. Make sure staff can identify which model applies to a particular car."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 8
+        },
+        "total": 8,
+        "per1000": 8.77
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 2,
+          "limited permissions": 0,
+          "limited-permission": 3
+        },
+        "total": 5,
+        "per1000": 5.48
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "We don't own the cars we sell: which FCA permission does a sale-or-return dealer need": 1
+        },
+        "total": 1,
+        "per1000": 1.1
+      },
+      "sale or return": {
+        "matches": {
+          "sale or return": 1,
+          "sale-or-return": 2
+        },
+        "total": 3,
+        "per1000": 3.29
+      },
+      "ownership": {
+        "matches": {
+          "ownership": 4,
+          "owns": 0,
+          "own": 3
+        },
+        "total": 7,
+        "per1000": 7.68
+      },
+      "full permission": {
+        "matches": {
+          "full permission": 2
+        },
+        "total": 2,
+        "per1000": 2.19
+      }
+    },
+    "metrics": {
+      "words": 912,
+      "bodyLinks": 11,
+      "uniqueDestinations": 10,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 7,
+      "external": 3,
+      "relatedGuidesArticles": 7,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 3,
+        "009compliance.com": 8
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "sale or return",
+      "primary": 3,
+      "brand": 0
+    },
+    "currentBreadcrumb": "We don't own the cars we sell: which FCA permission does a sale-or-return dealer need?",
+    "breadcrumbGroup": "/articles#authorisation"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/broking-personal-loans-alongside-hp-pcp",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/broking-personal-loans-alongside-hp-pcp",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/vehicle-sourcing-credit-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/vehicle-sourcing-credit-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/credit-broking-permission-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/how-to-offer-car-finance-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/how-to-offer-car-finance-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/variation-permission",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/variation-permission",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

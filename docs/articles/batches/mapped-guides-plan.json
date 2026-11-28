@@ -1,0 +1,262 @@
+{
+  "checked": "2026-11-25",
+  "guides": {
+    "fca-authorisation-cost-car-dealers": {
+      "id": "A001",
+      "primary": "FCA fee",
+      "question": "What will FCA authorisation actually cost our dealership in the first year, all in?",
+      "supporting": {
+        "FCA fee": [
+          "FCA fee"
+        ],
+        "FCA fees": [
+          "FCA fees"
+        ],
+        "application fee": [
+          "application fee"
+        ],
+        "application fees": [
+          "application fees"
+        ],
+        "annual fee": [
+          "annual fee"
+        ],
+        "annual fees": [
+          "annual fees"
+        ]
+      },
+      "scope": "Existing guide revision; count full visible body separately from standalone averages."
+    },
+    "why-fca-applications-get-delayed": {
+      "id": "A043",
+      "primary": "FCA authorisation",
+      "question": "How long does FCA authorisation take for a car dealer now the FCA works to a four-month target?",
+      "supporting": {
+        "FCA authorisation": [
+          "FCA authorisation"
+        ],
+        "application": [
+          "application"
+        ],
+        "applications": [
+          "applications"
+        ],
+        "case officer": [
+          "case officer"
+        ],
+        "case officers": [
+          "case officers"
+        ],
+        "target": [
+          "target"
+        ],
+        "targets": [
+          "targets"
+        ]
+      },
+      "scope": "Existing guide revision; count full visible body separately from standalone averages.",
+      "mappedQuestion": "Submitted months ago and heard nothing: how dealers can chase an FCA application"
+    },
+    "fca-application-refused-motor-dealers": {
+      "id": "A046",
+      "primary": "refusal",
+      "question": "The FCA has signalled it may refuse our application: withdraw, or keep going?",
+      "supporting": {
+        "refusal": [
+          "refusal"
+        ],
+        "refused": [
+          "refused"
+        ],
+        "withdraw": [
+          "withdraw"
+        ],
+        "withdrawal": [
+          "withdrawal"
+        ],
+        "representations": [
+          "representations"
+        ],
+        "warning notice": [
+          "warning notice"
+        ],
+        "decision notice": [
+          "decision notice"
+        ]
+      },
+      "scope": "Existing guide revision; count full visible body separately from standalone averages."
+    },
+    "after-fca-approval-motor-dealers": {
+      "id": "A056",
+      "primary": "permission",
+      "question": "What ongoing FCA support does a limited-permission dealer actually need after approval?",
+      "supporting": {
+        "permission": [
+          "permission"
+        ],
+        "permissions": [
+          "permissions"
+        ],
+        "limited permission": [
+          "limited permission"
+        ],
+        "support": [
+          "support"
+        ],
+        "CCR009": [
+          "CCR009"
+        ],
+        "reporting": [
+          "reporting"
+        ]
+      },
+      "scope": "Existing guide revision; count full visible body separately from standalone averages."
+    },
+    "van-commercial-vehicle-dealers-fca-permissions": {
+      "id": "A076",
+      "primary": "van finance",
+      "question": "Selling vans to sole traders and small firms: regulated finance or business finance, and who provides each?",
+      "supporting": {
+        "van finance": [
+          "van finance"
+        ],
+        "credit broking": [
+          "credit broking"
+        ],
+        "sole trader": [
+          "sole trader"
+        ],
+        "sole traders": [
+          "sole traders"
+        ],
+        "limited company": [
+          "limited company"
+        ],
+        "limited companies": [
+          "limited companies"
+        ]
+      },
+      "scope": "Existing guide revision; count full visible body separately from standalone averages."
+    },
+    "what-is-ccr007": {
+      "id": "A120",
+      "primary": "CCR007",
+      "question": "Why your CCR007 income figure sets your FCA fee, and how to get it right",
+      "supporting": {
+        "CCR007": [
+          "CCR007"
+        ],
+        "credit income": [
+          "credit income"
+        ],
+        "commission": [
+          "commission"
+        ],
+        "commissions": [
+          "commissions"
+        ],
+        "annual income": [
+          "annual income"
+        ],
+        "proxy": [
+          "proxy"
+        ],
+        "CCR009": [
+          "CCR009"
+        ]
+      },
+      "scope": "Existing guide revision; count full visible body separately from standalone averages."
+    },
+    "ccr009-reporting-checklist-motor-dealers": {
+      "id": "A133",
+      "primary": "CCR009",
+      "question": "Which DMS, lender portal and bank reports you need for CCR009",
+      "supporting": {
+        "CCR009": [
+          "CCR009"
+        ],
+        "dealer management system": [
+          "dealer management system"
+        ],
+        "DMS": [
+          "DMS"
+        ],
+        "lender portal": [
+          "lender portal"
+        ],
+        "bank statement": [
+          "bank statement"
+        ],
+        "bank statements": [
+          "bank statements"
+        ],
+        "reconciliation": [
+          "reconciliation"
+        ]
+      },
+      "scope": "Existing guide revision; count full visible body separately from standalone averages."
+    },
+    "what-is-ccr009": {
+      "id": "G001",
+      "primary": "CCR009",
+      "question": "What is CCR009 and which periods does a dealer report near the threshold?",
+      "supporting": {
+        "CCR009": [
+          "CCR009"
+        ],
+        "return": [
+          "return",
+          "returns"
+        ],
+        "revenue": [
+          "revenue",
+          "revenues"
+        ],
+        "threshold": [
+          "threshold",
+          "thresholds"
+        ]
+      },
+      "scope": "Supplementary correction of heavily linked existing guide; outside 134 title rows and standalone averages."
+    }
+  },
+  "sources": {
+    "A001": [
+      "https://www.fca.org.uk/firms/authorisation/apply/fees",
+      "https://www.fca.org.uk/firms/fees-and-levies/fee-movements",
+      "https://www.fca.org.uk/firms/fees/online-invoices"
+    ],
+    "A043": [
+      "https://www.fca.org.uk/publication/data/authorisations-operating-service-metrics-2026-27-q1.pdf",
+      "https://www.legislation.gov.uk/ukpga/2000/8/section/55V",
+      "https://www.fca.org.uk/firms/connect"
+    ],
+    "A046": [
+      "https://www.fca.org.uk/firms/authorisation/apply/refusal-process",
+      "https://www.legislation.gov.uk/ukpga/2000/8/section/387"
+    ],
+    "A056": [
+      "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers",
+      "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009"
+    ],
+    "A076": [
+      "https://www.meridian-finance.co.uk/commercial-vehicle-finance",
+      "https://www.legislation.gov.uk/uksi/2001/544/article/60C",
+      "https://www.legislation.gov.uk/uksi/2001/544/article/36A"
+    ],
+    "A120": [
+      "https://www.fca.org.uk/firms/ccr007-consumer-credit-data",
+      "https://www.fca.org.uk/firms/fees/consumer-credit-income-help",
+      "https://www.fca.org.uk/firms/fees-and-levies/fee-movements",
+      "https://handbook.fca.org.uk/handbook/sup16/sup16s3"
+    ],
+    "A133": [
+      "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009"
+    ],
+    "G001": [
+      "https://handbook.fca.org.uk/handbook/sup16/sup16s41",
+      "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009"
+    ]
+  }
+}

@@ -1,0 +1,1388 @@
+{
+  "outsidePaths": [
+    "/",
+    "/about",
+    "/after-fca-approval-motor-dealers",
+    "/ccr009-reporting-checklist-motor-dealers",
+    "/ccr009-return-assistance-motor-dealers",
+    "/ccr009-vs-ccr007",
+    "/common-ccr009-reporting-mistakes",
+    "/complaints-policy",
+    "/consumer-duty-motor-dealers",
+    "/contact",
+    "/cookie-policy",
+    "/credit-broking-permission-motor-dealers",
+    "/do-motor-dealers-need-fca-authorisation",
+    "/fca-application-documents-motor-dealers",
+    "/fca-application-refused-motor-dealers",
+    "/fca-authorisation-cost-car-dealers",
+    "/fca-authorisation-motor-dealers",
+    "/fca-compliance-motor-dealers-guide",
+    "/fca-licence-car-dealers",
+    "/forgot-password",
+    "/guides",
+    "/how-to-apply-fca-limited-permission-car-dealers",
+    "/how-to-offer-car-finance-dealers",
+    "/how-to-prepare-for-ccr009-return",
+    "/independent-article-verification-missing",
+    "/limited-permission-fca-authorisation-motor-dealers",
+    "/login",
+    "/motor-dealer-compliance",
+    "/motor-finance-for-dealerships",
+    "/pricing",
+    "/privacy-policy",
+    "/referral",
+    "/register",
+    "/services",
+    "/terms",
+    "/testimonials",
+    "/van-commercial-vehicle-dealers-fca-permissions",
+    "/verify-email-notice",
+    "/website-compliance-motor-dealers",
+    "/what-information-is-needed-for-ccr009",
+    "/what-is-ccr007",
+    "/what-is-ccr009",
+    "/when-is-ccr009-due",
+    "/who-needs-to-submit-ccr009",
+    "/why-fca-applications-get-delayed"
+  ],
+  "viewportChecks": [
+    {
+      "path": "/",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/about",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/after-fca-approval-motor-dealers",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/ccr009-reporting-checklist-motor-dealers",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/ccr009-return-assistance-motor-dealers",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/ccr009-vs-ccr007",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/common-ccr009-reporting-mistakes",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/complaints-policy",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/consumer-duty-motor-dealers",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/contact",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/cookie-policy",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/credit-broking-permission-motor-dealers",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/do-motor-dealers-need-fca-authorisation",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/fca-application-documents-motor-dealers",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/fca-application-refused-motor-dealers",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/fca-authorisation-cost-car-dealers",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/fca-authorisation-motor-dealers",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/fca-compliance-motor-dealers-guide",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/fca-licence-car-dealers",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/forgot-password",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/guides",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/how-to-apply-fca-limited-permission-car-dealers",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/how-to-offer-car-finance-dealers",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/how-to-prepare-for-ccr009-return",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/independent-article-verification-missing",
+      "width": 1440,
+      "status": 404,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/limited-permission-fca-authorisation-motor-dealers",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/login",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/motor-dealer-compliance",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/motor-finance-for-dealerships",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/pricing",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/privacy-policy",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/referral",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/register",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/services",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/terms",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/testimonials",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/van-commercial-vehicle-dealers-fca-permissions",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/verify-email-notice",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/website-compliance-motor-dealers",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/what-information-is-needed-for-ccr009",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/what-is-ccr007",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/what-is-ccr009",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/when-is-ccr009-due",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/who-needs-to-submit-ccr009",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/why-fca-applications-get-delayed",
+      "width": 1440,
+      "status": 200,
+      "before": [],
+      "expandedServices": [],
+      "expandedGuides": []
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/about",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/after-fca-approval-motor-dealers",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/ccr009-reporting-checklist-motor-dealers",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/ccr009-return-assistance-motor-dealers",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/ccr009-vs-ccr007",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/common-ccr009-reporting-mistakes",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/complaints-policy",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/consumer-duty-motor-dealers",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/contact",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/cookie-policy",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/credit-broking-permission-motor-dealers",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/do-motor-dealers-need-fca-authorisation",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/fca-application-documents-motor-dealers",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/fca-application-refused-motor-dealers",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/fca-authorisation-cost-car-dealers",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/fca-authorisation-motor-dealers",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/fca-compliance-motor-dealers-guide",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/fca-licence-car-dealers",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/forgot-password",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/guides",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/how-to-apply-fca-limited-permission-car-dealers",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/how-to-offer-car-finance-dealers",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/how-to-prepare-for-ccr009-return",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/independent-article-verification-missing",
+      "width": 390,
+      "status": 404,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/limited-permission-fca-authorisation-motor-dealers",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/login",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/motor-dealer-compliance",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/motor-finance-for-dealerships",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/pricing",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/privacy-policy",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/referral",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/register",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/services",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/terms",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/testimonials",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/van-commercial-vehicle-dealers-fca-permissions",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/verify-email-notice",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/website-compliance-motor-dealers",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/what-information-is-needed-for-ccr009",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/what-is-ccr007",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/what-is-ccr009",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/when-is-ccr009-due",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/who-needs-to-submit-ccr009",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    },
+    {
+      "path": "/why-fca-applications-get-delayed",
+      "width": 390,
+      "status": 200,
+      "before": [],
+      "mobileExpanded": "true",
+      "expandedGuides": []
+    }
+  ],
+  "hubLinks": [
+    [
+      "authorisation",
+      "/articles/dealer-fca-application-consultant-costs"
+    ],
+    [
+      "authorisation",
+      "/articles/fca-application-diy-or-paid-help"
+    ],
+    [
+      "authorisation",
+      "/articles/fca-authorisation-low-volume-dealer"
+    ],
+    [
+      "authorisation",
+      "/articles/scope-of-dealer-application-help"
+    ],
+    [
+      "authorisation",
+      "/articles/compare-payment-models-fca-setup"
+    ],
+    [
+      "authorisation",
+      "/articles/appointed-representative-or-direct-authorisation"
+    ],
+    [
+      "authorisation",
+      "/articles/fca-compliance-software-or-support"
+    ],
+    [
+      "authorisation",
+      "/articles/choosing-fca-application-advisers"
+    ],
+    [
+      "authorisation",
+      "/articles/introducer-or-full-appointed-representative"
+    ],
+    [
+      "authorisation",
+      "/articles/ending-an-appointed-representative-agreement"
+    ],
+    [
+      "authorisation",
+      "/articles/appointed-representative-during-fca-application"
+    ],
+    [
+      "authorisation",
+      "/articles/gap-insurance-appointment-and-credit-authorisation"
+    ],
+    [
+      "authorisation",
+      "/articles/credit-permission-after-insurance-authorisation"
+    ],
+    [
+      "authorisation",
+      "/articles/replace-smf29-at-a-dealership"
+    ],
+    [
+      "authorisation",
+      "/articles/incorporate-before-dealer-fca-application"
+    ],
+    [
+      "authorisation",
+      "/articles/sole-trader-to-company-fca-permission"
+    ],
+    [
+      "authorisation",
+      "/articles/dealer-partnership-change-fca-permission"
+    ],
+    [
+      "authorisation",
+      "/articles/buying-an-authorised-dealership"
+    ],
+    [
+      "authorisation",
+      "/articles/family-dealership-succession-and-permission"
+    ],
+    [
+      "authorisation",
+      "/articles/dealer-investors-and-fca-application"
+    ],
+    [
+      "authorisation",
+      "/articles/fca-authorisation-for-dealer-groups"
+    ],
+    [
+      "authorisation",
+      "/articles/separate-dealership-finance-and-insurance-company"
+    ],
+    [
+      "authorisation",
+      "/articles/dealer-application-previous-trading-name"
+    ],
+    [
+      "authorisation",
+      "/articles/reapplying-after-missed-returns"
+    ],
+    [
+      "authorisation",
+      "/articles/overseas-director-uk-dealer-fca-application"
+    ],
+    [
+      "authorisation",
+      "/articles/sale-or-return-dealer-credit-permission"
+    ],
+    [
+      "authorisation",
+      "/articles/vehicle-sourcing-credit-permission"
+    ],
+    [
+      "authorisation",
+      "/articles/broking-personal-loans-alongside-hp-pcp"
+    ],
+    [
+      "authorisation",
+      "/articles/part-exchange-settlement-permissions"
+    ],
+    [
+      "authorisation",
+      "/articles/finance-for-repairs-and-servicing"
+    ],
+    [
+      "authorisation",
+      "/articles/dealer-interest-free-instalments"
+    ],
+    [
+      "authorisation",
+      "/articles/dealer-lending-own-money"
+    ],
+    [
+      "authorisation",
+      "/articles/long-term-dealer-consumer-hire"
+    ],
+    [
+      "authorisation",
+      "/articles/dealer-credit-information-services"
+    ],
+    [
+      "authorisation",
+      "/articles/motorcycle-dealer-fca-authorisation-routes"
+    ],
+    [
+      "authorisation",
+      "/articles/caravan-motorhome-finance-authorisation"
+    ],
+    [
+      "authorisation",
+      "/articles/online-only-dealer-fca-application"
+    ],
+    [
+      "authorisation",
+      "/articles/dealer-variation-of-permission"
+    ],
+    [
+      "authorisation",
+      "/articles/incomplete-fca-dealer-application"
+    ],
+    [
+      "authorisation",
+      "/articles/dealer-fca-connect-access-and-submission"
+    ],
+    [
+      "authorisation",
+      "/articles/new-dealership-fca-application"
+    ],
+    [
+      "authorisation",
+      "/articles/dealer-fca-case-officer-interview"
+    ],
+    [
+      "authorisation",
+      "/articles/adequate-resources-small-dealer"
+    ],
+    [
+      "authorisation",
+      "/articles/dealer-director-adverse-financial-history"
+    ],
+    [
+      "authorisation",
+      "/articles/criminal-record-checks-dealer-application"
+    ],
+    [
+      "authorisation",
+      "/articles/previous-lender-panel-removal"
+    ],
+    [
+      "authorisation",
+      "/articles/disclosing-dealer-finance-complaints"
+    ],
+    [
+      "authorisation",
+      "/articles/previously-arranged-finance-without-permission"
+    ],
+    [
+      "authorisation",
+      "/articles/advertising-finance-before-fca-authorisation"
+    ],
+    [
+      "authorisation",
+      "/articles/dealer-fca-register-entry-check"
+    ],
+    [
+      "authorisation",
+      "/articles/cancel-or-retain-unused-fca-permission"
+    ],
+    [
+      "authorisation",
+      "/articles/reviewing-dealer-compliance-documents"
+    ],
+    [
+      "authorisation",
+      "/articles/report-new-dealer-site-or-trading-name"
+    ],
+    [
+      "finance",
+      "/articles/dealer-lender-compliance-responsibilities"
+    ],
+    [
+      "finance",
+      "/articles/finance-broker-panel-or-direct-lenders"
+    ],
+    [
+      "finance",
+      "/articles/selecting-a-dealer-finance-broker"
+    ],
+    [
+      "finance",
+      "/articles/finance-and-compliance-one-provider-or-two"
+    ],
+    [
+      "finance",
+      "/articles/dealer-or-broker-finance-conversations"
+    ],
+    [
+      "finance",
+      "/articles/first-dealer-finance-transaction-after-authorisation"
+    ],
+    [
+      "finance",
+      "/articles/documents-to-join-a-lender-panel"
+    ],
+    [
+      "finance",
+      "/articles/lender-declined-dealer-onboarding"
+    ],
+    [
+      "finance",
+      "/articles/low-volume-dealer-lender-eligibility"
+    ],
+    [
+      "finance",
+      "/articles/dealer-specialist-finance-poor-credit"
+    ],
+    [
+      "finance",
+      "/articles/dealer-finance-limited-uk-credit-history"
+    ],
+    [
+      "finance",
+      "/articles/offering-halal-car-finance"
+    ],
+    [
+      "finance",
+      "/articles/negative-equity-part-exchange-finance"
+    ],
+    [
+      "finance",
+      "/articles/adding-personal-contract-hire"
+    ],
+    [
+      "finance",
+      "/articles/motorcycle-manufacturer-or-independent-panel"
+    ],
+    [
+      "finance",
+      "/articles/dealer-funded-or-lender-funded-quoting"
+    ],
+    [
+      "finance",
+      "/articles/monthly-finance-prices-on-autotrader"
+    ],
+    [
+      "finance",
+      "/articles/remote-dealer-finance-applications"
+    ],
+    [
+      "finance",
+      "/articles/dealer-finance-payout-timing"
+    ],
+    [
+      "finance",
+      "/articles/dealer-broker-and-lender-agreement-checklist"
+    ],
+    [
+      "finance",
+      "/articles/dealer-first-refusal-lender-clause"
+    ],
+    [
+      "finance",
+      "/articles/franchise-finance-tied-arrangements"
+    ],
+    [
+      "finance",
+      "/articles/flat-or-percentage-dealer-commission"
+    ],
+    [
+      "finance",
+      "/articles/dealer-commission-paid-through-a-broker"
+    ],
+    [
+      "finance",
+      "/articles/dealer-lender-commission-disclosure"
+    ],
+    [
+      "finance",
+      "/articles/lender-volume-bonuses-and-commission"
+    ],
+    [
+      "finance",
+      "/articles/charging-a-customer-credit-broking-fee"
+    ],
+    [
+      "finance",
+      "/articles/dealer-commission-fair-value"
+    ],
+    [
+      "finance",
+      "/articles/switch-finance-broker-live-deals"
+    ],
+    [
+      "finance",
+      "/articles/dealer-records-motor-finance-redress"
+    ],
+    [
+      "finance",
+      "/articles/dealer-indemnities-and-finance-redress"
+    ],
+    [
+      "finance",
+      "/articles/backup-dealer-lender-panel"
+    ],
+    [
+      "finance",
+      "/articles/dealer-lender-compliance-audit"
+    ],
+    [
+      "reporting",
+      "/articles/ccr009-accountant-specialist-or-in-house"
+    ],
+    [
+      "reporting",
+      "/articles/cost-of-ccr009-return-help"
+    ],
+    [
+      "reporting",
+      "/articles/ccr009-monthly-or-year-end-records"
+    ],
+    [
+      "reporting",
+      "/articles/dealer-reporting-provider-handover"
+    ],
+    [
+      "reporting",
+      "/articles/rebuild-missing-ccr009-records"
+    ],
+    [
+      "reporting",
+      "/articles/overdue-ccr009-and-ccr007"
+    ],
+    [
+      "reporting",
+      "/articles/fca-unsubmitted-return-notice"
+    ],
+    [
+      "reporting",
+      "/articles/regdata-access-after-principal-user-leaves"
+    ],
+    [
+      "reporting",
+      "/articles/dealer-firm-details-attestation"
+    ],
+    [
+      "reporting",
+      "/articles/unpaid-dealer-fca-fee-invoice"
+    ],
+    [
+      "reporting",
+      "/articles/correcting-a-submitted-ccr009"
+    ],
+    [
+      "reporting",
+      "/articles/responding-to-ccr009-queries"
+    ],
+    [
+      "reporting",
+      "/articles/ccr009-no-finance-deals"
+    ],
+    [
+      "reporting",
+      "/articles/ccr009-appointed-representative-or-principal"
+    ],
+    [
+      "reporting",
+      "/articles/ccr009-for-dealer-groups"
+    ],
+    [
+      "reporting",
+      "/articles/ccr009-revenue-threshold-and-frequency"
+    ],
+    [
+      "reporting",
+      "/articles/first-ccr009-part-year-annualisation"
+    ],
+    [
+      "reporting",
+      "/articles/first-ccr009-after-appointed-representative"
+    ],
+    [
+      "reporting",
+      "/articles/ccr009-after-dealer-ownership-change"
+    ],
+    [
+      "reporting",
+      "/articles/final-returns-when-cancelling-permission"
+    ],
+    [
+      "reporting",
+      "/articles/ccr009-business-van-finance"
+    ],
+    [
+      "reporting",
+      "/articles/ccr009-introductions-declines-multiple-lenders"
+    ],
+    [
+      "reporting",
+      "/articles/ccr009-commission-clawbacks-revenue"
+    ],
+    [
+      "reporting",
+      "/articles/ccr009-through-a-finance-broker"
+    ],
+    [
+      "reporting",
+      "/articles/ccr009-paid-leads-introducer-costs"
+    ],
+    [
+      "reporting",
+      "/articles/ccr009-dealer-staff-incentives"
+    ],
+    [
+      "reporting",
+      "/articles/ccr009-part-exchange-debt-adjusting"
+    ],
+    [
+      "reporting",
+      "/articles/ccr009-product-classification"
+    ],
+    [
+      "reporting",
+      "/articles/ccr009-permitted-default-values"
+    ],
+    [
+      "reporting",
+      "/articles/ccr009-cross-checks-with-lender-data"
+    ],
+    [
+      "reporting",
+      "/articles/reconciling-ccr009-with-statutory-accounts"
+    ],
+    [
+      "reporting",
+      "/articles/ccr009-splitting-dealership-revenue"
+    ],
+    [
+      "reporting",
+      "/articles/which-return-for-dealer-finance-complaints"
+    ]
+  ],
+  "wrongCategory": [],
+  "missingHubLinks": [],
+  "duplicateHubLinks": [],
+  "base": "http://127.0.0.1:4187",
+  "captured": "2026-11-25T21:04:35.055380+00:00",
+  "sitemapCount": 160,
+  "articleRegistry": {
+    "/articles/adding-personal-contract-hire": "finance",
+    "/articles/adequate-resources-small-dealer": "authorisation",
+    "/articles/advertising-finance-before-fca-authorisation": "authorisation",
+    "/articles/appointed-representative-during-fca-application": "authorisation",
+    "/articles/appointed-representative-or-direct-authorisation": "authorisation",
+    "/articles/backup-dealer-lender-panel": "finance",
+    "/articles/broking-personal-loans-alongside-hp-pcp": "authorisation",
+    "/articles/buying-an-authorised-dealership": "authorisation",
+    "/articles/cancel-or-retain-unused-fca-permission": "authorisation",
+    "/articles/caravan-motorhome-finance-authorisation": "authorisation",
+    "/articles/ccr009-accountant-specialist-or-in-house": "reporting",
+    "/articles/ccr009-after-dealer-ownership-change": "reporting",
+    "/articles/ccr009-appointed-representative-or-principal": "reporting",
+    "/articles/ccr009-business-van-finance": "reporting",
+    "/articles/ccr009-commission-clawbacks-revenue": "reporting",
+    "/articles/ccr009-cross-checks-with-lender-data": "reporting",
+    "/articles/ccr009-dealer-staff-incentives": "reporting",
+    "/articles/ccr009-for-dealer-groups": "reporting",
+    "/articles/ccr009-introductions-declines-multiple-lenders": "reporting",
+    "/articles/ccr009-monthly-or-year-end-records": "reporting",
+    "/articles/ccr009-no-finance-deals": "reporting",
+    "/articles/ccr009-paid-leads-introducer-costs": "reporting",
+    "/articles/ccr009-part-exchange-debt-adjusting": "reporting",
+    "/articles/ccr009-permitted-default-values": "reporting",
+    "/articles/ccr009-product-classification": "reporting",
+    "/articles/ccr009-revenue-threshold-and-frequency": "reporting",
+    "/articles/ccr009-splitting-dealership-revenue": "reporting",
+    "/articles/ccr009-through-a-finance-broker": "reporting",
+    "/articles/charging-a-customer-credit-broking-fee": "finance",
+    "/articles/choosing-fca-application-advisers": "authorisation",
+    "/articles/compare-payment-models-fca-setup": "authorisation",
+    "/articles/correcting-a-submitted-ccr009": "reporting",
+    "/articles/cost-of-ccr009-return-help": "reporting",
+    "/articles/credit-permission-after-insurance-authorisation": "authorisation",
+    "/articles/criminal-record-checks-dealer-application": "authorisation",
+    "/articles/dealer-application-previous-trading-name": "authorisation",
+    "/articles/dealer-broker-and-lender-agreement-checklist": "finance",
+    "/articles/dealer-commission-fair-value": "finance",
+    "/articles/dealer-commission-paid-through-a-broker": "finance",
+    "/articles/dealer-credit-information-services": "authorisation",
+    "/articles/dealer-director-adverse-financial-history": "authorisation",
+    "/articles/dealer-fca-application-consultant-costs": "authorisation",
+    "/articles/dealer-fca-case-officer-interview": "authorisation",
+    "/articles/dealer-fca-connect-access-and-submission": "authorisation",
+    "/articles/dealer-fca-register-entry-check": "authorisation",
+    "/articles/dealer-finance-limited-uk-credit-history": "finance",
+    "/articles/dealer-finance-payout-timing": "finance",
+    "/articles/dealer-firm-details-attestation": "reporting",
+    "/articles/dealer-first-refusal-lender-clause": "finance",
+    "/articles/dealer-funded-or-lender-funded-quoting": "finance",
+    "/articles/dealer-indemnities-and-finance-redress": "finance",
+    "/articles/dealer-interest-free-instalments": "authorisation",
+    "/articles/dealer-investors-and-fca-application": "authorisation",
+    "/articles/dealer-lender-commission-disclosure": "finance",
+    "/articles/dealer-lender-compliance-audit": "finance",
+    "/articles/dealer-lender-compliance-responsibilities": "finance",
+    "/articles/dealer-lending-own-money": "authorisation",
+    "/articles/dealer-or-broker-finance-conversations": "finance",
+    "/articles/dealer-partnership-change-fca-permission": "authorisation",
+    "/articles/dealer-records-motor-finance-redress": "finance",
+    "/articles/dealer-reporting-provider-handover": "reporting",
+    "/articles/dealer-specialist-finance-poor-credit": "finance",
+    "/articles/dealer-variation-of-permission": "authorisation",
+    "/articles/disclosing-dealer-finance-complaints": "authorisation",
+    "/articles/documents-to-join-a-lender-panel": "finance",
+    "/articles/ending-an-appointed-representative-agreement": "authorisation",
+    "/articles/family-dealership-succession-and-permission": "authorisation",
+    "/articles/fca-application-diy-or-paid-help": "authorisation",
+    "/articles/fca-authorisation-for-dealer-groups": "authorisation",
+    "/articles/fca-authorisation-low-volume-dealer": "authorisation",
+    "/articles/fca-compliance-software-or-support": "authorisation",
+    "/articles/fca-unsubmitted-return-notice": "reporting",
+    "/articles/final-returns-when-cancelling-permission": "reporting",
+    "/articles/finance-and-compliance-one-provider-or-two": "finance",
+    "/articles/finance-broker-panel-or-direct-lenders": "finance",
+    "/articles/finance-for-repairs-and-servicing": "authorisation",
+    "/articles/first-ccr009-after-appointed-representative": "reporting",
+    "/articles/first-ccr009-part-year-annualisation": "reporting",
+    "/articles/first-dealer-finance-transaction-after-authorisation": "finance",
+    "/articles/flat-or-percentage-dealer-commission": "finance",
+    "/articles/franchise-finance-tied-arrangements": "finance",
+    "/articles/gap-insurance-appointment-and-credit-authorisation": "authorisation",
+    "/articles/incomplete-fca-dealer-application": "authorisation",
+    "/articles/incorporate-before-dealer-fca-application": "authorisation",
+    "/articles/introducer-or-full-appointed-representative": "authorisation",
+    "/articles/lender-declined-dealer-onboarding": "finance",
+    "/articles/lender-volume-bonuses-and-commission": "finance",
+    "/articles/long-term-dealer-consumer-hire": "authorisation",
+    "/articles/low-volume-dealer-lender-eligibility": "finance",
+    "/articles/monthly-finance-prices-on-autotrader": "finance",
+    "/articles/motorcycle-dealer-fca-authorisation-routes": "authorisation",
+    "/articles/motorcycle-manufacturer-or-independent-panel": "finance",
+    "/articles/negative-equity-part-exchange-finance": "finance",
+    "/articles/new-dealership-fca-application": "authorisation",
+    "/articles/offering-halal-car-finance": "finance",
+    "/articles/online-only-dealer-fca-application": "authorisation",
+    "/articles/overdue-ccr009-and-ccr007": "reporting",
+    "/articles/overseas-director-uk-dealer-fca-application": "authorisation",
+    "/articles/part-exchange-settlement-permissions": "authorisation",
+    "/articles/previous-lender-panel-removal": "authorisation",
+    "/articles/previously-arranged-finance-without-permission": "authorisation",
+    "/articles/reapplying-after-missed-returns": "authorisation",
+    "/articles/rebuild-missing-ccr009-records": "reporting",
+    "/articles/reconciling-ccr009-with-statutory-accounts": "reporting",
+    "/articles/regdata-access-after-principal-user-leaves": "reporting",
+    "/articles/remote-dealer-finance-applications": "finance",
+    "/articles/replace-smf29-at-a-dealership": "authorisation",
+    "/articles/report-new-dealer-site-or-trading-name": "authorisation",
+    "/articles/responding-to-ccr009-queries": "reporting",
+    "/articles/reviewing-dealer-compliance-documents": "authorisation",
+    "/articles/sale-or-return-dealer-credit-permission": "authorisation",
+    "/articles/scope-of-dealer-application-help": "authorisation",
+    "/articles/selecting-a-dealer-finance-broker": "finance",
+    "/articles/separate-dealership-finance-and-insurance-company": "authorisation",
+    "/articles/sole-trader-to-company-fca-permission": "authorisation",
+    "/articles/switch-finance-broker-live-deals": "finance",
+    "/articles/unpaid-dealer-fca-fee-invoice": "reporting",
+    "/articles/vehicle-sourcing-credit-permission": "authorisation",
+    "/articles/which-return-for-dealer-finance-complaints": "reporting"
+  },
+  "sitemapDiscrepancies": {
+    "missing": [],
+    "unexpected": [],
+    "duplicates": []
+  },
+  "outsideErrorsOrVisibleLinks": [],
+  "unpublished": {
+    "/articles/benchmark-dealer-finance-penetration": [
+      404,
+      "noindex, follow"
+    ]
+  }
+}

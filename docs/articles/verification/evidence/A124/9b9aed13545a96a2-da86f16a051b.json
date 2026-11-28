@@ -1,0 +1,397 @@
+{
+  "stableID": "A124",
+  "captured": "2026-11-25T20:56:07.336695+00:00",
+  "route": "/articles/ccr009-through-a-finance-broker",
+  "sourceSha256": "9b9aed13545a96a2a9c5fe28d6f18cb02bcb9903e36bac584dcc1979be52f614",
+  "renderedSha256": "da86f16a051b1449f1340385de209599c7c7273cb2eac6d93e1d3956918eda65",
+  "visibleText": "H1 Introduced through a finance broker instead of direct to lenders: how your CCR009 answers change\n\nP If you introduce the customer to another finance broker, identify that broker as the dealership’s actual recipient in the relevant CCR009 relationship questions. Keep the eventual lender and the party paying commission separately. You should not report every lender on the broker’s panel as a direct dealership relationship.\n\nH2 Who received the dealership’s introduction?\n\nP Take one completed case and one declined case. Look at the actual route out of the dealership. Did your salesperson submit to a lender in the dealer’s own account, or give the enquiry to another regulated broker that then searched a panel? Record the legal name, capacity and reference for the recipient. A lender logo shown in a quotation is evidence of a possible product provider, not an answer about which party the dealer introduced to.\n\nP The CCR009 credit broking workbook starts at 101A by distinguishing introductions to a prospective lender, a prospective owner under consumer hire, and another person carrying on qualifying credit broking. In 125A the firm selects the categories it engages with: lenders, brokers or owners, and whether they are within its corporate group. “Within group” concerns corporate structure. A commercial partner calling its panel a “group” does not make the lender a group company.\n\nP Use the FCA’s credit broking flow diagram to follow the branches for the reporting firm. Where both models operate, record each genuinely applicable relationship. A dealer that introduces van buyers directly to one lender and used-car finance customers to an independent broker has two real routes to explain. The distinction between a broker panel and direct lender agreements is a useful starting point before the reporting preparer requests exports.\n\nH2 What changes in the partner-specific tables?\n\nP The workbook distinguishes top lenders (128–132), top brokers (138–142) and top hire owners (148–152) for the relevant direct activity tables. The broker table defines brokers as firms to which your firm introduces. Check the actual form and guidance for how to identify the relevant partners and required fields. Related tables exist for business through appointed representatives where applicable.\n\nP Keep each relevant partner’s legal name, firm reference number where applicable, unique customer count for the field, commission earned and amounts paid. The Financial Services Register can help confirm identity. Be careful where a broker uses a brand name but pays through another group company. Check the contract, proposal confirmation and remittance against one another. If a group finance department makes the transfer on behalf of the broker, describe that relationship instead of silently treating the bank payer as the recipient of every introduction.\n\nP Suppose a dealer sends Priya’s details to Broker B and B sends proposals to Lenders X and Y. The customer eventually signs with Y. The dealer’s evidence supports an introduction to B. It does not establish that the dealer made two direct introductions to X and Y. Record Y as the ultimate lender for the agreement where relevant and retain B as the actual recipient. Compare the CCR009 introduction-counting guide if repeated submissions appear in the partner file.\n\nH2 What if the broker pays us?\n\nP Identify who owes the dealer the commission under the signed terms. Start with the partner remittance, then reconcile to the bank. Fields 126AA–FA ask about total broking revenue and subsequent columns distinguish commission, customer fees, other revenue and amounts paid. In the broker-specific table, 138D–142D asks about commission earned from the broker. See the original FCA workbook definitions. A settlement from B relating to a contract with Y is one payment; the underlying lender name is not permission to count the same income twice.\n\nP If B deducts a reversal or a dealer charge before payout, preserve the separate lines. The CCR009 commission and clawback guide explains why an amount received on the bank should not automatically be entered in both earned and paid fields. Ask the partner for the original agreement reference, dates, gross amount, adjustment reason and the legal payer. Use the missing statements guide when a broker has ceased trading or access has ended.\n\nH2 A practical cross-check for a mixed panel\n\nP Make one matrix per legal entity and reporting period. Choose a sample with a successful direct proposal, a failed broker proposal and a funded broker case. Keep each party in the correct column. Check for portal software that displays several lenders behind a single broker submission, and for intermediaries operating more than one contractual route.\n\nCAPTION WORKING RELATIONSHIP MATRIX FOR THE RETURN\n\nTH Column\n\nTH What belongs here\n\nTH Legal introducer\n\nTD The reporting entity or its appointed representative where separately required.\n\nTH Recipient and capacity\n\nTD The actual broker, prospective lender or prospective owner to whom the dealer made the introduction.\n\nTH Outcome and ultimate funder\n\nTD The end result where known; this may be a different company from the dealer’s recipient.\n\nTH Payer and remuneration\n\nTD Who paid the dealer, on whose behalf, and what the relevant statement line represents.\n\nTH Reporting reference\n\nTD The applicable field, person or event reference, period and source that supports the entry.\n\nH2 What should we request from the broker?\n\nP Ask for the dealer-level proposal history and remuneration statement, including closed and declined events and adjustments. Confirm what each report omits. A report prepared for the panel’s funding team may show lender outcomes but omit proposals the broker rejected before approaching any lender. The CCR009 records checklist covers the underlying exports and the dealer agreement guide helps identify who must supply them under the actual arrangement.\n\nP Retain the reconciliation and unresolved questions with the draft. 009’s CCR009 assistance can help organise and reconcile this evidence. The firm still needs to understand which partner it introduced to, which route the customer followed and why the figures match the relevant questions.\n\nH2 Frequently asked questions\n\nH3 Do we list every lender our broker could use?\n\nP No. Identify the counterparties relevant to the reporting field and your actual activity. A list of potential panel lenders does not establish a dealership introduction to each one.\n\nH3 Does broker-paid commission still count as broking income?\n\nP Yes, where it is remuneration for the dealership’s credit broking. Identify the broker and match its statement to the appropriate income fields.\n\nH3 Can the same dealership report direct lender and broker relationships?\n\nP Yes, if it genuinely engages with both. Keep separate evidence for each route and follow the relevant branches of the return.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 160,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Introduced through a finance broker instead of direct to lenders: how your CCR009 answers change"
+    ],
+    "opening": "If you introduce the customer to another finance broker, identify that broker as the dealership’s actual recipient in the relevant CCR009 relationship questions. Keep the eventual lender and the party paying commission separately. You should not report every lender on the broker’s panel as a direct dealership relationship.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Reporting finance broker introductions on CCR009",
+    "description": "Map dealers, brokers, lenders and payers to the relevant CCR009 fields. Work through an indirect broker-panel case and a direct lender agreement.",
+    "canonical": [
+      "https://009compliance.com/articles/ccr009-through-a-finance-broker"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+        "anchor": "CCR009 credit broking workbook",
+        "context": "recipient",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/ccr009-credit-broking-data-flow-diagram.pdf",
+        "anchor": "FCA’s credit broking flow diagram",
+        "context": "recipient",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/finance-broker-panel-or-direct-lenders",
+        "anchor": "broker panel and direct lender agreements",
+        "context": "recipient",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://register.fca.org.uk/",
+        "anchor": "Financial Services Register",
+        "context": "top-partners",
+        "host": "register.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+        "anchor": "CCR009 introduction-counting guide",
+        "context": "top-partners",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-commission-paid-through-a-broker",
+        "anchor": "Identify who owes the dealer the commission",
+        "context": "money",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+        "anchor": "FCA workbook definitions",
+        "context": "money",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+        "anchor": "CCR009 commission and clawback guide",
+        "context": "money",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+        "anchor": "missing statements guide",
+        "context": "money",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "CCR009 records checklist",
+        "context": "action",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+        "anchor": "dealer agreement guide",
+        "context": "action",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+        "anchor": "009’s CCR009 assistance",
+        "context": "action",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/articles/finance-broker-panel-or-direct-lenders",
+        "anchor": "Compare direct agreements with a broker panel",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+        "anchor": "Count introductions and people correctly",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+        "anchor": "Recover missing partner reports",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Do we list every lender our broker could use?",
+        "No. Identify the counterparties relevant to the reporting field and your actual activity. A list of potential panel lenders does not establish a dealership introduction to each one."
+      ],
+      [
+        "Does broker-paid commission still count as broking income?",
+        "Yes, where it is remuneration for the dealership’s credit broking. Identify the broker and match its statement to the appropriate income fields."
+      ],
+      [
+        "Can the same dealership report direct lender and broker relationships?",
+        "Yes, if it genuinely engages with both. Keep separate evidence for each route and follow the relevant branches of the return."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 2
+        },
+        "total": 2,
+        "per1000": 1.91
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 7
+        },
+        "total": 7,
+        "per1000": 6.67
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 2,
+          "finance brokers": 0
+        },
+        "total": 2,
+        "per1000": 1.91
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Introduced through a finance broker instead of direct to lenders: how your CCR009 answers change": 1
+        },
+        "total": 1,
+        "per1000": 0.95
+      },
+      "finance brokers": {
+        "matches": {
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender": {
+        "matches": {
+          "lender": 15
+        },
+        "total": 15,
+        "per1000": 14.3
+      },
+      "lenders": {
+        "matches": {
+          "lenders": 6
+        },
+        "total": 6,
+        "per1000": 5.72
+      },
+      "commission": {
+        "matches": {
+          "commission": 7
+        },
+        "total": 7,
+        "per1000": 6.67
+      }
+    },
+    "metrics": {
+      "words": 1049,
+      "bodyLinks": 12,
+      "uniqueDestinations": 11,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 7,
+      "external": 4,
+      "relatedGuidesArticles": 7,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 3,
+        "009compliance.com": 8,
+        "register.fca.org.uk": 1
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "finance broker",
+      "primary": 2,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Introduced through a finance broker instead of direct to lenders: how your CCR009 answers change",
+    "breadcrumbGroup": "/articles#reporting"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 6,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-commission-paid-through-a-broker",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-commission-paid-through-a-broker",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/finance-broker-panel-or-direct-lenders",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/finance-broker-panel-or-direct-lenders",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://register.fca.org.uk/",
+      "status": 200,
+      "finalURL": "https://register.fca.org.uk/s/",
+      "redirects": [
+        301
+      ],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/consumer-credit-information/ccr009-credit-broking-data-flow-diagram.pdf",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/consumer-credit-information/ccr009-credit-broking-data-flow-diagram.pdf",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

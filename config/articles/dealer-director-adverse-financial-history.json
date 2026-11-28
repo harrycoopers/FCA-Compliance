@@ -1,0 +1,104 @@
+{
+  "group": "authorisation",
+  "title": "Director with a CCJ, insolvency or past regulatory problem: will it affect our FCA application?",
+  "metaTitle": "A director’s CCJ, insolvency or regulatory history",
+  "description": "Assess a director’s adverse history for the relevant FCA role and prepare evidence of the event, its outcome, current position and controls.",
+  "opening": "A county court judgment, insolvency or past regulatory problem can affect an FCA application, but its existence alone does not decide the outcome. Identify the person’s role and the exact event, then disclose what the relevant application asks for and explain its seriousness, circumstances, outcome and current significance.",
+  "sections": [
+    {
+      "id": "person",
+      "title": "Who is the director in this application?",
+      "paragraphs": [
+        "Separate the dealership applying for authorisation from the individual connected with it. The same person might be a director, a shareholder or controller and a proposed senior manager. Each role can involve different forms, checks and decisions. A judgment against a company is different from a judgment against the individual. Where a personal guarantee also led to a personal judgment, label both events with the correct names and dates.",
+        "The [FCA’s fit and proper assessment criteria](https://handbook.fca.org.uk/handbook/fit2) cover honesty, integrity and reputation, competence and capability, and financial soundness for relevant individuals. The [FCA guidance on preparing a senior manager application](https://www.fca.org.uk/firms/senior-management-functions/prepare-apply) explains the relevance of a candidate’s financial standing and diligence. A personal CCJ is a civil judgment. Do not classify it as a criminal conviction; the fact it does not appear on a criminal records certificate does not answer a separate financial standing question. The [criminal records check guide](/articles/criminal-record-checks-dealer-application) separates the controller and senior manager requirements from this financial assessment.",
+        "Look beyond the word director on Companies House. Is the person the proposed SMF29, a controller able to influence the applicant, or a director of a different business supplying stock? Read the [controller guidance](https://www.fca.org.uk/firms/change-control) and [SMF29 responsibilities guide](/articles/replace-smf29-at-a-dealership). Set out which facts relate to each role. The FCA’s [application requirements](https://www.fca.org.uk/firms/authorisation/apply) separately require accurate and open information about the applicant. For a shareholder or investor, [check which ownership or influence evidence the applicant needs](/articles/dealer-investors-and-fca-application), even if the person has no job title at the dealership."
+      ]
+    },
+    {
+      "id": "facts",
+      "title": "Build a factual account of the event",
+      "paragraphs": [
+        "Obtain the original judgment, insolvency record or regulatory notice and any later evidence showing payment, discharge, variation, setting aside, appeal or continuing restrictions. Check exact dates, who owed what, whether the matter was disputed and its current legal status. A judgment marked satisfied is not the same as a judgment set aside. An unresolved complaint is not the same as an upheld finding. Use the actual wording of the source documents.",
+        "For example, a proposed director discovers an old CCJ on a credit report. They believe it arose from a disputed premises invoice at a previous company. Verify whether the court named the individual or the previous company and whether there was a personal guarantee. If the amount was paid later, retain proof and the recorded outcome. If the director disputes it, say whether a court application or correspondence actually exists. Do not present an intention to challenge it as a successful challenge.",
+        "For an insolvency, distinguish personal bankruptcy from the liquidation of a company where the person was a director. Explain their involvement and any restrictions, findings or continuing obligations. If an old company’s trading name will be used, check the [separate prohibited names issue](/articles/dealer-application-previous-trading-name). Obtain legal advice if insolvency or disqualification restricts the person’s ability to act in the proposed role."
+      ]
+    },
+    {
+      "id": "assessment",
+      "title": "Explain relevance to the role and what has changed",
+      "paragraphs": [
+        "Ask the person assessing fitness at the dealership to consider the event’s nature, age, seriousness, pattern and connection with the new responsibilities. The [FCA Handbook FIT criteria](https://handbook.fca.org.uk/handbook/fit2) prompt an assessment of relevant safeguards and evidence. Financial soundness does not reduce to having substantial personal wealth. A history of repeated unpaid judgments, concerns about honesty or outstanding obligations merits a different explanation from one independently evidenced historical event.",
+        "A director responsible for customer finances should understand why an undisclosed debt or earlier regulatory sanction might affect confidence in their judgement. What have they done since? Who monitors payments now? Is there evidence the new control operates, such as reconciliations and an escalation record? If the problem concerned a former motor dealer’s missing returns, work through the [reapplication and remediation example](/articles/reapplying-after-missed-returns). The FCA will want the individual and the firm to explain relevant facts, rather than relying on a generic character reference.",
+        "Show how [the applicant’s resources](/articles/adequate-resources-small-dealer) are available independently of personal assets that are restricted or pledged elsewhere. If the individual is providing funding to the dealer, reconcile the source and terms with the financial forecast. Keep sensitive personal records in a restricted file and include only what the relevant form or case officer requires. Check how the business would operate if that funding were unavailable separately from the director’s personal disclosure."
+      ],
+      "table": {
+        "caption": "A disclosure note that can be checked",
+        "columns": [
+          "Record",
+          "Fact to establish"
+        ],
+        "rows": [
+          [
+            "Identity and role",
+            "Individual or company, [proposed responsibilities and connections](/articles/criminal-record-checks-dealer-application#roles)."
+          ],
+          [
+            "Original event",
+            "Court, regulator or insolvency record and the effective date."
+          ],
+          [
+            "Current position",
+            "Satisfied, discharged, outstanding, under appeal or another evidenced outcome."
+          ],
+          [
+            "Relevance and response",
+            "Effect on the role, actions taken and evidence of current controls."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "submission",
+      "title": "Prepare the applicant and candidate to answer follow-up questions",
+      "paragraphs": [
+        "Read the current Connect form and individual declaration. Answer the actual question, including its scope and period. If wording or legal disclosure restrictions are uncertain, [obtain specialist advice before submitting](/articles/choosing-fca-application-advisers#alternatives). For protected conviction or caution questions, use the applicable jurisdiction and rules. Do not solve uncertainty by leaving a required question unanswered or submitting unrelated sensitive material.",
+        "Give the applicant and individual time to check their [respective accounts for consistency](/fca-application-documents-motor-dealers#guide-section-4). A company chronology and personal declaration should match on dates without treating them as the same legal person. If material facts change during assessment, contact the [case officer](/articles/dealer-fca-case-officer-interview) through the application channel and record the update. Keep an index in the [application evidence tracker](/downloads/fca-application-document-tracker.xlsx).",
+        "If the FCA raises concerns, [respond to the substance and any stated deadline](/why-fca-applications-get-delayed#guide-section-3). The [possible refusal guide](/fca-application-refused-motor-dealers) explains later stages and the need for specialist help with formal notices. [009’s application assistance](/fca-authorisation-motor-dealers) can organise the factual paperwork. The FCA decides the application and any individual approval; nobody can clear an adverse history by selling a particular application package."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does a paid CCJ automatically rule out FCA approval?",
+      "answer": "No. The FCA assesses the relevant facts and role. Evidence the original judgment, its resolution and what the firm has considered."
+    },
+    {
+      "question": "Is an old company’s insolvency the same as the director’s bankruptcy?",
+      "answer": "No. Identify the legal person and explain the director’s involvement, any findings or restrictions and the implications for the application."
+    },
+    {
+      "question": "Can we leave out an event because the person disputes it?",
+      "answer": "Answer the question accurately and explain the dispute and its present status. A challenge or disagreement can be evidenced without claiming the event never happened."
+    },
+    {
+      "question": "Who should assess a difficult disclosure?",
+      "answer": "The firm must assess the candidate for the relevant role, with suitable legal or regulatory advice where the question or underlying restrictions need interpretation."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/adequate-resources-small-dealer",
+      "label": "Evidence the applicant’s financial resources"
+    },
+    {
+      "href": "/articles/reapplying-after-missed-returns",
+      "label": "Explain an earlier regulatory failure"
+    },
+    {
+      "href": "/articles/dealer-fca-case-officer-interview",
+      "label": "Prepare for follow-up questions"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

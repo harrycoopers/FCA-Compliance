@@ -1,0 +1,393 @@
+{
+  "stableID": "A132",
+  "captured": "2026-11-25T18:50:54.314751+00:00",
+  "route": "/articles/ccr009-splitting-dealership-revenue",
+  "sourceSha256": "810d743c2c2c88e2b3b87c709ec4c1a021b15b5d7da7173683239da1142632e6",
+  "renderedSha256": "565456fed93a4e4abb58bf9282ca6fa68b75671c849d85eb38622654e376ae3d",
+  "visibleText": "H1 Vehicle sales, finance commission and add-ons: splitting dealership revenue for CCR009\n\nP For CCR009’s credit broking revenue, include the income earned from the regulated credit broking activity. Keep the vehicle sale and separately classified add-ons outside that figure unless the amount genuinely represents broking remuneration. Report relevant add-on types in their own questions, which distinguish goods or services included in finance from those sold separately.\n\nH2 What was the dealership paid for?\n\nP One customer sale can generate cash from a lender, an invoice for a car, a separate customer fee, commission from a broker and payment for a service product. The starting question for revenue is what the money represents. The identity of the person sending it to the bank is useful evidence, but a lender paying the invoice price of a car does not turn the price of the car into income from introducing the customer.\n\nP The General tab of the FCA’s CCR009 workbook sets out fields 402A–C for the reporting firm's own revenue from credit broking, debt adjusting or counselling, and credit information services. Its example distinguishes the price received for the product from the commission received for broking. For appointed representative activity the form provides separate lines where applicable. Use the official CCR009 field instructions for the actual legal person and activity.\n\nP For the Credit Broking relationship table, fields 126AA–FA ask about total broking revenue and the following fields distinguish commission, customer fees and other income. Separate outgoing merchant fees or commission from income. The commission and clawback guide works through a net remittance. The broker introduction guide helps identify which partner actually paid the dealer. Do not use a nominal account named “finance income” without examining what staff have posted to it.\n\nH2 A vehicle invoice with a warranty and a separate commission\n\nP Consider a fictional sale. The vehicle price is £14,000; the customer separately buys a service product for £300; the finance broker pays the dealer £180 for the introduction. Under those stated facts, the £180 is broking remuneration. Neither the £14,000 vehicle price nor the £300 service price becomes credit broking revenue because the customer arranged finance. Verify the nature of the product, who supplied it and whether its price was included in the finance agreement.\n\nP Now suppose the customer also pays a separately identified fee to the dealer specifically for arranging credit. That creates a distinct amount to assess under the applicable broking income and customer fee questions. A charge for vehicle delivery is a different transaction. The label “admin fee” on an invoice is insufficient to distinguish the two. Check the actual service and agreement, the amount disclosed to the customer and the record in the sales ledger. Seek proper advice on charging and disclosure if the contractual position is unclear.\n\nP If the broker pays £180 but later recovers £50 on an earlier deal, the bank could show £130. The remittance still needs a £180 line for the current deal and a separate £50 adjustment linked to the earlier agreement. Determine the appropriate treatment for the relevant period and field. Reconcile the gross bank settlement, gross vehicle proceeds, add-on and commission with the accounts-to-CCR009 bridge before recording a total.\n\nH2 Which add-on questions are separate from revenue?\n\nP Credit Broking fields 123A and 124A address extras or add-ons supporting the main goods or service. The former concerns extras not included as part of the credit or hire agreement, and the latter concerns extras included as part of the agreement. The options distinguish a regulated insurance product covering goods or parts, a non-regulated warranty or service product supplied by the firm, and one supplied by a third party, as well as the applicable “none” response. Check the FCA workbook definitions and the actual branch of the return.\n\nP Put the signed sales invoice alongside the credit or hire agreement. If a service product appears on a vehicle invoice, establish whether it was in the financed amount or paid separately. Confirm whether the dealer supplied the product or acted for somebody else and whether the product is insurance. A marketing label such as “protection pack” may cover different things. If the issue involves GAP insurance, the guide to the scope of an insurance appointment shows why the dealership's separate insurance role matters.\n\nP The add-on questions collect information about the products and how they are sold. Selecting an option does not prescribe that the entire price of the extra is credit broking income. Conversely, a separately earned fee for introducing finance still needs consideration even where the dealership supplies only the vehicle. Retain both classifications so the reviewer can see what the dealer earned from which activity.\n\nH2 How to build the working split\n\nP Create a row for each economic component of a transaction, not one figure per invoice. Start with a sample containing a cash deposit, lender payment and a supplier invoice. Attach each amount to the relevant source and reconcile the components to the bank and ledger before deciding which CCR009 question uses it.\n\nCAPTION COMPONENT-LEVEL CHECKS FOR A MOTOR DEALER SALE\n\nTH Component\n\nTH Evidence and reporting question\n\nTH Vehicle price and deposit\n\nTD Sales invoice and bank receipt. Identify trading proceeds and avoid treating the financed part as broking revenue.\n\nTH Broker or lender commission\n\nTD Partner statement and agreement reference. Identify payer, gross amount, period and revenue type.\n\nTH Fee charged to the customer\n\nTD Customer agreement and invoice description. Establish whether it is for broking or a distinct service.\n\nTH Insurance, warranty or service extra\n\nTD Product terms, supplier and finance agreement. Identify the appropriate add-on response and separate the commercial income.\n\nTH Fee paid to a partner\n\nTD Outgoing invoice or deduction and its contractual basis. Check the outgoing field instead of adding it to revenue.\n\nTH Clawback or credit note\n\nTD Link to original transaction and reason; retain as an identifiable adjustment.\n\nH2 Check a mixed invoice before approving the total\n\nP Reconcile total dealership turnover to the relevant regulated activity schedule, using the CCR009 source report checklist. The guide to marketplace fees and purchased leads explains how an outgoing supplier cost can be mistaken for remuneration. If the business settles finance on a trade-in, treat that separately under the part-exchange settlement guide.\n\nP Choose one transaction where all figures were easy, then one where a service pack, commission reversal or broker payment obscured the answer. Have the reviewer trace each result from deal to statement to the draft return. Keep questions and source evidence alongside the final version. 009 Compliance's CCR009 assistance can organise and reconcile the paperwork; the business confirms what it supplied and how it was paid.\n\nH2 Frequently asked questions\n\nH3 Do we report the gross amount financed as our credit broking income?\n\nP No. The principal advanced to buy the vehicle is different from the fee, commission or other income the dealer receives for broking.\n\nH3 Does a financed warranty automatically form part of broking revenue?\n\nP No. Establish what the product and payment represent. The add-on questions separately ask whether relevant extras are included in the credit or hire agreement.\n\nH3 What if our DMS puts all dealer fees into one nominal code?\n\nP Reconcile the individual invoice and agreement lines. Split broking fees from vehicle or service charges using actual evidence, then record why each amount belongs in the chosen category.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 81,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Vehicle sales, finance commission and add-ons: splitting dealership revenue for CCR009"
+    ],
+    "opening": "For CCR009’s credit broking revenue, include the income earned from the regulated credit broking activity. Keep the vehicle sale and separately classified add-ons outside that figure unless the amount genuinely represents broking remuneration. Report relevant add-on types in their own questions, which distinguish goods or services included in finance from those sold separately.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Separating vehicle sales, commission and extras for CCR009",
+    "description": "Split the dealership invoice into vehicle proceeds, credit broking remuneration and add-ons using the FCA workbook, not the bank payer or gross financed balance.",
+    "canonical": [
+      "https://009compliance.com/articles/ccr009-splitting-dealership-revenue"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+        "anchor": "FCA’s CCR009 workbook",
+        "context": "receipt",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+        "anchor": "official CCR009 field instructions",
+        "context": "receipt",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+        "anchor": "commission and clawback guide",
+        "context": "receipt",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+        "anchor": "broker introduction guide",
+        "context": "receipt",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/reconciling-ccr009-with-statutory-accounts",
+        "anchor": "the accounts-to-CCR009 bridge",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+        "anchor": "FCA workbook definitions",
+        "context": "extras",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/gap-insurance-appointment-and-credit-authorisation",
+        "anchor": "guide to the scope of an insurance appointment",
+        "context": "extras",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "CCR009 source report checklist",
+        "context": "review",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-paid-leads-introducer-costs",
+        "anchor": "guide to marketplace fees and purchased leads",
+        "context": "review",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-part-exchange-debt-adjusting",
+        "anchor": "part-exchange settlement guide",
+        "context": "review",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+        "anchor": "009 Compliance's CCR009 assistance",
+        "context": "review",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/articles/reconciling-ccr009-with-statutory-accounts",
+        "anchor": "Build an accounts-to-return bridge",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+        "anchor": "Handle a mixed partner settlement",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/what-information-is-needed-for-ccr009",
+        "anchor": "Check what information CCR009 asks for",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Do we report the gross amount financed as our credit broking income?",
+        "No. The principal advanced to buy the vehicle is different from the fee, commission or other income the dealer receives for broking."
+      ],
+      [
+        "Does a financed warranty automatically form part of broking revenue?",
+        "No. Establish what the product and payment represent. The add-on questions separately ask whether relevant extras are included in the credit or hire agreement."
+      ],
+      [
+        "What if our DMS puts all dealer fees into one nominal code?",
+        "Reconcile the individual invoice and agreement lines. Split broking fees from vehicle or service charges using actual evidence, then record why each amount belongs in the chosen category."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 2
+        },
+        "total": 2,
+        "per1000": 1.68
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 8
+        },
+        "total": 8,
+        "per1000": 6.71
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 1
+        },
+        "total": 1,
+        "per1000": 0.84
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 1,
+          "finance brokers": 0
+        },
+        "total": 1,
+        "per1000": 0.84
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Vehicle sales, finance commission and add-ons: splitting dealership revenue for CCR009": 1
+        },
+        "total": 1,
+        "per1000": 0.84
+      },
+      "revenue": {
+        "matches": {
+          "revenue": 11
+        },
+        "total": 11,
+        "per1000": 9.22
+      },
+      "commission": {
+        "matches": {
+          "commission": 11
+        },
+        "total": 11,
+        "per1000": 9.22
+      },
+      "commissions": {
+        "matches": {
+          "commissions": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "add-on": {
+        "matches": {
+          "add-on": 6
+        },
+        "total": 6,
+        "per1000": 5.03
+      },
+      "add-ons": {
+        "matches": {
+          "add-ons": 3
+        },
+        "total": 3,
+        "per1000": 2.51
+      }
+    },
+    "metrics": {
+      "words": 1193,
+      "bodyLinks": 11,
+      "uniqueDestinations": 10,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 7,
+      "external": 3,
+      "relatedGuidesArticles": 7,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 2,
+        "handbook.fca.org.uk": 1,
+        "009compliance.com": 8
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "revenue",
+      "primary": 11,
+      "brand": 1
+    },
+    "currentBreadcrumb": "Vehicle sales, finance commission and add-ons: splitting dealership revenue for CCR009",
+    "breadcrumbGroup": "/articles#reporting"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 6,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-paid-leads-introducer-costs",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-paid-leads-introducer-costs",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-part-exchange-debt-adjusting",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-part-exchange-debt-adjusting",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/gap-insurance-appointment-and-credit-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/gap-insurance-appointment-and-credit-authorisation",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/reconciling-ccr009-with-statutory-accounts",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/reconciling-ccr009-with-statutory-accounts",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/what-information-is-needed-for-ccr009",
+      "status": 200,
+      "finalURL": "https://009compliance.com/what-information-is-needed-for-ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

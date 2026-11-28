@@ -1,0 +1,412 @@
+{
+  "stableID": "A004",
+  "captured": "2026-11-25T20:50:58.151251+00:00",
+  "route": "/articles/fca-authorisation-low-volume-dealer",
+  "sourceSha256": "24e10536e979259dcd02c09c476acb501ce18e3332c675aab1cab4cd3a468941",
+  "renderedSha256": "9f033fc4f663a6210f3179461abaab8cf47549ef72d3d794e499d0bb6648ada4",
+  "visibleText": "H1 Is FCA authorisation worth it if we only sell a few cars a month on finance?\n\nP FCA authorisation may be worth pursuing at low volume if the benefit from the finance deals you realistically expect covers the cost and work of running the arrangement. There is no universal number of cars a month that makes it worthwhile. First establish the lawful route for your proposed activity, then compare its contribution with the alternatives.\n\nH2 Start with completed finance deals, not cars sold\n\nP Take a representative stretch of trading. List the customers who asked about finance, the customers you were actually able to help and any sale you have credible evidence you lost because finance was unavailable. An enquiry is not a completed finance deal. A retail sale that would have happened anyway is not additional vehicle margin created by introducing finance.\n\nP Use your own figures, including a quiet month. A single busy Saturday can change the result noticeably on a small forecourt. Where there is no relevant history, use clearly labelled scenarios rather than assuming every potential buyer will take finance. Ask a prospective broker or direct lender for the written commercial terms you would actually qualify for. Keep those separate from the regulatory question.\n\nP The FCA’s motor dealer guidance assesses what your business does and which vehicles you supply. Selling few vehicles does not itself answer whether the proposed broking needs permission. Check when motor dealers need authorisation and the available routes before relying on an income projection.\n\nH2 How do you calculate the minimum worthwhile activity?\n\nP Start with the expected commission per completed finance deal under the actual partner terms. Subtract the incremental staff time and variable costs attributable to that deal. Make an allowance for adjustments using evidence from the contract or your own records. This leaves the contribution each completed transaction makes towards costs that continue even in a quiet month.\n\nP Compare that contribution against the period’s fixed costs. Include official charges that fall due in the period, optional administrative support you intend to buy, systems, recordkeeping and management time. Review the official fee guide for the difference between application and annual charges, and 009’s current pricing only if considering its service. Keep any assumed financing-driven extra vehicle sales on a separate line.\n\nP Illustrative arithmetic: if a route costs £900 over your comparison period and the net contribution per completed finance deal is £75, twelve deals cover the assumed cost. Six deals contribute £450 and leave £450 uncovered. These are invented management assumptions, not dealer commission rates, FCA fees or 009 prices. Substitute the numbers in your own agreements and keep the period consistent.\n\nP Extend the same example by asking which assumption you could check before paying anyone. Suppose the owner expects twelve completed agreements, but two customers instead buy for cash and two proposals do not complete. Eight at £75 contribute £600, leaving £300 of the assumed £900 cost uncovered. If a lost sale is being included as an extra benefit, identify which sale and why the vehicle could not reasonably have been sold another way. The sale margin and finance commission are different amounts. Ask a prospective partner whether it will actually open an account for a low-volume dealer before treating any forecast as achievable.\n\nH2 What are you comparing direct authorisation with?\n\nP One option is to continue selling vehicles without introducing customers to finance. Another may be operating within the agreed scope of a suitable appointed representative agreement. Ask a prospective principal for its actual terms, product restrictions, oversight expectations and exit arrangements. The FCA’s appointed representative guidance explains the need for a principal and a written contract. A casual offer to pass leads to a lender is not itself an appointment.\n\nP For direct authorisation, the business must be able to manage the work after approval as well as prepare the application. Include time for training, records, customer questions and the returns actually scheduled for your firm. Check the steps after FCA approval and how to prepare for CCR009 if that return applies. Discuss any provider minimum-volume criteria independently of the choice of regulatory route.\n\nH2 Give the decision a review point\n\nP Run a low, central and high case using the same comparison period. Record the number of completed introductions, the net contribution and the work it takes from staff who might otherwise be selling or servicing vehicles. If the decision works only at the high estimate, identify what actual trading evidence would justify revisiting it. Give a busy and a quiet month to the person who would run the account. The first-deal checklist after authorisation shows which partner and preparation tasks can still absorb time after the FCA decision.\n\nP Decide who will review performance and retain the working sheet. For a conversation with 009’s administrative application service, take the activity description and the evidence already prepared. For motor finance support, take the type of stock, typical customer need and the specific commercial terms you need a potential partner to confirm.\n\nH2 Frequently asked questions\n\nH3 Does selling only a few cars a month put us outside the FCA rules?\n\nP Volume alone does not determine the permission. Assess the actual regulated activity, the entity carrying it on and any applicable lawful alternative.\n\nH3 Which income should we include?\n\nP Start with actual or evidenced expected commission and any genuinely additional vehicle margin. Avoid counting the full margin on sales that the dealership would have made anyway.\n\nH3 What if the figures are close to break-even?\n\nP Test a quieter trading period, one commission reversal and the loss of some owner time. If those changes alter the decision, identify the evidence you need before committing.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 160,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Is FCA authorisation worth it if we only sell a few cars a month on finance?"
+    ],
+    "opening": "FCA authorisation may be worth pursuing at low volume if the benefit from the finance deals you realistically expect covers the cost and work of running the arrangement. There is no universal number of cars a month that makes it worthwhile. First establish the lawful route for your proposed activity, then compare its contribution with the alternatives.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Is FCA Authorisation Worth It for a Low-Volume Dealer?",
+    "description": "Test the economics of offering finance on a small forecourt using completed deals, staff time and the ongoing cost of the route you can operate.",
+    "canonical": [
+      "https://009compliance.com/articles/fca-authorisation-low-volume-dealer"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://009compliance.com/articles/finance-broker-panel-or-direct-lenders",
+        "anchor": "broker or direct lender",
+        "context": "volume",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA’s motor dealer guidance",
+        "context": "volume",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/do-motor-dealers-need-fca-authorisation",
+        "anchor": "when motor dealers need authorisation",
+        "context": "volume",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-cost-car-dealers",
+        "anchor": "official fee guide",
+        "context": "numbers",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/pricing",
+        "anchor": "009’s current pricing",
+        "context": "numbers",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://009compliance.com/articles/low-volume-dealer-lender-eligibility",
+        "anchor": "whether it will actually open an account for a low-volume dealer",
+        "context": "numbers",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/appointed-representative-or-direct-authorisation",
+        "anchor": "a suitable appointed representative agreement",
+        "context": "alternatives",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/principals-appointed-representatives/become",
+        "anchor": "FCA’s appointed representative guidance",
+        "context": "alternatives",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "anchor": "the steps after FCA approval",
+        "context": "alternatives",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/how-to-prepare-for-ccr009-return",
+        "anchor": "how to prepare for CCR009",
+        "context": "alternatives",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+        "anchor": "first-deal checklist after authorisation",
+        "context": "decision",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009’s administrative application service",
+        "context": "decision",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://009compliance.com/motor-finance-for-dealerships",
+        "anchor": "motor finance support",
+        "context": "decision",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/fca-authorisation-cost-car-dealers",
+        "anchor": "Understanding the FCA fee lines",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/finance-broker-panel-or-direct-lenders",
+        "anchor": "Broker panel or direct agreements",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/fca-application-diy-or-paid-help",
+        "anchor": "Preparing the FCA application yourself or buying help",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Does selling only a few cars a month put us outside the FCA rules?",
+        "Volume alone does not determine the permission. Assess the actual regulated activity, the entity carrying it on and any applicable lawful alternative."
+      ],
+      [
+        "Which income should we include?",
+        "Start with actual or evidenced expected commission and any genuinely additional vehicle margin. Avoid counting the full margin on sales that the dealership would have made anyway."
+      ],
+      [
+        "What if the figures are close to break-even?",
+        "Test a quieter trading period, one commission reversal and the loss of some owner time. If those changes alter the decision, identify the evidence you need before committing."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 8
+        },
+        "total": 8,
+        "per1000": 8.59
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 2,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 2,
+        "per1000": 2.15
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 1
+        },
+        "total": 1,
+        "per1000": 1.07
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 1,
+          "motor-finance": 0
+        },
+        "total": 1,
+        "per1000": 1.07
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Is FCA authorisation worth it if we only sell a few cars a month on finance": 1
+        },
+        "total": 1,
+        "per1000": 1.07
+      },
+      "finance deal": {
+        "matches": {
+          "finance deal": 3,
+          "finance deals": 2
+        },
+        "total": 5,
+        "per1000": 5.37
+      },
+      "contribution": {
+        "matches": {
+          "contribution": 5,
+          "contributions": 0
+        },
+        "total": 5,
+        "per1000": 5.37
+      }
+    },
+    "metrics": {
+      "words": 931,
+      "bodyLinks": 13,
+      "uniqueDestinations": 13,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 10,
+      "external": 2,
+      "relatedGuidesArticles": 8,
+      "serviceOrContactPricing": 3,
+      "hosts": {
+        "009compliance.com": 11,
+        "www.fca.org.uk": 2
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "finance deal",
+      "primary": 5,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Is FCA authorisation worth it if we only sell a few cars a month on finance?",
+    "breadcrumbGroup": "/articles#authorisation"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/appointed-representative-or-direct-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/appointed-representative-or-direct-authorisation",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/fca-application-diy-or-paid-help",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/fca-application-diy-or-paid-help",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/finance-broker-panel-or-direct-lenders",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/finance-broker-panel-or-direct-lenders",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/low-volume-dealer-lender-eligibility",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/low-volume-dealer-lender-eligibility",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/do-motor-dealers-need-fca-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/do-motor-dealers-need-fca-authorisation",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-cost-car-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-cost-car-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/how-to-prepare-for-ccr009-return",
+      "status": 200,
+      "finalURL": "https://009compliance.com/how-to-prepare-for-ccr009-return",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/motor-finance-for-dealerships",
+      "status": 200,
+      "finalURL": "https://009compliance.com/motor-finance-for-dealerships",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/pricing",
+      "status": 200,
+      "finalURL": "https://009compliance.com/pricing",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/principals-appointed-representatives/become",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/principals-appointed-representatives/become",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "A032",
+  "captured": "2026-11-25T20:52:16.548355+00:00",
+  "contentEvidence": "evidence/A032/40f538d746f121f1-5080a3fb7304.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "A personal loan does not automatically mean full permission for every motor dealer.",
+      "technicalSha256": "b1e471a0bd84dfb5f15bf860b5f762cbddf206c14446c089ededbd61e2f07d0e",
+      "top": 500,
+      "bottom": 523,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#product",
+          "targets": 1
+        },
+        {
+          "href": "#owner",
+          "targets": 1
+        },
+        {
+          "href": "#non-owner",
+          "targets": 1
+        },
+        {
+          "href": "#new-line",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 12,
+      "visibleTables": []
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "A personal loan does not automatically mean full permission for every motor dealer.",
+      "technicalSha256": "b1e471a0bd84dfb5f15bf860b5f762cbddf206c14446c089ededbd61e2f07d0e",
+      "top": 463,
+      "bottom": 538,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#product",
+          "targets": 1
+        },
+        {
+          "href": "#owner",
+          "targets": 1
+        },
+        {
+          "href": "#non-owner",
+          "targets": 1
+        },
+        {
+          "href": "#new-line",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 12,
+      "visibleTables": []
+    }
+  ]
+}

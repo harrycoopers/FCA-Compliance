@@ -1,0 +1,104 @@
+{
+  "group": "authorisation",
+  "title": "Can we advertise finance on our website or social media while our FCA application is pending?",
+  "metaTitle": "Can a dealer advertise finance before FCA authorisation?",
+  "description": "Check who communicates or approves the finance promotion, the customer journey and existing appointments before publishing a vehicle finance advert.",
+  "opening": "A pending FCA application does not allow a dealership to advertise regulated finance. A finance promotion needs a lawful basis at the time it is communicated, such as valid approval by a firm entitled to approve it or an applicable exemption. The dealership also needs a separate lawful basis for any regulated introductions that the advert generates.",
+  "sections": [
+    {
+      "id": "message",
+      "title": "Look at what the advert invites the customer to do",
+      "paragraphs": [
+        "[Section 21 of the Financial Services and Markets Act](https://www.legislation.gov.uk/ukpga/2000/8/section/21) restricts communicating an invitation or inducement to engage in investment activity in the course of business unless an applicable route exists. For a motor dealer, a monthly repayment, a finance offer, a calculator or an invitation to apply may be a financial promotion. Assess the whole communication, intended audience and activity, including links, images and the action the customer is encouraged to take.",
+        "A factual vehicle listing showing the car’s price and specification can be different from a campaign advertising borrowing. Adding “finance available”, a representative rate, “check your eligibility” or a link to a proposal form can change the assessment. A personal account run by the owner can still be used in the course of business. Calling a post an informal update, a teaser or a future service does not settle the question.",
+        "Review the [FCA Handbook credit promotions rules in CONC 3](https://handbook.fca.org.uk/handbook/conc3) for the activities and content concerned. The [dealer website review](/website-compliance-motor-dealers) helps find embedded calculators and links below the fold. Check desktop pages, mobile cards, [marketplace listings](/articles/monthly-finance-prices-on-autotrader#figures), saved email templates and auto-posted social stories. A feed can publish finance content even when the dealer has hidden the finance tab."
+      ]
+    },
+    {
+      "id": "approve",
+      "title": "Can a lender approve a particular advert?",
+      "paragraphs": [
+        "The [FCA’s financial promotions approvals guidance](https://www.fca.org.uk/firms/financial-promotions-and-adverts/approving-financial-promotions) explains the section 21 approval gateway. An authorised person generally needs the relevant permission to approve another person’s promotion unless a gateway exemption applies. Examples concern genuinely own promotions communicated by others, certain group communications and promotions prepared by an appointed representative for activity within its principal’s responsibility. An authorised firm’s status alone does not establish that it can approve your communication.",
+        "Ask who drafted the content, who will actually communicate it, which approval route applies, what item and channel the approval covers and when the approval expires or must be reconsidered. Obtain the actual approved text, terms and version. A lender giving a shop access to a logo library, sharing its APR or saying it expects to onboard the dealer is not evidence it approved a dealer’s Facebook post. If the recipient is an appointed representative, [check the agreement and the principal’s procedure](/articles/introducer-or-full-appointed-representative#scope) as well as the promotion rules.",
+        "Even with a lawfully communicated promotion, a dealership cannot use it as a shortcut to carry on unauthorised regulated broking. [Section 19](https://www.legislation.gov.uk/ukpga/2000/8/section/19) and [the dealer permission guide](/credit-broking-permission-motor-dealers) address the underlying activity. If the content invites a live finance enquiry, identify [who answers it](/articles/dealer-or-broker-finance-conversations#handover), [who collects information](/articles/remote-dealer-finance-applications#form) and who makes an introduction. If a lawful route does not cover those actions, do not launch that customer journey."
+      ]
+    },
+    {
+      "id": "social",
+      "title": "How should we handle social posts, calculators and shared images?",
+      "paragraphs": [
+        "The FCA’s [FG24/1 social-media guidance](https://www.fca.org.uk/publication/finalised-guidance/fg24-1.pdf) explains that promotions must meet the relevant rules in the form users actually see. A cropped image, short video or disappearing story can remove important context. A customer may see a finance message without opening the comments or clicking through to the full caption. Check the content as delivered, including the opening frame, placement of material information and links.",
+        "For example, an owner has prepared a photo of a hatchback with monthly payments superimposed. The source graphic came from a provider and the dealer has added its own “message us to apply” call to action. Establish who approved that changed promotion and whether staff can legally handle the replies. A screenshot of the lender’s old artwork alone cannot answer either question. Contrast an unpublished layout proof, clearly held for review, with a scheduled post that will appear while the application is pending. When the customer messages back, [test the commission explanation staff would actually send](/articles/dealer-lender-commission-disclosure#test) as well as the image they saw.",
+        "Inventory old promotions as well as new ones. A pinned social post, previous sole trader’s profile, [Autotrader finance-pricing settings](/articles/monthly-finance-prices-on-autotrader) or an active finance quote URL can keep generating enquiries. Use the [online dealer customer journey](/articles/online-only-dealer-fca-application) to trace what a buyer experiences after clicking. Use the [historic trading name guide](/articles/dealer-application-previous-trading-name) if an old company name or reference is still displayed."
+      ],
+      "table": {
+        "caption": "Check each customer-facing communication",
+        "columns": [
+          "Channel",
+          "Question before release"
+        ],
+        "rows": [
+          [
+            "Vehicle advert",
+            "Is it a cash listing, a finance promotion or both?"
+          ],
+          [
+            "Web calculator",
+            "[Who approved the displayed figures](/articles/dealer-funded-or-lender-funded-quoting#demo), terms and recipient journey?"
+          ],
+          [
+            "Social or marketplace post",
+            "What does the user see on mobile, and can the dealer deal with replies?"
+          ],
+          [
+            "Reused provider artwork",
+            "Does the actual approval cover this version, firm, channel and date?"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "launch",
+      "title": "What can the team prepare while waiting?",
+      "paragraphs": [
+        "An applicant can prepare drafts, a controlled test journey, training and an approval log before live communication. Use the [application tracker’s business plan tab](/downloads/fca-application-document-tracker.xlsx) to record where the draft explains the promotions process and which evidence is outstanding. Label drafts as drafts and prevent public access or automated publication. Document the process under the [FCA’s motor dealer application guidance](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers), which asks firms to explain how promotions [distinguish the broker and lender](/website-compliance-motor-dealers#guide-section-2). Prepare evidence for the [dealer application pack](/fca-application-documents-motor-dealers) without telling public customers that regulatory approval has been granted.",
+        "An already appointed dealer should check whether its current [principal appointment](/articles/appointed-representative-or-direct-authorisation) covers what it proposes to do in the interim. The [AR while applying example](/articles/appointed-representative-during-fca-application) separates an actual effective appointment from a hoped-for one. If a company already has permission for one activity and seeks more, limit communications and the resulting dealings to the lawful current arrangements until any [variation](/articles/dealer-variation-of-permission) takes effect. After launch, a dealer with adverts running across several channels can include the public finance pages in an agreed [website compliance review](/motor-dealer-compliance#included). The person approving individual promotions still needs the right authority.",
+        "Before switching on a launch campaign, check the permission or appointment’s legal entity, effective date, restrictions, [provider activation](/articles/first-dealer-finance-transaction-after-authorisation#clocks), approved material and customer response process. Assign someone to disable outdated prices or artwork after a change. If a promotion has already generated questionable finance activity, preserve the evidence and use the [past-activity decision guide](/articles/previously-arranged-finance-without-permission). [009’s authorisation application assistance](/fca-authorisation-motor-dealers) can help organise application records; promotion approval and FCA authorisation are distinct decisions."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can we advertise “FCA approval pending” alongside a finance offer?",
+      "answer": "A pending application is not permission or financial promotion approval. Assess the promotion and the resulting activity and avoid suggesting an approval already exists."
+    },
+    {
+      "question": "Can we post a lender’s advert without changes?",
+      "answer": "Only where a lawful basis covers the actual communication and use. Confirm who prepared and approved the material, the channel and any permitted dealer activity."
+    },
+    {
+      "question": "Does the rule apply on a salesperson’s personal social account?",
+      "answer": "It can where the communication is made in the course of business. Assess the message, purpose, audience and next step."
+    },
+    {
+      "question": "Can we prepare a draft page for the FCA to see?",
+      "answer": "Yes. Keep the draft under controlled review and distinguish it from a published offer or live finance application route."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/website-compliance-motor-dealers",
+      "label": "Review website and finance promotion wording"
+    },
+    {
+      "href": "/articles/appointed-representative-during-fca-application",
+      "label": "Understand an appointment during an application"
+    },
+    {
+      "href": "/articles/online-only-dealer-fca-application",
+      "label": "Test the full digital customer journey"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

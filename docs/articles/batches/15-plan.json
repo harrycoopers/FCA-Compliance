@@ -1,0 +1,162 @@
+{
+  "batch": "15",
+  "checked": "2026-11-25",
+  "sources": [
+    {
+      "url": "https://www.fca.org.uk/firms/credit-broking-rules",
+      "application": "Broker scope, status and fees",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/publication/finalised-guidance/fg22-5.pdf",
+      "application": "Duty across the chain and proportional responsibility",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.autotrader.co.uk/partners/retailer/terms-and-conditions/dealer-finance",
+      "application": "Autotrader Dealer Finance conditions, underlying lender agreement",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.autotrader.co.uk/partners/retailer/terms-and-conditions/partner-finance",
+      "application": "Autotrader Partner Finance, separate role and removal of competing display",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/conc3/conc3s5",
+      "application": "CONC 3.5 cost triggers, representative examples and APR",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/conc2/conc2s7",
+      "application": "Distance marketing applicability subject to definitions",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/conc4/conc4s2",
+      "application": "CONC 4.2 adequate pre-contractual explanations and broker-lender responsibilities",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission",
+      "application": "FCA January 2026 current sales commission communications",
+      "date": "Reviewed 25 November 2026"
+    }
+  ],
+  "articles": {
+    "dealer-lender-compliance-responsibilities": {
+      "id": "A062",
+      "primary": "lender",
+      "question": "Who handles compliance when a dealer offers finance through a lender?",
+      "supporting": {
+        "lender": [
+          "lender"
+        ],
+        "dealer": [
+          "dealer"
+        ],
+        "credit broker": [
+          "credit broker"
+        ],
+        "responsibility": [
+          "responsibility"
+        ]
+      }
+    },
+    "selecting-a-dealer-finance-broker": {
+      "id": "A064",
+      "primary": "finance broker",
+      "question": "How to choose a motor finance broker for your dealership: the criteria that matter",
+      "supporting": {
+        "finance broker": [
+          "finance broker"
+        ],
+        "broker panel": [
+          "broker panel"
+        ],
+        "motor finance": [
+          "motor finance"
+        ],
+        "lender": [
+          "lender"
+        ]
+      }
+    },
+    "finance-and-compliance-one-provider-or-two": {
+      "id": "A065",
+      "primary": "provider",
+      "question": "Compliance and finance from one provider, or separate firms?",
+      "supporting": {
+        "provider": [
+          "provider"
+        ],
+        "finance broker": [
+          "finance broker"
+        ],
+        "administrative support": [
+          "administrative support"
+        ],
+        "principal": [
+          "principal"
+        ]
+      }
+    },
+    "dealer-or-broker-finance-conversations": {
+      "id": "A066",
+      "primary": "finance conversation",
+      "question": "Dealer-handled or broker-handled finance conversations: which suits a small forecourt?",
+      "supporting": {
+        "finance conversation": [
+          "finance conversation"
+        ],
+        "finance broker": [
+          "finance broker"
+        ],
+        "handover": [
+          "handover"
+        ],
+        "dealer": [
+          "dealer"
+        ]
+      }
+    },
+    "monthly-finance-prices-on-autotrader": {
+      "id": "A080",
+      "primary": "finance advert",
+      "question": "Showing monthly finance prices on Autotrader: what a dealer needs in place first",
+      "supporting": {
+        "finance advert": [
+          "finance advert"
+        ],
+        "Autotrader": [
+          "Autotrader"
+        ],
+        "representative example": [
+          "representative example"
+        ],
+        "APR": [
+          "APR"
+        ]
+      }
+    },
+    "remote-dealer-finance-applications": {
+      "id": "A081",
+      "primary": "online application",
+      "question": "Taking finance applications online when customers buy remotely",
+      "supporting": {
+        "online application": [
+          "online application"
+        ],
+        "distance contract": [
+          "distance contract"
+        ],
+        "credit broker": [
+          "credit broker"
+        ],
+        "remote": [
+          "remote"
+        ]
+      }
+    }
+  }
+}

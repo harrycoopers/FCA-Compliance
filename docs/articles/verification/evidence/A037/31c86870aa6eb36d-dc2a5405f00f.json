@@ -1,0 +1,381 @@
+{
+  "stableID": "A037",
+  "captured": "2026-11-25T20:52:14.167936+00:00",
+  "route": "/articles/long-term-dealer-consumer-hire",
+  "sourceSha256": "31c86870aa6eb36d4ab9fefd5978fcdc848b12f769ff40e5426043deaeaa41c8",
+  "renderedSha256": "dc2a5405f00f9e256422a0e92956e76f5e4bdb890792eeea3806eb1531dcefc5",
+  "visibleText": "H1 Hiring or leasing our own vehicles for more than three months: adding consumer hire to the application\n\nP If you hire your own vehicles to individuals under agreements capable of lasting more than three months, check for consumer hire permission before offering the arrangement. The FCA identifies limited-permission consumer hire as the likely activity for an own-stock motor dealer unless it holds full permission for another activity. Introducing a customer to another owner is a different role.\n\nH2 Look at how long the agreement can run\n\nP Read the duration and renewal clauses together. Section 15 of the Consumer Credit Act 1974 defines consumer hire by reference to hiring goods to an individual under an agreement capable of continuing for more than three months. It excludes hire purchase from that definition. Whether a particular agreement is regulated also depends on the relevant statutory provisions and exemptions.\n\nP Do not classify an agreement simply by counting how long the last customer kept the car. A short starting period and an option to continue may give a different result from a genuinely fixed short hire. A fixed period described as three months deserves a different analysis from “three months or more” if continued hire is possible. Where staff routinely extend agreements, show the written terms and the actual extension process to a qualified reviewer.\n\nP Identify whether the customer ever obtains ownership and on what terms. A rental label on the website is not enough to classify an agreement containing an option or obligation to buy. Keep the signed form, the end-of-term options and an explanation of charges in the review file.\n\nH2 Are you the owner or introducing the hirer?\n\nP Draw the contractual chain. Your dealership might own the vehicle, receive payments and hire it to the customer. Alternatively, it might simply introduce the customer to a leasing company which owns and hires the vehicle. In the first case check the activities of the owner. In the second, assess the introduction and the broking permission needed for that role.\n\nP The FCA’s motor dealer permissions guide expressly lists the hire or lease of vehicles a dealer owns for periods longer than three months. It identifies limited-permission consumer hire for that example unless the firm holds full permission for another activity. The guide to dealer limited permission helps you prepare questions where your business is already authorised for another activity.\n\nP If a separate company in the group owns the vehicle, repeat the exercise using the legal names on the invoice and hire agreement. One company collecting money on behalf of another can obscure the relationship in the bank records. Check which firm actually makes the agreement and which one introduces the customer. A single dealership website might be describing more than one regulated role.\n\nH2 Example: extending a courtesy-car arrangement\n\nP Suppose a workshop wants to let a customer keep a vehicle while specialist parts are delayed. An ordinary short courtesy arrangement is the wrong starting point for assuming a paid rolling hire is covered. Obtain the actual proposed contract, hire price, maximum duration, renewal mechanism and use of the vehicle. Establish whether the customer is an individual and whether an applicable exemption can be evidenced.\n\nP Now compare this with a proposal to place several vehicles on longer contracts for consumers. Who checks applications? Who holds title? Who collects payments, handles early termination or recovers the vehicle? Who deals with a disputed charge or a request for help? Work through a routine handover and an early return. The answers help distinguish a new activity from a small change to an existing sales process.\n\nP For a commercial van customer, identify the contracting party and purpose of the agreement rather than assuming that a van is always outside regulation. The guide to finance for vans and commercial vehicles is a starting point for that enquiry. Seek specialist advice about the actual agreement and any proposed exemption.\n\nH2 Before marketing long-term hire\n\nP Check the dealership’s own register entry and the exact activities and limitations in its permission. An existing permission for credit broking does not by itself identify consumer hire as an owner activity. The FCA’s variation guidance explains how to apply to change an existing permission. Confirm the required position before entering into a regulated agreement. Use the variation-of-permission evidence list if the firm proposes a new owner activity.\n\nP Prepare the new terms, sample customer explanation, staff responsibilities and the procedure for handling an early return. Add them to your application evidence list. If 009’s application assistance is helping to collect the material, identify the separate legal questions for your adviser and confirm who will approve the version used by staff. The final decision should be based on the actual business and contracts. A document tracker can record the owner agreement and the specimen early-return communication separately, so a finance introduction script is not mistaken for the firm’s own hire terms.\n\nH2 Frequently asked questions\n\nH3 What if most customers return the car within a month?\n\nP Check what the agreement is capable of allowing, including continuation and extension provisions. Typical return dates alone do not settle the statutory definition.\n\nH3 Does credit broking permission cover the dealership as owner?\n\nP Do a separate check for consumer hire. Introducing a customer to another firm and entering into a hire agreement as owner are different roles.\n\nH3 Does a van used for work automatically fall outside consumer hire rules?\n\nP No. Establish who the hirer is, the agreement terms and whether a specific exemption applies. Ask for advice if the legal basis is unclear.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 160,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Hiring or leasing our own vehicles for more than three months: adding consumer hire to the application"
+    ],
+    "opening": "If you hire your own vehicles to individuals under agreements capable of lasting more than three months, check for consumer hire permission before offering the arrangement. The FCA identifies limited-permission consumer hire as the likely activity for an own-stock motor dealer unless it holds full permission for another activity. Introducing a customer to another owner is a different role.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Hiring Out Dealer-Owned Vehicles: Consumer Hire Permission",
+    "description": "Check the length, parties and terms of a vehicle hire agreement before introducing long-term rental or leasing at your dealership.",
+    "canonical": [
+      "https://009compliance.com/articles/long-term-dealer-consumer-hire"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.legislation.gov.uk/ukpga/1974/39/section/15",
+        "anchor": "Section 15 of the Consumer Credit Act 1974",
+        "context": "agreement",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/adding-personal-contract-hire",
+        "anchor": "introduce the customer to a leasing company",
+        "context": "parties",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA’s motor dealer permissions guide",
+        "context": "parties",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "anchor": "dealer limited permission",
+        "context": "parties",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+        "anchor": "a separate company in the group owns the vehicle",
+        "context": "parties",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/van-commercial-vehicle-dealers-fca-permissions",
+        "anchor": "guide to finance for vans and commercial vehicles",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/variation-permission",
+        "anchor": "variation guidance",
+        "context": "prepare",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-variation-of-permission",
+        "anchor": "variation-of-permission evidence list",
+        "context": "prepare",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "application evidence list",
+        "context": "prepare",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009’s application assistance",
+        "context": "prepare",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+        "anchor": "document tracker",
+        "context": "prepare",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": false,
+        "serviceCTA": false
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "anchor": "Limited permission and dealership activities",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/van-commercial-vehicle-dealers-fca-permissions",
+        "anchor": "Commercial vehicle finance and permission",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "Preparing the dealer application evidence",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "What if most customers return the car within a month?",
+        "Check what the agreement is capable of allowing, including continuation and extension provisions. Typical return dates alone do not settle the statutory definition."
+      ],
+      [
+        "Does credit broking permission cover the dealership as owner?",
+        "Do a separate check for consumer hire. Introducing a customer to another firm and entering into a hire agreement as owner are different roles."
+      ],
+      [
+        "Does a van used for work automatically fall outside consumer hire rules?",
+        "No. Establish who the hirer is, the agreement terms and whether a specific exemption applies. Ask for advice if the legal basis is unclear."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 3
+        },
+        "total": 3,
+        "per1000": 3.29
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 1,
+          "limited permissions": 0,
+          "limited-permission": 2
+        },
+        "total": 3,
+        "per1000": 3.29
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Hiring or leasing our own vehicles for more than three months: adding consumer hire to the application": 1
+        },
+        "total": 1,
+        "per1000": 1.1
+      },
+      "consumer hire": {
+        "matches": {
+          "consumer hire": 8
+        },
+        "total": 8,
+        "per1000": 8.77
+      },
+      "hire agreement": {
+        "matches": {
+          "hire agreement": 2,
+          "hire agreements": 0
+        },
+        "total": 2,
+        "per1000": 2.19
+      },
+      "three months": {
+        "matches": {
+          "three months": 6,
+          "3 months": 0
+        },
+        "total": 6,
+        "per1000": 6.58
+      }
+    },
+    "metrics": {
+      "words": 912,
+      "bodyLinks": 11,
+      "uniqueDestinations": 11,
+      "ownedPracticalHelp": 2,
+      "otherOwned": 6,
+      "external": 3,
+      "relatedGuidesArticles": 6,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.legislation.gov.uk": 1,
+        "009compliance.com": 8,
+        "www.fca.org.uk": 2
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "consumer hire",
+      "primary": 8,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Hiring or leasing our own vehicles for more than three months: adding consumer hire to the application",
+    "breadcrumbGroup": "/articles#authorisation"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/adding-personal-contract-hire",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/adding-personal-contract-hire",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-variation-of-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-variation-of-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "status": 200,
+      "finalURL": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/van-commercial-vehicle-dealers-fca-permissions",
+      "status": 200,
+      "finalURL": "https://009compliance.com/van-commercial-vehicle-dealers-fca-permissions",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/variation-permission",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/variation-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/ukpga/1974/39/section/15",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/ukpga/1974/39/section/15",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "group": "authorisation",
+  "title": "Checking our own FCA register entry: what should a dealer confirm before lenders do?",
+  "metaTitle": "What dealers should check on their FCA Register entry",
+  "description": "Verify the dealer’s identity, current status, permitted activities, trading names and any principal before a lender checks the file.",
+  "opening": "Check that the FCA Register identifies the right legal person, current status, activities and limitations, and that the trading names and contact details a lender will see are accurate. If you are an appointed representative, check the principal and appointment as well. Compare the public entry with your actual business and permission documents.",
+  "sections": [
+    {
+      "id": "identity",
+      "title": "Start with the firm reference number and legal person",
+      "paragraphs": [
+        "Open the [Financial Services Register](https://register.fca.org.uk/) from the FCA’s own website and search the firm reference number as well as the dealer’s current legal name. The [FCA Register guide](https://www.fca.org.uk/firms/financial-services-register) explains that its record includes firms that are or were authorised. A search result containing an old company or former sole trader does not establish that the business now selling cars has the same permission. Open the full record and check the status and effective dates.",
+        "Compare the legal name and company number with the vehicle invoice, Companies House record where applicable, [lender agreement](/articles/dealer-broker-and-lender-agreement-checklist#parties), bank account and [disclosure on the dealer website](/website-compliance-motor-dealers#guide-section-2). The trading style on the building may be entirely genuine while the company on a finance proposal is wrong. If the firm recently incorporated, used a [previous company’s name](/articles/dealer-application-previous-trading-name) or bought a dealership, check the legal history before asking a lender to amend its records.",
+        "Take a dated copy of the relevant public entry and current permission notice for the onboarding file. Treat the copy as a record of the check at that point. Reopen the live source if a pending change later takes effect. The [lender onboarding evidence guide](/articles/documents-to-join-a-lender-panel) explains why a provider may request several additional documents despite finding the firm on the Register."
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "Read what the firm is allowed to do, including limits",
+      "paragraphs": [
+        "Check the activities and any limitations or requirements against what staff actually do. A dealer authorised to introduce customers for credit may also take a part exchange with outstanding finance, arrange hire or [provide its own credit](/articles/dealer-lending-own-money#fund). The [FCA dealer activity matrix](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) and [credit broking guide](/credit-broking-permission-motor-dealers) show why the word authorised on the first screen does not answer every scope question. Read the detailed permission and compare it with the transaction proposed.",
+        "For example, a partner asks whether the dealer can help a customer settle finance on a part exchange. A screenshot showing “credit broking” does not establish the scope of any debt adjusting or counselling permission. Review the [settlement decision guide](/articles/part-exchange-settlement-permissions) and the exact limitation. If the planned activity is missing, consider a [variation of permission](/articles/dealer-variation-of-permission). A request to correct a spelling or address cannot add a regulated activity.",
+        "If the dealer is an appointed representative, check that the principal shown is the one responsible for the activity in question, that the appointment is effective, and the written agreement permits the proposed work. The FCA’s [Register guidance on representatives](https://www.fca.org.uk/firms/financial-services-register) recommends checking scope with the principal. Compare the [introducer and wider AR roles](/articles/introducer-or-full-appointed-representative). A firm showing an active [insurance appointment](/articles/gap-insurance-appointment-and-credit-authorisation#capacity) does not automatically have a credit appointment with that principal."
+      ]
+    },
+    {
+      "id": "details",
+      "title": "Test the entry the way a careful customer or lender would",
+      "paragraphs": [
+        "Try the name from a current online advert and the shortened brand used in sales emails. Check any listed website, correspondence and complaints contacts, business address and names actually used by the firm. Read the FCA’s [trading name guidance](https://www.fca.org.uk/firms/firm-details/trading-names). A legitimate trading name is one the firm really uses for its own business; it cannot cover another company’s regulated work. Check whether old details could expose a customer to a clone or lead them to a defunct outlet. For a genuine new shop or branch name, [use the dealer trading-name notification guide](/articles/report-new-dealer-site-or-trading-name) as well as checking what is currently public.",
+        "Look up relevant individual entries when a lender asks who is responsible for management. Identify the exact function, firm and date and distinguish approved senior managers from other directory records. If the listed function holder has left, follow the [SMF29 handover guidance](/articles/replace-smf29-at-a-dealership) rather than leaving the outgoing person named until a replacement starts. The public view is only one part of dealing with the underlying change.",
+        "Test a handoff with a colleague. Give them a real sales disclosure and ask them to identify the authorised person, contact it and explain why the planned proposal fits. If they need the owner to translate several company names or two contradictory contact numbers, resolve the mismatch before sending the onboarding file."
+      ],
+      "table": {
+        "caption": "Minimum checks before sending an FRN to a lender",
+        "columns": [
+          "Check",
+          "Compare against"
+        ],
+        "rows": [
+          [
+            "Legal entity and status",
+            "Company records, permission notice and effective date."
+          ],
+          [
+            "Activities and restrictions",
+            "The exact finance, hire or [settlement work proposed](/articles/part-exchange-settlement-permissions#case)."
+          ],
+          [
+            "[Trading names and contacts](/articles/report-new-dealer-site-or-trading-name#name)",
+            "Current adverts, disclosure, website and complaints route."
+          ],
+          [
+            "Principal or relevant individuals",
+            "Written appointments, actual people and effective dates."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "correction",
+      "title": "What if the entry is old, incomplete or simply wrong?",
+      "paragraphs": [
+        "Use the [FCA’s firm information guidance](https://www.fca.org.uk/firms/firm-information) to identify the correct Connect update or other action for the detail. Keep the submitted change and reference. If the issue concerns a representative, coordinate with the responsible principal. If the FCA has correctly recorded an old limited activity but the dealership now wants to do more, that is [a scope change to resolve](/articles/dealer-variation-of-permission#gap) before carrying on the new work.",
+        "Tell the lender what the discrepancy is, the legal position and what evidence you can supply. A pending change request is not evidence the FCA already approved a new permission. Check [the practical first-transaction sequence](/articles/first-dealer-finance-transaction-after-authorisation) and hold any affected activity until authority and partner acceptance are in place.",
+        "Use the [dealer website checklist](/website-compliance-motor-dealers) to correct matching public disclosures and the [ongoing responsibilities guide](/after-fca-approval-motor-dealers) to assign future checks following a move, ownership change, staff departure or revised appointment. [009’s application assistance](/fca-authorisation-motor-dealers) can help organise evidence if the discrepancy points to an application the firm needs to make. Where discrepancies keep returning each time a site changes, [ongoing compliance administration](/motor-dealer-compliance) can help the dealer’s named owner keep up the reviews."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is an FRN proof that all our proposed finance activity is covered?",
+      "answer": "No. Check current status, activities, restrictions, legal person and any appointment. The reference identifies the firm and does not describe the whole scope."
+    },
+    {
+      "question": "Can we use a sister company’s FRN because the same directors run both?",
+      "answer": "No. Identify the legal entity actually doing the regulated work and its own valid route."
+    },
+    {
+      "question": "What if only the trading name is out of date?",
+      "answer": "Use the appropriate firm details process, check the name is genuinely used by that authorised firm and retain the update reference."
+    },
+    {
+      "question": "Can a lender decline us even after the Register details check out?",
+      "answer": "Yes. The provider makes a separate commercial onboarding decision and can request evidence beyond regulatory status."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/documents-to-join-a-lender-panel",
+      "label": "Prepare a lender’s onboarding pack"
+    },
+    {
+      "href": "/articles/dealer-variation-of-permission",
+      "label": "Add or change regulatory scope"
+    },
+    {
+      "href": "/after-fca-approval-motor-dealers",
+      "label": "Keep post-authorisation tasks current"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

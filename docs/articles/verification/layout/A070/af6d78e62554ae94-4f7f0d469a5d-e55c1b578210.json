@@ -1,0 +1,85 @@
+{
+  "id": "A070",
+  "captured": "2026-11-25T19:55:11.479470+00:00",
+  "contentEvidence": "evidence/A070/af6d78e62554ae94-4f7f0d469a5d.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "First find out whether the lender declined the dealership itself, a particular vehicle or a customer’s application.",
+      "technicalSha256": "e55c1b578210b371710e6a1f351c2e796c0c3c8a36619509bd2cf0266a73ec6d",
+      "top": 441,
+      "bottom": 494,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#diagnose",
+          "targets": 1
+        },
+        {
+          "href": "#repair",
+          "targets": 1
+        },
+        {
+          "href": "#options",
+          "targets": 1
+        },
+        {
+          "href": "#choose",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 17,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "First find out whether the lender declined the dealership itself, a particular vehicle or a customer’s application.",
+      "technicalSha256": "e55c1b578210b371710e6a1f351c2e796c0c3c8a36619509bd2cf0266a73ec6d",
+      "top": 352,
+      "bottom": 455,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#diagnose",
+          "targets": 1
+        },
+        {
+          "href": "#repair",
+          "targets": 1
+        },
+        {
+          "href": "#options",
+          "targets": 1
+        },
+        {
+          "href": "#choose",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 17,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ]
+}

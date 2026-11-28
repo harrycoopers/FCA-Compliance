@@ -1,0 +1,127 @@
+{
+  "group": "reporting",
+  "title": "CCR009 help: accountant, compliance specialist or do it yourself?",
+  "metaTitle": "CCR009 Help: Accountant, Specialist or In-House?",
+  "description": "Decide who should prepare your dealer’s CCR009, what an accountant can reconcile, which records a specialist needs and who should review the final figures.",
+  "opening": "Prepare CCR009 in-house if someone can trace both the proposals and payments, resolve exceptions and check the figures. Use your accountant when the sticking point is a ledger or commission discrepancy. Buy specialist preparation when records across partners need to be matched to return fields. In each case the dealer must be able to explain and approve the finished figures.",
+  "sections": [
+    {
+      "id": "task",
+      "title": "What is actually holding up your CCR009?",
+      "paragraphs": [
+        "Take one question from the return and ask the person responsible to show where its answer comes from. An answer about income may start with a ledger. A question about introductions may need a broker export or a sales log that includes enquiries which never paid out. An accountant who sees the bank every week still cannot infer a declined finance proposal from a payment that never happened.",
+        "CCR009 is the Financial Conduct Authority’s return for relevant ancillary credit firms. Which parts your dealership sees depends on its permissions and business activities. Check the [FCA’s current CCR009 instructions](https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009) and your firm’s scheduled task before using last year’s file. For background, see [who needs to submit CCR009](/who-needs-to-submit-ccr009) and [what the CCR009 return covers](/what-is-ccr009).",
+        "Classify the obstacle. Are figures missing, do two reliable sources disagree, or is the team reading a question differently? These need different skills. Write down the exact question and the period. Asking someone to reconcile a specific difference produces a clearer quote than asking them to “do the FCA paperwork”.",
+        "If a new person is taking over, identify [what the previous preparer understood about your finance arrangements](/articles/dealer-reporting-provider-handover). A [broker statement](/articles/ccr009-through-a-finance-broker#records) and a direct lender statement may describe different parts of one customer journey. Compare the confirmed setup against [how broker panels and direct agreements work](/articles/finance-broker-panel-or-direct-lenders). Use the [dealer agreement checklist](/articles/dealer-broker-and-lender-agreement-checklist) to find who promised to supply which reports. This can turn a long search through invoices into a specific request to the right counterparty."
+      ]
+    },
+    {
+      "id": "internal",
+      "title": "When is an in-house return realistic?",
+      "paragraphs": [
+        "In-house preparation can work when someone owns the sales records, can obtain statements from the finance partners and has [time to resolve exceptions](/how-to-prepare-for-ccr009-return#guide-section-1) before submission. Test this with a month that included a decline, a payout and a commission adjustment. Trace each item through the available systems. Check that the preparer understands what the bank entry does and does not prove.",
+        "Use the [CCR009 reporting checklist](/ccr009-reporting-checklist-motor-dealers) to give each source an owner. If another reader is available, ask them to trace two answers back to the evidence without the preparer talking them through it. A sole operator can put the completed draft aside and rework a sample from the original extracts before comparing answers. These are suggested checks. If you cannot reproduce the figures, note exactly what is missing.",
+        "Allow time to investigate changes in the business. A new broker, different trading entity or a change in how staff record introductions can create inconsistent data even when each individual system is accurate. Compare the business activity with [the information needed for CCR009](/what-information-is-needed-for-ccr009). A calendar alert reminds somebody to work on the return. It does not tell the manager whether the underlying records are complete.",
+        "Keep the process repeatable. Set aside the source extract, give the transformation a short explanation and name the reviewer who agreed it. The [practical preparation guide](/how-to-prepare-for-ccr009-return) can help you set a sequence for that work. When another return is due alongside it, check [what CCR007 asks for](/what-is-ccr007) to keep the two approvals distinct."
+      ]
+    },
+    {
+      "id": "accountant",
+      "title": "When does an accountant add most value?",
+      "paragraphs": [
+        "Bring in the accountant when the hard part is explaining finance income. For example, a monthly bank receipt may include several deals and a prior-period recovery. The dealer can supply the statement and deal references. The accountant can trace the components into the ledger, identify the accounting period used and reconcile the statement to the cash. Agree which questions their engagement covers.",
+        "Give the accountant the relevant extract from the [FCA’s CCR009 data definitions](https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx) alongside the accounts. An account labelled “other income” might include [vehicle add-ons, a referral payment and a credit note](/articles/ccr009-splitting-dealership-revenue#example). Decisions about what belongs in a particular return field should start with the definition. Use the deal evidence to split the entry, and record how the numbers were arrived at.",
+        "Do not assume [your annual accounts and CCR009 cover the same period](/articles/reconciling-ccr009-with-statutory-accounts). The [FCA’s reporting instructions](https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009) explain the calendar-year basis. Ask the accountant to identify the dates covered by their extract and to explain any adjustments around the period end. If the firm also has a CCR007 task, read [how CCR007 differs from CCR009](/ccr009-vs-ccr007) before reusing a figure between returns."
+      ]
+    },
+    {
+      "id": "specialist",
+      "title": "When would CCR009 preparation help be useful?",
+      "paragraphs": [
+        "A specialist can help when records exist across multiple providers but nobody has linked the questions, the evidence and the exceptions. Describe the work you want: a field-by-field evidence list, a reconciled workbook, queries for management and a final handover. Ask whether the quoted scope includes follow-up questions and who will record unresolved differences.",
+        "Check the provider’s experience by asking them to walk through an anonymised field and explain which evidence is missing. A polished example with an unexplained total is less useful than an incomplete example with the gap clearly identified. Review the [common CCR009 reporting mistakes](/common-ccr009-reporting-mistakes) together. Ask how the provider handles a credible figure that cannot be supported by the records. When checking 009’s experience, [read what dealers say about working with the team](/#testimonials-heading), then ask separately about the records missing from your own return.",
+        "[009 Compliance Ltd’s CCR009 return assistance](/ccr009-return-assistance-motor-dealers) is administrative and clerical. Agree the work and price to scope using [the current service pricing information](/pricing). A provider can collect, organise and prepare information within the engagement. The dealership should still confirm what it actually did, resolve factual uncertainties and authorise the final figures. Legal or regulatory interpretation outside the engagement needs an appropriately qualified adviser."
+      ]
+    },
+    {
+      "id": "roles",
+      "title": "How much work can the dealership hand over?",
+      "paragraphs": [
+        "Set out who owns each task before making your first data transfer. The [FCA’s RegData guidance](https://www.fca.org.uk/firms/regdata) explains that the Principal User can set up and manage other users. The [CCR009 instructions for user access](https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009) distinguish permission to view, edit and submit. Agree the necessary role, then arrange appropriate individual access through your Principal User. Keep access credentials with their named user.",
+        "The [FCA Handbook’s accuracy rule](https://handbook.fca.org.uk/handbook/sup15/sup15s6) requires the firm to take reasonable steps to give the FCA accurate, complete information. Submission access is a separate decision from who prepared the workbook. For example, the accountant could reconcile commission, the sales manager could certify the operational facts and an authorised internal user could submit the approved version. A provider’s preparation of a draft does not tell you what system access they have or establish that they agreed to submit it. Where an external person holds the only usable account, [restore the firm’s own RegData access](/articles/regdata-access-after-principal-user-leaves) before choosing a preparer."
+      ],
+      "table": {
+        "caption": "Who does the work under each CCR009 arrangement?",
+        "columns": [
+          "Preparer",
+          "Who gets the records?",
+          "Who resolves differences?",
+          "Dealer review and submission"
+        ],
+        "rows": [
+          [
+            "In-house",
+            "A named colleague exports the [proposal log, partner statements and ledger](/ccr009-reporting-checklist-motor-dealers#export-crosswalk).",
+            "That colleague traces declines, payments and reversals to their source and chases the partner for missing rows.",
+            "A manager checks the draft against the extracts. A sole trader can rework a sample from the originals. A user with the right access submits."
+          ],
+          [
+            "Accountant or bookkeeper",
+            "The dealer supplies proposal history and remittances. Agree which accounting exports the accountant can obtain directly.",
+            "The accountant [reconciles receipts, commission and timing](/articles/reconciling-ccr009-with-statutory-accounts#calendar). Sales staff explain unmatched introductions and confirm what happened.",
+            "The dealer checks field definitions and operational figures against the reconciled accounts. Agree who submits the approved version."
+          ],
+          [
+            "[Specialist preparation support](/ccr009-return-assistance-motor-dealers#how-we-help)",
+            "The dealer provides records and partner contacts. Specify which exports or chases the preparer will handle.",
+            "The preparer matches evidence to fields and lists exceptions within scope. The dealer or accountant resolves disputed facts and ledger entries.",
+            "The dealer checks the draft and remaining queries. Agree the submitting user and retain the approved figures, workings and receipt."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "example",
+      "title": "Example: deciding whether to buy a whole return or one task",
+      "paragraphs": [
+        "Imagine a dealer with a full proposal log and a reliable export from its finance broker. The return stalls because two commission payments in January cannot be matched to the December statement. Buying help with every CCR009 question would repeat work already done. Ask the accountant to reconcile those entries and the broker for their supporting references. The in-house preparer can then update the evidence file. If the dealer already pays 009 for authorisation support, [check the continuing subscription terms](/pricing#payments) before budgeting for another fee.",
+        "Change the facts and the answer changes. The bookkeeper can explain every bank entry but staff never saved the list of [declined proposals](/articles/ccr009-introductions-declines-multiple-lenders#example). Ask the broker for an activity export covering the whole period, check what it omits and follow [the missing CCR009 records method](/articles/rebuild-missing-ccr009-records). Until the operational information is recovered, handing the same bank statements to a different preparer will leave the same gap. If you ask for outside help with that recovery, compare [what belongs in the price for one CCR009 return](/articles/cost-of-ccr009-return-help) before agreeing an open-ended reconstruction.",
+        "Before choosing, put three things in writing: the evidence already available, the missing work and the time left to complete it. Check [your CCR009 deadline](/when-is-ccr009-due) against the firm’s own task in My FCA. Take the outstanding list to a [CCR009 preparation discussion](/contact?topic=ccr009#book-meeting) if you need a scoped proposal. Compare the proposed output with the checklist and agree the handover date."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can my accountant prepare CCR009 from the accounts alone?",
+      "answer": "Only if the accounts and accompanying records support the particular answers required. Introduction activity and customer outcomes may need proposal data from the dealership or its partners."
+    },
+    {
+      "question": "Can someone prepare the figures while our dealership submits?",
+      "answer": "Yes. Allocate preparation separately from review and submission, confirm access with the Principal User and make sure the submitting user receives the approved version."
+    },
+    {
+      "question": "What should we ask for when comparing CCR009 quotes?",
+      "answer": "Ask for the records required, work included, exclusions, assumptions about data quality and the final files you will receive. Identify who handles follow-up questions and what happens if a partner sends corrected figures."
+    },
+    {
+      "question": "What should we keep after the return goes in?",
+      "answer": "Keep the submitted figures, their supporting extracts, reconciliations, unresolved matters and how they were dealt with, alongside the approval and submission evidence. That record gives the next preparer a traceable starting point."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/rebuild-missing-ccr009-records",
+      "label": "Rebuild missing CCR009 data"
+    },
+    {
+      "href": "/ccr009-reporting-checklist-motor-dealers",
+      "label": "CCR009 reporting checklist"
+    },
+    {
+      "href": "/how-to-prepare-for-ccr009-return",
+      "label": "How to prepare for the CCR009 return"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

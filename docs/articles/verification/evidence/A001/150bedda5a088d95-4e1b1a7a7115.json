@@ -1,0 +1,892 @@
+{
+  "stableID": "A001",
+  "captured": "2026-11-25T18:28:19.891731+00:00",
+  "route": "/fca-authorisation-cost-car-dealers",
+  "sourceSha256": "150bedda5a088d95c625f16328258b556db6c9d1b9081d48b5db16e299f9829b",
+  "renderedSha256": "4e1b1a7a711549e7c60f480ec922f9af15fdfffb67d747f4b54b4a0231e64d84",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 59,
+  "status": 200,
+  "checks": {
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply/fees",
+        "anchor": "FCA: authorisation application fees",
+        "context": "opening",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees-and-levies/fee-movements",
+        "anchor": "FCA: 2026/27 fee movements and minimum fees",
+        "context": "opening",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees/online-invoices",
+        "anchor": "FCA: first regulatory invoice and fee period",
+        "context": "opening",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers",
+        "anchor": "How to Apply for FCA Limited Permission as a Car Dealer",
+        "context": "opening",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply/fees",
+        "anchor": "FCA: authorisation application fees",
+        "context": "guide-section-1",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees-and-levies/fee-movements",
+        "anchor": "FCA: 2026/27 fee movements and minimum fees",
+        "context": "guide-section-1",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publications/policy-statements/ps14-3-final-rules-consumer-credit-firms",
+        "anchor": "FCA: PS14/3 final rules for consumer credit firms",
+        "context": "guide-section-1",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.gov.uk/government/organisations/office-of-fair-trading",
+        "anchor": "GOV.UK: Office of Fair Trading (closed 1 April 2014)",
+        "context": "guide-section-1",
+        "host": "www.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply/fees",
+        "anchor": "FCA: authorisation application fees",
+        "context": "guide-section-1",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees-and-levies/fee-movements",
+        "anchor": "FCA: 2026/27 fee movements and minimum fees",
+        "context": "guide-section-1",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees/organisations-we-collect-for",
+        "anchor": "FCA: levies collected for other organisations",
+        "context": "guide-section-1",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply/fees",
+        "anchor": "FCA: authorisation application fees",
+        "context": "guide-section-2",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply/fees",
+        "anchor": "FCA: authorisation application fees",
+        "context": "guide-section-2",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees",
+        "anchor": "FCA: fees and levies",
+        "context": "guide-section-2",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA: how to apply for authorisation",
+        "context": "guide-section-2",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees-and-levies/fee-movements",
+        "anchor": "FCA: 2026/27 fee movements and minimum fees",
+        "context": "guide-section-3",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees-and-levies/fee-movements",
+        "anchor": "FCA: 2026/27 fee movements and minimum fees",
+        "context": "guide-section-3",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees/consumer-credit-income-help",
+        "anchor": "FCA: consumer credit income for fees",
+        "context": "guide-section-3",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees/how-we-decide-rates-annual-fees",
+        "anchor": "FCA: how annual fee rates are set and invoiced",
+        "context": "guide-section-3",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees/organisations-we-collect-for",
+        "anchor": "FCA: levies collected for other organisations",
+        "context": "guide-section-3",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees/online-invoices",
+        "anchor": "FCA: first regulatory invoice and fee period",
+        "context": "guide-section-3",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/pricing",
+        "anchor": "See 009 Compliance pricing and scope",
+        "context": "guide-section-4",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers",
+        "anchor": "Follow the application steps",
+        "context": "guide-section-4",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+        "anchor": "FCA: supporting material for credit and consumer finance applications",
+        "context": "guide-section-4",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA: how to apply for authorisation",
+        "context": "guide-section-4",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply/fees",
+        "anchor": "FCA: authorisation application fees",
+        "context": "guide-section-5",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply/fees",
+        "anchor": "FCA: authorisation application fees",
+        "context": "guide-section-5",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees/how-we-decide-rates-annual-fees",
+        "anchor": "FCA: how annual fee rates are set and invoiced",
+        "context": "guide-section-5",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/pricing",
+        "anchor": "Check current optional assistance terms",
+        "context": "first-year-budget",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply/fees",
+        "anchor": "FCA: authorisation application fees",
+        "context": "first-year-budget",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees/online-invoices",
+        "anchor": "FCA: first regulatory invoice and fee period",
+        "context": "first-year-budget",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees-and-levies/fee-movements",
+        "anchor": "FCA: 2026/27 fee movements and minimum fees",
+        "context": "first-year-budget",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees/organisations-we-collect-for",
+        "anchor": "FCA: levies collected for other organisations",
+        "context": "first-year-budget",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply/fees",
+        "anchor": "FCA: authorisation application fees",
+        "context": "guide-faq",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees-and-levies/fee-movements",
+        "anchor": "FCA: 2026/27 fee movements and minimum fees",
+        "context": "guide-faq",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publications/policy-statements/ps14-3-final-rules-consumer-credit-firms",
+        "anchor": "FCA: PS14/3 final rules for consumer credit firms",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.gov.uk/government/organisations/office-of-fair-trading",
+        "anchor": "GOV.UK: Office of Fair Trading (closed 1 April 2014)",
+        "context": "guide-sources",
+        "host": "www.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply/fees",
+        "anchor": "FCA: authorisation application fees",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees",
+        "anchor": "FCA: fees and levies",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA: how to apply for authorisation",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees-and-levies/fee-movements",
+        "anchor": "FCA: 2026/27 fee movements and minimum fees",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees/consumer-credit-income-help",
+        "anchor": "FCA: consumer credit income for fees",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees/how-we-decide-rates-annual-fees",
+        "anchor": "FCA: how annual fee rates are set and invoiced",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees/organisations-we-collect-for",
+        "anchor": "FCA: levies collected for other organisations",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+        "anchor": "FCA: supporting material for credit and consumer finance applications",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/fees/online-invoices",
+        "anchor": "FCA: first regulatory invoice and fee period",
+        "context": "guide-sources",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers",
+        "anchor": "How to Apply for FCA Limited Permission as a Car Dealer",
+        "context": "opening"
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "FCA Application Documents for Motor Dealers: Preparation Checklist",
+        "context": "opening"
+      },
+      {
+        "href": "https://009compliance.com/fca-licence-car-dealers",
+        "anchor": "FCA Licence for Car Dealers: The Consumer Credit Licence Today",
+        "context": "opening"
+      }
+    ],
+    "faqs": [
+      [
+        "How much is the FCA application fee for limited permission?",
+        "The FCA places limited consumer credit permission (fee-block CC.1) in Category 2, with an application fee of £560, paid in Connect when you submit."
+      ],
+      [
+        "Is the FCA application fee refundable?",
+        "The FCA’s fees page says the application fee is non-refundable. If the FCA rejects a submission because minimum information is missing, you can resubmit it with the missing information. Check the FCA’s current fees page on refunds."
+      ],
+      [
+        "Do I still need a consumer credit licence?",
+        "No. The FCA took over consumer credit regulation from the Office of Fair Trading on 1 April 2014. A dealer carrying on regulated credit broking needs an appropriate legal basis, such as direct permission or a valid appointed representative arrangement covering the activity. Vehicle sales alone do not require credit broking permission."
+      ],
+      [
+        "Are there annual FCA fees after authorisation?",
+        "Yes. Authorised firms pay an annual FCA fee and levies. For 2026/27 the minimum annual fee for a limited permission firm is £1,100."
+      ]
+    ],
+    "h1": [
+      "How Much Does FCA Authorisation Cost for a Car Dealer?"
+    ],
+    "byline": "By 009 Compliance",
+    "opening": "For a dealer applying for limited permission, first-year cost is the FCA application fee plus regulatory invoices falling in your budget period, any optional help and the value of staff time. The Category 2 application fee is £560. The full-year CC.1 minimum in 2026/27 is £1,100, but the first invoice covers the authorisation month to 31 March and may also include levies. Use the worksheet below before committing to a total.",
+    "date": "2026-11-25",
+    "title": "FCA Authorisation Cost for Car Dealers (2026/27)",
+    "description": "Limited permission costs £560 to apply. The 2026/27 minimum annual FCA fee is £1,100. See when you pay, the refund rules and which levies may apply.",
+    "canonical": [
+      "https://009compliance.com/fca-authorisation-cost-car-dealers"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "currentBreadcrumb": "How Much Does FCA Authorisation Cost for a Car Dealer?",
+    "breadcrumbGroup": null,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://009compliance.com/#organization",
+        "name": "009 Compliance",
+        "legalName": "009 Compliance Ltd",
+        "url": "https://009compliance.com",
+        "logo": "https://009compliance.com/images/logo1resized.png",
+        "description": "Administrative assistance for UK motor dealers with FCA authorisation, regulatory reporting and ongoing compliance.",
+        "foundingDate": "2025-12-15",
+        "areaServed": {
+          "@type": "Country",
+          "name": "GB"
+        },
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "Companies House company number",
+          "value": "16910484"
+        },
+        "sameAs": [
+          "https://find-and-update.company-information.service.gov.uk/company/16910484"
+        ],
+        "email": "info@009compliance.com",
+        "telephone": "03300432377",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Hilton Jones Hollinwood Business Centre, Albert Street",
+          "addressLocality": "Oldham",
+          "postalCode": "OL8 3QL",
+          "addressCountry": "GB"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "@id": "https://009compliance.com/fca-authorisation-cost-car-dealers#article",
+        "headline": "How Much Does FCA Authorisation Cost for a Car Dealer?",
+        "description": "Limited permission costs £560 to apply. The 2026/27 minimum annual FCA fee is £1,100. See when you pay, the refund rules and which levies may apply.",
+        "author": {
+          "@type": "Organization",
+          "@id": "https://009compliance.com/#organization",
+          "name": "009 Compliance"
+        },
+        "image": "https://009compliance.com/images/logo1resized.png",
+        "datePublished": "2026-11-21",
+        "dateModified": "2026-11-25",
+        "mainEntityOfPage": {
+          "@id": "https://009compliance.com/fca-authorisation-cost-car-dealers#webpage"
+        },
+        "inLanguage": "en-GB",
+        "publisher": {
+          "@id": "https://009compliance.com/#organization"
+        },
+        "citation": [
+          "https://www.fca.org.uk/publications/policy-statements/ps14-3-final-rules-consumer-credit-firms",
+          "https://www.gov.uk/government/organisations/office-of-fair-trading",
+          "https://www.fca.org.uk/firms/authorisation/apply/fees",
+          "https://www.fca.org.uk/firms/fees",
+          "https://www.fca.org.uk/firms/authorisation/apply",
+          "https://www.fca.org.uk/firms/fees-and-levies/fee-movements",
+          "https://www.fca.org.uk/firms/fees/consumer-credit-income-help",
+          "https://www.fca.org.uk/firms/fees/how-we-decide-rates-annual-fees",
+          "https://www.fca.org.uk/firms/fees/organisations-we-collect-for",
+          "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+          "https://www.fca.org.uk/firms/fees/online-invoices"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How much is the FCA application fee for limited permission?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The FCA places limited consumer credit permission (fee-block CC.1) in Category 2, with an application fee of £560, paid in Connect when you submit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the FCA application fee refundable?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The FCA’s fees page says the application fee is non-refundable. If the FCA rejects a submission because minimum information is missing, you can resubmit it with the missing information. Check the FCA’s current fees page on refunds."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I still need a consumer credit licence?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The FCA took over consumer credit regulation from the Office of Fair Trading on 1 April 2014. A dealer carrying on regulated credit broking needs an appropriate legal basis, such as direct permission or a valid appointed representative arrangement covering the activity. Vehicle sales alone do not require credit broking permission."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are there annual FCA fees after authorisation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Authorised firms pay an annual FCA fee and levies. For 2026/27 the minimum annual fee for a limited permission firm is £1,100."
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://009compliance.com/fca-authorisation-cost-car-dealers#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://009compliance.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Motor dealer guides",
+            "item": "https://009compliance.com/guides"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "How Much Does FCA Authorisation Cost for a Car Dealer?",
+            "item": "https://009compliance.com/fca-authorisation-cost-car-dealers"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://009compliance.com/fca-authorisation-cost-car-dealers#webpage",
+        "url": "https://009compliance.com/fca-authorisation-cost-car-dealers",
+        "name": "FCA Authorisation Cost for Car Dealers (2026/27)",
+        "description": "Limited permission costs £560 to apply. The 2026/27 minimum annual FCA fee is £1,100. See when you pay, the refund rules and which levies may apply.",
+        "inLanguage": "en-GB",
+        "isPartOf": {
+          "@id": "https://009compliance.com/#website"
+        },
+        "publisher": {
+          "@id": "https://009compliance.com/#organization"
+        }
+      }
+    ],
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "insideArticles": [],
+    "readMoreHeading": "Read more",
+    "sourceCount": 11,
+    "xRobotsTag": null,
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 94
+        },
+        "total": 94,
+        "per1000": 56.73
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 2,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 2,
+        "per1000": 1.21
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 12,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 12,
+        "per1000": 7.24
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 2
+        },
+        "total": 2,
+        "per1000": 1.21
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "What will FCA authorisation actually cost our dealership in the first year, all in": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "FCA fee": {
+        "matches": {
+          "FCA fee": 6
+        },
+        "total": 6,
+        "per1000": 3.62
+      },
+      "FCA fees": {
+        "matches": {
+          "FCA fees": 12
+        },
+        "total": 12,
+        "per1000": 7.24
+      },
+      "application fee": {
+        "matches": {
+          "application fee": 14
+        },
+        "total": 14,
+        "per1000": 8.45
+      },
+      "application fees": {
+        "matches": {
+          "application fees": 10
+        },
+        "total": 10,
+        "per1000": 6.04
+      },
+      "annual fee": {
+        "matches": {
+          "annual fee": 5
+        },
+        "total": 5,
+        "per1000": 3.02
+      },
+      "annual fees": {
+        "matches": {
+          "annual fees": 1
+        },
+        "total": 1,
+        "per1000": 0.6
+      }
+    },
+    "metrics": {
+      "words": 1657,
+      "bodyLinks": 46,
+      "uniqueDestinations": 13,
+      "ownedPracticalHelp": 0,
+      "otherOwned": 4,
+      "external": 42,
+      "relatedGuidesArticles": 2,
+      "serviceOrContactPricing": 2,
+      "hosts": {
+        "www.fca.org.uk": 40,
+        "009compliance.com": 4,
+        "www.gov.uk": 2
+      },
+      "faqs": 4,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "FCA fee",
+      "primary": 6,
+      "brand": 2
+    }
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 2,
+    "contents": 8,
+    "templatePromotion": 9,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-licence-car-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-licence-car-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/how-to-apply-fca-limited-permission-car-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/pricing",
+      "status": 200,
+      "finalURL": "https://009compliance.com/pricing",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/apply",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/apply",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/apply/fees",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/apply/fees",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/fees",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/fees",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/fees-and-levies/fee-movements",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/fees-and-levies/fee-movements",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/fees/consumer-credit-income-help",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/fees/consumer-credit-income-help",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/fees/how-we-decide-rates-annual-fees",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/fees/how-we-decide-rates-annual-fees",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/fees/online-invoices",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/fees/online-invoices",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/fees/organisations-we-collect-for",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/fees/organisations-we-collect-for",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publications/policy-statements/ps14-3-final-rules-consumer-credit-firms",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publications/policy-statements/ps14-3-final-rules-consumer-credit-firms",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.gov.uk/government/organisations/office-of-fair-trading",
+      "status": 200,
+      "finalURL": "https://www.gov.uk/government/organisations/office-of-fair-trading",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ],
+  "visibleText": "H1 How Much Does FCA Authorisation Cost for a Car Dealer?\n\nP For a dealer applying for limited permission, first-year cost is the FCA application fee plus regulatory invoices falling in your budget period, any optional help and the value of staff time. The Category 2 application fee is £560. The full-year CC.1 minimum in 2026/27 is £1,100, but the first invoice covers the authorisation month to 31 March and may also include levies. Use the worksheet below before committing to a total.\n\nP FCA fees checked : FCA: authorisation application fees · FCA: 2026/27 fee movements and minimum fees · FCA: first regulatory invoice and fee period\n\nLI If you need the application steps instead, see How to Apply for FCA Limited Permission as a Car Dealer.\n\nH2 What a consumer credit licence costs now\n\nP The FCA took over consumer credit regulation from the Office of Fair Trading on 1 April 2014. A search for a “consumer credit licence cost” or an “FCA licence price” is now a question about the cost of FCA authorisation.\n\nP The FCA’s charges come in two parts: a one-off application fee, then annual fees and levies once the firm is authorised. The cost of preparing the application, including any outside help, is separate from FCA fees.\n\nP These are separate FCA charges. The table does not calculate your first invoice; check the FCA’s fee pages for how your own fees are worked out.\n\nCAPTION What a consumer credit licence costs now\n\nTH FCA charge\n\nTH Amount\n\nTH When\n\nTH Application fee (limited permission, Category 2)\n\nTD £560, non-refundable\n\nTD Paid in Connect when you submit\n\nTH Annual fee, fee-block CC.1 (2026/27 minimum)\n\nTD £1,100 minimum; based on your consumer credit income\n\nTD Invoices are issued from July each year\n\nTH Levies collected by the FCA for other bodies\n\nTD Set each year\n\nTD Collected by the FCA alongside its own fees\n\nP FCA fees checked : FCA: authorisation application fees · FCA: 2026/27 fee movements and minimum fees\n\nP Official sources: FCA: PS14/3 final rules for consumer credit firms · GOV.UK: Office of Fair Trading (closed 1 April 2014) · FCA: authorisation application fees · FCA: 2026/27 fee movements and minimum fees · FCA: levies collected for other organisations\n\nH2 The FCA application fee\n\nDT £560\n\nDD FCA application fee for limited permission (Category 2), paid in Connect when you submit\n\nP The fee pays for the FCA’s assessment, not for an approval.\n\nCAPTION The FCA application fee\n\nTH Point\n\nTH What the FCA says\n\nTH Limited permission (fee-block CC.1)\n\nTD Category 2 application fee: £560.\n\nTH Range across all applications\n\nTD From £280 (Category 1) up to £225,170 (Category 10).\n\nTH When it is paid\n\nTD In Connect, by credit or debit card. You have to pay the fee to submit the application.\n\nTH Refunds\n\nTD The FCA’s fees page says the fee is non-refundable. If the FCA rejects a submission without assessing it because minimum information is missing, you can resubmit it with the missing information. Check the FCA’s current fees page on refunds.\n\nP FCA fees checked : FCA: authorisation application fees\n\nP Official sources: FCA: authorisation application fees · FCA: fees and levies · FCA: how to apply for authorisation\n\nH2 Annual FCA fees and levies\n\nDT £1,100\n\nDD Minimum annual FCA fee for limited permission firms in 2026/27\n\nP The FCA says 2026/27 is the final year of its phased increases to consumer credit minimum fees, with future increases linked to inflation.\n\nCAPTION Annual FCA fees and levies\n\nTH Cost\n\nTH What applies to a limited permission firm\n\nTH Annual FCA fee\n\nTD Fee-block CC.1 (consumer credit related regulated activities with limited permission), based on consumer credit annual income, subject to a minimum fee.\n\nTH Minimum fee for 2026/27\n\nTD £1,100, the same for every consumer credit related income band (up to £10,000, £10,000 to £100,000 and over £100,000). In earlier fee years the bands had different minimums.\n\nTH Consumer credit income\n\nTD For CCR007 question 6, credit brokers receiving commission on some referrals should check the FCA’s mixed-commission fair-value method. Where there is no commission, fee or incentive on any relevant credit referrals, its proxy is 5% of the gross credit brokered.\n\nTH Invoices\n\nTD Issued from July each year and usually due 30 days from the invoice date.\n\nTH Levies collected by the FCA\n\nTD All firms pay the Financial Guidance levy, limited permission (CC.1) firms pay a flat illegal money lending levy, and the Financial Ombudsman Service levy may apply. The amounts are set each year.\n\nP FCA fees checked : FCA: 2026/27 fee movements and minimum fees\n\nP Official sources: FCA: 2026/27 fee movements and minimum fees · FCA: consumer credit income for fees · FCA: how annual fee rates are set and invoiced · FCA: levies collected for other organisations · FCA: first regulatory invoice and fee period\n\nH2 Other costs to plan for\n\nP Allow time to prepare the regulatory business plan, financial forecasts, policies and the individual forms the FCA expects. Individual controllers need a criminal background check carried out no earlier than 6 months before the application.\n\nP Outside help with an application is optional and is not an FCA fee. If you are comparing support, use the current scope and terms on our pricing page rather than an estimate in this guide.\n\nLI See 009 Compliance pricing and scope\n\nLI Follow the application steps\n\nP Official sources: FCA: supporting material for credit and consumer finance applications · FCA: how to apply for authorisation\n\nH2 Fictional example: budgeting for the FCA fees\n\nP Fictional example. Example Motors Ltd owns its stock and plans to introduce buyers to third party car finance. It applies for limited permission and pays the £560 Category 2 application fee in Connect when it submits.\n\nP Before authorisation it budgets for its first annual FCA invoice and levies, checking how the FCA calculates fees for its first fee year rather than assuming a figure. This example is illustrative; fees change each fee year, so check the FCA’s pages before you apply.\n\nP FCA fees checked : FCA: authorisation application fees\n\nP Official sources: FCA: authorisation application fees · FCA: how annual fee rates are set and invoiced\n\nH2 Fill in your first-year budget\n\nP Choose a start and end date for your first twelve months. The FCA fee year runs from April to March. A dealer submitting in November and authorised the following February may see an initial invoice for February and March and a later invoice for the next fee year. Use the amounts and payment dates from your own estimates or invoices. A full-year minimum plus an application fee is not a reliable prediction of either invoice.\n\nP Put optional supplier charges on their actual payment dates. A one-off amount and a monthly commitment should be compared over the same period. If a subscription continues beyond the budget end, show the remaining commitment separately. Where VAT matters, confirm the terms and ask the bookkeeper how to present it.\n\nP Add rows A to D for expected cash the business will pay in the twelve months. Add E to see the economic cost including internal time. If a salaried manager’s normal pay is already included in operating costs, do not count it again in the cash forecast. Put unknown levies or an unconfirmed authorisation date on a second scenario instead of silently entering zero.\n\nCAPTION Fill in your first-year budget\n\nTH Worksheet row\n\nTH Working amount for your dealership\n\nTH A · Application\n\nTD Application payment due on submission for the actual permission route: £____.\n\nTH B · Periodic fees\n\nTD In-period FCA invoice amounts attributable to regulatory fees: £____. Record first fee period, subsequent invoice and assumptions.\n\nTH C · Levies\n\nTD In-period levies shown or estimated separately: £____. If B already includes them, separate them before adding.\n\nTH D · Optional purchases\n\nTD Application assistance, document checks and systems actually purchased: £____. Exclude any official fee already entered in A.\n\nTH E · Internal time\n\nTD Owner and staff hours × the dealer’s chosen hourly cost: £____.\n\nTH Totals\n\nTD Cash budget A + B + C + D = £____. Cost including internal time = cash budget + E = £____.\n\nLI Check current optional assistance terms\n\nP Official sources: FCA: authorisation application fees · FCA: first regulatory invoice and fee period · FCA: 2026/27 fee movements and minimum fees · FCA: levies collected for other organisations\n\nH2 Frequently asked questions\n\nSUMMARY How much is the FCA application fee for limited permission?\n\nP The FCA places limited consumer credit permission (fee-block CC.1) in Category 2, with an application fee of £560, paid in Connect when you submit.\n\nP FCA fees checked : FCA: authorisation application fees\n\nSUMMARY Is the FCA application fee refundable?\n\nP The FCA’s fees page says the application fee is non-refundable. If the FCA rejects a submission because minimum information is missing, you can resubmit it with the missing information. Check the FCA’s current fees page on refunds.\n\nSUMMARY Do I still need a consumer credit licence?\n\nP No. The FCA took over consumer credit regulation from the Office of Fair Trading on 1 April 2014. A dealer carrying on regulated credit broking needs an appropriate legal basis, such as direct permission or a valid appointed representative arrangement covering the activity. Vehicle sales alone do not require credit broking permission.\n\nSUMMARY Are there annual FCA fees after authorisation?\n\nP Yes. Authorised firms pay an annual FCA fee and levies. For 2026/27 the minimum annual fee for a limited permission firm is £1,100.\n\nP FCA fees checked : FCA: 2026/27 fee movements and minimum fees\n\nH2 Sources and scope\n\nP The original regulatory explanations were checked on 21 November 2026. First-year budgeting worksheet and FCA fee sources checked on 25 November 2026. Suggested checklists and fictional examples are identified separately. Requirements depend on the firm and activity; check the current rules and your firm’s actual permissions and schedule.\n\nLI FCA: PS14/3 final rules for consumer credit firms\n\nLI GOV.UK: Office of Fair Trading (closed 1 April 2014)\n\nLI FCA: authorisation application fees\n\nLI FCA: fees and levies\n\nLI FCA: how to apply for authorisation\n\nLI FCA: 2026/27 fee movements and minimum fees\n\nLI FCA: consumer credit income for fees\n\nLI FCA: how annual fee rates are set and invoiced\n\nLI FCA: levies collected for other organisations\n\nLI FCA: supporting material for credit and consumer finance applications\n\nLI FCA: first regulatory invoice and fee period\n\nP 009 Compliance provides administrative assistance, not legal or regulatory advice. The applicant or authorised firm remains responsible for its information, activities and obligations. The FCA makes authorisation decisions."
+}

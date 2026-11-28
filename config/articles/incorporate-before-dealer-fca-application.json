@@ -1,0 +1,73 @@
+{
+  "group": "authorisation",
+  "title": "Applying as a sole trader car dealer: should we incorporate before we apply?",
+  "metaTitle": "Should a sole trader incorporate before applying to the FCA?",
+  "description": "Decide which legal person should apply for dealer credit permission before incorporating, and compare the cost of a later change with your trading plans.",
+  "opening": "You can apply as a sole trader. If you already intend a limited company to own the stock, contract with lenders and introduce customers, forming that company before it applies can avoid preparing an application for the wrong legal person. Decide the trading structure with your accountant or solicitor as well as considering the FCA paperwork.",
+  "sections": [
+    {
+      "id": "person",
+      "title": "Who will actually offer finance?",
+      "paragraphs": [
+        "Write the name that will appear on a vehicle invoice, a [lender agreement](/articles/dealer-broker-and-lender-agreement-checklist#parties), the customer introduction and the dealership’s bank account. If the proposed applicant is you as a sole trader, use your personal legal identity and distinguish any trading name. If a company will carry on the activity, record its incorporated name and number. The [GOV.UK comparison of business structures](https://www.gov.uk/set-up-business) explains the personal responsibility of a sole trader and the separate identity of a limited company.",
+        "A showroom sign can stay the same when the underlying business changes completely. A buyer looking at the sign cannot see whether the contract is with an individual or a company. For the Financial Conduct Authority (FCA), the [identity of the applicant](/articles/dealer-fca-register-entry-check#identity) matters. Its [limited credit permission form notes](https://www.fca.org.uk/publication/forms/limited-consumer-credit-firm-notes.pdf) ask about the applicant's legal status. Its [motor dealer activity guidance](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) then asks what that firm actually does, including whether it owns the vehicles and how it introduces finance.",
+        "Draw a line from the proposed applicant to the stock, customer and finance partner. If a new company will only advertise vehicles held by the sole trader, that may create a different credit broking model from a company introducing purchasers of its own stock. Work through the [sale-or-return and stock ownership examples](/articles/sale-or-return-dealer-credit-permission) before describing the company as a straightforward own-stock dealer."
+      ]
+    },
+    {
+      "id": "when",
+      "title": "When does it make sense to incorporate first?",
+      "paragraphs": [
+        "A settled commercial plan is a better reason to incorporate now than a belief that the FCA prefers companies. For instance, two owners may have already agreed an investment into a new company, obtained premises in its name and started arranging lender agreements for that entity. Paying for an application from the sole trader first could produce a permission for someone who will never offer the finance. The [FCA change-of-legal-status table](https://www.fca.org.uk/firms/change-legal-status) specifically identifies a sole trader moving to a private limited company as requiring a new authorisation application. If a second application is a real possibility, [work through the first-year cost sheet](/fca-authorisation-cost-car-dealers#first-year-budget) for each proposed start date.",
+        "For a sole trader intending to stay that way, incorporation creates a company to administer. GOV.UK describes the duties that go with [setting up and running a company](https://www.gov.uk/limited-company-formation). Seek tax and legal advice on liabilities, accounts, contracts and ownership. Do not assume a change of structure makes an otherwise unsuitable credit activity eligible for limited permission. The [limited-permission guide](/limited-permission-fca-authorisation-motor-dealers) is the separate check for the planned finance work.",
+        "If a future change is only a possibility, calculate what waiting solves and what it costs. Put a date against the planned ownership decision, the expected first finance enquiry and the point at which contracts have to be signed. A [first-year authorisation budget](/fca-authorisation-cost-car-dealers) should include your own preparation time and optional purchased help as well as official charges. Spend the money against the structure you can justify."
+      ]
+    },
+    {
+      "id": "evidence",
+      "title": "What will look different in the application?",
+      "paragraphs": [
+        "Prepare documents in the name of the actual applicant. An individual’s trading history may support the plan for a new company, but the distinction must be clear. Label personal experience, historic sole-trader accounts and forecasts for the new company separately. If the company will use funds or assets currently held personally, document how those resources become available. A bank printout in the proprietor’s name is evidence that needs explaining, not automatic [company working capital](/articles/adequate-resources-small-dealer#cash).",
+        "Compare the [FCA's credit broker supporting material](https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance) with the [dealer evidence checklist](/fca-application-documents-motor-dealers). Allocate [missing items](/articles/incomplete-fca-dealer-application#schedule) to the person who can obtain them. For the sole trader that may be the proprietor. For the company, identify the people who own or direct it and the actual person who runs the finance arrangements. Use the [document tracker](/downloads/fca-application-document-tracker.xlsx) to record which legal entity each document describes and where any transfer or replacement agreement is still outstanding."
+      ]
+    },
+    {
+      "id": "decision",
+      "title": "Use one test transaction before committing",
+      "paragraphs": [
+        "Take a fictional vehicle you expect to sell during the first month. Who buys the car into stock? Who contracts with the customer? [Who makes the introduction](/credit-broking-permission-motor-dealers#guide-section-4)? Who receives commission? If the answers point to a different legal person from the one named in Connect, change the plan or explain and assess the actual arrangement before submission. If the answers all point to the same person, check the business can operate that way on the expected start date.",
+        "If you decide to apply as a sole trader and [later incorporate the dealership](/articles/sole-trader-to-company-fca-permission), record the regulatory change as a separate project. The [FCA legal-status guide](https://www.fca.org.uk/firms/change-legal-status) addresses the old and new permissions and existing customers. Keep lenders informed of the entity they are onboarding. [009 Compliance’s administrative application assistance](/fca-authorisation-motor-dealers) can help organise records for the route you choose. It does not decide the legal structure or approve the application."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does the FCA require a car dealer to be a limited company?",
+      "answer": "No. Its limited-permission application material allows a sole trader to apply. The proposed activity, applicant and readiness still need to be assessed."
+    },
+    {
+      "question": "Can the company use the sole trader’s permission after incorporation?",
+      "answer": "A sole trader to private limited company change requires a new authorisation application. Do not assume continuity for the new company."
+    },
+    {
+      "question": "Should we use the new company’s future name on all old accounts?",
+      "answer": "Keep the original legal identity on historic records. Explain what the old business demonstrates and show separately what resources and arrangements the applicant will have."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/fca-authorisation-cost-car-dealers",
+      "label": "Budget for the first year of authorisation"
+    },
+    {
+      "href": "/fca-application-documents-motor-dealers",
+      "label": "Assemble evidence for the actual applicant"
+    },
+    {
+      "href": "/articles/sale-or-return-dealer-credit-permission",
+      "label": "Check which firm really owns the stock"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

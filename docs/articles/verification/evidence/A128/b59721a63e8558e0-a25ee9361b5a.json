@@ -1,0 +1,370 @@
+{
+  "stableID": "A128",
+  "captured": "2026-11-25T18:48:57.784809+00:00",
+  "route": "/articles/ccr009-product-classification",
+  "sourceSha256": "b59721a63e8558e0e69d7d8fb57fb58f17edce353e6aa5b9a135b31e88268eec",
+  "renderedSha256": "a25ee9361b5a175179592bb431f01fa266b194fead414d54b13bbf296fcbe939",
+  "visibleText": "H1 PCP, HP or PCH: classifying introductions by product on CCR009\n\nP For CCR009, classify personal contract purchase (PCP) separately from other hire purchase (HP). Personal contract hire (PCH) goes through the consumer hire branch when the underlying agreement is regulated consumer hire. Use the agreement terms and the dealership’s actual introduction, because similar monthly prices can describe different products.\n\nH2 What does the FCA mean by each product?\n\nP In Credit Broking field 113A, the FCA workbook distinguishes PCP, HP other than PCP, conditional sale, other credit and consumer hire. PCP is a species of hire purchase with a guaranteed minimum future value set as an optional additional repayment at the end and an option to return the vehicle instead. Because the return provides its own PCP category, do not count that agreement again in the other HP category.\n\nP For HP without that PCP structure, check the actual contract type. A document described by the lender as conditional sale has a separate option. A large final payment on its own does not prove the arrangement meets the PCP description. For PCH, establish whether the customer hires the vehicle under a regulated consumer hire agreement. A marketing label such as “lease” does not determine the legal terms or whether the introduction is in scope.\n\nP The CCR009 data item and credit broking flow diagram take motor vehicle credit agreements and motor vehicle consumer hire down different branches. Fields 114A–W cover own-firm motor credit introductions and 116A–W cover the corresponding own-firm consumer hire introductions. The correct product and branch depend on the legal agreement and actual activity. The dealer guide on hiring vehicles addresses a different case where the dealership itself is the owner hiring out its stock.\n\nH2 What can we check when a DMS product code is vague?\n\nP Obtain the lender or hire owner’s product specification and the contract or proposal confirmation for the period. Identify the provider, whether the proposal concerned purchase or hire, whether there was an ownership option, the arrangement at the end and the exact lender classification. If the DMS has one “HP/PCP” field, map it to the partner’s underlying product codes rather than treating every agreement with a final payment as PCP.\n\nP Take three illustrative records. In the first, the provider confirms a PCP agreement meeting the workbook's optional payment and return definition. In the second, the signed agreement is hire purchase without that PCP structure. In the third, an owner hires a vehicle under a regulated consumer hire agreement and the customer is expected to return it. The first two belong under distinct product selections in the credit route; the third belongs in consumer hire. Preserve each original agreement reference and product label alongside the chosen category.\n\nP A declined introduction may never produce a signed agreement. Use the proposal and partner’s product evidence to identify what the customer was introduced for. Do not omit it merely because your product report only contains funded sales. The introduction counting guide explains how to keep the event, the person and the outcome separately. If the proposal was changed from one product to another, trace the genuine events before counting two introductions.\n\nH2 Build an explicit product mapping\n\nP A broker’s panel may use different labels from a direct lender. A one-page mapping lets the next preparer see which terms were checked and when. Keep a dated copy of reference material because providers may revise products. The guide to broker introductions explains why the person to whom the dealer introduces a customer may differ from the ultimate lender or owner.\n\nCAPTION WHAT EACH PRODUCT ROW NEEDS BEFORE YOU CLASSIFY IT\n\nTH Working field\n\nTH What to retain\n\nTH Dealer and partner code\n\nTD DMS label, original partner code, product name, legal provider and agreement or proposal reference.\n\nTH Product facts\n\nTD Credit or hire; ownership terms, final payment and return provisions where relevant.\n\nTH CCR009 mapping\n\nTD Applicable 113A selection and the relevant credit or consumer hire introduction table.\n\nTH Population\n\nTD Firm’s own events or AR activity where relevant, actual reporting dates and source report.\n\nTH Exceptions\n\nTD Unresolved product terms, rejected duplicates, changed proposals and who confirmed the final classification.\n\nH2 Check the mapped product counts against partner records\n\nP Take a sample from each product category and reconcile the application export to the working table. Ask why a funded personal contract purchase appeared as HP in one report and PCP in another, or why a hire owner appears in a list labelled “lenders”. The CCR009 source checklist and missing record recovery guide show which exports can resolve those questions. A category selected in 113A does not tell you how many introductions occurred.\n\nP Check for business customers too. The van dealer permissions guide explains why vehicle use alone does not classify every customer as regulated or unregulated. Isolate the relevant population before counting products. Where labels remain unclear, ask the provider and obtain field guidance as needed. 009 Compliance’s CCR009 service can organise the reconciliation and a draft that the dealership can explain.\n\nH2 Frequently asked questions\n\nH3 Is PCP reported under PCP and hire purchase because it is a type of HP?\n\nP No. Field 113A separates PCP from hire purchase that is not PCP. Apply the specific definition and do not double count the same agreement.\n\nH3 Is any plan with a balloon payment a PCP?\n\nP No. Check the terms against the FCA description, including the guaranteed minimum future value and the option to return instead of making the optional final repayment.\n\nH3 Should PCH count as a motor credit introduction?\n\nP Use the consumer hire route when the introduction concerns a regulated consumer hire agreement. A monthly payment or dealer marketing label is insufficient to decide this.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 79,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "PCP, HP or PCH: classifying introductions by product on CCR009"
+    ],
+    "opening": "For CCR009, classify personal contract purchase (PCP) separately from other hire purchase (HP). Personal contract hire (PCH) goes through the consumer hire branch when the underlying agreement is regulated consumer hire. Use the agreement terms and the dealership’s actual introduction, because similar monthly prices can describe different products.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "How to classify PCP, HP and PCH in CCR009",
+    "description": "Use the signed finance type and actual introduction route to classify PCP, hire purchase and personal contract hire in field 113A and the correct CCR009 tables.",
+    "canonical": [
+      "https://009compliance.com/articles/ccr009-product-classification"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+        "anchor": "FCA workbook",
+        "context": "products",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s152",
+        "anchor": "CCR009 data item",
+        "context": "products",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/ccr009-credit-broking-data-flow-diagram.pdf",
+        "anchor": "credit broking flow diagram",
+        "context": "products",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/long-term-dealer-consumer-hire",
+        "anchor": "dealer guide on hiring vehicles",
+        "context": "products",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+        "anchor": "introduction counting guide",
+        "context": "look-inside",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+        "anchor": "guide to broker introductions",
+        "context": "matrix",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "CCR009 source checklist",
+        "context": "reconcile",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+        "anchor": "missing record recovery guide",
+        "context": "reconcile",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/van-commercial-vehicle-dealers-fca-permissions",
+        "anchor": "van dealer permissions guide",
+        "context": "reconcile",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+        "anchor": "009 Compliance’s CCR009 service",
+        "context": "reconcile",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+        "anchor": "Work out the correct unit for each count",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+        "anchor": "Identify the lender, broker or hire owner",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "Review the source evidence for CCR009",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Is PCP reported under PCP and hire purchase because it is a type of HP?",
+        "No. Field 113A separates PCP from hire purchase that is not PCP. Apply the specific definition and do not double count the same agreement."
+      ],
+      [
+        "Is any plan with a balloon payment a PCP?",
+        "No. Check the terms against the FCA description, including the guaranteed minimum future value and the option to return instead of making the optional final repayment."
+      ],
+      [
+        "Should PCH count as a motor credit introduction?",
+        "Use the consumer hire route when the introduction concerns a regulated consumer hire agreement. A monthly payment or dealer marketing label is insufficient to decide this."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 3
+        },
+        "total": 3,
+        "per1000": 3.23
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 6
+        },
+        "total": 6,
+        "per1000": 6.46
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 1
+        },
+        "total": 1,
+        "per1000": 1.08
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "PCP, HP or PCH: classifying introductions by product on CCR009": 1
+        },
+        "total": 1,
+        "per1000": 1.08
+      },
+      "PCP": {
+        "matches": {
+          "PCP": 18
+        },
+        "total": 18,
+        "per1000": 19.38
+      },
+      "HP": {
+        "matches": {
+          "HP": 8
+        },
+        "total": 8,
+        "per1000": 8.61
+      },
+      "PCH": {
+        "matches": {
+          "PCH": 4
+        },
+        "total": 4,
+        "per1000": 4.31
+      },
+      "consumer hire": {
+        "matches": {
+          "consumer hire": 11
+        },
+        "total": 11,
+        "per1000": 11.84
+      }
+    },
+    "metrics": {
+      "words": 929,
+      "bodyLinks": 10,
+      "uniqueDestinations": 10,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 6,
+      "external": 3,
+      "relatedGuidesArticles": 6,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 2,
+        "handbook.fca.org.uk": 1,
+        "009compliance.com": 7
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "CCR009",
+      "primary": 6,
+      "brand": 1
+    },
+    "currentBreadcrumb": "PCP, HP or PCH: classifying introductions by product on CCR009",
+    "breadcrumbGroup": "/articles#reporting"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/long-term-dealer-consumer-hire",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/long-term-dealer-consumer-hire",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/van-commercial-vehicle-dealers-fca-permissions",
+      "status": 200,
+      "finalURL": "https://009compliance.com/van-commercial-vehicle-dealers-fca-permissions",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup16/sup16s152",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup16/sup16s152",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/consumer-credit-information/ccr009-credit-broking-data-flow-diagram.pdf",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/consumer-credit-information/ccr009-credit-broking-data-flow-diagram.pdf",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

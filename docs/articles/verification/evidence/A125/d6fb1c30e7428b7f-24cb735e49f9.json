@@ -1,0 +1,367 @@
+{
+  "stableID": "A125",
+  "captured": "2026-11-25T18:45:05.072778+00:00",
+  "route": "/articles/ccr009-paid-leads-introducer-costs",
+  "sourceSha256": "d6fb1c30e7428b7fc3988916c6f4cf5c2d54f0a42e92986e0bd5529a234a9ca1",
+  "renderedSha256": "24cb735e49f93a51f44f4972232abd2f32b6a6120758e0f25bc925e1f06532ff",
+  "visibleText": "H1 Paying for finance leads, marketplaces or introducers: where those costs go on CCR009\n\nP There is no single CCR009 box for everything a dealer calls a lead. Report a payment in the commission or merchant fees paid fields only when the recipient and service meet that field’s definition. Keep ordinary listing charges separate from fees for actual broking activity, and review marketing and sales-channel questions independently.\n\nH2 What did the marketplace actually supply?\n\nP Start with the contract and an itemised invoice. A dealer might pay one fixed monthly fee to display cars, another fee for an enhanced advert and a per-case payment for a finance introduction. A marketplace can also charge on behalf of a broker under a separate contract. Booking all of those charges to one advertising account may be convenient for bookkeeping but does not decide their treatment in the return.\n\nP Use the FCA’s CCR009 data elements workbook. Fields 126AE–FE address amounts paid to credit brokers, lenders, owners or vendors for the firm's credit broking activities. Identify the capacity of the recipient and the specific service. General advertising of vehicles is not automatically commission paid for credit broking. Equally, a payment labelled “marketing” may need a closer look if it is actually paid to a broker for the regulated finance journey.\n\nP Ask the supplier to describe the customer journey and the event that triggers payment. Does the dealer pay to display all stock, when somebody clicks a button, when a named customer asks for finance, or on a funded credit agreement? Who receives the customer's details? Does the supplier deliver them to the dealership or send them directly to a finance partner? Keep a sample invoice and a blank process example with the records used to prepare CCR009. Even a consistent fee per lead does not answer every one of these questions.\n\nH2 Separate money earned from money spent\n\nP The distinction is easy to miss because the workbook uses payment-model descriptions on more than one screen. Field 159A and the firm’s revenue fields 160A–W describe how your firm is remunerated, such as income for a click-through or an introduction. They do not turn a dealer’s payment to somebody else into income of the dealership. Read the FCA credit broking flow diagram alongside the workbook before copying a “per click” invoice into a revenue channel.\n\nP Take a fictional invoice of £600 for a vehicle listing package and £120 separately described as payment to a credit broker for qualifying credit broking services. After checking the contract, the dealer may be able to support £120 in the appropriate broking fee paid category. The £600 stock listing lacks that basis merely by sharing an invoice. If the same statement separately credits the dealer with £200 of earned finance commission, retain the credit and both charges as distinct lines. A net payment to the supplier cannot show the underlying totals.\n\nP Where one bundle covers several services without a price split, ask the supplier for an allocation or supportable evidence of what the billing represents. Do not invent a percentage for finance from the proportion of vehicles eventually sold on credit. Use the CCR009 commission reconciliation for the outgoing/earned distinction and the broker agreement checklist if the supplier's label conflicts with the terms.\n\nH2 Can the channel still need reporting?\n\nP Yes. Whether money belongs in a fee box is different from whether your firm uses a channel. The General tab at 401A asks about marketing channels, including online channels, where finance or use of credit is promoted. Credit Broking field 165A asks about channels individuals used to purchase products or services on credit and includes lead generation. The guidance addresses the circumstances of the sale and cross-channel transactions. Follow the exact question on screen, rather than equating the first click with the sales channel.\n\nP For example, a customer finds a vehicle listing on a marketplace, telephones the dealer and chooses a financial product at the forecourt. Record what the marketplace actually advertised and where the product choice and transaction took place. Then use the field instructions. Another customer might complete the substantive finance journey online through a broker. The dealer website checks can help you distinguish an outbound handover from an embedded proposal and identify which business controls the page.\n\nP For each supplier, make a one-page note. Identify the marketing channel, the regulated activity if any, the legal entity, who pays whom, where product choice happens and which evidence supports the answers. If the supplier is a finance broker, check the CCR009 treatment of broker introductions. A channel classification cannot replace a partner relationship answer.\n\nH2 How do we review the answer at year end?\n\nP Pull sales and purchase ledgers rather than looking only at cash in the bank. A broker can net a deduction from money due to the dealership. Match a sample of charges to the contract, statement, customer journey and ultimate ledger entry. The CCR009 final checklist gives a place for unresolved source or period issues.\n\nP Keep questions visible to the person authorising the return. If the named supplier's role or an indivisible charge is still unclear, ask the supplier for facts and the FCA for clarification on the field where necessary. 009’s return assistance can organise the administrative reconciliation. Retain the answer and how you reached it so next year's preparer does not have to infer it from the advertising nominal account.\n\nH2 Frequently asked questions\n\nH3 Do all classified advertising invoices go into commission paid?\n\nP No. Establish whether an amount is paid to a qualifying counterparty for the firm’s credit broking activities. Advertising a vehicle by itself does not establish that.\n\nH3 Do we report a lead fee we pay as income under the click-through revenue channel?\n\nP No. That channel concerns remuneration your firm earns. Keep money paid and money earned on separate working lines.\n\nH3 Can a marketplace be relevant to the channel questions even if its invoice is ordinary advertising?\n\nP Yes. Check whether and how the dealer promoted credit or sold through the channel, using the instructions for the relevant CCR009 field.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 76,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Paying for finance leads, marketplaces or introducers: where those costs go on CCR009"
+    ],
+    "opening": "There is no single CCR009 box for everything a dealer calls a lead. Report a payment in the commission or merchant fees paid fields only when the recipient and service meet that field’s definition. Keep ordinary listing charges separate from fees for actual broking activity, and review marketing and sales-channel questions independently.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Where do paid leads and marketplace costs go on CCR009?",
+    "description": "Separate advertising, purchased introductions, commission paid and income earned when a dealer pays a marketplace or finance lead supplier.",
+    "canonical": [
+      "https://009compliance.com/articles/ccr009-paid-leads-introducer-costs"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+        "anchor": "FCA’s CCR009 data elements workbook",
+        "context": "invoice",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/how-to-prepare-for-ccr009-return",
+        "anchor": "records used to prepare CCR009",
+        "context": "invoice",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/ccr009-credit-broking-data-flow-diagram.pdf",
+        "anchor": "FCA credit broking flow diagram",
+        "context": "cash",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+        "anchor": "CCR009 commission reconciliation",
+        "context": "cash",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+        "anchor": "broker agreement checklist",
+        "context": "cash",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "dealer website checks",
+        "context": "marketing",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+        "anchor": "CCR009 treatment of broker introductions",
+        "context": "marketing",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "CCR009 final checklist",
+        "context": "evidence",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+        "anchor": "009’s return assistance",
+        "context": "evidence",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+        "anchor": "Separate earned and paid amounts",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+        "anchor": "Identify the real finance counterparty",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "Review the supporting reports",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Do all classified advertising invoices go into commission paid?",
+        "No. Establish whether an amount is paid to a qualifying counterparty for the firm’s credit broking activities. Advertising a vehicle by itself does not establish that."
+      ],
+      [
+        "Do we report a lead fee we pay as income under the click-through revenue channel?",
+        "No. That channel concerns remuneration your firm earns. Keep money paid and money earned on separate working lines."
+      ],
+      [
+        "Can a marketplace be relevant to the channel questions even if its invoice is ordinary advertising?",
+        "Yes. Check whether and how the dealer promoted credit or sold through the channel, using the instructions for the relevant CCR009 field."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 3
+        },
+        "total": 3,
+        "per1000": 3.0
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 8
+        },
+        "total": 8,
+        "per1000": 8.01
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 1,
+          "finance brokers": 0
+        },
+        "total": 1,
+        "per1000": 1.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Paying for finance leads, marketplaces or introducers: where those costs go on CCR009": 1
+        },
+        "total": 1,
+        "per1000": 1.0
+      },
+      "lead": {
+        "matches": {
+          "lead": 4
+        },
+        "total": 4,
+        "per1000": 4.0
+      },
+      "leads": {
+        "matches": {
+          "leads": 1
+        },
+        "total": 1,
+        "per1000": 1.0
+      },
+      "introducer": {
+        "matches": {
+          "introducer": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "introducers": {
+        "matches": {
+          "introducers": 1
+        },
+        "total": 1,
+        "per1000": 1.0
+      },
+      "marketing": {
+        "matches": {
+          "marketing": 4
+        },
+        "total": 4,
+        "per1000": 4.0
+      },
+      "merchant fees": {
+        "matches": {
+          "merchant fees": 1
+        },
+        "total": 1,
+        "per1000": 1.0
+      }
+    },
+    "metrics": {
+      "words": 999,
+      "bodyLinks": 9,
+      "uniqueDestinations": 9,
+      "ownedPracticalHelp": 2,
+      "otherOwned": 5,
+      "external": 2,
+      "relatedGuidesArticles": 6,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 2,
+        "009compliance.com": 7
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "lead",
+      "primary": 4,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Paying for finance leads, marketplaces or introducers: where those costs go on CCR009",
+    "breadcrumbGroup": "/articles#reporting"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/how-to-prepare-for-ccr009-return",
+      "status": 200,
+      "finalURL": "https://009compliance.com/how-to-prepare-for-ccr009-return",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/website-compliance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/website-compliance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/consumer-credit-information/ccr009-credit-broking-data-flow-diagram.pdf",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/consumer-credit-information/ccr009-credit-broking-data-flow-diagram.pdf",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

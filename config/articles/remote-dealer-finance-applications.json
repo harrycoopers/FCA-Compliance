@@ -1,0 +1,113 @@
+{
+  "group": "finance",
+  "title": "Taking finance applications online when customers buy remotely",
+  "metaTitle": "Taking online dealer finance applications from remote buyers",
+  "description": "Map the remote sale, check the applicable credit and distance rules, and test the online handover, information, support and delivery controls.",
+  "opening": "A dealer can take an online application from a remote buyer when its permissions or appointment, finance partner and customer process cover that work. Before launch, identify who makes the introduction and the agreement, which distance and pre-contract rules apply to that product, and how the customer can get help before committing.",
+  "sections": [
+    {
+      "id": "journey",
+      "title": "Separate the vehicle order, finance proposal and agreement",
+      "paragraphs": [
+        "Draw a simple diagram of the customer’s first click, vehicle reservation, finance illustration, personal details, introduction, credit decision, signing, payout and vehicle delivery. Mark the business responsible at each stage and whether each step is only information, a request, a commitment or a completed agreement. A website can collect a finance enquiry while the vehicle sale is still subject to a separate contract. It can also pass the customer to a broker without the dealer ever seeing the credit agreement.",
+        "Identify the legal dealer, any finance broker, lender or hire owner, delivery provider and portal operator. The [FCA motor dealer guidance](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) asks the applicant to describe the actual customer journey and controls. If a company already authorised for one activity is expanding its digital work, compare the [variation decision](/articles/dealer-variation-of-permission) and any appointment restrictions with the precise steps staff and software will take.",
+        "A customer can begin at home, call the showroom and sign at the dealership, or complete the entire agreement remotely. Assess the arrangements actually used. The existence of an internet form does not by itself establish that every contract in the overall sale is a distance contract. Identify the relevant party, its organised sales or service arrangements, how the contract is concluded and which product is involved. The [online-only business evidence guide](/articles/online-only-dealer-fca-application) gives a useful framework for preserving screenshots and handoffs."
+      ]
+    },
+    {
+      "id": "information",
+      "title": "What needs to reach the customer before they are bound?",
+      "paragraphs": [
+        "For credit activity within scope, read [CONC 2.7 on distance marketing](https://handbook.fca.org.uk/handbook/conc2/conc2s7), including its application, definition of the distance contract and the rules concerning prior supply of specified pre-contract credit information. CONC 2.7 excludes activities in relation to consumer hire and regulated deferred payment credit. Do not apply a single HP or PCP checklist indiscriminately to [personal contract hire](/articles/adding-personal-contract-hire#customer) or a deferred payment arrangement. Ask the provider or a qualified adviser to confirm the rules for its actual agreement and the dealer’s role. For a broker-run telephone follow-up, [agree where the dealer’s explanation stops](/articles/dealer-or-broker-finance-conversations#handover) before adding a callback button.",
+        "Where applicable, [CONC 4.2](https://handbook.fca.org.uk/handbook/conc4/conc4s2) requires adequate explanations before the potential borrower is bound. Agree who gives them, when, what the customer can retain and how someone can ask for further explanation. Information appropriate to an ordinary credit proposal may be insufficient for a customer with specific support needs. Use a durable medium where the relevant rule requires it. A temporary screen or expiring web link is different from material the customer can store and access unchanged for the necessary period.",
+        "For an applicable regulated credit agreement, read the withdrawal provisions in [section 66A of the Consumer Credit Act 1974](https://www.legislation.gov.uk/ukpga/1974/39/section/66A). For a qualifying distance vehicle sale, [regulation 29 of the Consumer Contracts Regulations 2013](https://www.legislation.gov.uk/uksi/2013/3134/regulation/29) concerns cancellation of the sale, and [regulation 38](https://www.legislation.gov.uk/uksi/2013/3134/regulation/38) provides for automatic termination of a qualifying ancillary contract when the main contract is cancelled. Withdrawing from credit is a different direction of action. The identity of the contracting parties, whether the transaction was actually concluded at distance and the agreement terms all matter. Do not promise the customer that cancelling one automatically ends the other or that delivery always extinguishes their rights. Obtain an appropriate legal assessment of your sales conditions and provide the customer with the actual notices applicable to their transaction."
+      ]
+    },
+    {
+      "id": "form",
+      "title": "Test the online application with an actual device",
+      "paragraphs": [
+        "On a phone, check what the customer sees before personal data is requested. Is the dealer visibly a broker where that is its role? Does the customer know which company receives their details and what happens after pressing the button? If a [third-party finance broker](/articles/selecting-a-dealer-finance-broker) will call, identify it or explain accurately how the recipient is determined. Keep consent and marketing choices distinct in accordance with the requirements applicable to your process.",
+        "[Read the commission explanation in the context of the lender’s form](/articles/dealer-lender-commission-disclosure). The FCA’s [commission communication guidance](https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission) asks firms to consider what customers see, including where a lender document forms part of the journey. A disclosure located only in a document delivered after a choice has already been made can cause problems. Confirm the timing and evidence for the actual sale. Test screen readers, keyboard navigation, zoom, long names and addresses, and how a user returns to correct an error.",
+        "Use an authorised test environment or fabricated test data accepted by the partner for that purpose. Check that pressing Back, refreshing or changing the vehicle does not create duplicate real proposals. Confirm which staff can see sensitive fields, how a customer corrects a mistake and how the dealer can demonstrate submission time and the version of information displayed. The [dealer website guide](/website-compliance-motor-dealers) helps identify overlooked pages and embedded tools."
+      ],
+      "table": {
+        "caption": "Remote finance journey test before going live",
+        "columns": [
+          "Step",
+          "Evidence to retain"
+        ],
+        "rows": [
+          [
+            "[Advert and quote](/articles/monthly-finance-prices-on-autotrader#figures)",
+            "Current price, product, provider, approved disclosures and mobile display."
+          ],
+          [
+            "Application and explanation",
+            "Recipient, consent route, materials/version and access to [human support](/consumer-duty-motor-dealers#guide-section-4)."
+          ],
+          [
+            "Decision and agreement",
+            "Actual lender response, any conditions and separate contract status."
+          ],
+          [
+            "[Handover and aftercare](/articles/dealer-lender-compliance-responsibilities#complaints)",
+            "Delivery evidence, correct contact, complaints and [recovery of old records](/articles/dealer-broker-and-lender-agreement-checklist#exit)."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "people",
+      "title": "What happens when the customer cannot finish online?",
+      "paragraphs": [
+        "Choose a customer who wants to talk through a large final payment instead of clicking through a standard explanation. Can they reach someone competent without abandoning the purchase? Who can pause signature, obtain a corrected quote or allow more time? In a [dealer-led or broker-led conversation](/articles/dealer-or-broker-finance-conversations), write the handover so the next person can answer the outstanding question. Establish a route if the customer does not wish to use the proposed channel.",
+        "Next, simulate inconsistent facts. The customer’s delivery address differs from the address on their finance application, or another person arrives to collect the vehicle. Staff need the actual lender’s identity checks, escalation process and authority-to-release instructions. Do not invent a rule that a particular document always clears the discrepancy. The [first transaction guide](/articles/first-dealer-finance-transaction-after-authorisation) and [payout timing guide](/articles/dealer-finance-payout-timing) distinguish a decision, signed agreement, funding and permission to hand over. If the firm needs recurring help reviewing the journey and records, [compare ongoing support with broker support](/services) before commissioning changes to the application.",
+        "If the customer first saw a monthly price on an external listing, compare the agreement with that source. The [Autotrader finance advert guide](/articles/monthly-finance-prices-on-autotrader) distinguishes dealer-supplied offers and the partner calculator. An enquiry routed from a marketplace can involve different firms from the dealership’s own website. Preserve both paths if you use both."
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Agree responsibility for the whole file, including a failed sale",
+      "paragraphs": [
+        "Set out in writing who holds the original quote, disclosure, explanations, signed agreement, delivery record and complaints. The [dealer and lender responsibility map](/articles/dealer-lender-compliance-responsibilities) and [broker agreement checklist](/articles/dealer-broker-and-lender-agreement-checklist) can identify what the dealer can retrieve if the portal is replaced. Confirm how missing records are obtained after access ends. Record the proposal’s destination and product so the dealer can complete applicable [CCR009 reporting](/what-information-is-needed-for-ccr009).",
+        "An illustrative failure is a customer paying a vehicle reservation fee, receiving an indicative credit decision and then being declined after further checks. Who explains the finance decision, who decides what happens to the reservation under the vehicle contract and who returns any payment due? The salesperson should know which question to take to the dealer and which belongs with the finance provider. Avoid treating an initial online result as a completed sale, a guaranteed loan or unconditional funding. If the difficulty is collecting finance records after a remote sale, [check the monthly reporting information 009 helps organise](/ccr009-return-assistance-motor-dealers#mi-title) before changing the customer-facing form.",
+        "Review the process after the first cases, partner changes and significant complaints. The [FCA’s digital journey examples](https://www.fca.org.uk/publications/good-and-poor-practice/digital-design-customers-online-journeys) and [Consumer Duty guidance](/consumer-duty-motor-dealers) give ways to assess the service from the buyer’s side. For a dealer considering broker support, [009’s motor finance service](/motor-finance-for-dealerships) describes the discussion of responsibilities, onboarding and proposed terms. Test those arrangements in the actual online journey before opening it to customers."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does an online enquiry automatically form a credit agreement?",
+      "answer": "No. Identify what the customer submitted, who received it, the decision and when the actual agreement was concluded."
+    },
+    {
+      "question": "Do the same distance rules apply to HP, PCP and hire?",
+      "answer": "No. Check the contract, parties, activities and relevant rules. CONC 2.7 excludes consumer hire and regulated deferred payment credit, among its applicability distinctions."
+    },
+    {
+      "question": "Can we rely on the lender’s electronic signature page for every explanation?",
+      "answer": "Only to the extent the actual process gives the required information and explanation at the correct time and the customer can obtain help. Agree and test responsibilities."
+    },
+    {
+      "question": "Can we release a vehicle after an indicative online approval?",
+      "answer": "Wait for the actual provider’s required conditions and release instructions. A provisional result alone is insufficient evidence for handover."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/online-only-dealer-fca-application",
+      "label": "Evidence an online dealer’s regulatory controls"
+    },
+    {
+      "href": "/articles/dealer-or-broker-finance-conversations",
+      "label": "Choose who handles the customer conversation"
+    },
+    {
+      "href": "/articles/monthly-finance-prices-on-autotrader",
+      "label": "Check an external monthly-payment advert"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

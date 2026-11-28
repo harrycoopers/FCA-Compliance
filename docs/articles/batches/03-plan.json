@@ -1,0 +1,150 @@
+{
+  "batch": "03",
+  "checked": "2026-11-25",
+  "sources": [
+    {
+      "url": "https://handbook.fca.org.uk/handbook/sup12/sup12s2",
+      "date": "SUP 12.2.8G, effective 8 December 2022, read with SUP 12.5.7R",
+      "application": "IAR introductions to principal/group and non-real-time promotions for products available through them."
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/principals-appointed-representatives/become",
+      "date": "7 May 2025",
+      "application": "Written principal contract, pre-appointment checks, notification and narrower introducer role."
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/principals-appointed-representatives/responsibilities-how-to-oversee",
+      "date": "9 November 2026",
+      "application": "Principal oversight and limited scope for IAR introduction and distribution of financial promotions, including applicable customer and material restrictions."
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/authorisation/apply",
+      "date": "3 March 2026",
+      "application": "Applicant owns evidence and correspondence; preparation help is optional."
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "date": "15 November 2023",
+      "application": "Scope follows actual dealer activity, vehicle ownership and finance model."
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/authorisation/apply/fees",
+      "date": "19 November 2026",
+      "application": "Official application fee is distinct from optional provider charges; no new fee figure used."
+    },
+    {
+      "url": "/pricing",
+      "application": "Published commercial comparison and current offer config reviewed. No invented provider or AR network prices."
+    }
+  ],
+  "articles": {
+    "fca-authorisation-low-volume-dealer": {
+      "id": "A004",
+      "primary": "finance deal",
+      "question": "Is FCA authorisation worth it if we only sell a few cars a month on finance?",
+      "supporting": {
+        "finance deal": [
+          "finance deal",
+          "finance deals"
+        ],
+        "contribution": [
+          "contribution",
+          "contributions"
+        ]
+      }
+    },
+    "scope-of-dealer-application-help": {
+      "id": "A005",
+      "primary": "application help",
+      "question": "What should FCA application help include for a motor dealer, and what costs extra?",
+      "supporting": {
+        "application help": [
+          "application help",
+          "application assistance"
+        ],
+        "scope": [
+          "scope"
+        ],
+        "quote": [
+          "quote",
+          "quotes"
+        ]
+      }
+    },
+    "compare-payment-models-fca-setup": {
+      "id": "A006",
+      "primary": "fee",
+      "question": "One-off fee, monthly subscription or appointed representative fees: ways to pay for FCA set-up compared",
+      "supporting": {
+        "fee": [
+          "fee",
+          "fees"
+        ],
+        "subscription": [
+          "subscription",
+          "subscriptions"
+        ],
+        "appointed representative": [
+          "appointed representative",
+          "appointed representatives"
+        ]
+      }
+    },
+    "appointed-representative-or-direct-authorisation": {
+      "id": "A008",
+      "primary": "appointed representative",
+      "question": "Appointed representative or our own FCA authorisation: which suits our dealership?",
+      "supporting": {
+        "appointed representative": [
+          "appointed representative",
+          "appointed representatives"
+        ],
+        "principal": [
+          "principal",
+          "principals"
+        ],
+        "direct authorisation": [
+          "direct authorisation"
+        ]
+      }
+    },
+    "choosing-fca-application-advisers": {
+      "id": "A010",
+      "primary": "application",
+      "question": "Compliance consultant, solicitor, trade association or lender: who should help with our FCA application?",
+      "supporting": {
+        "application": [
+          "application",
+          "applications"
+        ],
+        "lender": [
+          "lender",
+          "lenders"
+        ],
+        "solicitor": [
+          "solicitor",
+          "solicitors"
+        ]
+      }
+    },
+    "introducer-or-full-appointed-representative": {
+      "id": "A012",
+      "primary": "introducer appointed representative",
+      "question": "Introducer appointed representative or full appointed representative: what can a dealer do under each?",
+      "supporting": {
+        "introducer appointed representative": [
+          "introducer appointed representative",
+          "introducer appointed representatives"
+        ],
+        "IAR": [
+          "IAR",
+          "IARs"
+        ],
+        "AR": [
+          "AR",
+          "ARs"
+        ]
+      }
+    }
+  }
+}

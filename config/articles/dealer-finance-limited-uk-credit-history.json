@@ -1,0 +1,115 @@
+{
+  "group": "finance",
+  "title": "Customers new to the UK or with no credit history: adding a specialist lender",
+  "metaTitle": "Adding a car finance lender for customers new to the UK",
+  "description": "Compare a new-to-UK lender and a broker route. Check actual criteria, documentation, customer consent, product fit and handover before adding either.",
+  "opening": "Keep your existing lender if it can assess the customer using evidence they can provide. For occasional enquiries it cannot handle, consider a broker with a confirmed specialist route. A direct specialist account makes sense when the need recurs and your staff can run its checks. A short UK credit history alone tells you little about affordability.",
+  "sections": [
+    {
+      "id": "gap",
+      "title": "Identify the actual reason the current route does not work",
+      "paragraphs": [
+        "A customer might have a substantial financial history in another country and very little information on a UK credit file. Another might be a long-term UK resident who rarely used credit. A third could have recent adverse credit or insufficient disposable income. These situations need different conversations. Ask the customer what help they want and ask the provider which information it can lawfully and appropriately assess. Do not assume the reason for a decline from someone’s accent, surname or nationality.",
+        "Use recent genuine enquiries to decide whether a specialist would fill a gap. Record actual reasons given by the provider where available, the type of vehicle, proposed product and whether the person wanted to continue. Keep an “unknown” category for cases where nobody received a reason. The [specialist lender comparison](/articles/dealer-specialist-finance-poor-credit) covers near-prime and sub-prime decisions; it is a separate question from limited UK credit history. If the customer's concern is the structure of the product itself, [work through the ownership and payment questions for halal finance](/articles/offering-halal-car-finance#structure) separately from the length of their UK credit record.",
+        "A small dealership may see only occasional enquiries of this kind. Compare the work needed to maintain a direct account with a broker handover, using the [panel and direct lender guide](/articles/finance-broker-panel-or-direct-lenders) and [low-volume dealer eligibility examples](/articles/low-volume-dealer-lender-eligibility). Do not invent demand or promise a minimum number of completed agreements to secure access. If the need occurs irregularly, a well-understood referral process can be more workable than a poorly maintained additional portal."
+      ]
+    },
+    {
+      "id": "routes",
+      "title": "How does a direct lender compare with a specialist broker?",
+      "paragraphs": [
+        "[Marshmallow’s dealer and broker partner page](https://www.marshmallow.com/car-finance-partners) describes hire purchase aimed at new-to-UK customers who lack local credit history. It explains that it uses information such as open banking and employment when assessing affordability and that international or provisional driving licences can be considered. This describes the provider’s own approach. Ask for the current partner terms and product criteria for the proposed customer and vehicle. It is not a waiver of a credit assessment. Where the proposed route involves a broker, [check the responsibilities and fees to settle at onboarding](/motor-finance-for-dealerships#finance-process) before describing it to a customer.",
+        "A [broker’s published new-resident criteria](https://www.meridian-finance.co.uk/car-finance-new-uk-residents) give a different example. Some of its lenders consider recent UK residents and may accept evidence such as an overseas licence, an employment contract or a recent bank statement. Ask which lender would receive the enquiry, which documents it accepts and whether it can consider your vehicle before sending a customer’s details.",
+        "The choice affects the handover. With a direct lender, check that the dealership has an active route and can explain the product the lender offers. With a broker, find out who contacts the individual, who decides which lenders to approach, what information is shared and who can confirm the outcome. The [CCR009 broker relationship guide](/articles/ccr009-through-a-finance-broker) explains why the receiving broker, eventual lender and commission payer should not be conflated."
+      ]
+    },
+    {
+      "id": "test",
+      "title": "What should sales staff ask the provider?",
+      "paragraphs": [
+        "Use a fictional profile to test its process without sending actual identity documents. For example, a customer arrived a year ago, can provide employment evidence, has a non-UK driving licence and wants a specified used vehicle. Ask the provider what it needs to assess that example, what other facts might change the answer and how it handles customers who cannot use its normal digital verification route.",
+        "Separate language about eligibility from the lender’s decision. A lender may consider a particular licence type without approving every customer holding it. A broker accepting a general enquiry cannot promise that its panel will provide credit at a stated rate. A dealer should be able to explain which step involves an eligibility check, which involves a full application and what the customer has agreed to before details go further. For in-scope lending, the [FCA creditworthiness rules, CONC 5.2A](https://handbook.fca.org.uk/handbook/conc5) apply to the lender's assessment."
+      ],
+      "table": {
+        "caption": "Evidence to request before adding the specialist route",
+        "columns": [
+          "Question",
+          "What a usable answer identifies"
+        ],
+        "rows": [
+          [
+            "Who can be considered?",
+            "Customer group, product, vehicle eligibility, relevant residence or documentation criteria, and exceptions for individual assessment."
+          ],
+          [
+            "Which party makes the decision?",
+            "Direct provider or broker, any onward referral, what the dealer may say and where a customer can get an answer."
+          ],
+          [
+            "Which evidence may be accepted?",
+            "Current provider instructions, supported documents, [secure submission](/articles/remote-dealer-finance-applications#form) and alternatives where available."
+          ],
+          [
+            "What does the customer pay?",
+            "Actual quotation, term, total payable, charges, ownership position and optional [end payments](/how-to-offer-car-finance-dealers#guide-section-1) where relevant."
+          ],
+          [
+            "What if the case is declined?",
+            "Agreed customer communication, whether another route is appropriate and how the dealer avoids unrequested repeat applications."
+          ],
+          [
+            "How will we review outcomes?",
+            "[Dated proposals](/articles/dealer-specialist-finance-poor-credit#monitor), reasons where supplied, withdrawal, complaints, who checked support and how a concern is escalated."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "example",
+      "title": "Follow one customer from enquiry to decision",
+      "paragraphs": [
+        "Imagine a customer whose UK address history is short. They explain they have recently started a permanent job and prefer to compare two vehicles before applying. The salesperson should be able to present vehicle prices and the agreed finance route without telling them that a newly arrived customer “must go sub-prime”. If the customer wants to explore the specialist option, explain the actual provider and request only the evidence that provider needs at that stage.",
+        "Compare the full agreement, not only the monthly payment. Record whether the customer is seeing hire purchase or another product, what happens at the end and which party will discuss the decision. The [HP and PCP classification guide](/articles/ccr009-product-classification) can help train staff on ownership differences. The [FCA’s motor finance commission guidance](https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission) identifies customer communication issues when the dealer receives payment for arranging finance. Do not assume an overseas licence changes the information the customer needs about the deal.",
+        "If the lender declines, staff should know which next step, if any, the customer wants. The dealer's process must be able to stop. A broker may already have approached more than one lender; another immediate application can duplicate effort and leave the customer unclear about what happened. Use the [declines and repeated introductions guide](/articles/ccr009-introductions-declines-multiple-lenders) to retain accurate records of the actual events rather than treating every portal notification as a new introduction."
+      ]
+    },
+    {
+      "id": "onboard",
+      "title": "Decide how the dealership will operate the route",
+      "paragraphs": [
+        "Ask for the written dealer agreement, training, complaints contact and relevant customer communications. Review the [partner onboarding checklist](/articles/documents-to-join-a-lender-panel), [dealer agreement terms](/articles/dealer-broker-and-lender-agreement-checklist) and [dealer Consumer Duty guide](/consumer-duty-motor-dealers). Assign someone to monitor whether the real journey matches the one demonstrated. If information is regularly misunderstood or customers struggle to complete verification, raise it with the partner and agree a workable correction before promoting the route more widely.",
+        "A specialist should address a real evidence or product gap while leaving room for the customer to choose another route or no credit. [009 Compliance’s motor finance service](/motor-finance-for-dealerships) describes its administrative introduction role, for dealerships considering a broker. Check dealer acceptance and customer eligibility with the provider itself. A dealer considering an additional broker can [discuss its stock and the proposed handover](/contact?topic=finance#book-meeting) without sharing an individual applicant’s documents."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is having no UK credit history the same as having poor credit?",
+      "answer": "No. Limited local evidence, adverse repayment history and affordability are different facts. The lender assesses the individual application under its criteria."
+    },
+    {
+      "question": "Do all new-to-UK lenders require a UK driving licence?",
+      "answer": "No universal requirement follows from these examples. Marshmallow says it can consider international or provisional licences; confirm the particular provider’s current criteria."
+    },
+    {
+      "question": "Can we say the customer qualifies because they have an employment contract?",
+      "answer": "No. A contract may support an assessment, but the provider considers the full application and makes its own decision."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/dealer-specialist-finance-poor-credit",
+      "label": "Compare a different specialist customer need"
+    },
+    {
+      "href": "/articles/finance-broker-panel-or-direct-lenders",
+      "label": "Choose a broker or direct lender relationship"
+    },
+    {
+      "href": "/articles/documents-to-join-a-lender-panel",
+      "label": "Check how the dealership joins a partner"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

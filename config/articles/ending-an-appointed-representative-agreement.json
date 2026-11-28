@@ -1,0 +1,107 @@
+{
+  "group": "authorisation",
+  "title": "Our appointed representative principal is ending our agreement: how do we keep offering finance?",
+  "metaTitle": "When a dealer’s appointed representative agreement ends",
+  "description": "Plan a dealer’s move from an AR network to direct FCA authorisation, including notice, live proposals, handover, authorisation dates and any trading gap.",
+  "opening": "Keep offering regulated finance only while a valid appointment or effective direct permission covers the dealership’s actual work. If your principal’s authority ends before a replacement route is effective, pause that work. Start the handover now, because submitting an FCA application does not protect the pipeline or guarantee a gap-free change.",
+  "sections": [
+    {
+      "id": "notice",
+      "title": "Read the termination notice before promising continuity",
+      "paragraphs": [
+        "Find the signed appointed representative (AR) agreement, any variation, the notice and the correspondence that accompanied it. Ask the principal to confirm the earliest date on which new introductions must stop, which live cases may still be serviced and who deals with customers afterwards. These dates can differ. A contract might allow notice to run for a period while withdrawing the right to start new regulated work immediately.",
+        "The [FCA guide to moving from AR to direct authorisation](https://www.fca.org.uk/firms/principals-appointed-representatives/move-to-authorised) specifically warns that a principal can restrict regulated work during notice. Direct authorisation also does not override existing contractual obligations. If the written agreement and notice conflict, seek specialist advice before treating silence as permission to keep introducing. Ask the principal for an operating instruction that staff can apply today.",
+        "Make a list by activity. Who can take a new enquiry, pass it to the broker, answer a question on an already submitted case and deal with a complaint? Mark the point at which each task leaves the forecourt. Place the instructions beside the current sales process and [online enquiry](/articles/online-only-dealer-fca-application#walkthrough) forms. A change that only reaches the office manager may leave a Saturday salesperson or an automated form still routing new applications."
+      ]
+    },
+    {
+      "id": "timeline",
+      "title": "Build a changeover calendar from confirmed dates",
+      "paragraphs": [
+        "The two sides of the change are separate. Your old principal manages its appointment, including notifications under the [FCA’s termination guidance for principals](https://www.fca.org.uk/firms/principals-appointed-representatives/onboard-change-terminate). The FCA assesses your direct application against the actual credit activities and evidence. The [four-month target and statutory timetable guide](/why-fca-applications-get-delayed) explains why a target cannot be used as the new trading start date.",
+        "If a future principal is proposed instead, obtain its own agreement, scope and effective date. Its willingness to speak with you is not an appointment. Compare its plans with [the difference between an introducer and wider AR](/articles/introducer-or-full-appointed-representative). Do not assume that two principals, or an [old appointment and new direct permission](/articles/appointed-representative-during-fca-application#existing) for the same activity, overlap automatically."
+      ],
+      "table": {
+        "caption": "Fill this in for the firm that actually introduces customers",
+        "columns": [
+          "Point in the move",
+          "Evidence and practical action"
+        ],
+        "rows": [
+          [
+            "Current appointment",
+            "Record the legal entity, principal, written scope and any restriction operating immediately."
+          ],
+          [
+            "Before notice takes effect",
+            "List live customers and proposals. Obtain the old principal’s written handover and complaint contact."
+          ],
+          [
+            "During the application",
+            "Prepare the direct applicant’s own systems, people and files; identify what stops if the two dates do not meet."
+          ],
+          [
+            "Old authority stops",
+            "Disable or change the relevant enquiry and proposal routes. Give sales staff an instruction naming who handles existing cases."
+          ],
+          [
+            "New authority starts",
+            "Check the decision, effective date, activities, limitations, new reference number and partner readiness before reopening each channel."
+          ],
+          [
+            "After changeover",
+            "Check sample enquiries, outstanding cases, adverts, complaints contacts and access to historic records."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "customers",
+      "title": "Who owns live proposals and old files?",
+      "paragraphs": [
+        "Split cases into enquiries not yet introduced, proposals awaiting documents, finance already agreed but not paid out and completed contracts. Ask the principal and relevant partner to identify the owner and permitted next action for each one. A list of stock numbers alone misses declined or cancelled proposals and customers who made a complaint without ultimately buying a car. Use the [case-by-case finance handover register](/articles/switch-finance-broker-live-deals) to record who can deal with each customer and what the existing principal has confirmed.",
+        "The FCA says your former principal remains responsible for regulated business carried on under its appointment and needs appropriate access to the relevant customer files. The [FCA guidance on client files and continuing customers](https://www.fca.org.uk/firms/principals-appointed-representatives/move-to-authorised) also calls for checking whether the agreement allows continued dealings with those customers. Agree a lawful file-access arrangement before subscriptions end or a staff mailbox closes. Keep an index of documents and contacts instead of copying whole files to a new partner by default. Before the principal closes your portal login, establish [which records the dealership needs for its first direct return](/articles/first-ccr009-after-appointed-representative#dates).",
+        "Suppose a fictional customer signed a proposal under the old appointment, but the lender requests one more document just after the stop date. The fact the enquiry began earlier does not authorise whichever member of staff happens to pick up the phone. Use the handover instruction and direct the customer to the responsible contact. Record the transfer without creating a second application. The [broker and lender agreement checklist](/articles/dealer-broker-and-lender-agreement-checklist) can help identify terms that affect access to records, commission adjustments and open complaints after exit."
+      ]
+    },
+    {
+      "id": "new-firm",
+      "title": "What must be ready under the dealer’s own permission?",
+      "paragraphs": [
+        "A directly authorised dealer takes responsibility for its own conduct and controls. The FCA says the firm receives a different Firm Reference Number (FRN) when it moves from AR status to direct authorisation. Review the decision letter and [register entry](/articles/dealer-fca-register-entry-check#identity), then update the details given to lenders and brokers. A partner may need to review the new legal or regulatory capacity before it accepts a proposal, even if the same salesperson and portal are involved. When the dealership starts reporting under its own permission, use the [first CCR009 after an AR appointment](/articles/first-ccr009-after-appointed-representative) to separate the old principal’s introductions from later direct activity. If you cannot keep the old panel, [discuss broker onboarding under your dealer’s new firm reference number](/motor-finance-for-dealerships#finance-process) before telling customers you can resume introductions.",
+        "Check the [motor dealer activity matrix](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers), the [dealer application document list](/fca-application-documents-motor-dealers) and the [after-approval ownership checklist](/after-fca-approval-motor-dealers). Identify who will maintain procedures, receive customer concerns and compile any returns. If staff have always used a principal’s materials, ask whether you have rights to keep using them and whether they still describe the direct business accurately. The [dealer document tracker](/downloads/fca-application-document-tracker.xlsx) gives the applicant a place to record which evidence it owns outside the old principal’s systems.",
+        "If a gap looks likely, tell customers which contact can handle current enquiries and switch off the affected regulated journey until the correct authority and partner arrangements are in force. Record which pages, marketplace feeds and forms were changed and when. If administrative time is the constraint, [009 Compliance’s dealer application assistance](/fca-authorisation-motor-dealers) can help organise a direct application. It cannot set the FCA decision date or extend the outgoing appointment."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a dealer guarantee no gap by submitting before the principal gives notice?",
+      "answer": "No. Advance preparation can reduce avoidable delay, but continuity depends on the old activity still being covered until the new route is effective and operational."
+    },
+    {
+      "question": "Does an open notice period let us keep sending new proposals?",
+      "answer": "Only if the principal and agreement still cover that work. Obtain written confirmation because activity may be restricted before the notice period expires."
+    },
+    {
+      "question": "Can we keep using the old firm reference number?",
+      "answer": "The FCA says an AR moving to direct authorisation receives a different firm reference number. Check the new decision and update partners, disclosures and records for the change."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/appointed-representative-or-direct-authorisation",
+      "label": "Compare direct and representative arrangements"
+    },
+    {
+      "href": "/why-fca-applications-get-delayed",
+      "label": "Track the timing of an FCA application"
+    },
+    {
+      "href": "/how-to-offer-car-finance-dealers",
+      "label": "Prepare finance partners before launch"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

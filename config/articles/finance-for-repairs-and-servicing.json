@@ -1,0 +1,74 @@
+{
+  "group": "authorisation",
+  "title": "Offering finance on servicing, repairs or tyres: does it change our dealership's FCA permission?",
+  "metaTitle": "Finance for Repairs and Tyres: Dealer Permission Checks",
+  "description": "Separate workshop credit introductions from vehicle-sale finance and your own instalments before adding a “spread the cost” option to a repair invoice.",
+  "opening": "It can change the permission your dealership needs. An introduction used only to finance repairs your business supplies may be secondary credit broking, but a permission limited to vehicle-sale finance should not be assumed to cover workshop work. If customers repay the dealership itself, assess the agreement as possible lending rather than a third-party introduction.",
+  "sections": [
+    {
+      "id": "who-supplies",
+      "title": "Who is doing the repair and who provides the credit?",
+      "paragraphs": [
+        "Take a job card and write down the names on the workshop invoice, the credit agreement and the bank receipt. The company selling the cars might be different from the [company operating the workshop](/articles/fca-authorisation-for-dealer-groups). A shared receptionist, brand or building does not turn those companies into one supplier. Ask who pays the workshop when the customer agrees to finance and who the customer repays.",
+        "Compare three ordinary conversations. An owner wants to pay for replacement tyres fitted by your workshop. Another asks for a loan for work at a different garage. A third asks you to take a deposit now and the balance in several payments directly. They may all use the words “pay monthly”, but the purpose, supplier and creditor differ. Keep the proposed handling of each as a separate application or permission-check question."
+      ]
+    },
+    {
+      "id": "broking",
+      "title": "When might a repair introduction be secondary broking?",
+      "paragraphs": [
+        "The FCA describes secondary credit broking in its [consumer credit reporting guidance](https://www.fca.org.uk/firms/ccr007-consumer-credit-data) as broking secondary to supplying goods or non-financial services, used to finance those goods or services, subject to conditions. For the workshop example, explain who supplies the repair, how broking relates to that work and what the firm’s principal business is. Check the FCA’s [credit broker applicant guidance](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers) for the applicable permission route.",
+        "Do not assume that the same answer applies merely because the customer once bought a car from you. The [FCA motor dealer page](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) says that for an owned-stock dealership, introductions outside the purchase or lease of vehicles sold can take the motor dealer activity outside its limited-permission route. A workshop introducing credit for its own services needs a separate assessment as a supplier of those services. Present both activities together where one firm runs both.",
+        "Check for restrictions in your existing permission, including descriptions of activities you may carry on. If the dealership’s permission and the [proposed repair business do not clearly align](/articles/dealer-variation-of-permission#gap), ask the FCA or a qualified adviser before taking customer applications. The [limited-permission guide](/limited-permission-fca-authorisation-motor-dealers) explains why the label “limited” on its own is insufficient."
+      ]
+    },
+    {
+      "id": "offer",
+      "title": "Put the real payment product in front of the reviewer",
+      "paragraphs": [
+        "Obtain the provider’s current dealer agreement, the form the customer signs, an example invoice and any [customer-facing payment explanation](/articles/dealer-or-broker-finance-conversations#handover). Identify whether the deal is credit, who is the lender and which agreements the provider expects you to introduce. Where a provider says an exemption applies, ask for its specific basis and check it against the current law and your role. A product described as interest-free still needs that analysis.",
+        "[If the customer pays your workshop over time](/articles/dealer-interest-free-instalments), explain the repayment periods, charges, legal parties and whether a separate lender is involved. Do not use an answer about broking another firm’s finance to approve your own lending. Give the reviewer the actual terms rather than a general description of a goodwill arrangement.",
+        "For a useful trial, follow a repair that costs more than the first estimate. Does the customer need a revised quote or application? Who confirms the work can go ahead? Who deals with a cancellation? The [dealer agreement checklist](/articles/dealer-broker-and-lender-agreement-checklist) helps frame those operational questions, while the [website compliance guide](/website-compliance-motor-dealers) helps you review the wording on an [online booking form](/articles/remote-dealer-finance-applications#form).",
+        "Use two job cards in the review. On one, the workshop replaces tyres and an outside finance company pays the workshop after agreeing credit with the customer. On the other, the workshop lets the customer make several payments directly to it. Identify the supplier on the invoice, the party owed money and the document setting the charges for each. If payment terms change when the repair estimate rises, inspect the revised customer agreement too. [Lending the dealership’s own money](/articles/dealer-lending-own-money) is a distinct decision from passing a customer to an outside lender."
+      ]
+    },
+    {
+      "id": "decision",
+      "title": "What do we do before offering it at the service desk?",
+      "paragraphs": [
+        "Write a short instruction for the receptionist covering the repairs inside the approved process and the enquiries that need a manager. Include a stop point for customers seeking cash or unrelated borrowing. If a [separate workshop company issues the invoice](/articles/fca-authorisation-for-dealer-groups#entities), identify [which business is permitted to make the introduction](/credit-broking-permission-motor-dealers#guide-section-4) and which firm supplies the goods or services. If the workshop and showroom use different paperwork, [arrange an application preparation call](/contact?topic=authorisation#book-meeting) with one sample invoice from each.",
+        "An authorised dealer can consult the FCA’s [variation of permission guidance](https://www.fca.org.uk/firms/variation-permission) before adding an activity outside its existing scope. Bring the [permission details, job card and example finance documents needed for a variation](/articles/dealer-variation-of-permission) to [009 Compliance for help organising the application evidence](/fca-authorisation-motor-dealers). A qualified adviser can assess a disputed permission boundary and the FCA decides the application."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Are tyres different from mechanical repairs for this decision?",
+      "answer": "The item alone does not decide it. Identify the supplier, who provides the credit, what it funds and the scope of the actual permission."
+    },
+    {
+      "question": "Can our sales company introduce finance for a workshop run by another company?",
+      "answer": "Check that structure separately. The company making the introduction may not supply the repair, even if both companies share the same owner or trade name."
+    },
+    {
+      "question": "What if the customer wants extra cash over the repair bill?",
+      "answer": "Treat it as a separate purpose and check the permissions before proceeding. The link to financing a service your business supplied may no longer cover the whole introduction."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/credit-broking-permission-motor-dealers",
+      "label": "Credit broking and how the dealer operates"
+    },
+    {
+      "href": "/limited-permission-fca-authorisation-motor-dealers",
+      "label": "Limited permission for motor dealers"
+    },
+    {
+      "href": "/website-compliance-motor-dealers",
+      "label": "Checking finance wording on your website"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

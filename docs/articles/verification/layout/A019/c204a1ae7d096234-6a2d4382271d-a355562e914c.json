@@ -1,0 +1,73 @@
+{
+  "id": "A019",
+  "captured": "2026-11-25T18:35:07.458080+00:00",
+  "contentEvidence": "evidence/A019/c204a1ae7d096234-6a2d4382271d.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "You can apply as a sole trader.",
+      "technicalSha256": "a355562e914c82721f74d98f86ea5d80a7ae32d28f835f688e37fcb71bb53ba0",
+      "top": 441,
+      "bottom": 464,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#person",
+          "targets": 1
+        },
+        {
+          "href": "#when",
+          "targets": 1
+        },
+        {
+          "href": "#evidence",
+          "targets": 1
+        },
+        {
+          "href": "#decision",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 10,
+      "visibleTables": []
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "You can apply as a sole trader.",
+      "technicalSha256": "a355562e914c82721f74d98f86ea5d80a7ae32d28f835f688e37fcb71bb53ba0",
+      "top": 429,
+      "bottom": 449,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#person",
+          "targets": 1
+        },
+        {
+          "href": "#when",
+          "targets": 1
+        },
+        {
+          "href": "#evidence",
+          "targets": 1
+        },
+        {
+          "href": "#decision",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 10,
+      "visibleTables": []
+    }
+  ]
+}

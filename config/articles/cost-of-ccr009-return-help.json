@@ -1,0 +1,105 @@
+{
+  "group": "reporting",
+  "title": "How much does help with a CCR009 return cost a small dealer?",
+  "metaTitle": "What does help with one CCR009 return cost a dealer?",
+  "description": "Compare a scoped one-off CCR009 quote with continuing reporting support, and see which records and tasks change the time a small dealership needs.",
+  "opening": "There is no published fixed 009 price for a standalone CCR009 return. If your agreement already includes routine reporting, check that scope first. For a one-off job, price a review when the figures are ready, preparation when the records are complete, or a capped first stage when nobody yet knows what is missing.",
+  "sections": [
+    {
+      "id": "fee",
+      "title": "What does the published 009 price cover?",
+      "paragraphs": [
+        "The [009 pricing page](/pricing) describes standalone CCR009 assistance as priced to scope. The firm agrees the work and fee with the dealership before engagement. A dealer joining for a single return should ask for that written scope, what it will receive and what could change the quote. There is no published fixed fee for one return from which to calculate your total. For the business behind the published offer, see [009 Compliance’s company and contact details](/).",
+        "There is a separate arrangement for dealers who already took [009’s authorisation assistance](/fca-authorisation-motor-dealers). Following approval the continuing subscription includes routine FCA reporting assistance, including CCR007 and CCR009, within its agreed scope. Before buying extra help, check the [current monthly subscription terms](/pricing), any active referral discount and what your existing agreement already covers. The monthly amount is not a one-return price, and it does not show what another dealer will pay for a standalone engagement.",
+        "Keep FCA invoices and the price of optional commercial support in different columns. An administrative service does not decide the firm's reporting obligations or transfer its responsibility. [The FCA’s CCR009 guidance](https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009) explains who reports and how to submit. The [009 CCR009 service description](/ccr009-return-assistance-motor-dealers) explains the preparation assistance the dealer can actually buy. If the firm also has a CCR007 on its schedule, obtain separate confirmation of scope for that item."
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "What makes a small dealer’s return simple or labour-intensive?",
+      "paragraphs": [
+        "A low count of financed sales can reduce the number of completed files but still leave [declined introductions](/articles/ccr009-introductions-declines-multiple-lenders#example), split commission, a change of partner, staff incentives or part-exchange activity to look through. For an accurate quote, describe the finance journey rather than just the number of vehicles sold. Establish the legal entity, reporting period and applicable sections from the firm’s [RegData schedule](https://www.fca.org.uk/firms/regdata) and the [FCA data-element workbook](https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx).",
+        "State which information exists in a single export and which needs reconstruction. An introduction register with dated outcomes and partner references is different from a sales report listing only funded vehicles. Where you use a broker that sends proposals onward, say who can supply lender-level data and whether the dealer has already requested it. Use the [broker-chain reporting review](/articles/ccr009-through-a-finance-broker) to identify the part a provider would have to trace. If two quotes assume different levels of preparation, [compare monthly, periodic and year-end recordkeeping](/articles/ccr009-monthly-or-year-end-records). Tell each firm which reports the dealership will reconcile itself.",
+        "Show a representative anonymised row or a list of columns when asking for the initial estimate. Avoid emailing an entire identifiable customer database to several prospective providers just to obtain a price. Note the number of systems, periods, sites and companies and whether finance commission can be tied to the ledger. The [CCR009 evidence checklist](/ccr009-reporting-checklist-motor-dealers) and the [missing-record recovery method](/articles/rebuild-missing-ccr009-records) separate retrieving data from reviewing an already documented calculation."
+      ],
+      "table": {
+        "caption": "Three different CCR009 jobs to price",
+        "columns": [
+          "Service requested",
+          "What the dealer supplies",
+          "What to get in writing"
+        ],
+        "rows": [
+          [
+            "Review a completed draft",
+            "Field answers, source calculations and questions",
+            "Fields reviewed, written comments, follow-up and exclusions"
+          ],
+          [
+            "[Prepare a draft from organised records](/ccr009-return-assistance-motor-dealers#how-we-help)",
+            "Complete exports, partner/commission detail and explanations",
+            "Data mapping, reconciliation, queries, [review and handover](/articles/dealer-reporting-provider-handover#test)"
+          ],
+          [
+            "[Rebuild incomplete records](/articles/rebuild-missing-ccr009-records#scope) then prepare",
+            "Available evidence, access contacts and known gaps",
+            "Discovery limit, missing-evidence process and approval of extra work"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "compare",
+      "title": "How do you compare two offers fairly?",
+      "paragraphs": [
+        "Ask for fees expressed on the same basis. Is there a fixed sum for the stated records, an hourly estimate, a capped discovery stage, or a monthly arrangement with an agreed scope? Ask each firm to specify VAT treatment, total payable, payment dates, minimum term if any, cancellation arrangements and who must approve extra work. Use the actual written terms. An inexpensive headline leaves an expensive uncertainty if it excludes chasing two former finance partners. If one quote includes monthly record keeping, [compare reporting help and ongoing support side by side](/services) before treating the two prices as equivalent.",
+        "Get the deliverables into the quote: evidence index, working calculations, written exceptions, draft answers and instructions for the dealership’s own review. Ask how the firm will handle data it cannot verify and whether it will support a later query or correction. A quote for entering answers someone else has approved covers a different task from reconciling those answers. The [accountant, specialist or in-house comparison](/articles/ccr009-accountant-specialist-or-in-house) helps decide whether some work belongs with the bookkeeper who knows the ledger. For 009’s own process, [see when the scope and price are agreed](/#how-title), then put the missing-record work into the written brief.",
+        "Include dealer time in the decision. Suppose an owner and bookkeeper expect to spend three hours retrieving exports whichever route they choose. One quote still requires them to reconcile eight partner payments; another includes that reconciliation once the remittances are provided. Compare the fee difference with the time and expertise needed for those particular entries. Do not count the same three hours as a saving from buying either service. This is an illustration, not a tariff or a promise about the length of a return.",
+        "Two offers may also leave different evidence with you. Ask whether working files will be available in a readable format and whether you can retrace a number from the submitted answer back to the original transaction. That can matter more when the [FCA queries](/articles/responding-to-ccr009-queries#bridge) an answer months later than whether the provider filled a particular screen during a call. [Reconciling CCR009 with the accounts](/articles/reconciling-ccr009-with-statutory-accounts) illustrates what a reusable working file looks like."
+      ]
+    },
+    {
+      "id": "brief",
+      "title": "A short brief to obtain a comparable quotation",
+      "paragraphs": [
+        "Write down the firm reference number, reporting period and due date, permissions used, companies and sites in scope, number of finance partners, report formats, known gaps and existing draft work. Attach a [field list or anonymised sample](/what-information-is-needed-for-ccr009#guide-section-2) only through an agreed channel. Ask the provider to identify assumptions and alternatives if one lender cannot supply its information in time.",
+        "Choose an internal person to confirm the completeness of the records and approve the answers. Establish who will enter and submit in RegData using their own authorised access. An external provider can assist with administrative and clerical preparation, but the dealership still needs control of its account, submission evidence and regulator contact. [Preparing the return](/how-to-prepare-for-ccr009-return) covers the practical sequence. Keep the agreed quote and any authorised change to scope with the final working papers. Use the brief to [discuss the cost of your particular CCR009 preparation](/contact?topic=ccr009#book-meeting). Give the number of partners and the missing record types when arranging the call.",
+        "A useful closing question is “What would you need from us this week to give a firm price, and what would remain uncertain even then?” That tells you whether a missing statement, ambiguous business model or unresolved ledger issue is driving cost. If you have only one such gap, paying for targeted help may suit you better than outsourcing the entire return."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is there a fixed 009 price for a single CCR009 return?",
+      "answer": "Standalone CCR009 work is priced to the agreed scope. Ask for the fee and deliverables in writing before the work starts."
+    },
+    {
+      "question": "Can we use our accountant to reduce the work?",
+      "answer": "Yes, where your accountant can reconcile figures and explain the ledger. Confirm who will map that evidence to the regulatory questions and who approves the final answers."
+    },
+    {
+      "question": "Should a few finance sales guarantee a cheaper quote?",
+      "answer": "No. The systems, introductions, partner chain and quality of records can matter more than the number of funded sales. Describe those factors when asking for a quote."
+    },
+    {
+      "question": "What if the preparer discovers missing records after quoting?",
+      "answer": "Use the agreed change process to define the gap, extra work and price before authorising it. Keep the dealer’s decision and any unresolved limitation in the working papers."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/ccr009-accountant-specialist-or-in-house",
+      "label": "Decide who should prepare CCR009"
+    },
+    {
+      "href": "/ccr009-reporting-checklist-motor-dealers",
+      "label": "Gather the records for a quote"
+    },
+    {
+      "href": "/ccr009-return-assistance-motor-dealers",
+      "label": "Review the scope of 009 return assistance"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

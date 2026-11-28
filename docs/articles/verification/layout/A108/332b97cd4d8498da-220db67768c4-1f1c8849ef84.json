@@ -1,0 +1,77 @@
+{
+  "id": "A108",
+  "captured": "2026-11-25T20:17:11.333048+00:00",
+  "contentEvidence": "evidence/A108/332b97cd4d8498da-220db67768c4.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "An unpaid FCA annual fee invoice exposes the dealer to a late charge and interest and can lead the regulator to question whether it is using its permission.",
+      "technicalSha256": "1f1c8849ef84e93263ec386f42abd3c5408aa088d3f0f96c4fd0a144ee50c343",
+      "top": 441,
+      "bottom": 494,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#identify",
+          "targets": 1
+        },
+        {
+          "href": "#resolve",
+          "targets": 1
+        },
+        {
+          "href": "#permission",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 12,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "An unpaid FCA annual fee invoice exposes the dealer to a late charge and interest and can lead the regulator to question whether it is using its permission.",
+      "technicalSha256": "1f1c8849ef84e93263ec386f42abd3c5408aa088d3f0f96c4fd0a144ee50c343",
+      "top": 376,
+      "bottom": 506,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#identify",
+          "targets": 1
+        },
+        {
+          "href": "#resolve",
+          "targets": 1
+        },
+        {
+          "href": "#permission",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 12,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ]
+}

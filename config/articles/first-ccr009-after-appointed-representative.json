@@ -1,0 +1,102 @@
+{
+  "group": "reporting",
+  "title": "Moved from appointed representative to direct authorisation: your first CCR009 on your own",
+  "metaTitle": "First CCR009 after leaving an appointed representative role",
+  "description": "Allocate pre- and post-authorisation dealer activity, match evidence to the principal and check the first direct return’s period and permissions.",
+  "opening": "Prepare the dealership’s first direct CCR009 for its own authorised firm and applicable reporting period, separating business previously carried on for the principal under the appointment. Confirm the end of the appointment, the effective date and scope of the new permission and the date of each relevant event. A later payout alone does not turn an earlier appointed introduction into a direct one.",
+  "sections": [
+    {
+      "id": "dates",
+      "title": "Which date transfers responsibility for a case?",
+      "paragraphs": [
+        "There can be several relevant dates. Record when the appointment permitted the activity, when any termination took effect, the FCA grant and effective date for direct authority, when each proposal was introduced or resubmitted, when the customer entered the agreement and when the commission was earned or received. A single date for “leaving the network” rarely answers every question in CCR009.",
+        "The [FCA’s principal responsibilities guidance](https://www.fca.org.uk/firms/principals-appointed-representatives/responsibilities-how-to-oversee) explains the principal’s responsibility for activity within the appointment. Compare the written appointment, termination agreement and the directly authorised firm’s [Register entry](https://www.fca.org.uk/firms/financial-services-register). The [dealer’s guide to leaving an AR principal](/articles/ending-an-appointed-representative-agreement) explains the need to avoid a gap. Keep evidence of exactly which regulated activities each route permitted, including any limits.",
+        "[The FCA’s principal-specific CCR009 reporting guidance](https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009) explains the additional AR questions for principals. Tell the outgoing principal which records you are supplying for the appointed period, use its agreed secure handover and keep a dated copy and acknowledgement. The [AR versus principal reporting guide](/articles/ccr009-appointed-representative-or-principal) explains its own/AR fields. A former principal confirming receipt of records cannot file the dealer’s separate direct return merely by accepting those records."
+      ],
+      "table": {
+        "caption": "Split the evidence by event and capacity",
+        "columns": [
+          "Event",
+          "First question",
+          "Working evidence"
+        ],
+        "rows": [
+          [
+            "Introduction while the appointment applied",
+            "Whose business and what did the [appointment cover](/articles/ccr009-appointed-representative-or-principal#capacity)?",
+            "Appointment dates, dealer and principal references"
+          ],
+          [
+            "Direct introduction after authorisation",
+            "Did the new firm have the right activity and a [valid lender route](/articles/first-dealer-finance-transaction-after-authorisation#clocks) on that date?",
+            "Grant, direct partner agreement, proposal and date"
+          ],
+          [
+            "[Late payout or clawback](/articles/ccr009-commission-clawbacks-revenue#gross) from appointed business",
+            "Who was entitled to the payment, when, and what does the field ask?",
+            "Contract, remittance, ledger and cross-reference to original case"
+          ],
+          [
+            "Unclear [pipeline handover](/articles/ending-an-appointed-representative-agreement#customers)",
+            "Was there a new actual introduction, only administration or no lawful continuation?",
+            "Written instructions, event log, customer communication and decision"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "first",
+      "title": "When is the first direct return due?",
+      "paragraphs": [
+        "Check [SUP 16.12.29CR, Note 12(f)–(i)](https://handbook.fca.org.uk/handbook/sup16/sup16s41). The key is when the firm became a relevant ancillary credit firm in its own right, the date within the year and the applicable revenue branch. A newly direct firm becoming relevant from July to December 2026 has an annual calendar first period under Note 12(i). Earlier entry dates can have different first periods and the £5 million boundary needs particular care. If the newly authorised firm is already paying for application assistance, [check what routine reporting the continuing service includes](/fca-authorisation-motor-dealers) before agreeing a separate engagement.",
+        "Read the actual [RegData schedule](https://www.fca.org.uk/firms/regdata) for the correct FRN and ensure that a dealer user can view, edit or submit the relevant item as appropriate. [First-period annualisation](/articles/first-ccr009-part-year-annualisation) explains why a new direct firm should not simply multiply a few months of its own introductions into a full year. A calendar reporting period can begin before the lawfully authorised direct activity did.",
+        "If the company already held another in-scope credit permission while acting as a representative for a different activity, this may not be its first CCR009 at all. Inspect prior returns and actual permission dates, including any variation. Check separately whether insurance distribution or another product was within the principal’s appointment. [The mixed-authority example](/articles/gap-insurance-appointment-and-credit-authorisation) shows why one legal entity can have different capacities for different activities."
+      ]
+    },
+    {
+      "id": "records",
+      "title": "How do you handle the pipeline across the change?",
+      "paragraphs": [
+        "Build one allocation sheet with case reference, dates, source, role, contracting entity, proposed lender, outcome, payer, commission recipient and field. Ask the outgoing principal and new finance partner to confirm how live cases can be serviced and who communicates with the customer. Do not duplicate an application purely to put it under a different dealership code. Preserve evidence if a genuine second introduction was made. If the appointment covered insurance but the dealer already arranged credit directly, [separate those two capacities](/articles/gap-insurance-appointment-and-credit-authorisation) before treating the appointment end date as a cut-off.",
+        "For example, assume the principal accepted a dealer’s appointed introduction on 20 August, the dealer obtained direct permission effective 1 September, and the old case funded on 8 September. Preserve the August introduction as appointed business. Investigate what the later payment represents, whose entitlement it satisfies and which income field and period apply. A September bank date on its own is no reason to count a new September direct introduction. The [introduction-count guide](/articles/ccr009-introductions-declines-multiple-lenders) and [commission reconciliation](/articles/ccr009-commission-clawbacks-revenue) show how one transaction can produce several different types of evidence.",
+        "Now consider a second customer first introduced under the dealer’s direct agreement on 12 September. Record that introduction under the direct route, subject to the individual field and product. A shared salesperson or unchanged site branding does not make the former principal responsible for this activity. If the original and direct firms disagree on what happened, document the actual evidence and refer the unresolved classification to the firms’ competent reviewers and, where necessary, the regulator.",
+        "Reconcile the complete population. Compare principal exports, the new portal, DMS logs and year-end accounts. Keep late statements separated by original case as well as cash date. A line with no clear owner belongs on an exception list until resolved, alongside the action, person responsible and deadline. [Reporting through brokers](/articles/ccr009-through-a-finance-broker), [the source-record checklist](/ccr009-reporting-checklist-motor-dealers) and [a provider handover](/articles/dealer-reporting-provider-handover) address three common weak points in the transfer.",
+        "Before submission, approve the direct firm’s field-level figures, retain the principal’s handover confirmation and save the direct return’s receipt. If earlier records surface later, use the [CCR009 correction process](/articles/correcting-a-submitted-ccr009) if the previously filed information may have been inaccurate. [009’s administrative CCR009 assistance](/ccr009-return-assistance-motor-dealers) can organise the evidence; each regulated firm still owns its own reporting decisions."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does one annual CCR009 include everything we did under the old principal?",
+      "answer": "No. Allocate activity by the legal capacity and field definition. The principal’s appointed activity and the dealer’s own directly authorised business have different reporting routes."
+    },
+    {
+      "question": "Should we count the finance deal again because it paid out after direct authorisation?",
+      "answer": "No, the later payout alone does not establish a new direct introduction. Check the original event and treat any actual later income or new activity under its own field."
+    },
+    {
+      "question": "Is becoming directly authorised always our first CCR009?",
+      "answer": "Only if the firm was not already a relevant reporting firm in its own right. Check other credit permissions, previous filings and the actual schedule."
+    },
+    {
+      "question": "Who keeps the evidence for the former appointed period?",
+      "answer": "The dealer should keep the records it supplied and the principal should keep the evidence supporting its return. Agree access, outstanding requests and responsibility for later queries in the handover."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/ccr009-appointed-representative-or-principal",
+      "label": "Check principal and AR fields"
+    },
+    {
+      "href": "/articles/first-ccr009-part-year-annualisation",
+      "label": "Understand part-year authorisation"
+    },
+    {
+      "href": "/articles/ending-an-appointed-representative-agreement",
+      "label": "Plan a principal exit without an assumed overlap"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

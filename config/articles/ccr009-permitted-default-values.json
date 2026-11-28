@@ -1,0 +1,105 @@
+{
+  "group": "reporting",
+  "title": "When can a dealer use default values on CCR009?",
+  "metaTitle": "When can a dealer use default values on CCR009?",
+  "description": "Distinguish a genuine zero or prescribed CCR009 response from the FCA’s special CCR002 and CCR007 defaults. Check fields, permissions and missing evidence.",
+  "opening": "Use a zero or other specified response on CCR009 only where it accurately answers the field or the field’s own instructions expressly prescribe it. The FCA’s widely cited default-value concessions are for certain overlapping parts of CCR002 and CCR007 when a firm submits CCR009. They are not a general way to fill missing CCR009 records.",
+  "sections": [
+    {
+      "id": "form",
+      "title": "First check the code at the top of the return",
+      "paragraphs": [
+        "A dealer may have CCR009 and CCR007 on the same reporting calendar. Another firm may have scheduled CCR002. The [FCA's CCR009 guidance](https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009) describes how some information overlaps, but the concession is attached to named fields in those other returns. Open the actual task, record the legal entity, return code, field reference and period, then find the corresponding instruction. This prevents a correct statement about one form becoming a wrong zero on another.",
+        "For CCR007, firms submitting CCR009 may report zero in 1A and 3A where those figures relate only to credit broking or not-for-profit debt management. A firm carrying on other limited-permission activities, such as lending or consumer hire, must still report accurate information for those additional activities. Other fields remain accurate, including the complaints and annual fee-income figures. The [CCR007 fee-income guide](/what-is-ccr007) explains why zero in one allowed activity field does not settle question 6.",
+        "For applicable CCR002 rows 9 and 10, the FCA says column B revenue must be accurate. The remaining specified columns may use the published defaults of “Combination” for the fee mechanism and zero for total customers and total transactions. That instruction applies to the specified credit broking or debt management rows. It does not allow the same defaults for an entire CCR002 or for the motor introduction tables in CCR009. Check the [comparison of CCR009 with CCR007](/ccr009-vs-ccr007) when both appear in the schedule."
+      ]
+    },
+    {
+      "id": "real-zero",
+      "title": "What does a genuine zero on CCR009 look like?",
+      "paragraphs": [
+        "A genuine zero comes from evidence. A dealership with an empty deal book should [check its assigned return and relevant nil fields](/articles/ccr009-no-finance-deals). For example, the General tab at 402A–C asks for the firm's own revenue from specified regulated credit activities. The [FCA workbook](https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx) explains that a retail firm can report zero for broking income if it receives no commission or financial incentives and charges no referral fee. The customer may still have paid the full price of a vehicle and the dealership may still have made reportable introductions. Zero revenue does not establish zero activity.",
+        "Another specific instruction appears at Credit Broking 173A for commission-eligible full-time equivalent sales staff. The workbook instructs a sole proprietor with no additional staff to enter 0.00. That is a field-specific answer to a particular staffing situation. It is not a shortcut for a company with payroll records missing. The [staff and incentive guide](/articles/ccr009-dealer-staff-incentives) gives a worked FTE example and explains the difference between eligible people and payments received.",
+        "Some fields supply their own “none”, “not applicable” or “unknown” choices for specified facts. Select those only when the available options and activity support them. A text field accepting a zero without displaying an error is a technical validation result, not evidence that the return is factually correct. Consult the [Handbook completion guidance](https://handbook.fca.org.uk/handbook/sup16/sup16s153) and the help text in the form."
+      ]
+    },
+    {
+      "id": "missing",
+      "title": "What if the underlying number is missing?",
+      "paragraphs": [
+        "First identify whether the question applies. If it does, give the person collecting evidence a precise request: which firm, reporting dates, field, unit and source are required? For a missing introduction count, ask the lender or broker for [proposal history including declines](/articles/ccr009-introductions-declines-multiple-lenders#join). For commission, ask for a remittance or correction statement. For staff remuneration, reconcile the roles and payroll terms. A bank statement cannot answer all three questions.",
+        "The [guide to rebuilding CCR009 records](/articles/rebuild-missing-ccr009-records) explains how to recover missing partner reports and flag gaps. Use the [introduction counting example](/articles/ccr009-introductions-declines-multiple-lenders) if the DMS shows only cars sold, and the [commission reconciliation](/articles/ccr009-commission-clawbacks-revenue) if the bank contains net receipts. Check the [CCR009 due-date guide](/when-is-ccr009-due) against the firm’s actual RegData schedule so a query can be raised while there is still time.",
+        "There is also a distinct transitional annualisation rule in the [prescribed data item](https://handbook.fca.org.uk/handbook/sup16/sup16s152) for a specified first reporting period and cohort. It uses actual data where possible and is governed by its own conditions. [Check the cohort and first-period evidence](/articles/first-ccr009-part-year-annualisation) before applying that instruction. A historic transition provision does not let every later applicant annualise, estimate or zero the figures for a missing year. If the field guidance and records do not resolve the answer, ask the FCA for clarification and retain the reply. If the missing figure has already appeared on a submitted return, [compare the correction steps](/articles/correcting-a-submitted-ccr009#notify) before overwriting the working copy."
+      ]
+    },
+    {
+      "id": "sign-off",
+      "title": "Keep a short reason beside every unexpected zero",
+      "paragraphs": [
+        "A reviewer should be able to trace the difference between no income, no activity, an inapplicable question and missing evidence. Try the following examples as a final check; the answer changes with the return code and facts."
+      ],
+      "table": {
+        "caption": "Why a visible zero may mean very different things",
+        "columns": [
+          "Situation",
+          "What to retain"
+        ],
+        "rows": [
+          [
+            "[No broking income](/articles/ccr009-no-finance-deals#zeros) in CCR009 402A",
+            "Partner remuneration terms, checks for incentives and customer fees, and the underlying introduction evidence."
+          ],
+          [
+            "CCR007 1A/3A overlapping activities",
+            "Applicable FCA instruction and confirmation of any other limited-permission activities needing actual figures."
+          ],
+          [
+            "Sole proprietor without additional staff in CCR009 173A",
+            "[Staffing facts](/articles/ccr009-dealer-staff-incentives#fte) and the specific field instruction prescribing 0.00."
+          ],
+          [
+            "[A lender did not supply records](/articles/rebuild-missing-ccr009-records#missing)",
+            "An open exception, requests and alternative evidence. Missing documents alone do not support zero."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "handover",
+      "title": "Who approves the entry?",
+      "paragraphs": [
+        "Save the form reference and why the instruction applies with the [final CCR009 review checklist](/ccr009-reporting-checklist-motor-dealers). Where an accountant, clerical specialist or another employee prepares the sheet, make sure the dealership checks the actual return and retains the reasoning. [009’s CCR009 assistance](/ccr009-return-assistance-motor-dealers) can organise that file and draft; it cannot turn an unsupported placeholder into a reportable figure."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a dealer with no commission enter zero for all of CCR009?",
+      "answer": "No. Zero broking income can coexist with activity, introductions and other required answers. Check each applicable question separately."
+    },
+    {
+      "question": "Does RegData accepting a zero prove it is permitted?",
+      "answer": "No. A validation check cannot establish that a value is accurate for the dealership or that a named concession applies."
+    },
+    {
+      "question": "Can we put zero in CCR007 question 6 because we also file CCR009?",
+      "answer": "No. The concession for fields 1A and 3A does not apply to question 6. Work out the FCA-defined annual income on its own terms."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/what-is-ccr007",
+      "label": "Reconcile annual income for CCR007"
+    },
+    {
+      "href": "/articles/rebuild-missing-ccr009-records",
+      "label": "Recover missing evidence before using a figure"
+    },
+    {
+      "href": "/ccr009-reporting-checklist-motor-dealers",
+      "label": "Complete the final CCR009 readiness check"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

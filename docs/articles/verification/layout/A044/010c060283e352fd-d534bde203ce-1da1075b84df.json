@@ -1,0 +1,85 @@
+{
+  "id": "A044",
+  "captured": "2026-11-25T20:58:58.721465+00:00",
+  "contentEvidence": "evidence/A044/010c060283e352fd-d534bde203ce.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Send the documents or explanations the FCA has actually requested by the date in its message.",
+      "technicalSha256": "1da1075b84df7d4de81fe27f95a688f80d2dc530115774e93dbaa4e16ba90a3d",
+      "top": 441,
+      "bottom": 494,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#request",
+          "targets": 1
+        },
+        {
+          "href": "#schedule",
+          "targets": 1
+        },
+        {
+          "href": "#time",
+          "targets": 1
+        },
+        {
+          "href": "#send",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 11,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Send the documents or explanations the FCA has actually requested by the date in its message.",
+      "technicalSha256": "1da1075b84df7d4de81fe27f95a688f80d2dc530115774e93dbaa4e16ba90a3d",
+      "top": 429,
+      "bottom": 504,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#request",
+          "targets": 1
+        },
+        {
+          "href": "#schedule",
+          "targets": 1
+        },
+        {
+          "href": "#time",
+          "targets": 1
+        },
+        {
+          "href": "#send",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 11,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ]
+}

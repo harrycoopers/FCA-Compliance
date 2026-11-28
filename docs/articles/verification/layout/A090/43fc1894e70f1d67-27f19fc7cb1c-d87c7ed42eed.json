@@ -1,0 +1,93 @@
+{
+  "id": "A090",
+  "captured": "2026-11-28T00:05:22.594129+00:00",
+  "contentEvidence": "evidence/A090/43fc1894e70f1d67-27f19fc7cb1c.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Keep introductions free to the customer if commission already pays for the work and you cannot identify a benefit that justifies an extra charge.",
+      "technicalSha256": "d87c7ed42eedb569e73d15cec05ed570b2791819e82efff09818fbe6d5b44ea3",
+      "top": 441,
+      "bottom": 494,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#fee",
+          "targets": 1
+        },
+        {
+          "href": "#before",
+          "targets": 1
+        },
+        {
+          "href": "#refund",
+          "targets": 1
+        },
+        {
+          "href": "#value",
+          "targets": 1
+        },
+        {
+          "href": "#launch",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 21,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Keep introductions free to the customer if commission already pays for the work and you cannot identify a benefit that justifies an extra charge.",
+      "technicalSha256": "d87c7ed42eedb569e73d15cec05ed570b2791819e82efff09818fbe6d5b44ea3",
+      "top": 386,
+      "bottom": 516,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#fee",
+          "targets": 1
+        },
+        {
+          "href": "#before",
+          "targets": 1
+        },
+        {
+          "href": "#refund",
+          "targets": 1
+        },
+        {
+          "href": "#value",
+          "targets": 1
+        },
+        {
+          "href": "#launch",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 21,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ]
+}

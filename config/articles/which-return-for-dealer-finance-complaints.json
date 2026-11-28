@@ -1,0 +1,103 @@
+{
+  "group": "reporting",
+  "title": "Finance complaints and commission claims: what a dealer reports to the FCA, and on which return",
+  "metaTitle": "Which FCA return covers dealer finance complaints?",
+  "description": "Find the return for dealer finance complaints and commission claims. Check CCR007, CCR009, other complaints reporting and the redress distinction.",
+  "opening": "For an ordinary limited-permission dealer, CCR007 question 4 asks for complaints received about its credit-related regulated activities. CCR009 does not replace that complaints count. A complaint about broking conduct or commission may belong in CCR007; a complaint solely about the vehicle itself does not. Check other complaints returns against the firm’s permissions and reporting period.",
+  "sections": [
+    {
+      "id": "case",
+      "title": "What is the customer unhappy about?",
+      "paragraphs": [
+        "Read the actual letter, phone note or email before assigning a category. A customer may complain about a mechanical fault, a finance introduction, what they were told about commission, or more than one of these in the same message. Record the issue, recipient, date received and the legal person whose actions are being questioned. Forwarding a complaint to a lender does not by itself establish that the dealership's own conduct was never challenged.",
+        "The [FCA guidance for CCR007 question 4](https://www.fca.org.uk/firms/ccr007-consumer-credit-data) asks for complaints received in relation to credit-related regulated activities. Its distinction is between the underlying goods or service and the regulated conduct. Where a customer says the dealer pressured them to take the finance or failed to explain its relationship with a provider, investigate it as a potential broking complaint. A fault with a tyre unconnected with the introduction is a different matter.",
+        "Use the applicable FCA complaint definition, including the [FCA’s complaints reporting guidance](https://www.fca.org.uk/firms/regdata/complaints-data-items-faqs) and the [Handbook reporting rules](https://handbook.fca.org.uk/handbook/disp1/disp1s11). A complaint can be oral or written, and can come from someone acting on the customer's behalf. Assess what was expressed and the alleged impact. A request asking whether commission was paid is not automatically the same thing as dissatisfaction alleging harm. Keep both the receipt and the reasoning for your classification."
+      ]
+    },
+    {
+      "id": "returns",
+      "title": "Where does a limited-permission dealer report it?",
+      "paragraphs": [
+        "Check the legal entity’s own RegData task. The [FCA’s CCR009 guidance](https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009) allows certain overlaps with CCR007 in fields 1A and 3A for specified activities. It says the remaining fields still need accurate answers. That means an eligible zero for an activity field does not remove the requirement to report an accurate question 4 figure. See the [CCR009 defaults explanation](/articles/ccr009-permitted-default-values) and the [guide to CCR007](/what-is-ccr007).",
+        "CCR009 asks relevant ancillary credit firms about their activities, business model, introductions, income and other specified matters. The published [CCR009 workbook](https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx) does not contain a general complaint-count field for a motor dealer that replaces CCR007 question 4. Where a firm holds other permissions, a separate complaints return can also apply. Identify the firm type and relevant period before deciding which task or section relates to the case. Use the [comparison of CCR007, CCR009 and complaints reporting](/ccr009-vs-ccr007#guide-section-3) if a reporting colleague is using the finance-income working file to prepare the complaint count.",
+        "As checked on 25 November 2026, the FCA’s [complaints reporting page](https://www.fca.org.uk/firms/regulatory-reporting/reporting-complaints) gives January to June 2027 as the first COM001 reporting period for firms within its scope. It consolidates several existing complaints returns. Read [DISP 1.10](https://handbook.fca.org.uk/handbook/disp1/disp1s11) for the limited-permission exception and the separate CCR007 route. Do not assume that a notice about COM001 puts every limited-permission dealer into that return, or that it changes the return for a complaint received in 2026."
+      ]
+    },
+    {
+      "id": "claims",
+      "title": "What if a claims management company writes about commission?",
+      "paragraphs": [
+        "Identify the customer, the authority of the representative, the finance agreement and the substance of what is alleged. Check whether somebody has already logged an earlier complaint about the same conduct, and whether the new correspondence adds a separate issue or is part of the existing case. A bulk spreadsheet of account numbers is not a reliable count until it is matched to actual cases and the reporting definitions. Follow the firm's complaints-handling process and preserve the correspondence. If the lender seeks reimbursement as well as records, [identify the basis of its contractual claim](/articles/dealer-indemnities-and-finance-redress#wording) separately from the customer’s complaint.",
+        "If the issue concerns an introduction through a broker, identify the role of the dealer, broker and lender. The [CCR009 broker relationship guide](/articles/ccr009-through-a-finance-broker) and [dealer agreement checklist](/articles/dealer-broker-and-lender-agreement-checklist) help establish who acted, who paid and whom the partner agreement says to contact. The [FCA material on commission communications](https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission) helps the team find relevant contemporaneous information. An agreement allocating a task to a lender does not erase evidence of what the dealer itself said.",
+        "[Prepare the dealer file a lender requests for a redress review](/articles/dealer-records-motor-finance-redress) when that is the task in the letter. Motor finance redress work is separate from classifying a complaint for a regulatory return. On 25 November 2026, the FCA had announced a [partial suspension of scheme requirements](https://www.fca.org.uk/news/statements/motor-finance-scheme-partially-suspended) and [published the legal challenge timetable](https://www.fca.org.uk/news/statements/motor-finance-legal-challenge-be-heard-february-2027). Check the current regulator instructions for the actual agreement, firm and date if a scheme question arises. Neither the status of a redress scheme nor an unresolved dispute automatically turns a complaint received into an upheld complaint or a paid award."
+      ]
+    },
+    {
+      "id": "log",
+      "title": "How to count and reconcile the cases",
+      "paragraphs": [
+        "Build the population from the complaint log, showroom escalation inbox, lender and broker referrals, postal correspondence and any claims manager lists. Mark the date the dealership received the complaint and preserve the case reference. Consider whether multiple messages are updates on one complaint. Separately record the activity, outcome, redress and referral details even if the particular return only asks for a count received. If the dealer needs recurring help organising complaints as well as a one-off return, [compare ongoing compliance support with reporting preparation](/services) before agreeing the work.",
+        "Use these fictional examples to brief the person doing the first classification. A case can involve several aspects, and an example cannot resolve a customer's legal rights. The objective is to avoid dropping a credit-related complaint because the dealership initially filed it under aftersales."
+      ],
+      "table": {
+        "caption": "How to approach three different customer messages",
+        "columns": [
+          "What arrives",
+          "Practical reporting check"
+        ],
+        "rows": [
+          [
+            "A customer says the replacement tyre has a fault and makes no allegation about finance.",
+            "Investigate the vehicle issue. Identify any later regulated conduct allegation separately; the product fault alone is outside the CCR007 credit-related count."
+          ],
+          [
+            "A customer alleges they were pressed into the dealer’s finance to obtain the advertised price.",
+            "Identify the dealer’s broking conduct, log receipt and assess the complaint under the applicable definition and period."
+          ],
+          [
+            "A representative questions an [undisclosed commission](/articles/dealer-lender-commission-disclosure#historical) and asks for compensation.",
+            "Check authority, agreement, allegations and [possible duplicate complaints](/articles/dealer-records-motor-finance-redress#respond); assess the dealer’s role, retain the evidence and route the case appropriately."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "review",
+      "title": "What should the person approving the return retain?",
+      "paragraphs": [
+        "Keep the period, legal entity, case IDs, classifications and basis for exclusions with the total entered. Reconcile the resulting count to the complaints log without removing a complaint solely because it was rejected, withdrawn or passed to a partner. Question 4 asks about complaints received. If an earlier figure needs correction, contact the regulator through the appropriate reporting route and save the original and revised positions. When the log is going to an outside preparer, [agree who supplies extracts, reconciles discrepancies and checks the return](/articles/ccr009-accountant-specialist-or-in-house#roles).",
+        "The [CCR009 and CCR007 comparison](/ccr009-vs-ccr007) shows which figures overlap and which still have to be completed separately. For an upcoming reporting date, use the [dealer reporting checklist](/ccr009-reporting-checklist-motor-dealers) to assign the case review and keep customer information controlled. [009 Compliance’s reporting assistance](/ccr009-return-assistance-motor-dealers) can organise the records and draft figures. The dealer still needs to make and evidence the classification decision for the actual complaint."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does CCR009 replace the complaints field in CCR007?",
+      "answer": "No. The specified concessions for CCR007 do not cover question 4. An in-scope limited-permission dealer must still give the accurate number of relevant complaints received."
+    },
+    {
+      "question": "Do we count only upheld complaints?",
+      "answer": "No. CCR007 question 4 concerns relevant complaints received in the period. Record outcome separately and apply the correct definition to what was received."
+    },
+    {
+      "question": "Does every commission information request count as a complaint?",
+      "answer": "No. Read the substance and apply the relevant complaint definition. A simple information request and a representative alleging loss from broking conduct may require different treatment."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/what-is-ccr007",
+      "label": "Check the individual CCR007 questions"
+    },
+    {
+      "href": "/articles/ccr009-permitted-default-values",
+      "label": "Identify the narrow reporting concessions"
+    },
+    {
+      "href": "/articles/dealer-broker-and-lender-agreement-checklist",
+      "label": "Find the partner’s complaint-handling responsibilities"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

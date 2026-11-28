@@ -1,0 +1,189 @@
+{
+  "batch": "06",
+  "checked": "2026-11-25",
+  "sources": [
+    {
+      "url": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "date": "1 October 2026 substantive update; system update 23 November 2026",
+      "application": "Current firm instructions, reporting schedule, submission and conditional fields."
+    },
+    {
+      "url": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "date": "Workbook v1.0: header describes Annex 38C updated 27 June 2025. XLSX metadata modified 31 July 2025; HTTP Last-Modified 12 August 2025.",
+      "application": "Read individual workbook cells for 101, 114, 125–161, 170–176, 201, 269–272 and 402. No general clawback formula inferred."
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/sup16/sup16s152",
+      "application": "SUP 16 Annex 38C prescribed item."
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+      "application": "SUP 16 Annex 38D completion guidance and highlighted units."
+    },
+    {
+      "url": "https://www.fca.org.uk/publication/consumer-credit-information/ccr009-credit-broking-data-flow-diagram.pdf",
+      "application": "Questions depend on actual branches and partner relationships."
+    }
+  ],
+  "articles": {
+    "ccr009-introductions-declines-multiple-lenders": {
+      "id": "A121",
+      "primary": "introduction",
+      "question": "What counts as an \"introduction\" on CCR009 when customers are declined or sent to several lenders?",
+      "supporting": {
+        "introduction": [
+          "introduction"
+        ],
+        "introductions": [
+          "introductions"
+        ],
+        "individual": [
+          "individual"
+        ],
+        "individuals": [
+          "individuals"
+        ],
+        "declined": [
+          "declined"
+        ],
+        "CCR009": [
+          "CCR009"
+        ]
+      }
+    },
+    "ccr009-commission-clawbacks-revenue": {
+      "id": "A122",
+      "primary": "commission",
+      "question": "Commission received, paid out or clawed back: getting CCR009 revenue right",
+      "supporting": {
+        "commission": [
+          "commission"
+        ],
+        "commissions": [
+          "commissions"
+        ],
+        "clawback": [
+          "clawback"
+        ],
+        "clawbacks": [
+          "clawbacks"
+        ],
+        "revenue": [
+          "revenue"
+        ],
+        "CCR009": [
+          "CCR009"
+        ]
+      }
+    },
+    "ccr009-through-a-finance-broker": {
+      "id": "A124",
+      "primary": "finance broker",
+      "question": "Introduced through a finance broker instead of direct to lenders: how your CCR009 answers change",
+      "supporting": {
+        "finance broker": [
+          "finance broker"
+        ],
+        "finance brokers": [
+          "finance brokers"
+        ],
+        "lender": [
+          "lender"
+        ],
+        "lenders": [
+          "lenders"
+        ],
+        "CCR009": [
+          "CCR009"
+        ],
+        "commission": [
+          "commission"
+        ]
+      }
+    },
+    "ccr009-paid-leads-introducer-costs": {
+      "id": "A125",
+      "primary": "lead",
+      "question": "Paying for finance leads, marketplaces or introducers: where those costs go on CCR009",
+      "supporting": {
+        "lead": [
+          "lead"
+        ],
+        "leads": [
+          "leads"
+        ],
+        "introducer": [
+          "introducer"
+        ],
+        "introducers": [
+          "introducers"
+        ],
+        "marketing": [
+          "marketing"
+        ],
+        "merchant fees": [
+          "merchant fees"
+        ],
+        "CCR009": [
+          "CCR009"
+        ]
+      }
+    },
+    "ccr009-dealer-staff-incentives": {
+      "id": "A126",
+      "primary": "commission",
+      "question": "Salespeople earn finance bonuses: answering the CCR009 staff and incentive questions",
+      "supporting": {
+        "commission": [
+          "commission"
+        ],
+        "commissions": [
+          "commissions"
+        ],
+        "sales staff": [
+          "sales staff"
+        ],
+        "FTE": [
+          "FTE"
+        ],
+        "bonus": [
+          "bonus"
+        ],
+        "bonuses": [
+          "bonuses"
+        ],
+        "CCR009": [
+          "CCR009"
+        ]
+      }
+    },
+    "ccr009-part-exchange-debt-adjusting": {
+      "id": "A127",
+      "primary": "settlement",
+      "question": "Part exchange settlements: completing the CCR009 debt adjusting section",
+      "supporting": {
+        "settlement": [
+          "settlement"
+        ],
+        "settlements": [
+          "settlements"
+        ],
+        "debt adjusting": [
+          "debt adjusting"
+        ],
+        "debt counselling": [
+          "debt counselling"
+        ],
+        "part exchange": [
+          "part exchange"
+        ],
+        "part-exchange": [
+          "part-exchange"
+        ],
+        "CCR009": [
+          "CCR009"
+        ]
+      }
+    }
+  }
+}

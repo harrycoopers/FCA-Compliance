@@ -1,0 +1,104 @@
+{
+  "group": "authorisation",
+  "title": "Our previous firm lost its FCA permission over missed returns: can we apply again?",
+  "metaTitle": "Applying again after FCA permission was cancelled",
+  "description": "Check the old notice, the limited annulment route, records and remedial controls before a dealer submits an application after missed returns.",
+  "opening": "A dealership can seek fresh FCA authorisation after an earlier firm lost its permission, but the FCA will assess the applicant, its history and whether the reporting failures have been put right. First check the precise notice and whether the same firm has a time-limited annulment route. An application or payment does not itself restore permission.",
+  "sections": [
+    {
+      "id": "notice",
+      "title": "Find the decision that actually took effect",
+      "paragraphs": [
+        "If [an FCA notice about unsubmitted returns](/articles/fca-unsubmitted-return-notice) is still live, identify its response deadline first. Get the original correspondence, any deadlines, the final decision and the firm reference number. Check the [Financial Services Register](https://register.fca.org.uk/) in the name of the former legal person and save the current status. Was the permission cancelled completely, varied to remove an activity, voluntarily surrendered or merely the subject of a warning? A pending notice with a response date and an effective cancellation call for different action. Contact the FCA using the details on the notice or an independently verified contact if its status is unclear.",
+        "For the specific additional own-initiative procedure in [Schedule 6A of the Financial Services and Markets Act](https://www.legislation.gov.uk/ukpga/2000/8/schedule/6A), a firm can apply for annulment before the end of twelve months beginning with the day on which the decision took effect. Read paragraphs 4 to 6 and the directions that apply to the firm. This route applies to the person whose permission the FCA varied or cancelled under that procedure. It is a request for a decision by the FCA, with possible conditions. The fact the deadline has not passed does not make annulment automatic.",
+        "If a previous company was dissolved and a new company is applying, distinguish the old firm’s rights and liabilities from the new applicant. The [legal entity change guide](/articles/sole-trader-to-company-fca-permission) explains why the same director and showroom do not transfer a permission. A new applicant should also take advice about any disputed liability or restrictions around the [old trading name](/articles/dealer-application-previous-trading-name)."
+      ]
+    },
+    {
+      "id": "outstanding",
+      "title": "Rebuild the story of the missed returns",
+      "paragraphs": [
+        "Prepare a timeline showing each return, due date, period, notices received, access available and who was responsible. Record what was actually submitted or paid and when. Where figures came from incomplete records, distinguish the original omission from any later estimate and get appropriate advice on [correcting the return](/articles/correcting-a-submitted-ccr009#notify). Do not send a second set of figures into the wrong firm’s account. The [CCR009 reporting checklist](/ccr009-reporting-checklist-motor-dealers) identifies what to collect and the [guide to CCR009 and CCR007](/ccr009-vs-ccr007) helps distinguish the two jobs.",
+        "Check what failed at the dealership. For example, suppose the outgoing finance manager left with the only monitored regulatory inbox. The director assumed the accountant filed every return; the accountant only prepared the accounts. Paying an [outstanding invoice](/articles/unpaid-dealer-fca-fee-invoice#resolve) would not restore anyone’s ability to open the return, agree its scope or submit it. Reconstruct the evidence with a [missing records exercise](/articles/rebuild-missing-ccr009-records), identify unresolved gaps and ask the FCA what still needs to be dealt with on the former firm’s record.",
+        "Keep evidence of remedial activity. A submission reference, paid invoice or corrected contact detail is stronger than a promise to improve. If outstanding matters cannot yet be resolved, explain the reason, action owner and next step accurately. Seek regulatory legal advice if any introductions continued after permission ended or if the notice raises other enforcement issues. The [general prohibition](https://www.legislation.gov.uk/ukpga/2000/8/section/19) still applies to current activity."
+      ]
+    },
+    {
+      "id": "reapplication",
+      "title": "Explain both the history and the current controls",
+      "paragraphs": [
+        "The [FCA application guidance](https://www.fca.org.uk/firms/authorisation/apply) says firms must demonstrate preparation and deal openly with the regulator. Identify the applicant, former company, connected people, relevant decisions and current treatment of any customer issues. Keep explanations factual. Saying “a previous external adviser missed it” does not show why the firm lacked a second way to spot the overdue return or how that gap has been closed.",
+        "Attach a concise evidence schedule to the application file. Set out the failure, its effect, remedy and evidence for each point. The [dealer documents list](/fca-application-documents-motor-dealers) can identify broader material, including the [regulatory business plan and supporting evidence](https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance) for the new application. Explain who can access RegData, which inboxes receive notices, when the owner reviews the schedule and what happens when an external adviser is absent. For a genuinely small team demonstrate how someone can discover a missed action before the next reminder. If the firm has portal access back but still cannot reconcile its figures, [check what help is available preparing the CCR009](/ccr009-return-assistance-motor-dealers) before starting the new application.",
+        "[Test access under the current RegData Principal User](/articles/regdata-access-after-principal-user-leaves). Use a dry rehearsal with a reporting date on the calendar. Can the responsible person [obtain a lender statement](/ccr009-reporting-checklist-motor-dealers#export-crosswalk), reconcile income, log in under their own credentials, seek approval and retain an acknowledgement? Does someone know when to raise an unexplained gap? Record the result and a properly scheduled next check. The [ongoing responsibilities guide](/after-fca-approval-motor-dealers) covers finance adverts, complaints and provider relationships as well as returns. The FCA decides the application on the firm’s facts."
+      ],
+      "table": {
+        "caption": "Evidence to assemble for each missed obligation",
+        "columns": [
+          "Issue to establish",
+          "Examples to take to the review"
+        ],
+        "rows": [
+          [
+            "What the FCA decided",
+            "Notice, statutory route, [effective date and Register entry](/articles/dealer-fca-register-entry-check#identity)."
+          ],
+          [
+            "What was outstanding",
+            "Original due dates, returns, correspondence and replies."
+          ],
+          [
+            "What happened to customers",
+            "Relevant files, enquiries, complaints and documented action."
+          ],
+          [
+            "What now works",
+            "Named owners, tested access, calendar and a completed reconciliation."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "waiting",
+      "title": "Keep new activity within a lawful route",
+      "paragraphs": [
+        "Separate preparing the new application from offering regulated finance while a decision is outstanding. Read the [motor dealer permissions table](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) for the proposed company and check which activities can lawfully take place now. A live lender login or old commission payment is no proof of authority. Review the [dealer website disclosures](/website-compliance-motor-dealers), quote tools and marketing that could imply the old permission remains current.",
+        "If a principal offers an appointment, follow the actual [appointed representative process](https://www.fca.org.uk/firms/principals-appointed-representatives/become) and its limits. A discussion with a prospective principal or a promise from a lender does not establish an effective appointment. Keep the required approvals on a single timeline and tell staff exactly which customer routes are available.",
+        "For help compiling a truthful chronology and assembling [application documents](/downloads/fca-application-document-tracker.xlsx), consider [009’s administrative assistance](/fca-authorisation-motor-dealers). For a live appeal, annulment deadline, potential unauthorised business or disputed obligations, take advice from a [regulatory solicitor](/articles/choosing-fca-application-advisers#alternatives) promptly rather than waiting for a new application pack to be complete."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does paying the arrears give us our permission back?",
+      "answer": "No. Payment deals with the invoice or debt concerned. Check the actual regulatory decision and what action, if any, can restore or replace the permission."
+    },
+    {
+      "question": "Can a new company apply to annul the old company’s cancellation?",
+      "answer": "The Schedule 6A route is for the person whose permission the FCA varied or cancelled under that procedure. Establish who that person is and take advice on the right route."
+    },
+    {
+      "question": "Should we mention missed returns if a different company is applying?",
+      "answer": "Answer the current application and fitness questions accurately and explain relevant connections and history. Identify the people, companies and events so the FCA can assess the facts."
+    },
+    {
+      "question": "When can the dealership resume regulated introductions?",
+      "answer": "Resume only when the person doing that work has a lawful route in force for the activity, with any necessary lender or principal arrangement also in place."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/dealer-application-previous-trading-name",
+      "label": "Using a previous firm’s name"
+    },
+    {
+      "href": "/after-fca-approval-motor-dealers",
+      "label": "Plan ongoing responsibilities"
+    },
+    {
+      "href": "/articles/rebuild-missing-ccr009-records",
+      "label": "Recover missing reporting evidence"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

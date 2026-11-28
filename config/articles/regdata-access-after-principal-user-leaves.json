@@ -1,0 +1,102 @@
+{
+  "group": "reporting",
+  "title": "Locked out of RegData, or our Principal User has left: getting access before the CCR009 window",
+  "metaTitle": "RegData locked or your Principal User has left?",
+  "description": "Recover the right identity, firm link and CCR009 permissions, and follow the FCA’s reassignment route when the usual reporting contact leaves.",
+  "opening": "If your own sign-in fails, recover your individual FCA access. If you can sign in but cannot see or submit CCR009, ask the firm’s RegData Principal User to check the firm and data-item permissions. Where the Principal User has left without arranging a transfer, contact the FCA promptly and flag the actual filing date while you arrange a replacement.",
+  "sections": [
+    {
+      "id": "diagnose",
+      "title": "Identify which part of access has failed",
+      "paragraphs": [
+        "Use the link on [the FCA’s RegData page](https://www.fca.org.uk/firms/regdata), which explains access through My FCA. Start with your own registered identity. Write down the error text, time, firm reference number (FRN), system and whether it occurred at sign-in, selecting a firm, opening a return or pressing Submit. A lost authentication device, missing firm association and absent data-item permission require different responses.",
+        "If your password or authentication method is unavailable, follow the official recovery options on the sign-in page. The [FCA’s multi-factor authentication instructions](https://www.fca.org.uk/firms/multi-factor-authentication-fca-systems) explain using another configured method or getting a reset through the Principal User, Administrator or FCA support as applicable. Do not ask a former colleague to forward a one-time code or supply their password. Keep account details and customer information out of an ordinary screenshot sent for technical support.",
+        "If the account opens, select the correct legal entity. For a shared team, [match each group company to its reporting FRN](/articles/ccr009-for-dealer-groups) before treating an absent task as an access fault. A dealer group, accountant or consultant may have access to multiple firms. Check the FRN and reporting schedule. Compare the actual return code and date with the [CCR009 filing guide](/when-is-ccr009-due). A task outside its reporting window, one assigned to another company and one your user cannot see are different problems. The [My FCA guide](https://www.fca.org.uk/firms/my-fca) explains how the common entry point relates to the underlying systems."
+      ],
+      "table": {
+        "caption": "Choose the recovery route from the symptom",
+        "columns": [
+          "Symptom",
+          "Check first",
+          "Action"
+        ],
+        "rows": [
+          [
+            "Cannot complete sign-in",
+            "Own registered email and authentication methods",
+            "Use official recovery or authorised reset"
+          ],
+          [
+            "Can sign in but cannot find the firm",
+            "Correct system, account and legal entity",
+            "Ask the current Principal User or FCA about the association"
+          ],
+          [
+            "Firm visible but CCR009 absent",
+            "Schedule, [reporting window](/when-is-ccr009-due#guide-section-2) and item-level permission",
+            "Ask Principal User to check the role and expected item"
+          ],
+          [
+            "Can edit but cannot submit",
+            "[Submission right and approved reviewer](/how-to-prepare-for-ccr009-return#guide-section-2)",
+            "Assign the right access or use another authorised submitter"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "transfer",
+      "title": "What if the person who controls RegData is leaving?",
+      "paragraphs": [
+        "If the current Principal User is still available, follow the [FCA’s role reassignment guide](https://www.fca.org.uk/publication/systems-information/regdata-user-guide-reassigning-principal-user-role.pdf). It allows that user to assign the role to an existing user or a new user. Agree who is appropriate, check their contact details and complete the system’s confirmation steps. Have the recipient actually sign in and demonstrate access to the correct firm. A changed staff directory is not evidence that the RegData role transferred successfully.",
+        "Capture current schedules, submitted returns, known correspondence and a list of users before removing unnecessary access. Keep a record of who approved the new roles. The [outgoing provider handover](/articles/dealer-reporting-provider-handover) covers working papers and deadlines as well as system access. Confirm the old account can no longer report on behalf of the firm once the transfer and necessary business continuity checks are complete.",
+        "If the old Principal User has already gone and nobody can carry out the reassignment, use the [FCA’s official contact route for firms](https://www.fca.org.uk/contact). Provide the FRN, legal name, departing role, proposed contact, which accounts still work, forthcoming due date and an account of attempted recovery. Follow the FCA’s identity and authority requirements. A firm administrator or authorised submitter may retain rights to existing tasks: check what that individual can lawfully do now, without assuming they can appoint themselves Principal User.",
+        "[Initial RegData registration for newly authorised firms](https://www.fca.org.uk/firms/regdata/how-register) uses a controlled function or a registration key when appropriate. An existing dealer losing its administrator is a different case. Ask the FCA which recovery route applies rather than creating a duplicate firm or a new personal registration in the departed user’s name."
+      ]
+    },
+    {
+      "id": "active",
+      "title": "How do you keep CCR009 preparation moving?",
+      "paragraphs": [
+        "The [FCA’s CCR009 instructions](https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009) say the Principal User has access and must give other RegData users the rights needed to view, edit or submit. Work out which right each person needs. If a preparer can enter figures and the director can review them, confirm who actually has permission to make the submission. Before the window closes, test those roles against the correct data item using individual logins. When the user issue is with the FCA but the exports also need organising, [check the scope of CCR009 preparation assistance](/ccr009-return-assistance-motor-dealers#how-we-help); account recovery stays with the authorised users and the FCA.",
+        "Meanwhile collect the records offline through approved channels. Reconcile the source pack using the [CCR009 evidence checklist](/ccr009-reporting-checklist-motor-dealers), mark any missing statement and agree who will approve the answers. Keep the filing period and readiness of the numbers separate from the technical recovery case. A folder marked “finished” does not establish that the FCA received the return.",
+        "For example, imagine the only person who can submit leaves on Wednesday and a salesperson’s login still displays the firm’s name. Check whether a current authorised colleague has submission rights. If nobody does, contact the FCA immediately with the deadline, continue preparing records and log the recovery case. When access is restored, check the latest schedule again, complete the return and keep its submission evidence. The call or ticket alone does not change the due date.",
+        "If a deadline has already passed or a letter has arrived, also follow the [overdue-return recovery plan](/articles/overdue-ccr009-and-ccr007) or the [formal notice response](/articles/fca-unsubmitted-return-notice). Technical support and regulatory correspondence can have different reference numbers and deadlines. If a provider is helping to prepare information, use [009’s reporting scope](/ccr009-return-assistance-motor-dealers) to agree its role without sharing personal credentials."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a director use the previous Principal User’s password?",
+      "answer": "No. Use individual FCA credentials and arrange an authorised transfer or recovery. Directorship alone does not make the former user’s identity yours."
+    },
+    {
+      "question": "Does access to Connect guarantee access to CCR009?",
+      "answer": "No. My FCA provides access to services, but the firm association and RegData rights for the actual item still matter. Check view, edit and submit roles separately."
+    },
+    {
+      "question": "Can the existing Principal User assign a replacement before leaving?",
+      "answer": "Yes. The FCA’s RegData reassignment process allows the current Principal User to choose an existing or new user. Verify the recipient can access the correct firm afterwards."
+    },
+    {
+      "question": "Does contacting technical support extend the reporting deadline?",
+      "answer": "Do not assume an extension. Tell the FCA about the deadline, ask for direction, record the response and continue preparing for the assigned filing date."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/dealer-reporting-provider-handover",
+      "label": "Plan the outgoing provider handover"
+    },
+    {
+      "href": "/when-is-ccr009-due",
+      "label": "Check the CCR009 due date"
+    },
+    {
+      "href": "/articles/overdue-ccr009-and-ccr007",
+      "label": "Act on an overdue reporting task"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

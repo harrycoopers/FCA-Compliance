@@ -1,0 +1,465 @@
+{
+  "stableID": "A020",
+  "captured": "2026-11-25T20:50:58.169723+00:00",
+  "route": "/articles/sole-trader-to-company-fca-permission",
+  "sourceSha256": "01eee93eb0fefbef91b15c77f391a5410955b17f141354a19508b6aa32e237bf",
+  "renderedSha256": "845ebe89901291094a11b1e7280cbd0d7ad3dc5173919fb7e071ae605830c405",
+  "visibleText": "H1 Changing from sole trader to limited company after authorisation: do we need a new FCA application?\n\nP Yes. The FCA’s change-of-legal-status table requires a new authorisation application when an authorised sole trader becomes a private limited company. Coordinate the old permission’s cancellation with the FCA and keep regulated work in the legal entity authorised to do it until the changeover.\n\nH2 Why the old permission cannot simply be renamed\n\nP As a sole trader, you carry on the business personally. A limited company is a separate person even when you are its only director and shareholder. You may keep the forecourt, branding, staff and mobile number. The legal person entering the sale, making a credit introduction and earning commission can still change. GOV.UK explains the separate identity of a company. The FCA's legal-status table marks this specific change as requiring an application.\n\nP Compare your last sole-trader sale and the first proposed company sale. Who owns the vehicle in each case? Who appears on the invoice and receives commission? Which name is on the partner agreement and website? If the new company will make credit introductions while the individual owns the vehicles, check how ownership changes the permission analysis. Do not copy the old Connect description until staff can identify which facts remain true.\n\nP A record change for a trading name serves a different purpose. Even a new Companies House certificate, company bank account and insurance policy do not authorise the company to introduce credit. Locate the existing register entry, opening decision letter and any limitations, then keep the company's new application reference in a separate place.\n\nH2 Coordinate the new application and the old cancellation\n\nP The FCA's change of legal status instructions explain that a new application, Deed Poll declaration and cancellation of the previous entity’s permission are required for this route. The FCA says the previous permission must be cancelled before it can approve the application. Ask how the cancellation and decision will be coordinated for your own case. Do not cancel prematurely because someone has predicted an approval date, or assume that the sole trader can keep introducing after its permission ends.\n\nP The Deed Poll declaration addresses complaints from existing customers. The FCA also requires ongoing customer contractual agreements to be amended by agreement or replaced as appropriate; other customers should be told about the change when you next deal with them. Identify which contracts are actually yours. A finance agreement between a lender and a customer does not become the new dealership's contract simply because you supplied the car. Seek legal input on transfers or unresolved liabilities.\n\nP Build the company’s evidence pack around the planned business. Explain how it is funded, who controls it and who will perform the finance tasks. Use the FCA applicant instructions, the dealer documentation guide and the application tracker to check that the applicant's name appears on each relevant document. A historic set of sole-trader accounts can support the story when labelled clearly; it does not become a company account. If nobody can assemble both firms’ evidence and outstanding actions, 009 Compliance’s administrative application assistance can organise the new company’s file. The proprietor and company must still confirm the facts with their partners and the FCA.\n\nH2 Keep existing customers and live proposals attached to the right firm\n\nP Agree a handover list with each broker and lender. Some cases may be awaiting proof of address, others may be approved but unpaid, and an old commission adjustment may reach the bank after the switch. For each case record the day it was introduced, the legal introducer, which partner holds it, who may act next and where a complaint would go. Ask the lender which dealer account will show the eventual payment. The agreement checklist helps identify notice and record-access terms.\n\nP A fictional sale makes the risk clear. The company invoices for a car on Monday, a salesperson uses the sole trader’s portal on Tuesday and the lender pays the individual on Friday. The common trading name does not answer which firm did each thing. Sort out ownership, authority and partner onboarding before introducing the customer; keep the evidence in the file. Do not overwrite the old firm's name in historic proposals to make the entries look consistent.\n\nP A buyer calling after completion might quote only the familiar trading name. Mark the original dealer, partner reference, first introduction, payout or adjustment and named person dealing with the enquiry. Then match both sides of the handover with the lender, including any records the individual still needs after retirement. These dates also support which entity reports CCR009 after a transfer and the sole trader’s remaining returns.\n\nLI List outstanding proposals, complaints and unsettled commissions by the original legal person.\n\nLI Obtain written partner instructions and an agreed named point of contact for each live case.\n\nLI Record when the old activity stops and when each new activity actually becomes possible.\n\nLI Check a first completed company deal against the invoice, disclosure, proposal and payment.\n\nH2 What can we prepare before the new permission starts?\n\nP Draft updated notices, contracts and website disclosures; set up a distinct partner onboarding file; train staff on the stop and start instruction. Keep the new customer-facing finance application route disabled while the company lacks authority. Allow for a genuine gap and prepare a clear answer for forecourt staff if it occurs. The FCA timescale guide explains why an application target is a poor substitute for an effective date.\n\nP After the decision, verify the legal name, effective date, scope and any restrictions. Confirm the lender or broker will accept business in the company's name. Allocate owners for statements, complaint records and the returns that appear on each firm's reporting schedule. The after-approval guide covers the work that follows. If the company has not yet been formed and the old firm has not been authorised, the pre-application incorporation comparison addresses the earlier decision.\n\nH2 Frequently asked questions\n\nH3 Can the company use my individual firm reference number?\n\nP The company needs its own effective authorisation route. Check its decision and register details and update each partner before sending business as the company.\n\nH3 Should I cancel my permission as soon as the company is incorporated?\n\nP Coordinate cancellation with the FCA and the new application. Incorporation alone does not establish when the old business can stop or the new one can start.\n\nH3 Do outstanding complaints disappear when the sole trader stops?\n\nP No. The FCA’s Deed Poll process is intended to protect existing customers. Arrange continuing access to records and a clear contact for each complaint.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 160,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Changing from sole trader to limited company after authorisation: do we need a new FCA application?"
+    ],
+    "opening": "Yes. The FCA’s change-of-legal-status table requires a new authorisation application when an authorised sole trader becomes a private limited company. Coordinate the old permission’s cancellation with the FCA and keep regulated work in the legal entity authorised to do it until the changeover.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Changing from sole trader to company after FCA approval",
+    "description": "Plan the new company application, cancellation, Deed Poll and customer handover when a motor dealer changes from sole trader to limited company.",
+    "canonical": [
+      "https://009compliance.com/articles/sole-trader-to-company-fca-permission"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.gov.uk/set-up-business",
+        "anchor": "GOV.UK explains the separate identity of a company",
+        "context": "route",
+        "host": "www.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/change-legal-status",
+        "anchor": "FCA's legal-status table",
+        "context": "route",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+        "anchor": "how ownership changes the permission analysis",
+        "context": "route",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://register.fca.org.uk/",
+        "anchor": "register entry",
+        "context": "route",
+        "host": "register.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/change-legal-status",
+        "anchor": "FCA's change of legal status instructions",
+        "context": "process",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA applicant instructions",
+        "context": "process",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "dealer documentation guide",
+        "context": "process",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+        "anchor": "application tracker",
+        "context": "process",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009 Compliance’s administrative application assistance",
+        "context": "process",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+        "anchor": "agreement checklist",
+        "context": "pending-cases",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-after-dealer-ownership-change",
+        "anchor": "which entity reports CCR009 after a transfer",
+        "context": "pending-cases",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/final-returns-when-cancelling-permission",
+        "anchor": "the sole trader’s remaining returns",
+        "context": "pending-cases",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/why-fca-applications-get-delayed",
+        "anchor": "FCA timescale guide",
+        "context": "restart",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/documents-to-join-a-lender-panel",
+        "anchor": "the lender or broker will accept business",
+        "context": "restart",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "anchor": "after-approval guide",
+        "context": "restart",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/incorporate-before-dealer-fca-application",
+        "anchor": "pre-application incorporation comparison",
+        "context": "restart",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/articles/incorporate-before-dealer-fca-application",
+        "anchor": "Compare incorporating before an application",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "Check the new company application documents",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "anchor": "Plan what happens once the company is authorised",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Can the company use my individual firm reference number?",
+        "The company needs its own effective authorisation route. Check its decision and register details and update each partner before sending business as the company."
+      ],
+      [
+        "Should I cancel my permission as soon as the company is incorporated?",
+        "Coordinate cancellation with the FCA and the new application. Incorporation alone does not establish when the old business can stop or the new one can start."
+      ],
+      [
+        "Do outstanding complaints disappear when the sole trader stops?",
+        "No. The FCA’s Deed Poll process is intended to protect existing customers. Arrange continuing access to records and a clear contact for each complaint."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 12
+        },
+        "total": 12,
+        "per1000": 11.14
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 1
+        },
+        "total": 1,
+        "per1000": 0.93
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 1
+        },
+        "total": 1,
+        "per1000": 0.93
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Changing from sole trader to limited company after authorisation: do we need a new FCA application": 1
+        },
+        "total": 1,
+        "per1000": 0.93
+      },
+      "legal status": {
+        "matches": {
+          "legal status": 1
+        },
+        "total": 1,
+        "per1000": 0.93
+      },
+      "sole trader": {
+        "matches": {
+          "sole trader": 7,
+          "sole traders": 0
+        },
+        "total": 7,
+        "per1000": 6.5
+      },
+      "company": {
+        "matches": {
+          "company": 22,
+          "companies": 1
+        },
+        "total": 23,
+        "per1000": 21.36
+      },
+      "permission": {
+        "matches": {
+          "permission": 8,
+          "permissions": 0
+        },
+        "total": 8,
+        "per1000": 7.43
+      }
+    },
+    "metrics": {
+      "words": 1077,
+      "bodyLinks": 16,
+      "uniqueDestinations": 15,
+      "ownedPracticalHelp": 2,
+      "otherOwned": 9,
+      "external": 5,
+      "relatedGuidesArticles": 9,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.gov.uk": 1,
+        "www.fca.org.uk": 3,
+        "009compliance.com": 11,
+        "register.fca.org.uk": 1
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "legal status",
+      "primary": 1,
+      "brand": 1
+    },
+    "currentBreadcrumb": "Changing from sole trader to limited company after authorisation: do we need a new FCA application?",
+    "breadcrumbGroup": "/articles#authorisation"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-after-dealer-ownership-change",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-after-dealer-ownership-change",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/documents-to-join-a-lender-panel",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/documents-to-join-a-lender-panel",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/final-returns-when-cancelling-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/final-returns-when-cancelling-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/incorporate-before-dealer-fca-application",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/incorporate-before-dealer-fca-application",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "status": 200,
+      "finalURL": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/why-fca-applications-get-delayed",
+      "status": 200,
+      "finalURL": "https://009compliance.com/why-fca-applications-get-delayed",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://register.fca.org.uk/",
+      "status": 200,
+      "finalURL": "https://register.fca.org.uk/s/",
+      "redirects": [
+        301
+      ],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/apply",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/apply",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/change-legal-status",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/change-legal-status",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.gov.uk/set-up-business",
+      "status": 200,
+      "finalURL": "https://www.gov.uk/set-up-business",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

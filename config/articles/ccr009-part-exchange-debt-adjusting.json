@@ -1,0 +1,103 @@
+{
+  "group": "reporting",
+  "title": "Part exchange settlements: completing the CCR009 debt adjusting section",
+  "metaTitle": "Reporting part-exchange settlements in CCR009",
+  "description": "Reconcile part-exchange settlement counts and values in CCR009. Separate dealer and appointed representative activity using payment evidence.",
+  "opening": "For an applicable CCR009 settlement branch, fields 269A and 270A ask for the number and value of your firm’s own settlements involving a part-exchange vehicle or goods on finance. Use actual payments clearing outstanding finance, including applicable fees and interest. Keep settlement quotations, trade-in valuations and appointed representative activity separate.",
+  "sections": [
+    {
+      "id": "activity",
+      "title": "Which settlement work does the firm actually carry on?",
+      "paragraphs": [
+        "Open the Debt adjusting and/or debt counselling tab of the [FCA’s CCR009 data elements workbook](https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx). The first permissions question, 201A, asks which activities the firm performed. Its options include holding the permissions solely for full or partial settlement of credit agreements on vehicles or other goods. Read the choices in the context of the actual activity and use the branch displayed for your firm. Possessing a permission, obtaining a quote and making a payment are three different facts.",
+        "A dealer that helps a customer settle existing finance needs to understand the regulated work as well as the reporting entry. The [FCA motor dealer activity table](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) and the [dealership guide to settlement permissions](/articles/part-exchange-settlement-permissions) explain when debt adjusting and debt counselling permissions are likely to be relevant. Do not use a CCR009 entry to resolve an unexamined permission problem. If past work appears outside the actual scope, retain the records and obtain specialist advice.",
+        "Look past the part-exchange line on the sales invoice. A customer may settle the old agreement personally, the dealer may pay the finance company, or another firm may arrange the transaction. Record the actual paying and responsible party. The settlement question listed for the firm's own activity excludes activity by its appointed representatives. Fields 271A and 272A are the corresponding separate counts and values for appointed representative activity where applicable. Check the [FCA’s CCR009 reporting instructions](https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009) and the exact questions in the live task."
+      ]
+    },
+    {
+      "id": "example",
+      "title": "One vehicle, three numbers and one payment trail",
+      "paragraphs": [
+        "Illustrative example. Example Motors values a part-exchange at £8,000. The relevant settlement letter quotes £6,300 and includes any applicable fees and interest. The dealer transfers £6,300 to the old finance provider to clear the agreement, retains confirmation, and agrees the remaining £1,700 equity with the customer. The vehicle valuation and customer's equity are not the settlement value. For the firm’s own settlement in this example the evidence supports one settlement and £6,300.",
+        "Now change the facts. The [original letter expires](/articles/part-exchange-settlement-permissions#case), a new figure is issued and no payment has yet been made. The preparer has two quotations but no completed payment event. Do not count either quote merely because the DMS created a settlement record. If the eventual payment differs from the quote, reconcile the difference to the actual remittance, fees, interest and closure confirmation. Retain the earlier letter for the audit trail, marked as superseded. If the old balance exceeds the part-exchange valuation, [work through the negative-equity shortfall](/articles/negative-equity-part-exchange-finance) on the sale file before reconciling the payment.",
+        "The workbook describes a settlement in terms of each occasion money is paid to clear the outstanding loan, until repaid in full, including applicable fees and interest. If an unusual case involves part-payments, rejected transfers or a refund, keep separate dated events and evidence of their effect. Read the [Handbook completion guidance](https://handbook.fca.org.uk/handbook/sup16/sup16s153) for the applicable field and seek clarification where the event cannot be classified reliably. Do not force every vehicle with a settlement reference to be exactly one completed payment."
+      ]
+    },
+    {
+      "id": "records",
+      "title": "What should be in the settlement reconciliation?",
+      "paragraphs": [
+        "Request the DMS part-exchange and settlement export, original agreement or lender reference, settlement letter, bank remittance and evidence that the payment was applied. Use the [CCR009 source report checklist](/ccr009-reporting-checklist-motor-dealers) to keep dates and legal entities consistent. A DMS report that includes every quotation will overstate activity unless the payment status is checked; a bank search alone may miss a valid lender payment in a batch.",
+        "Create a row for each candidate event. Link the dealer reference, part-exchange vehicle, customer or agreement reference, old finance provider, expected figure, actual amount, payment date, confirmation, relevant legal person and final treatment. Keep a text reason for excluded quotes or reversed transactions. Summarise the accepted rows into the number and value requested, then bridge the result to the original extracts."
+      ],
+      "table": {
+        "caption": "Transactions to challenge before approving the CCR009 figures",
+        "columns": [
+          "Record",
+          "Question for the reviewer"
+        ],
+        "rows": [
+          [
+            "An open settlement quote with no bank match",
+            "Did money move, and if so who paid it and under which agreement?"
+          ],
+          [
+            "The DMS amount equals the trade-in value",
+            "Is this the [asset valuation or the money actually paid](/articles/negative-equity-part-exchange-finance#numbers) to clear outstanding finance?"
+          ],
+          [
+            "A bulk lender remittance",
+            "Can each component be tied to an agreement and a qualifying settlement event?"
+          ],
+          [
+            "A principal and its representative appear in both exports",
+            "Which events belong on the firm’s own line, and which on the [separate appointed representative](/articles/ccr009-appointed-representative-or-principal#fields) line?"
+          ],
+          [
+            "An amount appears near year end",
+            "What dates and confirmation establish the activity falling within the [return’s reporting period](/when-is-ccr009-due#guide-section-3)?"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "related-amounts",
+      "title": "Keep the new finance agreement out of the old settlement total",
+      "paragraphs": [
+        "A sale may produce a settlement of old finance, a new agreement for the replacement vehicle and commission paid to the dealership. Trace each separately. The [introduction counting guide](/articles/ccr009-introductions-declines-multiple-lenders) deals with the new proposal; [commission and clawbacks](/articles/ccr009-commission-clawbacks-revenue) deals with the dealer’s remuneration. Those figures may arise from the same customer but answer different CCR009 questions.",
+        "A broker may provide documentation for the new agreement while an entirely different lender holds the old debt. The [broker relationship guide](/articles/ccr009-through-a-finance-broker) helps keep the actual recipient clear. If settlement evidence is missing, request the relevant lender or bank record using the [dealer recovery checklist](/articles/rebuild-missing-ccr009-records). A trade-in allowance or salesperson’s recollection is a lead for investigation, not proof of the amount paid. Where an old shortfall is rolled into proposed new finance, keep the customer’s [negative-equity options](/articles/negative-equity-part-exchange-finance#choices) alongside the settlement evidence.",
+        "Finally ask the person approving the return to reproduce one accepted line and one excluded quotation from the underlying records. Leave an unresolved list if either cannot be supported and seek guidance. [009 Compliance’s CCR009 return assistance](/ccr009-return-assistance-motor-dealers) can organise the administrative work; the reporting firm remains accountable for the answers it submits."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does a settlement figure requested from the lender count by itself?",
+      "answer": "No. A quotation alone does not show that money was paid to settle the outstanding agreement. Look for the payment and evidence of its application."
+    },
+    {
+      "question": "Is the trade-in allowance the value for field 270A?",
+      "answer": "No. Use the actual value of qualifying settlements, including applicable fees and interest, supported by evidence. The vehicle valuation is a different figure."
+    },
+    {
+      "question": "Should settlements by our appointed representatives be included in our own line?",
+      "answer": "No. The workbook separates the firm’s activity in 269A–270A from representative activity in 271A–272A where that branch applies."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/part-exchange-settlement-permissions",
+      "label": "Understand the permission to assist with a settlement"
+    },
+    {
+      "href": "/ccr009-reporting-checklist-motor-dealers",
+      "label": "Identify the source records for a return"
+    },
+    {
+      "href": "/articles/ccr009-introductions-declines-multiple-lenders",
+      "label": "Separate the new introduction from the old settlement"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

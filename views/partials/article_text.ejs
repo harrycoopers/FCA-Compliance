@@ -1,0 +1,1 @@
+<% articles.inlineParts(text).forEach(part => { %><% if (part.href) { %><a class="guide-context-link" href="<%= part.href %>"><%= part.text %></a><% } else { %><%= part.text %><% } %><% }); %>

@@ -1,0 +1,103 @@
+{
+  "group": "reporting",
+  "title": "Ownership changed mid-year: who reports CCR009, and for which period?",
+  "metaTitle": "Who files CCR009 after a mid-year dealership sale?",
+  "description": "Decide whether ownership changed within the same company or the trade moved to a new entity, then map reporting periods, records and open returns.",
+  "opening": "If the shareholders change but the same authorised company continues, that company normally reports CCR009 for its applicable full reporting period, including the time before the sale. If the trade moves to another legal person, check each firm’s permission, effective dates and assigned returns separately. Do not cut the reporting year at completion or combine both firms merely because the forecourt kept the same name.",
+  "sections": [
+    {
+      "id": "sale",
+      "title": "Did the buyer acquire the shares or the trading assets?",
+      "paragraphs": [
+        "Begin with the sale documents, company numbers, firm reference numbers (FRNs), FCA decisions, lender agreements and date the activities changed. In a share sale, a company may remain the same borrower-facing or broking legal person after ownership changes. In an asset sale, vehicles, lease, employees and trading name may transfer while the selling company remains a separate reporting person. Identify the reality of the transaction before opening a spreadsheet.",
+        "The [FCA’s change in control guidance](https://www.fca.org.uk/firms/change-control) explains when acquiring or increasing control requires prior approval. A change of shareholder and a change of regulated legal entity are separate questions. For a switch from sole trader to company or another legal-status change, the [FCA’s legal status table](https://www.fca.org.uk/firms/change-legal-status) distinguishes the need for a new authorisation from a notification according to the old and new structures. Do not treat completion of a business sale as automatic transfer of permission. Keep the work on the transaction separate from [administrative help with a new firm’s FCA application](/fca-authorisation-motor-dealers) if the buyer needs to apply in its own name.",
+        "Where a family owns the dealership, the same distinction applies. A gift of shares and a child starting a new company to purchase stock are different structures. The [dealership acquisition guide](/articles/buying-an-authorised-dealership), [family succession checks](/articles/family-dealership-succession-and-permission) and [sole trader incorporation guide](/articles/sole-trader-to-company-fca-permission) explain the permission decision. The reporting question is then whose regulated activity, income or appointment is evidenced in the period."
+      ],
+      "table": {
+        "caption": "How common ownership changes affect the reporting starting point",
+        "columns": [
+          "What changed",
+          "Reporting starting point",
+          "Critical evidence"
+        ],
+        "rows": [
+          [
+            "Shares in one authorised company sold",
+            "Same firm checks and files its assigned period",
+            "Company identity and FRN, previous working papers and continuing permissions"
+          ],
+          [
+            "Assets or trading business move between two companies",
+            "Each relevant firm checks its own assigned items and periods",
+            "Effective permissions, contracting parties and actual transactions"
+          ],
+          [
+            "[Branches change name within the same company](/articles/report-new-dealer-site-or-trading-name)",
+            "Retain the entity’s full relevant activity under the correct FRN",
+            "Old/new trading names, branch codes and complete ledger"
+          ],
+          [
+            "A separate [principal/AR arrangement starts or ends](/articles/first-ccr009-after-appointed-representative#dates)",
+            "Allocate activity by the appointment and direct authority in force",
+            "Signed appointment, effective date and case-level transition log"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calendar",
+      "title": "What dates belong in each firm’s return?",
+      "paragraphs": [
+        "[SUP 16.12.29CR, Note 12](https://handbook.fca.org.uk/handbook/sup16/sup16s41) sets calendar reporting periods for relevant ancillary credit firms, with particular first-period and frequency rules. For the continuing company in a straightforward share sale, the acquisition date is a valuable audit cut-off but does not create a new reporting firm or restart the CCR009 year. The buyer should secure pre-completion evidence needed to support the company’s full assigned period.",
+        "For an asset transfer, list the seller’s final or remaining returns and the buyer’s own status. Has the seller merely stopped new finance, applied to cancel or received a written cancellation with an effective date and directions? Has the buyer already been authorised for years, just become directly authorised, or become an appointed representative? The [final returns on cancellation](/articles/final-returns-when-cancelling-permission), [new firm’s first-period guide](/articles/first-ccr009-part-year-annualisation) and [appointed representative reporting route](/articles/ccr009-appointed-representative-or-principal) cover the different questions. Record the buyer’s and seller’s deadlines separately using the [RegData due-date check](/when-is-ccr009-due#guide-section-2).",
+        "Use [RegData](https://www.fca.org.uk/firms/regdata) under each correct FRN. A single director with access to both accounts may see two separate tasks; a newly appointed director with incomplete access might see neither. Verify instructions, start and end dates, status and who can submit. If a schedule appears inconsistent with the effective permission dates, retain both records, ask the [FCA firm contact team](https://www.fca.org.uk/contact) for clarification and protect the nearest deadline.",
+        "Do not apportion the sale year by months if field records are available. A dealer selling the business on 30 June might have earned most introductions before April, and commission settlements may arrive after completion. An allocation of half the annual total to each owner ignores the actual entity and events. For a share sale there may be no division of the entity’s regulator-facing total at all, although buyer and seller may have separate commercial accounting arrangements."
+      ]
+    },
+    {
+      "id": "crossing",
+      "title": "Worked examples: a proposed deal before completion, payment afterwards",
+      "paragraphs": [
+        "Assume a single authorised company introduces a customer in May. Its shares change hands in June and the lender pays in July. The continuing company retrieves the May proposal and July remittance, maps each to the relevant CCR009 question and includes the appropriate evidence for its assigned period. The seller’s management accounts up to June and the purchaser’s reports from July may need combining and reconciling because they describe different management periods of the same entity. [The accounts reconciliation guide](/articles/reconciling-ccr009-with-statutory-accounts) explains that bridge.",
+        "Now assume Company A introduced the customer and subsequently sold assets to Company B. A’s name and lender code remain on the original proposal. A July payment lands in B’s account because the parties changed collection arrangements. Check the sale, commission and agency agreements to identify the party entitled to the money and whether B genuinely undertook any new regulated activity. A bank payment to B cannot retrospectively show that B made the May introduction. Use [the broker and payment chain example](/articles/dealer-commission-paid-through-a-broker) and [reconcile commission and clawbacks](/articles/ccr009-commission-clawbacks-revenue). If one company operates the forecourt and another handles the finance, [identify which company made the introduction](/articles/separate-dealership-finance-and-insurance-company) before assigning the case.",
+        "Log each open case with original company, current contact, [acceptance or funding status](/articles/dealer-finance-payout-timing#stages), customer communication, supporting record and whether the counterparty agrees. Keep exceptions and any later correction visible. If the sale involved an appointed finance business or movement to direct permission, the [appointed-to-direct cut-off](/articles/first-ccr009-after-appointed-representative) sets out why an old proposal can produce records in the new period without becoming a new direct introduction.",
+        "Fix access to the underlying data before the old system or provider account closes. Obtain prior submission copies, receipt references, full DMS proposal history, lender and [broker statements](/articles/ccr009-through-a-finance-broker#records), period bridge, open FCA letters and named owners. The [reporting provider handover](/articles/dealer-reporting-provider-handover) and [reporting checklist](/ccr009-reporting-checklist-motor-dealers) can form the handover schedule. Use the authorised record-transfer channel and provide only the source information each firm is entitled to receive.",
+        "Before filing, the correct company approves the figures and saves the final receipt, unresolved correspondence and basis for allocating transactions. [009’s CCR009 preparation assistance](/ccr009-return-assistance-motor-dealers) can organise the working records. Questions over control approval, ownership of contracts or authority to continue business need suitably qualified advice on the actual sale."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does a share sale require two half-year CCR009 returns?",
+      "answer": "No, a change of shareholders alone does not split the returning company’s calendar period. Check its normal schedule, including any independently applicable twice-yearly reporting requirement."
+    },
+    {
+      "question": "Does transferring the dealer’s trading name transfer its return?",
+      "answer": "No. Identify the regulated legal person and its actual activity; the same public trading name can appear before and after an asset sale."
+    },
+    {
+      "question": "Can the buyer submit the seller’s final return under the buyer’s FRN?",
+      "answer": "No. Handle the seller’s applicable item under the seller’s firm identity and authorised access. The buyer separately checks its own obligations."
+    },
+    {
+      "question": "Who reports an introduction if commission arrives after the sale?",
+      "answer": "The introduction follows the firm and capacity that actually made it, subject to the field definition. Determine any income answer separately from the underlying entitlement, timing and records."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/buying-an-authorised-dealership",
+      "label": "Check a share acquisition and control approval"
+    },
+    {
+      "href": "/articles/final-returns-when-cancelling-permission",
+      "label": "Check the seller’s final returns"
+    },
+    {
+      "href": "/articles/ccr009-for-dealer-groups",
+      "label": "Identify reporting firms in a dealer group"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

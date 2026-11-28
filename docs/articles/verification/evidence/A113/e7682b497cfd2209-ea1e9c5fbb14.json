@@ -1,0 +1,490 @@
+{
+  "stableID": "A113",
+  "captured": "2026-11-25T20:24:36.680238+00:00",
+  "route": "/articles/ccr009-for-dealer-groups",
+  "sourceSha256": "e7682b497cfd2209b7e9976cd57b088fcb0e6efaf1f1c86b82dac401c205cd6c",
+  "renderedSha256": "ea1e9c5fbb14d8380941e81a9770f44b1fb292037d4c82978ea4d3c97bc60bf5",
+  "visibleText": "H1 Dealer groups and CCR009: one return per company, or one for the group?\n\nP Normally each separately authorised company holding an in-scope permission checks and submits its own CCR009. Several branches of one company feed that company’s return. Common shareholders or group accounts do not create one group filing; a principal with appointed representatives has specific instructions for including their activity.\n\nH2 Start with the regulated firms, not the forecourts\n\nP List the legal persons in the group, company numbers where applicable, FCA firm reference numbers (FRNs), trading names, branches, appointments and relevant permission dates. Look up each firm on the Financial Services Register and record the live RegData schedule for every relevant FRN. Identify who makes introductions, who contracts with lenders and where the proceeds are received. The same brand can appear on two companies’ websites.\n\nP SUP 16.12.29CR, Note 12 applies CCR009 to a relevant ancillary credit firm. SUP 16.3.25G describes a single report where the chapter requires an item covering a group. It does not give every dealer group an election to submit one consolidated sales total. If the FCA has given a firm a specific direction or the schedule unexpectedly shows a different basis, preserve that evidence and clarify it with the regulator.\n\nP Three sites under one authorised company generally contribute that company’s activity to its applicable fields. Two separately authorised operating companies can share finance staff, a payroll system or a holding company and still have different obligations. A third company which owns property or supplies back-office services is not automatically a reporting dealer because it appears in consolidated accounts. Check what each company actually does and which permissions it holds. The dealer group authorisation guide explains the entity distinction.\n\nCAPTION ROUTE THREE COMMON GROUP STRUCTURES\n\nTH Structure\n\nTH Reporting starting point\n\nTH Key evidence\n\nTH One authorised company, three branches\n\nTD One reporting firm, combine that firm’s applicable branch data\n\nTD Single FRN, branch identifiers and de-duplicated cases\n\nTH Two directly authorised operating companies\n\nTD Check each firm’s own CCR009 item and period\n\nTD Separate FRNs, lender contracts, case ownership and returns\n\nTH Authorised principal and an appointed trading company\n\nTD Apply principal and AR field instructions\n\nTD Appointment and dates, own/AR flags and principal reconciliation\n\nH2 When does the FCA require consolidated information?\n\nP A principal with appointed representatives is a specific case. The introduction to SUP 16 Annex 38C requires consolidated principal and appointed representative data unless the individual field states otherwise. Some questions expressly split them. Motor-credit introductions made by the firm itself go into the relevant own fields 114A–W, with AR introductions in 115A–W. The principal versus appointed representative guide explains how to tag activity before aggregating it.\n\nP A group company that is simply a sister company is not automatically an appointed representative. Verify appointment, permitted activity and effective dates through the relevant agreement and register. Equally, where the dealer introduces customers to a lender that happens to be in its group, the relationship question may identify an in-group lender. That describes the counterparty and does not itself transfer the filing to head office. The official workbook sets out question 125A on related lenders, brokers and owners.\n\nP If one group company owns vehicles but another undertakes the finance introduction, trace the actual customer journey. Who did the customer deal with? Which legal person’s terms were in force? Which company was identified to the broker or lender? Was an onward introduction made by a second regulated company in its own role? A group “one customer, one row” rule can erase actual activity in a second company, while copying one shared DMS row into both returns can double count it without evidence. Use the introduction-count definitions before allocating cases.\n\nH2 Reconcile group systems without turning them into group answers\n\nP Build a cross-reference with group transaction ID, reporting firm, FRN, customer or individual reference, date, event, product, finance partner, staff or branch, revenue owner and evidence. For a central bank account or shared service company, distinguish the entity receiving money as agent from the entity entitled to the revenue. Confirm unusual arrangements with the accountant and the actual agreement. Broker-paid commission and the CCR009 revenue split illustrate why the remitter name alone is insufficient.\n\nP Tie entity-level figures back to group management totals using an explicit bridge. Show which companies, periods and revenue types are included and identify any intercompany charges or centrally received sums separately. The CCR009 to statutory accounts reconciliation can be performed for each firm before explaining the group-level difference. A balancing number inserted solely to make two different reporting bases agree is not evidence.\n\nP For example, a parent owns North Motors Ltd and South Motors Ltd, each with a direct permission. A shared CRM records 28 proposals. Eighteen were sent under North’s agreement and ten under South’s. Reconcile those totals to partner records. If one customer was separately introduced by both firms, establish the actual event and appropriate count for each field; do not remove it purely because the same individual appears in the central system. If a branch simply copied North’s record for administration, preserve the cross-reference and avoid counting a second introduction.\n\nP Keep one signed-off pack per company and period, with a group oversight summary if management wants one. Check access for the intended submitter under each FRN. The RegData access guide explains how a valid sign-in can still lack rights to a particular firm or item. Store each submission receipt against the corresponding FRN and period and investigate missing assignments promptly.\n\nP During acquisitions, incorporation or closure, the group chart can change mid-year. Preserve dated entity and partner records before systems are combined. Buying an authorised dealership, incorporating a sole trader and final returns after cancellation identify different consequences. 009’s CCR009 assistance can help organise the evidence where the scope covers several firms, but the group should identify who approves each return.\n\nH2 Frequently asked questions\n\nH3 Can the holding company submit one return because it signs group accounts?\n\nP Only where the applicable reporting requirement or specific FCA direction permits that basis. Common ownership or consolidated statutory accounts alone do not replace each relevant firm’s CCR009.\n\nH3 Do three forecourts mean three CCR009 returns?\n\nP No, if all three are branches of one authorised legal person. Combine that firm’s applicable branch records and check its schedule.\n\nH3 Should appointed representative activity always be added to the principal’s own line?\n\nP No. Annex 38C provides a consolidated starting point but individual fields can expressly require separate own and appointed-representative figures.\n\nH3 Can the same staff member submit for several authorised companies?\n\nP An individual can act for the firms for which they have the appropriate access and authority. Check the FRN, return, approval and submission receipt separately each time.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 155,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Dealer groups and CCR009: one return per company, or one for the group?"
+    ],
+    "opening": "Normally each separately authorised company holding an in-scope permission checks and submits its own CCR009. Several branches of one company feed that company’s return. Common shareholders or group accounts do not create one group filing; a principal with appointed representatives has specific instructions for including their activity.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Does a dealer group file one CCR009 for all companies?",
+    "description": "Distinguish authorised companies, multiple sites and appointed representatives before deciding which firm reports each introduction and revenue figure.",
+    "canonical": [
+      "https://009compliance.com/articles/ccr009-for-dealer-groups"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/financial-services-register",
+        "anchor": "Financial Services Register",
+        "context": "map",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/regdata",
+        "anchor": "RegData schedule",
+        "context": "map",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s41",
+        "anchor": "SUP 16.12.29CR, Note 12",
+        "context": "map",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s3",
+        "anchor": "SUP 16.3.25G",
+        "context": "map",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+        "anchor": "The dealer group authorisation guide",
+        "context": "map",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s152",
+        "anchor": "SUP 16 Annex 38C",
+        "context": "principal",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-appointed-representative-or-principal",
+        "anchor": "principal versus appointed representative guide",
+        "context": "principal",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+        "anchor": "official workbook",
+        "context": "principal",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+        "anchor": "the introduction-count definitions",
+        "context": "principal",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-commission-paid-through-a-broker",
+        "anchor": "Broker-paid commission",
+        "context": "figures",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-splitting-dealership-revenue",
+        "anchor": "the CCR009 revenue split",
+        "context": "figures",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/reconciling-ccr009-with-statutory-accounts",
+        "anchor": "CCR009 to statutory accounts reconciliation",
+        "context": "figures",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/regdata-access-after-principal-user-leaves",
+        "anchor": "The RegData access guide",
+        "context": "figures",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/buying-an-authorised-dealership",
+        "anchor": "Buying an authorised dealership",
+        "context": "figures",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/sole-trader-to-company-fca-permission",
+        "anchor": "incorporating a sole trader",
+        "context": "figures",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/final-returns-when-cancelling-permission",
+        "anchor": "final returns after cancellation",
+        "context": "figures",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+        "anchor": "009’s CCR009 assistance",
+        "context": "figures",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+        "anchor": "Distinguish permissions across a dealer group",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-appointed-representative-or-principal",
+        "anchor": "Separate appointed activity from principal activity",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/reconciling-ccr009-with-statutory-accounts",
+        "anchor": "Reconcile company returns to accounts",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Can the holding company submit one return because it signs group accounts?",
+        "Only where the applicable reporting requirement or specific FCA direction permits that basis. Common ownership or consolidated statutory accounts alone do not replace each relevant firm’s CCR009."
+      ],
+      [
+        "Do three forecourts mean three CCR009 returns?",
+        "No, if all three are branches of one authorised legal person. Combine that firm’s applicable branch records and check its schedule."
+      ],
+      [
+        "Should appointed representative activity always be added to the principal’s own line?",
+        "No. Annex 38C provides a consolidated starting point but individual fields can expressly require separate own and appointed-representative figures."
+      ],
+      [
+        "Can the same staff member submit for several authorised companies?",
+        "An individual can act for the firms for which they have the appropriate access and authority. Check the FRN, return, approval and submission receipt separately each time."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 4
+        },
+        "total": 4,
+        "per1000": 3.64
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 9
+        },
+        "total": 9,
+        "per1000": 8.19
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Dealer groups and CCR009: one return per company, or one for the group": 1
+        },
+        "total": 1,
+        "per1000": 0.91
+      },
+      "return": {
+        "matches": {
+          "return": 5,
+          "returns": 4
+        },
+        "total": 9,
+        "per1000": 8.19
+      },
+      "dealer group": {
+        "matches": {
+          "dealer group": 2,
+          "dealer groups": 1
+        },
+        "total": 3,
+        "per1000": 2.73
+      },
+      "entity": {
+        "matches": {
+          "entity": 5,
+          "entities": 0
+        },
+        "total": 5,
+        "per1000": 4.55
+      },
+      "firm": {
+        "matches": {
+          "firm": 13,
+          "firms": 4
+        },
+        "total": 17,
+        "per1000": 15.47
+      }
+    },
+    "metrics": {
+      "words": 1099,
+      "bodyLinks": 17,
+      "uniqueDestinations": 17,
+      "ownedPracticalHelp": 0,
+      "otherOwned": 11,
+      "external": 6,
+      "relatedGuidesArticles": 10,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 3,
+        "handbook.fca.org.uk": 3,
+        "009compliance.com": 11
+      },
+      "faqs": 4,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "CCR009",
+      "primary": 9,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Dealer groups and CCR009: one return per company, or one for the group?",
+    "breadcrumbGroup": "/articles#reporting"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 4,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/buying-an-authorised-dealership",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/buying-an-authorised-dealership",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-appointed-representative-or-principal",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-appointed-representative-or-principal",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-splitting-dealership-revenue",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-splitting-dealership-revenue",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-commission-paid-through-a-broker",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-commission-paid-through-a-broker",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/final-returns-when-cancelling-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/final-returns-when-cancelling-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/reconciling-ccr009-with-statutory-accounts",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/reconciling-ccr009-with-statutory-accounts",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/regdata-access-after-principal-user-leaves",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/regdata-access-after-principal-user-leaves",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/sole-trader-to-company-fca-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/sole-trader-to-company-fca-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup16/sup16s152",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup16/sup16s152",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup16/sup16s3",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup16/sup16s3",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup16/sup16s41",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup16/sup16s41",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/financial-services-register",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/financial-services-register",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/regdata",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/regdata",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

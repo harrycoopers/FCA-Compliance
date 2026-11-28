@@ -1,0 +1,162 @@
+{
+  "batch": "12",
+  "checked": "2026-11-25",
+  "sources": [
+    {
+      "url": "https://www.fca.org.uk/firms/connect/registration",
+      "application": "Initial Connect registration",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/connect/help/connect-questions",
+      "application": "Permissions and tasks, user roles",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/connect/help",
+      "application": "Connect help channel",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/authorisation/sample-business-plan",
+      "application": "Applicant business plan structure",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/news/news-stories/our-commitments-firms-during-authorisation-process",
+      "application": "Historical source explicitly retired on 29 November 2024. Excluded as authority for any current service or response period.",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/cond2/cond2s5",
+      "application": "COND 2.4 appropriate resources",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2000/8/section/55U",
+      "application": "FCA information requirements",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2000/8/section/55V",
+      "application": "Statutory determination periods",
+      "date": "Reviewed 25 November 2026"
+    }
+  ],
+  "articles": {
+    "dealer-variation-of-permission": {
+      "id": "A042",
+      "primary": "variation of permission",
+      "question": "Already authorised but need another permission: adding it by variation of permission",
+      "supporting": {
+        "variation of permission": [
+          "variation of permission"
+        ],
+        "permission": [
+          "permission"
+        ],
+        "variation": [
+          "variation"
+        ],
+        "FCA": [
+          "FCA"
+        ]
+      }
+    },
+    "incomplete-fca-dealer-application": {
+      "id": "A044",
+      "primary": "application",
+      "question": "The FCA says our application is incomplete: what do we send, and how quickly?",
+      "supporting": {
+        "application": [
+          "application"
+        ],
+        "incomplete": [
+          "incomplete"
+        ],
+        "case officer": [
+          "case officer"
+        ],
+        "deadline": [
+          "deadline"
+        ]
+      }
+    },
+    "dealer-fca-connect-access-and-submission": {
+      "id": "A045",
+      "primary": "Connect",
+      "question": "Stuck on FCA Connect: who can set up and submit the application for our dealership?",
+      "supporting": {
+        "Connect": [
+          "Connect"
+        ],
+        "Principal User": [
+          "Principal User"
+        ],
+        "submit": [
+          "submit"
+        ],
+        "applicant": [
+          "applicant"
+        ]
+      }
+    },
+    "new-dealership-fca-application": {
+      "id": "A047",
+      "primary": "application",
+      "question": "We've only just started trading: can a new dealership apply for FCA authorisation straight away?",
+      "supporting": {
+        "application": [
+          "application"
+        ],
+        "new dealership": [
+          "new dealership"
+        ],
+        "ready": [
+          "ready"
+        ],
+        "authorisation": [
+          "authorisation"
+        ]
+      }
+    },
+    "dealer-fca-case-officer-interview": {
+      "id": "A048",
+      "primary": "case officer",
+      "question": "The FCA case officer has questions about our dealership: how to answer them, and prepare for an interview",
+      "supporting": {
+        "case officer": [
+          "case officer"
+        ],
+        "interview": [
+          "interview"
+        ],
+        "application": [
+          "application"
+        ],
+        "evidence": [
+          "evidence"
+        ]
+      }
+    },
+    "adequate-resources-small-dealer": {
+      "id": "A049",
+      "primary": "resources",
+      "question": "Showing the FCA adequate resources: what a small dealership needs to evidence",
+      "supporting": {
+        "resources": [
+          "resources"
+        ],
+        "cash flow": [
+          "cash flow"
+        ],
+        "financial resources": [
+          "financial resources"
+        ],
+        "non-financial resources": [
+          "non-financial resources"
+        ]
+      }
+    }
+  }
+}

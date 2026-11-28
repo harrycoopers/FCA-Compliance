@@ -1,0 +1,111 @@
+{
+  "group": "finance",
+  "title": "Lender compliance audits: what lenders check at a dealership, and how to prepare",
+  "metaTitle": "What lenders check in a dealer compliance audit",
+  "description": "Prepare a sample deal file, disclosure evidence and a clear response to findings. Compare the checks actual lenders and auditors describe.",
+  "opening": "A lender audit can test whether your dealership sells finance as agreed, from the advertised offer and customer conversation to commission disclosure, complaints and follow-up. Ask the lender for its scope and sample dates, then reconstruct real customer journeys from the records that existed at the time.",
+  "sections": [
+    {
+      "id": "scope",
+      "title": "What do lenders and auditors actually say they review?",
+      "paragraphs": [
+        "[Marsh Finance describes its own partner due diligence](https://www.marshfinance.com/blog/due-diligence-car-finance). It reviews financial standing and compliance history, customer feedback and promotions and carries out ongoing monitoring. [Auxiga’s dealer audit service](https://auxiga.co.uk/services/dealer-oversight-services/) describes checks on the sales process, identifying customer needs, how the product was explained and selected, required documents, appropriate permissions and management controls. The funder commissioning the review sets the particular scope.",
+        "The FCA’s [March 2026 diagnostic report, paragraphs 5.40–5.45](https://www.fca.org.uk/publication/corporate/diagnostic-report-motor-finance-march-2026.pdf), describes a historic skilled-person review covering 11 lenders. It records examples of management information, visits and risk-based review, including commission disclosure. That sample helps explain why a lender might ask for actual files. It does not establish today’s checklist for an individual forecourt. Ask your lender for its current version.",
+        "[Auxiga’s account of Oodle’s intermediary oversight](https://auxiga.co.uk/motor-finance-lenders-moving-away-from-manual-broker-oversight/) gives a further example of digital attestations and structured audit workflows for a broker network. A questionnaire, a remote file review and an on-site visit are different exercises. Confirm how the reviewer will select cases and whether it wants documents uploaded beforehand, access during the visit or a written explanation afterwards.",
+        "Identify who is commissioning the lender audit, the legal entity and trading sites covered, date range and product. A finance company can separately commission a wholesale stock audit to check funded vehicles. That request has a different purpose from a customer-facing sales review. If the pack simply says “dealer audit”, clarify which records will be inspected before copying customer information."
+      ]
+    },
+    {
+      "id": "pack",
+      "title": "Build a file that shows what the customer actually saw",
+      "paragraphs": [
+        "Start with the audit request and the version of the [dealer or broker agreement](/articles/dealer-broker-and-lender-agreement-checklist) applying during the sample. Mark any time limits, access rights, secure transfer method and person entitled to receive material. Check the [dealer’s FCA Register entry](https://www.fca.org.uk/firms/financial-services-register) and the contract for changes in trading name, company, role or appointment. Include both the current position and the historic position where the sample crosses a change.",
+        "Take one case from the point of enquiry to payout. Find the advert or quote, what the customer said they wanted, the products considered, explanation given, proposal reference, lender decision, commission communication, signed documents and any later contact. Identify which records belong to the lender or broker. If a lender owns the creditworthiness decision, say so. Explain the information the dealership actually collected or passed on, without claiming to have made a lending assessment it did not undertake. The [dealer and lender role map](/articles/dealer-lender-compliance-responsibilities) makes the division explicit.",
+        "For remotely handled sales, look for the particular page version, email or portal record and when the customer received it. A copy of today’s website proves what staff can see today. To establish an earlier journey, find the archived advert and versions used at the time. Review [remote finance proposal records](/articles/remote-dealer-finance-applications) or [monthly-price listings on Autotrader](/articles/monthly-finance-prices-on-autotrader) if either sales channel forms part of the sample."
+      ],
+      "table": {
+        "caption": "A practical evidence index for a sampled sale",
+        "columns": [
+          "Audit question",
+          "Evidence to locate",
+          "Follow-up if unavailable"
+        ],
+        "rows": [
+          [
+            "How was this product offered?",
+            "[Dated advert](/articles/monthly-finance-prices-on-autotrader#changes), quote and note of the customer’s requirements",
+            "Identify who operated the advert and request its version history"
+          ],
+          [
+            "What did the customer know about commission?",
+            "[Specific explanation, version and evidence of delivery](/articles/dealer-lender-commission-disclosure#test)",
+            "Check lender/broker history; record which documents remain missing"
+          ],
+          [
+            "[Who owns this complaint?](/articles/dealer-lender-compliance-responsibilities#complaints)",
+            "Receipt date, correspondence and handover or outcome",
+            "Confirm the responsible firm and next customer update"
+          ],
+          [
+            "What changed after a problem was identified?",
+            "Action owner, corrected process and repeat sample",
+            "Check another case after the change to see if it worked"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "staff",
+      "title": "Prepare the people as well as the documents",
+      "paragraphs": [
+        "Ask a salesperson to describe a normal enquiry in their own words. At what point do they say who provides the finance? Which lender can they approach? What happens when the customer asks how the dealer gets paid, changes their mind or needs extra time? Compare those answers with the actual [commission disclosure arrangement](/articles/dealer-lender-commission-disclosure), the current lender form and the [FCA’s communication guidance](https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission). A staff member who knows where a difficult question should go can show the audit trail without guessing an answer. Use a [broker handover rehearsal](/articles/dealer-or-broker-finance-conversations#words) with a colleague who did not write the procedure.",
+        "Ask the person who maintains the site to [find an old example, its approval and the date it was removed](/website-compliance-motor-dealers#guide-section-4). Ask the accounts contact to trace an individual commission payment into a statement and show a later adjustment. The [broker-paid commission example](/articles/dealer-commission-paid-through-a-broker) helps where the bank shows a different firm from the lender. Assess how sales bonuses or volume terms affect behaviour using the [volume bonus and disclosure checks](/articles/lender-volume-bonuses-and-commission).",
+        "Choose a mixture for your own rehearsal: a completed file, one that stopped before signing, a customer who needed a different communication method and a case with a subsequent complaint. If a small dealer has no cases in one category, record that honestly. Give the reviewer the sample actually requested. The [009 Consumer Duty guide](/consumer-duty-motor-dealers) can help management relate observations to customer outcomes and [the FCA’s credit broker guide](https://www.fca.org.uk/firms/regulatory-guide-credit-brokers) gives a practical regulatory starting point."
+      ]
+    },
+    {
+      "id": "finding",
+      "title": "Worked example: the signed form exists but the earlier explanation is missing",
+      "paragraphs": [
+        "Imagine a lender asks for three completed agreements from a named period. All three include signed finance documents. For one customer, the dealer cannot find the email containing the commission explanation or an audit log showing the lender’s form was delivered. Its current template contains the right words. Treat evidence of the form’s wording, evidence of dispatch and evidence of the earlier conversation as separate questions.",
+        "First check the correct proposal reference, email archive, portal and broker file. If a dated record is found, preserve it with its source and explain exactly what it shows. If only a template and a later signature are available, say this in the response. A new covering statement can describe today’s findings. It cannot substitute for a dated record showing what was delivered then.",
+        "Assign someone to check whether the problem affects other files from the same period. For example, a change of portal could have broken the archive link across a month of sales. Record the number examined, how you chose them, unresolved cases, any customer implications and who decides whether further action or specialist advice is required. This is an illustrative method; the lender decides how it treats its audit finding. If the finding concerns a form used across the showroom, [plan a dated review of the dealer’s documents](/articles/reviewing-dealer-compliance-documents) and check a later file to see whether the change reached customers. If the issue repeats across files, [discuss support for recurring compliance reviews](/contact?topic=ongoing#book-meeting); bring the finding and the follow-up date, with customer details removed.",
+        "Agree factual corrections and action dates with the reviewer. Ask whether it expects a revised procedure, staff evidence, a repeat sample or a separate response from the lender or broker. Keep the original report, your response, evidence of action and written acknowledgement. If the lender restricts new business, obtain the exact scope and use the [back-up panel and live-case checks](/articles/backup-dealer-lender-panel). [009 Compliance’s dealer compliance support](/motor-dealer-compliance) describes its administrative and clerical role when organising material."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does every lender use the same audit checklist?",
+      "answer": "No. The lender, contract, sales channel, products and risks determine the scope. Obtain the actual request and check whether the reviewer is examining customer sales, stock funding or both."
+    },
+    {
+      "question": "Can our account manager answer the audit for us?",
+      "answer": "An account manager can clarify the lender’s process and help locate lender-held evidence. The dealership should verify the facts about its own activity and approve its response."
+    },
+    {
+      "question": "Is a signed agreement enough to demonstrate commission disclosure?",
+      "answer": "A signed agreement alone may leave the timing, wording and prominence of the earlier explanation unresolved. Find the actual customer communication, version and evidence of delivery."
+    },
+    {
+      "question": "What if the dealer cannot find a sampled record?",
+      "answer": "Tell the reviewer what you searched, what evidence exists and what remains missing. Preserve the original, assess whether other cases may be affected and agree a documented next step."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/dealer-broker-and-lender-agreement-checklist",
+      "label": "Check audit rights in the lender agreement"
+    },
+    {
+      "href": "/articles/dealer-lender-commission-disclosure",
+      "label": "Test the actual commission explanation"
+    },
+    {
+      "href": "/articles/backup-dealer-lender-panel",
+      "label": "Respond if a lender pauses new business"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

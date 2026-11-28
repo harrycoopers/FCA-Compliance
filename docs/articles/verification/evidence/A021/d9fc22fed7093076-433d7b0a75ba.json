@@ -1,0 +1,367 @@
+{
+  "stableID": "A021",
+  "captured": "2026-11-25T18:58:25.741374+00:00",
+  "route": "/articles/dealer-partnership-change-fca-permission",
+  "sourceSha256": "d9fc22fed70930766598bc522f3dc309f825f34ea9471c5414042b7bd5c081d5",
+  "renderedSha256": "433d7b0a75badbb507e5cd80f07e3e1d3caf91c873528fb1458fc160fd177cd3",
+  "visibleText": "H1 Partnership dealerships: what happens to FCA permission when a partner joins or leaves?\n\nP A membership change in an authorised ordinary partnership does not itself end its authorisation. If the partnership dissolves, the legal structure changes or an individual takes over, check the statutory succession conditions and the FCA notification or application route before treating the old permission as continuing.\n\nH2 Is the existing authorised partnership continuing?\n\nP Read the decision letter and the partnership agreement side by side. Establish who is named as the firm, who the partners are today and who they will be after the proposed date. Record whether the same business will continue trading, or whether assets and finance activity are moving to a new legal person. A limited liability partnership (LLP) is a different structure from an ordinary partnership. Its initials make a real difference when consulting the FCA table.\n\nP Section 32 of the Financial Services and Markets Act 2000 says that an authorised partnership within its scope carries on the activities in the firm's name and a change in its membership does not affect its authorisation. It also contains a separate rule for a dissolved firm. A successor individual or firm must succeed to the whole or substantially the whole of the former business for that continuation provision to apply. It should never be inferred from taking over a few vehicles or using the old name.\n\nP A practical starting point is to prepare two short organisational diagrams. Include who owns the stock, signs customer documents, controls money and gives instructions to staff. Use the register to confirm the current regulatory identity and the FCA change-of-legal-status matrix to identify the proposed structure. If the documents cannot establish what will continue, take legal advice on the partnership and discuss the proposed route with the FCA before setting a start date.\n\nH2 Three changes that can look alike on the forecourt\n\nP In an ordinary partnership with three partners, one may retire while the other two keep running the same business. Section 32 addresses the membership point, but it does not settle whether the firm must update individual roles, controllers, access and contacts. If the departing partner alone received case officer correspondence or checked the complaints log, allocate those jobs before the retirement date.\n\nP In a two-partner business, one partner may leave the other to continue as a sole trader. The FCA legal-status table marks partnership to sole trader as a notification route and directs the firm to use its firm notification form for this particular change. Check the actual succession facts against section 32, including what business transfers. Do not generalise that exception to the opposite direction: the FCA table marks a sole trader converting to a partnership as requiring a new application.\n\nP If the partners incorporate an LLP or private limited company, the table marks ordinary partnership to either of those structures as a new authorisation application. The FCA guidance describes the Deed Poll, customer arrangements and old permission cancellation that accompany the application route. Agree the precise dates with the regulator and finance partners. “We still have the same partners” cannot by itself authorise a company to introduce customers.\n\nH2 Which individual changes require separate attention?\n\nP List who leaves or gains voting rights, who becomes responsible for senior functions, and who can submit or view the firm’s regulatory information. Check whether the new or departing person is a controller and whether an approval or notification is required. The FCA's control thresholds vary with the type of authorised firm. Its limited credit application notes also discuss how voting power and partnership terms matter. A partner described as silent may still exercise significant influence.\n\nP Read any amended partnership agreement for rights beyond simple profit percentages. Who can block funding, make appointments or change the business model? A new owner may take over a senior management function that previously belonged to another partner. Seek the appropriate approvals where needed. Keep the distinction between changing ownership, allocating an approved function and nominating someone to administer a portal: completing one does not achieve all three.\n\nP Check outstanding returns and notices around the handover date. Retrieve the firm’s case references and confirm who can access the CCR009 and CCR007 reporting records. Keep named responsibility for historic complaints and commission adjustments. A departing partner’s personal inbox should not be the only place a successor can find a lender instruction.\n\nH2 Build a handover the remaining partner can use\n\nP The following working file helps distinguish regulatory actions from commercial updates. Use dates confirmed by the parties. Where you intend to rely on succession, keep the evidence that identifies the business transferred and the advice or correspondence explaining the treatment. Tell lenders the legal identity of the dealer they will receive introductions from once the change takes effect.\n\nLI Signed change, dissolution or transfer documents and the effective date.\n\nLI Before-and-after ownership, voting rights, trading names and operating responsibilities.\n\nLI Decision letter, register entry, application or notification receipt, and named FCA contact if one has been assigned.\n\nLI List of customer contracts, live proposals, complaints, partner agreements, financial records and owners.\n\nLI Staff instruction for any period in which a new legal entity cannot yet carry on a regulated activity.\n\nLI Post-change check of the first introduction, public disclosures, partner statements and reporting access.\n\nH2 Who can assist?\n\nP An accountant or solicitor can help identify the legal and financial effect of a partnership change. The application evidence guide can help a dealer starting a new application establish which records need replacing or updating. 009 Compliance’s administrative and clerical service can organise the material once the dealership has established its route. The FCA decides any application that is required.\n\nH2 Frequently asked questions\n\nH3 Does every incoming partner need a new firm authorisation?\n\nP No. Membership changes alone do not end an authorised ordinary partnership’s permission. Assess the individual’s control, role and any separate notification or approval requirements.\n\nH3 Does the last remaining partner automatically inherit permission for any business?\n\nP No. Check whether the statutory succession conditions are met and follow the FCA notification route for an ordinary partnership becoming a sole trader.\n\nH3 Is changing a partnership into an LLP just a notification?\n\nP The FCA table marks an ordinary partnership becoming an LLP as requiring a new authorisation application. Plan the transition before the LLP starts regulated work.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 87,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Partnership dealerships: what happens to FCA permission when a partner joins or leaves?"
+    ],
+    "opening": "A membership change in an authorised ordinary partnership does not itself end its authorisation. If the partnership dissolves, the legal structure changes or an individual takes over, check the statutory succession conditions and the FCA notification or application route before treating the old permission as continuing.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Partnership changes and a motor dealer’s FCA permission",
+    "description": "Check continuity, legal structure, control and senior roles when a dealer partner joins, leaves or hands the business to one remaining owner.",
+    "canonical": [
+      "https://009compliance.com/articles/dealer-partnership-change-fca-permission"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.legislation.gov.uk/ukpga/2000/8/section/32",
+        "anchor": "Section 32 of the Financial Services and Markets Act 2000",
+        "context": "membership",
+        "host": "www.legislation.gov.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://register.fca.org.uk/",
+        "anchor": "register",
+        "context": "membership",
+        "host": "register.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/change-legal-status",
+        "anchor": "FCA change-of-legal-status matrix",
+        "context": "membership",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/change-legal-status",
+        "anchor": "FCA legal-status table",
+        "context": "scenarios",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/change-control/control-thresholds-bands",
+        "anchor": "FCA's control thresholds",
+        "context": "people",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/forms/limited-consumer-credit-firm-notes.pdf",
+        "anchor": "limited credit application notes",
+        "context": "people",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-vs-ccr007",
+        "anchor": "CCR009 and CCR007 reporting records",
+        "context": "people",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "application evidence guide",
+        "context": "bring-together",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009 Compliance’s administrative and clerical service",
+        "context": "bring-together",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/articles/sole-trader-to-company-fca-permission",
+        "anchor": "Understand the new-entity application process",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "Check evidence for a changed business structure",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "anchor": "Keep controls and reporting in working order",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Does every incoming partner need a new firm authorisation?",
+        "No. Membership changes alone do not end an authorised ordinary partnership’s permission. Assess the individual’s control, role and any separate notification or approval requirements."
+      ],
+      [
+        "Does the last remaining partner automatically inherit permission for any business?",
+        "No. Check whether the statutory succession conditions are met and follow the FCA notification route for an ordinary partnership becoming a sole trader."
+      ],
+      [
+        "Is changing a partnership into an LLP just a notification?",
+        "The FCA table marks an ordinary partnership becoming an LLP as requiring a new authorisation application. Plan the transition before the LLP starts regulated work."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 13
+        },
+        "total": 13,
+        "per1000": 12.55
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 1
+        },
+        "total": 1,
+        "per1000": 0.97
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 1
+        },
+        "total": 1,
+        "per1000": 0.97
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Partnership dealerships: what happens to FCA permission when a partner joins or leaves": 1
+        },
+        "total": 1,
+        "per1000": 0.97
+      },
+      "partnership": {
+        "matches": {
+          "partnership": 20,
+          "partnerships": 0
+        },
+        "total": 20,
+        "per1000": 19.31
+      },
+      "partner": {
+        "matches": {
+          "partner": 12,
+          "partners": 5
+        },
+        "total": 17,
+        "per1000": 16.41
+      },
+      "membership": {
+        "matches": {
+          "membership": 4
+        },
+        "total": 4,
+        "per1000": 3.86
+      },
+      "notification": {
+        "matches": {
+          "notification": 8,
+          "notifications": 0
+        },
+        "total": 8,
+        "per1000": 7.72
+      }
+    },
+    "metrics": {
+      "words": 1036,
+      "bodyLinks": 9,
+      "uniqueDestinations": 8,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 2,
+      "external": 6,
+      "relatedGuidesArticles": 2,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.legislation.gov.uk": 1,
+        "register.fca.org.uk": 1,
+        "www.fca.org.uk": 4,
+        "009compliance.com": 3
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "partnership",
+      "primary": 20,
+      "brand": 1
+    },
+    "currentBreadcrumb": "Partnership dealerships: what happens to FCA permission when a partner joins or leaves?",
+    "breadcrumbGroup": "/articles#authorisation"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 6,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/sole-trader-to-company-fca-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/sole-trader-to-company-fca-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-vs-ccr007",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-vs-ccr007",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://register.fca.org.uk/",
+      "status": 200,
+      "finalURL": "https://register.fca.org.uk/s/",
+      "redirects": [
+        301
+      ],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/change-control/control-thresholds-bands",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/change-control/control-thresholds-bands",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/change-legal-status",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/change-legal-status",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/forms/limited-consumer-credit-firm-notes.pdf",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/forms/limited-consumer-credit-firm-notes.pdf",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.legislation.gov.uk/ukpga/2000/8/section/32",
+      "status": 200,
+      "finalURL": "https://www.legislation.gov.uk/ukpga/2000/8/section/32",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

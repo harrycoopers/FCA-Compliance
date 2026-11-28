@@ -1,0 +1,85 @@
+{
+  "id": "A107",
+  "captured": "2026-11-25T19:43:50.794686+00:00",
+  "contentEvidence": "evidence/A107/d8327323abc256a2-a2980b4dd5b1.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Firm Details Attestation is the annual confirmation in Connect that the FCA’s information about an in-scope authorised firm is correct.",
+      "technicalSha256": "c0941cf5725e6184b1531552dcf4b4d7804b15cadc622e0c2931211ed2f1563d",
+      "top": 441,
+      "bottom": 494,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#task",
+          "targets": 1
+        },
+        {
+          "href": "#compare",
+          "targets": 1
+        },
+        {
+          "href": "#overdue",
+          "targets": 1
+        },
+        {
+          "href": "#after",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 14,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Firm Details Attestation is the annual confirmation in Connect that the FCA’s information about an in-scope authorised firm is correct.",
+      "technicalSha256": "c0941cf5725e6184b1531552dcf4b4d7804b15cadc622e0c2931211ed2f1563d",
+      "top": 376,
+      "bottom": 478,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#task",
+          "targets": 1
+        },
+        {
+          "href": "#compare",
+          "targets": 1
+        },
+        {
+          "href": "#overdue",
+          "targets": 1
+        },
+        {
+          "href": "#after",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 14,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ]
+}

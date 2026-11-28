@@ -1,0 +1,424 @@
+{
+  "stableID": "A107",
+  "captured": "2026-11-25T19:43:42.455720+00:00",
+  "route": "/articles/dealer-firm-details-attestation",
+  "sourceSha256": "d8327323abc256a2ec82c2e4d923b7a6a2e5686fa533440458af7a4967e91bfe",
+  "renderedSha256": "a2980b4dd5b13ffa356eeeced7f8c825140ffd124d20440a64b7abfe56a4ec8b",
+  "visibleText": "H1 Firm Details Attestation: what it is, and what happens if a dealer misses it\n\nP Firm Details Attestation is the annual confirmation in Connect that the FCA’s information about an in-scope authorised firm is correct. A dealer in scope must check, amend where necessary and confirm its firm details within 60 business days of its financial year end. An overdue confirmation leads to a late notice, an administrative fee and a public non-compliance banner, and the FCA may take enforcement action.\n\nH2 Identify the correct firm and the correct annual task\n\nP Use the FCA’s firm information instructions and SUP 16.10 to confirm the obligation for the legal entity. Read the financial year end on record. An accountant’s tax calendar, the anniversary of authorisation and the year-end date of a parent company can all be different. The FCA’s instructions for an in-scope dealer concern the firm’s own financial year end, with sixty business days to check and confirm the details.\n\nP The confirmation is made through Connect, accessible through My FCA. The person carrying it out needs access to edit or submit the Firm Details Attestation form. A Connect user able to work on some other application may not have those rights. An external reporting provider having a RegData role does not prove it can submit the attestation in Connect.\n\nP Separate this task from CCR009 or CCR007 returns and any separate Directory Persons confirmation. The CCR009 and CCR007 comparison explains the two reporting jobs. The FCA’s firm details and Directory guidance gives a separate cycle for Directory Persons, where applicable. Do not mark the attestation complete because one of those other tasks has a receipt.\n\nH2 Which details should a dealership actually check?\n\nP Compare FCA records with the dealer’s registered name, genuine trading names, actual offices, website, contact details and complaints route. Check the entity, FRN and financial year end against company records where applicable. Review which email and telephone numbers reach the person responsible, not just whether an old address still forwards mail. Check the details of the right firm if several companies trade under a single brand.\n\nP The FCA asks firms registered at Companies House to make sure relevant company details are up to date there. Follow the specific change process for a registered name, registered office, legal status or financial year end before attesting as instructed. Changes to appointed representatives, if applicable to a principal, may require separate Connect forms. Do not tick a confirmation that conflicts with company records simply to make a red task disappear.\n\nP As an illustration, a dealer moved its sales office in the spring, kept the former site as a preparation unit and moved invoice correspondence to its accountant. Three address fields might now have different correct answers. Use the new site and trading name guide to distinguish the principal place of business, other outlet and registered office. Reasonable advance notice for certain changes under SUP 15.5 is a separate obligation; annual confirmation is not a reason to defer an event-driven notification.\n\nCAPTION A DEALER’S ATTESTATION EVIDENCE SHEET\n\nTH Field\n\nTH Source to check\n\nTH Legal entity and year end\n\nTD Companies House record where applicable and current firm paperwork.\n\nTH Names and locations\n\nTD Genuine trading brands, principal business address and registered office.\n\nTH Contacts\n\nTD Working business, complaints and regulatory communications channels.\n\nTH Completion\n\nTD Correct Connect form, authorised user, confirmation date and receipt.\n\nH2 What happens if the deadline is missed?\n\nP The FCA firm information page says an overdue firm details confirmation leads to a late return notification and an administrative fee under SUP 16.3.14R. It says the Financial Services Register and FCA Firm Checker display a non-compliant banner, and the FCA may take enforcement action. Distinguish this consequence from automatic cancellation of permission. Read and respond to the actual notice, payment instructions and dates.\n\nP Start by confirming whether a submission was made and which firm received the receipt. A saved draft, approval email from an adviser or screenshot of an in-progress task is not proof of completed submission. If someone else submitted, obtain the final confirmation. If a change is awaiting a response, check whether the firm should take further action rather than assuming the annual task is complete.\n\nP If access is lost or a former user has left, contact the current Connect Principal User or FCA Connect help, with the firm reference and task details. Keep a record of attempted recovery and contact the FCA before a deadline where possible. A technical fault does not automatically grant an extension. Review any fee invoice separately from the overdue form, and verify payment instructions through the official service.\n\nH2 How do we know the correction worked?\n\nP After submitting, save the final confirmation, date, person and evidence of amendments. Check the public Register entry and Firm Checker. If an incorrect detail or non-compliant banner persists, use the FCA’s official contact route with the reference. Avoid telling a lender that a correction is live until the available evidence supports that statement.\n\nP Rebuild the annual diary around the firm’s actual year end. Give someone named responsibility for checking the task and make sure authorised cover is available. Test whether the relevant person can log in before the busy sales period or holiday absence. The post-authorisation responsibilities guide and reporting checklist can help identify which responsibilities belong in Connect, RegData or the invoicing account.\n\nP If a former compliance firm handled the process, obtain the previous submission record, the year end it used, updated contacts and the scope of its work. Where a dealer also needs practical help compiling a regulatory return, 009’s CCR009 administrative service describes that separate work. Agree explicitly who will complete any Connect attestation instead of assuming it is included in a return service.\n\nH2 Frequently asked questions\n\nH3 Do we have to confirm if every field is still correct?\n\nP Yes, an in-scope firm must check and confirm its firm details even when no amendment is needed. Keep the submission evidence.\n\nH3 Is the deadline sixty calendar days?\n\nP No. The ordinary annual deadline described by the FCA is within sixty business days of the firm’s financial year end.\n\nH3 Does a late attestation immediately cancel our permission?\n\nP No. The FCA describes a late notification, administrative fee, public non-compliance banner and possible enforcement. Read the actual notice and correct the overdue task promptly.\n\nH3 Can submitting CCR009 clear the attestation task?\n\nP No. CCR009 is a regulatory return. Complete the separate Firm Details Attestation in Connect and retain its own confirmation.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 124,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Firm Details Attestation: what it is, and what happens if a dealer misses it"
+    ],
+    "opening": "Firm Details Attestation is the annual confirmation in Connect that the FCA’s information about an in-scope authorised firm is correct. A dealer in scope must check, amend where necessary and confirm its firm details within 60 business days of its financial year end. An overdue confirmation leads to a late notice, an administrative fee and a public non-compliance banner, and the FCA may take enforcement action.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "FCA Firm Details Attestation for a motor dealer",
+    "description": "Check the annual Connect task, 60-business-day deadline, evidence and consequences of an overdue Firm Details Attestation.",
+    "canonical": [
+      "https://009compliance.com/articles/dealer-firm-details-attestation"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/firm-information",
+        "anchor": "the FCA’s firm information instructions",
+        "context": "task",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s29",
+        "anchor": "SUP 16.10",
+        "context": "task",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-fca-connect-access-and-submission",
+        "anchor": "Connect user",
+        "context": "task",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-vs-ccr007",
+        "anchor": "CCR009 and CCR007 comparison",
+        "context": "task",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/firm-information",
+        "anchor": "firm details and Directory guidance",
+        "context": "task",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+        "anchor": "several companies trade under a single brand",
+        "context": "compare",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/report-new-dealer-site-or-trading-name",
+        "anchor": "new site and trading name guide",
+        "context": "compare",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup15/sup15s5",
+        "anchor": "SUP 15.5",
+        "context": "compare",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/firm-information",
+        "anchor": "FCA firm information page",
+        "context": "overdue",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/connect/help",
+        "anchor": "FCA Connect help",
+        "context": "overdue",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-fca-register-entry-check",
+        "anchor": "public Register entry",
+        "context": "after",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "anchor": "post-authorisation responsibilities guide",
+        "context": "after",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "reporting checklist",
+        "context": "after",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+        "anchor": "009’s CCR009 administrative service",
+        "context": "after",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/articles/dealer-fca-register-entry-check",
+        "anchor": "Check the public record after submitting",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/report-new-dealer-site-or-trading-name",
+        "anchor": "Report a site or trading name change",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/ccr009-vs-ccr007",
+        "anchor": "Separate CCR009 from CCR007",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Do we have to confirm if every field is still correct?",
+        "Yes, an in-scope firm must check and confirm its firm details even when no amendment is needed. Keep the submission evidence."
+      ],
+      [
+        "Is the deadline sixty calendar days?",
+        "No. The ordinary annual deadline described by the FCA is within sixty business days of the firm’s financial year end."
+      ],
+      [
+        "Does a late attestation immediately cancel our permission?",
+        "No. The FCA describes a late notification, administrative fee, public non-compliance banner and possible enforcement. Read the actual notice and correct the overdue task promptly."
+      ],
+      [
+        "Can submitting CCR009 clear the attestation task?",
+        "No. CCR009 is a regulatory return. Complete the separate Firm Details Attestation in Connect and retain its own confirmation."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 16
+        },
+        "total": 16,
+        "per1000": 15.09
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 5
+        },
+        "total": 5,
+        "per1000": 4.72
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Firm Details Attestation: what it is, and what happens if a dealer misses it": 1
+        },
+        "total": 1,
+        "per1000": 0.94
+      },
+      "firm details": {
+        "matches": {
+          "firm details": 8
+        },
+        "total": 8,
+        "per1000": 7.55
+      },
+      "attestation": {
+        "matches": {
+          "attestation": 10
+        },
+        "total": 10,
+        "per1000": 9.43
+      },
+      "Connect": {
+        "matches": {
+          "Connect": 11
+        },
+        "total": 11,
+        "per1000": 10.38
+      },
+      "annual review": {
+        "matches": {
+          "annual review": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      }
+    },
+    "metrics": {
+      "words": 1060,
+      "bodyLinks": 14,
+      "uniqueDestinations": 12,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 7,
+      "external": 6,
+      "relatedGuidesArticles": 7,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 4,
+        "handbook.fca.org.uk": 2,
+        "009compliance.com": 8
+      },
+      "faqs": 4,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "firm details",
+      "primary": 8,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Firm Details Attestation: what it is, and what happens if a dealer misses it",
+    "breadcrumbGroup": "/articles#reporting"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-fca-connect-access-and-submission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-fca-connect-access-and-submission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-fca-register-entry-check",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-fca-register-entry-check",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/fca-authorisation-for-dealer-groups",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/report-new-dealer-site-or-trading-name",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/report-new-dealer-site-or-trading-name",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-vs-ccr007",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-vs-ccr007",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup15/sup15s5",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup15/sup15s5",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup16/sup16s29",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup16/sup16s29",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/connect/help",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/connect/help",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/firm-information",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/firm-information",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

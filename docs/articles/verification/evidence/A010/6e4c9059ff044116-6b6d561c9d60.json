@@ -1,0 +1,388 @@
+{
+  "stableID": "A010",
+  "captured": "2026-11-25T18:22:08.594974+00:00",
+  "route": "/articles/choosing-fca-application-advisers",
+  "sourceSha256": "6e4c9059ff044116bdbcbb18a4f31620deb48ee6d59d2918ab18ce52e093270f",
+  "renderedSha256": "6b6d561c9d60a4a04921bc096a21e135b45d5652a07fad5866bed7bfc4098517",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 59,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Compliance consultant, solicitor, trade association or lender: who should help with our FCA application?"
+    ],
+    "opening": "Choose help by the decision you need to make. A lender’s account manager may be enough for its own onboarding questions, an application specialist can organise evidence, a trade association can explain the support included with membership, and a solicitor can advise on a disputed legal position.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Who should help with a dealer’s FCA application?",
+    "description": "Choose the right help for a dealer FCA application by separating lender onboarding, administrative preparation, industry guidance and legal advice.",
+    "canonical": [
+      "https://009compliance.com/articles/choosing-fca-application-advisers"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA's application instructions",
+        "context": "scope",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+        "anchor": "credit broker supporting material",
+        "context": "scope",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "dealer document list",
+        "context": "scope",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA's motor dealer activity table",
+        "context": "lender",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+        "anchor": "dealer guide to limited permission",
+        "context": "lender",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+        "anchor": "broker and lender agreement checklist",
+        "context": "lender",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/scope-of-dealer-application-help",
+        "anchor": "application help scope checklist",
+        "context": "alternatives",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/fca-application-diy-or-paid-help",
+        "anchor": "independent application comparison",
+        "context": "alternatives",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+        "anchor": "application document tracker",
+        "context": "alternatives",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+        "anchor": "part-exchange permissions guide",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009 Compliance's administrative and clerical application assistance",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "What the FCA application evidence pack needs",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/fca-application-diy-or-paid-help",
+        "anchor": "When paid preparation saves a dealer time",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "anchor": "Who owns the work once permission is granted",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Can the lender tell us whether the FCA will approve us?",
+        "No. The FCA decides the application. A lender can describe its own dealer checks and may set separate conditions for opening an account."
+      ],
+      [
+        "Should a dealer use a solicitor for routine document preparation?",
+        "Choose legal advice where you need a legal question answered. For evidence collection, formatting and version control, an administrator or a defined application support service may be sufficient."
+      ],
+      [
+        "What if two providers give different answers?",
+        "Identify the exact point of disagreement and ask each for the source and assumptions behind the answer. Resolve it with the responsible decision-maker before repeating the claim in your application."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 10
+        },
+        "total": 10,
+        "per1000": 8.05
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 2,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 2,
+        "per1000": 1.61
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 1
+        },
+        "total": 1,
+        "per1000": 0.81
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Compliance consultant, solicitor, trade association or lender: who should help with our FCA application": 1
+        },
+        "total": 1,
+        "per1000": 0.81
+      },
+      "application": {
+        "matches": {
+          "application": 15,
+          "applications": 0
+        },
+        "total": 15,
+        "per1000": 12.08
+      },
+      "lender": {
+        "matches": {
+          "lender": 16,
+          "lenders": 0
+        },
+        "total": 16,
+        "per1000": 12.88
+      },
+      "solicitor": {
+        "matches": {
+          "solicitor": 5,
+          "solicitors": 0
+        },
+        "total": 5,
+        "per1000": 4.03
+      }
+    },
+    "metrics": {
+      "words": 1242,
+      "bodyLinks": 11,
+      "uniqueDestinations": 11,
+      "ownedPracticalHelp": 2,
+      "otherOwned": 6,
+      "external": 3,
+      "relatedGuidesArticles": 6,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 3,
+        "009compliance.com": 8
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "application",
+      "primary": 15,
+      "brand": 1
+    },
+    "currentBreadcrumb": "Compliance consultant, solicitor, trade association or lender: who should help with our FCA application?",
+    "breadcrumbGroup": "/articles#authorisation"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/fca-application-diy-or-paid-help",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/fca-application-diy-or-paid-help",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/scope-of-dealer-application-help",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/scope-of-dealer-application-help",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "status": 200,
+      "finalURL": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/limited-permission-fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/apply",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/apply",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ],
+  "visibleText": "H1 Compliance consultant, solicitor, trade association or lender: who should help with our FCA application?\n\nP Choose help by the decision you need to make. A lender’s account manager may be enough for its own onboarding questions, an application specialist can organise evidence, a trade association can explain the support included with membership, and a solicitor can advise on a disputed legal position.\n\nH2 Write down the job before choosing a provider\n\nP A dealer preparing a Financial Conduct Authority (FCA) application has several jobs that often get bundled under “help”. The business must decide which regulated activities it proposes to carry on. Someone must describe the customer journey and assemble convincing evidence. The applicant must understand what it puts forward, whether that is a sole trader, the partners or the directors of a company. Separately, a prospective lender will decide whether to sign the dealer and take its business. One helpful person may know something about every step. Their knowledge of your business and the boundaries of the work they have agreed to do matter more than their title.\n\nP Start with four lines on a sheet of paper. Write the unresolved question, the decision it blocks, the person who can answer it and the evidence you need from them. “Help with finance” may turn into “Can this lender accept sourced vehicles?”, “Which entity will introduce the customer?”, and “Can the director evidence who handles a complaint?” One answer is commercial, one needs a permissions analysis and one needs a file and a member of staff. Obtain the right answer to each before purchasing a package.\n\nP The FCA's application instructions set the starting point for the applicant. Its credit broker supporting material shows what evidence should relate to the applicant's own business. Compare those requirements with the dealer document list and mark what your team already has. That makes it easier to tell whether your immediate need is a conversation, an hour of legal advice or sustained administrative work.\n\nH2 When is the lender’s account manager enough?\n\nP The account manager can be enough when the sole question concerns that lender and the dealership already has someone who can prepare, explain and check the FCA submission. Ask the manager which products the lender actually offers your business, which route a proposal follows, which documents it asks dealers to supply and who will answer questions about its agreement. Request confirmation in an email or partner document, particularly if your business plan depends on a product, a site address or a certain type of vehicle.\n\nP Test the boundary with an example. A manager explains how an approved dealer sends a hire-purchase proposal into the lender portal. That information helps you write the corresponding part of the customer journey. It does not establish that the dealership is eligible for limited permission, that another lender uses the same process, or that your proposed handling of part exchanges is covered. Use the FCA's motor dealer activity table for the permission analysis. The dealer guide to limited permission helps you identify the facts that have to match before you rely on a particular branch.\n\nP Read the answer back from the customer's point of view. Who explains that the dealer is introducing business? Who explains how the dealer is paid? Where do staff take a concern about the dealer's own conduct? If the manager can only explain the lender's part, keep that explanation, assign the remaining questions to the right people, and retain the dated evidence. Use the broker and lender agreement checklist when a reassuring meeting conflicts with a clause or an online process.\n\nH2 What does each other provider contribute?\n\nP An administrative application provider can collect the right versions of records, organise a tracker, prepare drafts from your instructions and highlight missing information for your team to resolve. Ask who supplies facts, who checks drafts and how many changes are in scope. Ask for an example of the work product with personal information removed. A populated checklist that shows ownership, gaps and a dated next step is more informative than a promise to look after everything. The application help scope checklist gives ten questions to ask before signing.\n\nP A trade association can be useful for sector context and recurring practical issues if that help is included in your membership. Ask whether membership gives access to written industry material, a helpline, someone who will read your dealership’s documents, or a separate paid specialist. Those deliverables have different uses. If a trade body gives you a generic example, check it against the work your staff actually do before you adopt its wording.\n\nP Consider a solicitor with relevant experience where the unresolved point is a legal one. Examples include interpreting a disputed principal agreement, the effect of a previous notice or action, or the implications of transactions already carried out. Explain the proposed route, deadlines and what decision you need. Ask for the scope and basis of the fee before sending whole customer files. A solicitor's answer to a narrow issue may sit alongside clerical preparation by your own administrator. There is no need to hand every task to the same provider.\n\nP For routine work already understood by the dealership, compare the time saved with doing it yourself. The independent application comparison works through that choice, while the application document tracker gives you a way to record who owns each outstanding item. Keep the version used for the submission alongside the provider’s final handover.\n\nH2 An example of splitting a job without paying for it twice\n\nP Consider a fictional independent dealer selling its own stock. A lender has offered standard onboarding materials. The office manager can describe the application process but is unsure how to show the FCA what happens when a customer brings in a car with outstanding finance. A previous administrator also left three different complaints procedures on the shared drive.\n\nP First the director asks the lender for a current copy of its onboarding checklist and the route for settlement enquiries. Next the dealer maps the actual settlement steps using its part-exchange permissions guide. If the legal position is uncertain on its facts, the director commissions a defined opinion. The administrator selects the complaints procedure staff actually use and records who approved it. An application provider can organise those records, prepare a draft reflecting the decisions and flag inconsistent wording. Paying a third party to type the lender’s checklist out again would not resolve either uncertainty.\n\nP Before paying anyone, ask who answers later questions. A draft might be ready on Friday, while an FCA request for clarification arrives after a paid service ends. Agree whether clarification is included, how you retain access and where a director finds the full file. For 009 Compliance's administrative and clerical application assistance, compare the published scope with the missing jobs on your list. The FCA decides the application.\n\nH2 Frequently asked questions\n\nH3 Can the lender tell us whether the FCA will approve us?\n\nP No. The FCA decides the application. A lender can describe its own dealer checks and may set separate conditions for opening an account.\n\nH3 Should a dealer use a solicitor for routine document preparation?\n\nP Choose legal advice where you need a legal question answered. For evidence collection, formatting and version control, an administrator or a defined application support service may be sufficient.\n\nH3 What if two providers give different answers?\n\nP Identify the exact point of disagreement and ask each for the source and assumptions behind the answer. Resolve it with the responsible decision-maker before repeating the claim in your application."
+}

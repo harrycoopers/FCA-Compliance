@@ -1,0 +1,431 @@
+{
+  "stableID": "A106",
+  "captured": "2026-11-25T20:16:20.709734+00:00",
+  "route": "/articles/regdata-access-after-principal-user-leaves",
+  "sourceSha256": "dc221e38f2a16e37557ce7cccefd1a9d71731e0474458cdcb05ff4110a71e353",
+  "renderedSha256": "ade555fa0149e86b810842bc8841915788d7f5698a597772595724a6b5fd1275",
+  "visibleText": "H1 Locked out of RegData, or our Principal User has left: getting access before the CCR009 window\n\nP If your own sign-in fails, recover your individual FCA access. If you can sign in but cannot see or submit CCR009, ask the firm’s RegData Principal User to check the firm and data-item permissions. Where the Principal User has left without arranging a transfer, contact the FCA promptly and flag the actual filing date while you arrange a replacement.\n\nH2 Identify which part of access has failed\n\nP Use the link on the FCA’s RegData page, which explains access through My FCA. Start with your own registered identity. Write down the error text, time, firm reference number (FRN), system and whether it occurred at sign-in, selecting a firm, opening a return or pressing Submit. A lost authentication device, missing firm association and absent data-item permission require different responses.\n\nP If your password or authentication method is unavailable, follow the official recovery options on the sign-in page. The FCA’s multi-factor authentication instructions explain using another configured method or getting a reset through the Principal User, Administrator or FCA support as applicable. Do not ask a former colleague to forward a one-time code or supply their password. Keep account details and customer information out of an ordinary screenshot sent for technical support.\n\nP If the account opens, select the correct legal entity. A dealer group, accountant or consultant may have access to multiple firms. Check the FRN and reporting schedule. Compare the actual return code and date with the CCR009 filing guide. A task outside its reporting window, one assigned to another company and one your user cannot see are different problems. The My FCA guide explains how the common entry point relates to the underlying systems.\n\nCAPTION CHOOSE THE RECOVERY ROUTE FROM THE SYMPTOM\n\nTH Symptom\n\nTH Check first\n\nTH Action\n\nTH Cannot complete sign-in\n\nTD Own registered email and authentication methods\n\nTD Use official recovery or authorised reset\n\nTH Can sign in but cannot find the firm\n\nTD Correct system, account and legal entity\n\nTD Ask the current Principal User or FCA about the association\n\nTH Firm visible but CCR009 absent\n\nTD Schedule, reporting window and item-level permission\n\nTD Ask Principal User to check the role and expected item\n\nTH Can edit but cannot submit\n\nTD Submission right and approved reviewer\n\nTD Assign the right access or use another authorised submitter\n\nH2 What if the person who controls RegData is leaving?\n\nP If the current Principal User is still available, follow the FCA’s role reassignment guide. It allows that user to assign the role to an existing user or a new user. Agree who is appropriate, check their contact details and complete the system’s confirmation steps. Have the recipient actually sign in and demonstrate access to the correct firm. A changed staff directory is not evidence that the RegData role transferred successfully.\n\nP Capture current schedules, submitted returns, known correspondence and a list of users before removing unnecessary access. Keep a record of who approved the new roles. The outgoing provider handover covers working papers and deadlines as well as system access. Confirm the old account can no longer report on behalf of the firm once the transfer and necessary business continuity checks are complete.\n\nP If the old Principal User has already gone and nobody can carry out the reassignment, use the FCA’s official contact route for firms. Provide the FRN, legal name, departing role, proposed contact, which accounts still work, forthcoming due date and an account of attempted recovery. Follow the FCA’s identity and authority requirements. A firm administrator or authorised submitter may retain rights to existing tasks: check what that individual can lawfully do now, without assuming they can appoint themselves Principal User.\n\nP Initial RegData registration for newly authorised firms uses a controlled function or a registration key when appropriate. An existing dealer losing its administrator is a different case. Ask the FCA which recovery route applies rather than creating a duplicate firm or a new personal registration in the departed user’s name.\n\nH2 How do you keep CCR009 preparation moving?\n\nP The FCA’s CCR009 instructions say the Principal User has access and must give other RegData users the rights needed to view, edit or submit. Work out which right each person needs. If a preparer can enter figures and the director can review them, confirm who actually has permission to make the submission. Before the window closes, test those roles against the correct data item using individual logins.\n\nP Meanwhile collect the records offline through approved channels. Reconcile the source pack using the CCR009 evidence checklist, mark any missing statement and agree who will approve the answers. Keep the filing period and readiness of the numbers separate from the technical recovery case. A folder marked “finished” does not establish that the FCA received the return.\n\nP For example, imagine the only person who can submit leaves on Wednesday and a salesperson’s login still displays the firm’s name. Check whether a current authorised colleague has submission rights. If nobody does, contact the FCA immediately with the deadline, continue preparing records and log the recovery case. When access is restored, check the latest schedule again, complete the return and keep its submission evidence. The call or ticket alone does not change the due date.\n\nP If a deadline has already passed or a letter has arrived, also follow the overdue-return recovery plan or the formal notice response. Technical support and regulatory correspondence can have different reference numbers and deadlines. If a provider is helping to prepare information, use 009’s reporting scope to agree its role without sharing personal credentials.\n\nH2 Frequently asked questions\n\nH3 Can a director use the previous Principal User’s password?\n\nP No. Use individual FCA credentials and arrange an authorised transfer or recovery. Directorship alone does not make the former user’s identity yours.\n\nH3 Does access to Connect guarantee access to CCR009?\n\nP No. My FCA provides access to services, but the firm association and RegData rights for the actual item still matter. Check view, edit and submit roles separately.\n\nH3 Can the existing Principal User assign a replacement before leaving?\n\nP Yes. The FCA’s RegData reassignment process allows the current Principal User to choose an existing or new user. Verify the recipient can access the correct firm afterwards.\n\nH3 Does contacting technical support extend the reporting deadline?\n\nP Do not assume an extension. Tell the FCA about the deadline, ask for direction, record the response and continue preparing for the assigned filing date.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 149,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Locked out of RegData, or our Principal User has left: getting access before the CCR009 window"
+    ],
+    "opening": "If your own sign-in fails, recover your individual FCA access. If you can sign in but cannot see or submit CCR009, ask the firm’s RegData Principal User to check the firm and data-item permissions. Where the Principal User has left without arranging a transfer, contact the FCA promptly and flag the actual filing date while you arrange a replacement.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "RegData locked or your Principal User has left?",
+    "description": "Recover the right identity, firm link and CCR009 permissions, and follow the FCA’s reassignment route when the usual reporting contact leaves.",
+    "canonical": [
+      "https://009compliance.com/articles/regdata-access-after-principal-user-leaves"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/regdata",
+        "anchor": "the FCA’s RegData page",
+        "context": "diagnose",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/multi-factor-authentication-fca-systems",
+        "anchor": "FCA’s multi-factor authentication instructions",
+        "context": "diagnose",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/when-is-ccr009-due",
+        "anchor": "CCR009 filing guide",
+        "context": "diagnose",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/my-fca",
+        "anchor": "My FCA guide",
+        "context": "diagnose",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/systems-information/regdata-user-guide-reassigning-principal-user-role.pdf",
+        "anchor": "FCA’s role reassignment guide",
+        "context": "transfer",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-reporting-provider-handover",
+        "anchor": "outgoing provider handover",
+        "context": "transfer",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/contact",
+        "anchor": "FCA’s official contact route for firms",
+        "context": "transfer",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/regdata/how-register",
+        "anchor": "Initial RegData registration for newly authorised firms",
+        "context": "transfer",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+        "anchor": "FCA’s CCR009 instructions",
+        "context": "active",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "CCR009 evidence checklist",
+        "context": "active",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/overdue-ccr009-and-ccr007",
+        "anchor": "overdue-return recovery plan",
+        "context": "active",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/fca-unsubmitted-return-notice",
+        "anchor": "formal notice response",
+        "context": "active",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+        "anchor": "009’s reporting scope",
+        "context": "active",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/articles/dealer-reporting-provider-handover",
+        "anchor": "Plan the outgoing provider handover",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/when-is-ccr009-due",
+        "anchor": "Check the CCR009 due date",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/overdue-ccr009-and-ccr007",
+        "anchor": "Act on an overdue reporting task",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Can a director use the previous Principal User’s password?",
+        "No. Use individual FCA credentials and arrange an authorised transfer or recovery. Directorship alone does not make the former user’s identity yours."
+      ],
+      [
+        "Does access to Connect guarantee access to CCR009?",
+        "No. My FCA provides access to services, but the firm association and RegData rights for the actual item still matter. Check view, edit and submit roles separately."
+      ],
+      [
+        "Can the existing Principal User assign a replacement before leaving?",
+        "Yes. The FCA’s RegData reassignment process allows the current Principal User to choose an existing or new user. Verify the recipient can access the correct firm afterwards."
+      ],
+      [
+        "Does contacting technical support extend the reporting deadline?",
+        "Do not assume an extension. Tell the FCA about the deadline, ask for direction, record the response and continue preparing for the assigned filing date."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 19
+        },
+        "total": 19,
+        "per1000": 18.15
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 8
+        },
+        "total": 8,
+        "per1000": 7.64
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Locked out of RegData, or our Principal User has left: getting access before the CCR009 window": 1
+        },
+        "total": 1,
+        "per1000": 0.96
+      },
+      "return": {
+        "matches": {
+          "return": 5,
+          "returns": 1
+        },
+        "total": 6,
+        "per1000": 5.73
+      },
+      "RegData": {
+        "matches": {
+          "RegData": 9
+        },
+        "total": 9,
+        "per1000": 8.6
+      },
+      "Principal User": {
+        "matches": {
+          "Principal User": 13,
+          "Principal Users": 0
+        },
+        "total": 13,
+        "per1000": 12.42
+      },
+      "access": {
+        "matches": {
+          "access": 15
+        },
+        "total": 15,
+        "per1000": 14.33
+      },
+      "permission": {
+        "matches": {
+          "permission": 3,
+          "permissions": 1
+        },
+        "total": 4,
+        "per1000": 3.82
+      }
+    },
+    "metrics": {
+      "words": 1047,
+      "bodyLinks": 13,
+      "uniqueDestinations": 13,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 5,
+      "external": 7,
+      "relatedGuidesArticles": 5,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 7,
+        "009compliance.com": 6
+      },
+      "faqs": 4,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "RegData",
+      "primary": 9,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Locked out of RegData, or our Principal User has left: getting access before the CCR009 window",
+    "breadcrumbGroup": "/articles#reporting"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 4,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/dealer-reporting-provider-handover",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-reporting-provider-handover",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/fca-unsubmitted-return-notice",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/fca-unsubmitted-return-notice",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/overdue-ccr009-and-ccr007",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/overdue-ccr009-and-ccr007",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/when-is-ccr009-due",
+      "status": 200,
+      "finalURL": "https://009compliance.com/when-is-ccr009-due",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/contact",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/contact",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/multi-factor-authentication-fca-systems",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/multi-factor-authentication-fca-systems",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/my-fca",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/my-fca",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/regdata",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/regdata",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/regdata/how-register",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/regdata/how-register",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/systems-information/regdata-user-guide-reassigning-principal-user-role.pdf",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/systems-information/regdata-user-guide-reassigning-principal-user-role.pdf",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

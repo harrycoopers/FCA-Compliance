@@ -1,0 +1,593 @@
+{
+  "stableID": "A103",
+  "captured": "2026-11-25T20:49:19.027979+00:00",
+  "route": "/articles/rebuild-missing-ccr009-records",
+  "sourceSha256": "a024b8c8edd46866feedac49f691db57501aeec31269d667b68fff109fdea074",
+  "renderedSha256": "6c6beb986cb8d939616438eb2a5e99ef133c44bf9db1a4d9df4e346353eb34bb",
+  "visibleText": "H1 No finance records kept this year: rebuilding the data for CCR009 from your DMS and bank statements\n\nP Rebuild CCR009 from two separate trails: proposals sent to brokers or lenders, and money received or adjusted. Your dealer management system (DMS) and bank statements are starting points, but neither proves every introduction or what each payment represents. Obtain partner records, reconcile them to the dealership’s evidence and flag any figure you still cannot substantiate.\n\nH2 Start with the right firm, period and questions\n\nP Open your firm’s task in My FCA and read the questions relevant to the business. The FCA’s CCR009 instructions explain that the form adapts to the activities reported and uses a calendar-year basis. Check the actual period and due date shown for your firm. A set of statutory accounts prepared to a different date cannot be used as a complete CCR009 extract without further work.\n\nP Write down the legal entity, sites, trading names and finance relationships in use during that period. Include a broker the dealership stopped using halfway through the year. If two companies share a DMS, identify the firm named on the transaction or agreement. One sales team may use one system while introducing customers through different legal entities.\n\nP Turn the CCR009 reporting checklist into a recovery list. For each missing source record the question it could help answer, the dates requested, who can supply it and who will chase it. If you are unsure whether the return applies at all, start with the guide to which firms submit CCR009. A partial dataset is easier to improve when everyone understands the boundaries.\n\nP Start new recovery requests with the partner named in the actual dealer agreement. Where a proposal travelled through an intermediary, use the broker panel and direct lender comparison to distinguish the party that received it from the lender that considered it. Review the checklist of reporting and exit clauses if the missing period predates a change of partner. This can save days of waiting for a lender that never held the dealer-level report.\n\nH2 Recover more than the list of cars sold\n\nP Export proposal records with dates and references from the DMS. If it only records a transaction after a car is sold, look for earlier evidence in the finance portal, proposal emails and broker reports. Ask each partner whether the export includes withdrawn, declined and incomplete cases. Record the meaning of its status fields. The term “closed” can describe a customer walking away as easily as a completed sale.\n\nP Check the Credit Broking tab of the FCA’s CCR009 data elements workbook. In section 1.3.2, fields 114A–W concern the firm’s own introductions of individuals to prospective lenders for motor vehicle credit agreements, including unsuccessful introductions. The firm’s line excludes activity by its appointed representatives. Section 1.6.1, fields 126AF–FF, asks for the number of individuals introduced regardless of outcome. If the same individual was introduced to two prospective lenders, preserve both events and the person reference. Count the individual once in the applicable individuals field; check the introduction events against the relevant 114 columns. A second portal status on an existing proposal does not itself establish a second introduction.\n\nP Create a working line for each candidate event. Retain a local case reference, the date, the partner, the outcome recorded by that partner and a pointer to the source. If a case appears twice, check whether it is the same event copied into two systems or two separate events. Keep the evidence for the distinction. The guide to CCR009 information requirements is a useful map when aligning records from several systems. Use the declines and multiple-lender worked example to decide how many events and how many people the evidence supports.\n\nH2 Match the bank to statements before calculating income\n\nP Export bank transactions involving finance counterparties for the period. Mark references you recognise, then match each payment to its statement. Separate vehicle purchase money, finance commission, adjustments and any other items that happen to arrive from the same organisation. Do not label an entire bank receipt as commission simply because the payer is a lender.\n\nP Read the revenue and commission descriptions in the official CCR009 workbook. A net settlement on the bank can combine several components. Keep both the original deal lines and later adjustments in the working file so that the person completing the particular field can apply the relevant definition. Check whether a payment received just after the period end refers to activity before it. Ask the bookkeeper to explain the timing and the accounting record instead of automatically moving the figure into either period. The CCR009 commission and clawback example shows how to separate an earlier reversal from a current receipt.\n\nP Where a broker pays you, identify the broker on the statement even if the customer ultimately signed with a lender. Keep the proposed lender, actual recipient of the introduction and payer as separate fields. Compare your notes with the CCR009 and CCR007 comparison before using the same number in another return. Similar labels can refer to different questions.\n\nH2 What if a lender will not send a commission statement?\n\nP Ask for the smallest available alternative first. Give the desk your dealer reference, the exact period, the type of report, payment dates and any existing statement references. Ask whether an archived portal export, remittance advice or deal-level transaction listing is available. If the relationship ended, contact the person responsible for closed dealer accounts. Retain both your request and the reply.\n\nP Prepare a reconciliation for each direct lender, with separate rows for payments from each broker. Put the agreement reference, contractual payer, statement or substitute evidence, gross commission, any dated adjustment and matched bank credit on the same row. Total confirmed and unresolved amounts separately for each payer. If a broker paid for business ultimately placed with a lender, cross-reference the lender on that row without counting the broker payment a second time. Send the outstanding line references to the actual payer and retain its response. Where the contractual recipient and eventual funder differ, map the broker and lender to the appropriate reporting fields.\n\nP If the lender only supplies totals, try the dealership’s own remittance emails, postings in the commission ledger and deal files. A bank credit tied to a remittance and a dated partner reference may corroborate a specific amount. A bank credit with no explanation remains a gap. Record what you can support, what you requested and which part of the figure remains uncertain. The guide to common CCR009 reporting mistakes covers the risk of relying on one incomplete source.\n\nP Agree an escalation date inside the business well before the CCR009 deadline. If you cannot substantiate a required answer, contact the FCA through its published support routes for guidance on the particular field and timing. The RegData help page explains where firms can find their schedule and reporting guidance. Do not assume an unreturned email changes the due date or makes a zero appropriate.\n\nH2 Worked example: one payout and three proposal records\n\nP This illustrative example shows the reconciliation, rather than a completed regulatory return. The DMS lists one car as sold and shows a finance provider. The partner export contains three distinct proposal references for three different customers. One led to that sale, another was declined and the third was withdrawn. The bank has one receipt from the broker. None of those counts alone answers every CCR009 question.\n\nP Suppose the broker provides a statement showing commission of £240 on the completed agreement and a £40 recovery relating to an older deal. The bank credit is £200. Cross-reference the two statement lines to the £200 receipt, record the older deal separately and ask the reviewer to confirm how the relevant return field treats each component. The bank has now been explained without treating £200 as a universal revenue answer. These figures are invented solely to illustrate the arithmetic.\n\nP The three proposal references are evidence of activity, subject to checking what each represents. A withdrawn enquiry that was never sent to a prospective lender would need different treatment from a proposal actually introduced and later withdrawn. Use the underlying communications to establish the event; a status label on its own may be insufficient.\n\nCAPTION A WORKING RECONCILIATION THE NEXT PREPARER CAN FOLLOW\n\nTH Source\n\nTH It supports\n\nTH It leaves open\n\nTH DMS sale record\n\nTD A specific retail sale and sale date.\n\nTD Whether other introductions failed to become sales.\n\nTH Partner activity export\n\nTD Proposal references, recorded outcomes and dates.\n\nTD Which status changes represent actual introductions.\n\nTH Remittance and bank\n\nTD How the statement components reconcile to the cash.\n\nTD The correct field and reporting period for each component.\n\nTH Exception log\n\nTD What is unresolved, its owner and the next evidence request.\n\nTD A final figure until the evidence is checked.\n\nH2 How do you know the reconstruction is good enough to review?\n\nP Give the reviewer a summary of the systems searched, periods covered, partners who responded and exceptions still open. Choose a sample in both directions. Start with an introduction in the proposed CCR009 file and find its source. Then start with a partner statement line and find its treatment in the workbook. One direction helps catch entries lacking evidence; the other helps find evidence omitted from the file.\n\nP For an accountant or specialist, include the decisions they need to challenge. Flag a duplicated customer reference, an adjustment relating to a former partner or a gap in the portal’s date range. If you need help dividing the tasks, compare CCR009 preparation in-house, with an accountant or with a specialist. A second reader needs access to the reasoning as well as the final number. If the figures were already filed before a gap was discovered, follow the notification and CCR009 correction process while investigating what the records support.\n\nP Keep the list of changes to make for next year. Agree who downloads the monthly activity report, who collects commission statements and where the reviewed copies go. Use the guide to preparing for CCR009 to put those handovers in the diary. If the immediate task is collecting evidence from several sources, 009 Compliance’s CCR009 assistance can help organise the paperwork to an agreed scope. Take the list of missing records to a reporting preparation call.\n\nP Explain the finished file in words before putting it away. The overview of the CCR009 return can orient a manager who has not seen the workbook. If they are also preparing the limited-permission key data return, give them the separate CCR007 guide and identify which reconciled figures they can take forward for checking. Reuse the evidence while retaining a distinct decision about each return field.\n\nH2 Frequently asked questions\n\nH3 Can I reconstruct all of CCR009 from the bank account?\n\nP No. The bank helps trace cash movements, but it cannot tell you how many finance introductions went nowhere or which activities took place. Request activity records as well as statements.\n\nH3 What if the DMS only shows completed deals?\n\nP Recover proposal-level information from broker or lender portals and the dealership’s own dated communications. Check what each export includes before using it to count introductions.\n\nH3 Can missing information be entered as zero?\n\nP Missing evidence does not establish a zero. Check the instructions for that exact field, pursue alternative evidence and ask the FCA about unresolved reporting questions.\n\nH3 Should I replace the original extracts with the cleaned-up version?\n\nP Keep the original extracts and a separate working version with references and an explanation of adjustments. A reviewer can then trace the reconstructed figure and repeat the check.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 160,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "No finance records kept this year: rebuilding the data for CCR009 from your DMS and bank statements"
+    ],
+    "opening": "Rebuild CCR009 from two separate trails: proposals sent to brokers or lenders, and money received or adjusted. Your dealer management system (DMS) and bank statements are starting points, but neither proves every introduction or what each payment represents. Obtain partner records, reconcile them to the dealership’s evidence and flag any figure you still cannot substantiate.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "How to Rebuild Missing CCR009 Records at a Dealership",
+    "description": "Recover proposal and commission evidence for CCR009, reconcile DMS and bank extracts, chase missing lender statements and document what remains unresolved.",
+    "canonical": [
+      "https://009compliance.com/articles/rebuild-missing-ccr009-records"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+        "anchor": "FCA’s CCR009 instructions",
+        "context": "scope",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-for-dealer-groups",
+        "anchor": "If two companies share a DMS",
+        "context": "scope",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "the CCR009 reporting checklist",
+        "context": "scope",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/who-needs-to-submit-ccr009",
+        "anchor": "the guide to which firms submit CCR009",
+        "context": "scope",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/finance-broker-panel-or-direct-lenders",
+        "anchor": "the broker panel and direct lender comparison",
+        "context": "scope",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+        "anchor": "the checklist of reporting and exit clauses",
+        "context": "scope",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+        "anchor": "FCA’s CCR009 data elements workbook",
+        "context": "activity",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/what-information-is-needed-for-ccr009",
+        "anchor": "guide to CCR009 information requirements",
+        "context": "activity",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+        "anchor": "declines and multiple-lender worked example",
+        "context": "activity",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+        "anchor": "official CCR009 workbook",
+        "context": "money",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+        "anchor": "CCR009 commission and clawback example",
+        "context": "money",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-vs-ccr007",
+        "anchor": "CCR009 and CCR007 comparison",
+        "context": "money",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+        "anchor": "map the broker and lender to the appropriate reporting fields",
+        "context": "missing",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/common-ccr009-reporting-mistakes",
+        "anchor": "common CCR009 reporting mistakes",
+        "context": "missing",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/when-is-ccr009-due",
+        "anchor": "CCR009 deadline",
+        "context": "missing",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/regdata",
+        "anchor": "RegData help page",
+        "context": "missing",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-accountant-specialist-or-in-house",
+        "anchor": "CCR009 preparation in-house, with an accountant or with a specialist",
+        "context": "review",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/correcting-a-submitted-ccr009",
+        "anchor": "notification and CCR009 correction process",
+        "context": "review",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-monthly-or-year-end-records",
+        "anchor": "who downloads the monthly activity report",
+        "context": "review",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/how-to-prepare-for-ccr009-return",
+        "anchor": "the guide to preparing for CCR009",
+        "context": "review",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+        "anchor": "009 Compliance’s CCR009 assistance",
+        "context": "review",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://009compliance.com/contact?topic=ccr009#book-meeting",
+        "anchor": "reporting preparation call",
+        "context": "review",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://009compliance.com/what-is-ccr009",
+        "anchor": "overview of the CCR009 return",
+        "context": "review",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/what-is-ccr007",
+        "anchor": "the separate CCR007 guide",
+        "context": "review",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/what-information-is-needed-for-ccr009",
+        "anchor": "Information needed for CCR009",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/common-ccr009-reporting-mistakes",
+        "anchor": "Common CCR009 reporting mistakes",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-accountant-specialist-or-in-house",
+        "anchor": "Who should prepare your dealership’s CCR009?",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Can I reconstruct all of CCR009 from the bank account?",
+        "No. The bank helps trace cash movements, but it cannot tell you how many finance introductions went nowhere or which activities took place. Request activity records as well as statements."
+      ],
+      [
+        "What if the DMS only shows completed deals?",
+        "Recover proposal-level information from broker or lender portals and the dealership’s own dated communications. Check what each export includes before using it to count introductions."
+      ],
+      [
+        "Can missing information be entered as zero?",
+        "Missing evidence does not establish a zero. Check the instructions for that exact field, pursue alternative evidence and ask the FCA about unresolved reporting questions."
+      ],
+      [
+        "Should I replace the original extracts with the cleaned-up version?",
+        "Keep the original extracts and a separate working version with references and an explanation of adjustments. A reviewer can then trace the reconstructed figure and repeat the check."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 5
+        },
+        "total": 5,
+        "per1000": 2.64
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 1
+        },
+        "total": 1,
+        "per1000": 0.53
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 21
+        },
+        "total": 21,
+        "per1000": 11.07
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 1
+        },
+        "total": 1,
+        "per1000": 0.53
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "No finance records kept this year: rebuilding the data for CCR009 from your DMS and bank statements": 1
+        },
+        "total": 1,
+        "per1000": 0.53
+      },
+      "DMS": {
+        "matches": {
+          "DMS": 7
+        },
+        "total": 7,
+        "per1000": 3.69
+      },
+      "introduction": {
+        "matches": {
+          "introduction": 5,
+          "introductions": 6
+        },
+        "total": 11,
+        "per1000": 5.8
+      },
+      "commission": {
+        "matches": {
+          "commission": 9,
+          "commissions": 0
+        },
+        "total": 9,
+        "per1000": 4.74
+      },
+      "return": {
+        "matches": {
+          "return": 7,
+          "returns": 0
+        },
+        "total": 7,
+        "per1000": 3.69
+      }
+    },
+    "metrics": {
+      "words": 1897,
+      "bodyLinks": 24,
+      "uniqueDestinations": 23,
+      "ownedPracticalHelp": 3,
+      "otherOwned": 17,
+      "external": 4,
+      "relatedGuidesArticles": 18,
+      "serviceOrContactPricing": 2,
+      "hosts": {
+        "www.fca.org.uk": 4,
+        "009compliance.com": 20
+      },
+      "faqs": 4,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "CCR009",
+      "primary": 21,
+      "brand": 1
+    },
+    "currentBreadcrumb": "No finance records kept this year: rebuilding the data for CCR009 from your DMS and bank statements",
+    "breadcrumbGroup": "/articles#reporting"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 7,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/ccr009-accountant-specialist-or-in-house",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-accountant-specialist-or-in-house",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-for-dealer-groups",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-for-dealer-groups",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-monthly-or-year-end-records",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-monthly-or-year-end-records",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/correcting-a-submitted-ccr009",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/correcting-a-submitted-ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/finance-broker-panel-or-direct-lenders",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/finance-broker-panel-or-direct-lenders",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-vs-ccr007",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-vs-ccr007",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/common-ccr009-reporting-mistakes",
+      "status": 200,
+      "finalURL": "https://009compliance.com/common-ccr009-reporting-mistakes",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/contact?topic=ccr009#book-meeting",
+      "status": 200,
+      "finalURL": "https://009compliance.com/contact?topic=ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/how-to-prepare-for-ccr009-return",
+      "status": 200,
+      "finalURL": "https://009compliance.com/how-to-prepare-for-ccr009-return",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/what-information-is-needed-for-ccr009",
+      "status": 200,
+      "finalURL": "https://009compliance.com/what-information-is-needed-for-ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/what-is-ccr007",
+      "status": 200,
+      "finalURL": "https://009compliance.com/what-is-ccr007",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/what-is-ccr009",
+      "status": 200,
+      "finalURL": "https://009compliance.com/what-is-ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/when-is-ccr009-due",
+      "status": 200,
+      "finalURL": "https://009compliance.com/when-is-ccr009-due",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/who-needs-to-submit-ccr009",
+      "status": 200,
+      "finalURL": "https://009compliance.com/who-needs-to-submit-ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/regdata",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/regdata",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

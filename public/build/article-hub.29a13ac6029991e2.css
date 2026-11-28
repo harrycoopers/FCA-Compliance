@@ -1,0 +1,1 @@
+.article-hub .hub-category-intro{display:block}.article-hub .hub-arrow{grid-column:2;grid-row:1/3}@media (min-width: 901px){.article-hub .hub-shortcuts{grid-template-columns:repeat(3, minmax(0, 1fr))}}@media (min-width: 336px) and (max-width: 900px){.article-hub .hub-shortcuts a:last-child:nth-child(odd){grid-column:1/-1}}

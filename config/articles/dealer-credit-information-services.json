@@ -1,0 +1,103 @@
+{
+  "group": "authorisation",
+  "title": "Do motor dealers need credit information services permission?",
+  "metaTitle": "Do dealers need credit information services permission?",
+  "description": "Distinguish an ordinary finance introduction from obtaining, interpreting or correcting credit file information on a customer’s behalf.",
+  "opening": "An ordinary finance introduction does not by itself mean a motor dealer needs permission to provide credit information services. The important question is whether the dealership takes specified steps on the customer’s behalf about information held by a credit information agency, or advises the customer on taking those steps.",
+  "sections": [
+    {
+      "id": "steps",
+      "title": "What does the legal definition cover?",
+      "paragraphs": [
+        "Read [article 89A of the Regulated Activities Order](https://www.legislation.gov.uk/uksi/2001/544/article/89A) alongside the [FCA perimeter guidance](https://handbook.fca.org.uk/handbook/perg2/perg2s7). The activity includes steps on behalf of an individual or relevant recipient of credit to find out whether a credit information agency holds relevant financial standing information, find out what it says, or secure its correction, removal or other modification. The article also covers specified requests about disclosure of that information and advice on taking the specified steps.",
+        "This is wider than charging money to “repair” a credit score. Consent to look at a report answers a data-use question; it does not give the dealership a regulatory permission. Conversely, a bank or dealer looking at information for its own legitimate underwriting purpose is not, simply for that reason, taking steps on the customer’s behalf. Other permissions and data obligations still depend on the actual transaction. Tell staff whose objective each step serves.",
+        "Do not confuse providing credit information services with acting as a credit reference agency or with [credit broking](/credit-broking-permission-motor-dealers). A broker can lawfully perform the introductions its permission covers without offering a credit file service. The customer’s question, the [staff member’s response](/articles/dealer-or-broker-finance-conversations#handover) and the work that follows determine whether a [new activity has been added](/articles/dealer-variation-of-permission#gap)."
+      ]
+    },
+    {
+      "id": "conversation",
+      "title": "What might change in a normal showroom conversation?",
+      "paragraphs": [
+        "A customer is declined and asks, “Which part of my credit report caused this?” If the lender has supplied no reason, do not invent one. The salesperson can identify the [lender that decided](/articles/dealer-lender-compliance-responsibilities#stages), accurately pass on information it has authorised the firm to convey and explain how the customer can contact it. That is different from offering to obtain the customer’s report, challenge an entry or ask an agency to hide information to improve their chance of acceptance.",
+        "If staff routinely guide customers, review the exact wording. General factual information about where an individual can find official help differs from personalised advice to take a specified step about a particular file. Article 89A expressly covers advice as well as action. A dealer promising to “sort your file out for you” should pause and have the proposed service assessed before obtaining reports or instructing an agency. The [conduct rules for credit information services](https://handbook.fca.org.uk/handbook/conc8/conc8s10) are relevant to firms carrying on the activity.",
+        "Another customer may already have their report and volunteer facts about an old address. Collecting information the actual lender requires, accurately and with appropriate authority, does not of itself mean you are acting for the customer to obtain or change agency records. Avoid downloading an entire report when the lender wants only address history. Check the [limited UK credit-history guide](/articles/dealer-finance-limited-uk-credit-history) for examples of questions to ask a partner about its own evidence requirements."
+      ],
+      "table": {
+        "caption": "Review actual staff actions, not just the name of the service",
+        "columns": [
+          "Scenario",
+          "Decision to record"
+        ],
+        "rows": [
+          [
+            "Dealer forwards an [ordinary finance proposal](/credit-broking-permission-motor-dealers#guide-section-4)",
+            "Check the existing broking permission and the named partner’s process."
+          ],
+          [
+            "Customer asks why an application was declined",
+            "Pass on accurate information and identify who made the decision."
+          ],
+          [
+            "Salesperson offers to obtain a report for a customer",
+            "Check the credit information services boundary before acting."
+          ],
+          [
+            "Salesperson offers to dispute entries with an agency",
+            "Review authority and permission before making any approach."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "boundary",
+      "title": "Use the boundary in training and in online forms",
+      "paragraphs": [
+        "Review declined cases, call scripts, chatbot responses, website forms and paid advertisements. Look for invitations to upload a report for “repair”, promises about removing defaults or staff routinely asking for customer passwords. Write down how staff should respond and where they can escalate an ambiguous enquiry. A lender’s ability to obtain a credit search under its own arrangements does not give dealer staff access for unrelated purposes.",
+        "Where the dealer is an appointed representative, ask whether the principal has accepted responsibility for the actual proposed work and whether the activity can fall within the appointment. A [narrow introducer appointment](/articles/introducer-or-full-appointed-representative) does not become broader because a customer asks for more help. An authorised dealer considering a new service should compare its permission with the [FCA variation process](https://www.fca.org.uk/firms/variation-permission) before advertising it. For an upload form, [test what information the remote application actually collects](/articles/remote-dealer-finance-applications#form) before relying on the salesperson’s script.",
+        "As a practical check, ask someone outside sales to read the website and identify what the firm appears to promise. The [dealer website guide](/website-compliance-motor-dealers) can help spot wording that implies a result staff cannot deliver. For a customer who wants finance after a decline, see the [specialist lender decision](/articles/dealer-specialist-finance-poor-credit) for the separate question of whether a different provider legitimately fits. Further proposals need a clear purpose and a customer who understands the next step."
+      ]
+    },
+    {
+      "id": "decision",
+      "title": "When should we ask for a specific assessment?",
+      "paragraphs": [
+        "Obtain a scope-specific assessment if you plan to package credit-file review into a vehicle sale, charge for an agency challenge, prepare correction requests or advise individual customers on changes to their credit records. Take the real wording, workflows, agency communications and any proposed payments to that review. Record the product owner and whether customers might reasonably believe the dealer acts for them.",
+        "If the only planned business is introducing customers to partners, focus the [dealer application evidence](/fca-application-documents-motor-dealers) on that activity and on staff boundaries. The [FCA motor dealer guidance](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) is a starting point for the permission and controls that do apply. [009’s administrative assistance](/fca-authorisation-motor-dealers) can put the agreed facts into a coherent application pack. If [past activity may already have crossed the boundary](/articles/previously-arranged-finance-without-permission#contain), preserve records and seek specialist help on the past conduct as well as the future model."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does every lender credit search require the dealer to hold this permission?",
+      "answer": "No. Establish who conducts the search and for whose purpose. An ordinary lender assessment is different from the dealer obtaining agency information for a customer."
+    },
+    {
+      "question": "What if we offer the service free of charge?",
+      "answer": "Assess the actual activity in the context of the business. A free offer attached to a car sale does not by itself take the work outside article 89A."
+    },
+    {
+      "question": "Can a dealer promise to remove an accurate default?",
+      "answer": "Do not promise removal or a finance result. Review whether the proposed work is within permission and direct the customer to an appropriate source of independent help."
+    },
+    {
+      "question": "Should we add the permission just in case?",
+      "answer": "Identify whether the firm will actually do the activity and can meet its requirements. If staff only make finance introductions, document that boundary and train them on it."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/credit-broking-permission-motor-dealers",
+      "label": "Identify credit broking activities"
+    },
+    {
+      "href": "/articles/dealer-specialist-finance-poor-credit",
+      "label": "Consider a specialist finance partner"
+    },
+    {
+      "href": "/website-compliance-motor-dealers",
+      "label": "Review the claims on your website"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

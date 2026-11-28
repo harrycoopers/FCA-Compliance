@@ -1,0 +1,486 @@
+{
+  "stableID": "A041",
+  "captured": "2026-11-25T19:54:59.532501+00:00",
+  "route": "/articles/online-only-dealer-fca-application",
+  "sourceSha256": "37f060137cb5afe782d07f160e18c4bc72a492de20fb59fe77315df15822544d",
+  "renderedSha256": "5dc39f8c14a704c7cf5638fd3f3441c6694ed8840fb921b7cf31edbb423ef538",
+  "visibleText": "H1 Online-only car dealers: what the FCA expects to see when there's no forecourt\n\nP An online-only dealership should show the FCA who owns the vehicles, who introduces customers to finance and how the digital journey works from advert to aftercare. The absence of a forecourt does not itself decide the permission. Prepare evidence of the actual business, its people, its UK operations and the controls a customer will encounter on screen.\n\nH2 Prove what the online dealership supplies\n\nP Start with the legal entity, website, stock records and typical vehicle transaction. Does the applicant buy stock and sell it in its own name? Does it advertise private sellers’ cars on consignment? Or does it source vehicles after a customer asks? An online dealer can use any of those models. Explain which applies and who owns the vehicle when the customer seeks finance.\n\nP The FCA’s motor dealer guidance distinguishes the supplier of its own vehicles, a non-owner and a vehicle sourcing service. Gather purchase and sales invoices, an anonymised sample order and the names of intended finance partners. A photograph of a car listed on your website may demonstrate marketing but tells the FCA little about ownership. Check the sale-or-return decision if another business still owns the car, and assess any part-exchange settlement work the dealership will handle remotely.\n\nP Explain where the people, business records and management are based. A UK-registered office can receive post without operating the dealership. The head office guide distinguishes the registered office from the place of central management for a UK-incorporated credit-only firm. Record the actual operating model, whether staff work from home, a shared office or a vehicle preparation site.\n\nH2 Show the customer journey, including what happens off your website\n\nP One applicant might advertise a vehicle, take the customer to a quoting tool, collect details and transfer the proposal to a broker. Another may simply provide an introductory link and let the partner handle the customer’s finance conversation. Both should label the firm, activity and point of transfer on a simple diagram. The FCA credit broker application page and dealer supporting evidence help identify what belongs in a regulatory business plan.\n\nP Build a dated set of desktop and phone screenshots using fictional customer details. Include how the customer finds the advert, the vehicle price, what finance information appears, whose status is displayed, what they are asked to provide and what happens after submission. Include the partner page if you can obtain a permitted example. Identify which firm owns a widget or form and how it is approved. The dealer website checks are a practical starting point.\n\nP Walk the same journey with keyboard input and a small screen. Can the customer read material information before consenting to proceed? Can they find an alternative way to ask a question or use support? Does leaving the form take a customer back to the vehicle they were viewing? The FCA’s work on digital design illustrates practical design checks. Treat its findings in context rather than assuming every suggested design feature is a mandatory field in a dealer application.\n\nH2 Test failures as well as successful applications\n\nP Use a fictional customer who asks for a quote in the evening and receives automated messages from the online dealer and finance partner. Can the customer tell which firm sent each message and who will see their details? If they amend their email address, can staff trace the duplicate, prevent repeated submissions and see where the live proposal sits? The agreement checklist helps allocate responsibility between dealer, broker and lender.\n\nP Test a web enquiry outside the firm’s scope. A buyer might ask for a personal loan, want finance for a car supplied by someone else or ask staff to repair a credit file. Decide where the online flow stops and which person can answer. The credit information services example helps distinguish an ordinary decline discussion from work on the customer’s behalf. Describe the fallback honestly if you have no partner for that customer.\n\nP Record how the next working day starts. Someone needs to check missed messages, errors, unassigned cases and complaints. The FCA’s guide for smaller credit brokers separates promotions, customer treatment, monitoring and complaints. The dealer Consumer Duty guide gives ideas for checking how an actual customer understood a process, including where support channels were difficult to find.\n\nCAPTION AN EVIDENCE PACK FOR ONE REMOTE PURCHASE\n\nTH Stage\n\nTH Evidence or test\n\nTH Vehicle advertised\n\nTD Stock rights, current advert, legal entity and promotion approval.\n\nTH Finance explained\n\nTD Mobile screenshots, status, information and escalation contact.\n\nTH Proposal handed off\n\nTD Named recipient, permissions or contract, timestamp and confirmation.\n\nTH Order changes or fails\n\nTD Customer message, cancellation or correction route and duplicate control.\n\nTH Customer asks for help later\n\nTD Working contact, record retrieval and named complaint owner.\n\nH2 Decide what must be ready before application and before launch\n\nP Distinguish material showing what the audited journey will look like from a live finance promotion. Label prototype screenshots and sample forms. If the site is already live for vehicle sales, record which finance functions remain disabled and who may activate them after approval and partner onboarding. An application reference alone cannot authorise regulated introductions. The FCA application readiness guide asks firms to demonstrate that they have prepared.\n\nP Use the documents checklist and evidence tracker to link each screenshot to its process owner and review date. Keep a version of the partner’s approved wording so an updated widget or imported advert can be checked against it. Plan for a provider taking its calculator offline or changing eligibility. Give staff an alternative that leaves the customer informed without taking an unauthorised action.\n\nP Have someone outside the project read the essential pages on a phone and tell you, in their own words, who supplies the car, who arranges finance and how to get help. Record what they misunderstood and change the wording while the site is still under your control. Check the first live transaction steps before enabling a lender account.\n\nP If the application needs administrative support, 009 can help assemble dealer documents and information. The applicant still needs to understand the business and demonstrate its controls. The FCA determines the application, and the commercial partner decides whether to activate the finance facilities.\n\nH2 Frequently asked questions\n\nH3 Does an online dealer have to rent a forecourt to apply?\n\nP The dealer’s online model alone is not the permission test. Explain the actual premises, stock arrangements, management, staff and controls relevant to the applicant.\n\nH3 Can mock screenshots be used before the site takes live applications?\n\nP Yes, as evidence of the proposed journey when clearly identified as prototypes. Show how the final version will be checked before going live.\n\nH3 Is a finance provider’s hosted calculator enough evidence by itself?\n\nP No. Explain the dealer’s own advert, handover, approval process, support and controls as well as what the provider hosts.\n\nH3 What if a customer completes the sale without contacting a person?\n\nP Show how they still receive understandable information and can obtain timely support, make corrections or complain. Test the whole remote journey and document the result.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 132,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Online-only car dealers: what the FCA expects to see when there's no forecourt"
+    ],
+    "opening": "An online-only dealership should show the FCA who owns the vehicles, who introduces customers to finance and how the digital journey works from advert to aftercare. The absence of a forecourt does not itself decide the permission. Prepare evidence of the actual business, its people, its UK operations and the controls a customer will encounter on screen.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "FCA applications for online-only car dealers",
+    "description": "Prepare a real mobile customer journey, stock evidence, lender handoffs and supervision for a dealer applying to broker finance without a forecourt.",
+    "canonical": [
+      "https://009compliance.com/articles/online-only-dealer-fca-application"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA’s motor dealer guidance",
+        "context": "business",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+        "anchor": "sale-or-return decision",
+        "context": "business",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+        "anchor": "part-exchange settlement work",
+        "context": "business",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/overseas-director-uk-dealer-fca-application",
+        "anchor": "head office guide",
+        "context": "business",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+        "anchor": "FCA credit broker application page",
+        "context": "walkthrough",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+        "anchor": "dealer supporting evidence",
+        "context": "walkthrough",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "dealer website checks",
+        "context": "walkthrough",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publications/good-and-poor-practice/digital-design-customers-online-journeys",
+        "anchor": "FCA’s work on digital design",
+        "context": "walkthrough",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+        "anchor": "agreement checklist",
+        "context": "handoff",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-credit-information-services",
+        "anchor": "credit information services example",
+        "context": "handoff",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers",
+        "anchor": "FCA’s guide for smaller credit brokers",
+        "context": "handoff",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/consumer-duty-motor-dealers",
+        "anchor": "dealer Consumer Duty guide",
+        "context": "handoff",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/apply",
+        "anchor": "FCA application readiness guide",
+        "context": "ready",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "documents checklist",
+        "context": "ready",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+        "anchor": "evidence tracker",
+        "context": "ready",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+        "anchor": "first live transaction steps",
+        "context": "ready",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/fca-authorisation-motor-dealers",
+        "anchor": "009 can help assemble dealer documents and information",
+        "context": "ready",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "Review the dealer’s website",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+        "anchor": "Check whether the dealer owns the stock",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/fca-application-documents-motor-dealers",
+        "anchor": "Assemble application documents",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Does an online dealer have to rent a forecourt to apply?",
+        "The dealer’s online model alone is not the permission test. Explain the actual premises, stock arrangements, management, staff and controls relevant to the applicant."
+      ],
+      [
+        "Can mock screenshots be used before the site takes live applications?",
+        "Yes, as evidence of the proposed journey when clearly identified as prototypes. Show how the final version will be checked before going live."
+      ],
+      [
+        "Is a finance provider’s hosted calculator enough evidence by itself?",
+        "No. Explain the dealer’s own advert, handover, approval process, support and controls as well as what the provider hosts."
+      ],
+      [
+        "What if a customer completes the sale without contacting a person?",
+        "Show how they still receive understandable information and can obtain timely support, make corrections or complain. Test the whole remote journey and document the result."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 9
+        },
+        "total": 9,
+        "per1000": 7.78
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Online-only car dealers: what the FCA expects to see when there's no forecourt": 1
+        },
+        "total": 1,
+        "per1000": 0.86
+      },
+      "online dealer": {
+        "matches": {
+          "online dealer": 3,
+          "online dealers": 0
+        },
+        "total": 3,
+        "per1000": 2.59
+      },
+      "customer journey": {
+        "matches": {
+          "customer journey": 1
+        },
+        "total": 1,
+        "per1000": 0.86
+      },
+      "website": {
+        "matches": {
+          "website": 4
+        },
+        "total": 4,
+        "per1000": 3.46
+      },
+      "credit broking": {
+        "matches": {
+          "credit broking": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      }
+    },
+    "metrics": {
+      "words": 1157,
+      "bodyLinks": 17,
+      "uniqueDestinations": 17,
+      "ownedPracticalHelp": 2,
+      "otherOwned": 9,
+      "external": 6,
+      "relatedGuidesArticles": 9,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 6,
+        "009compliance.com": 11
+      },
+      "faqs": 4,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "online dealer",
+      "primary": 3,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Online-only car dealers: what the FCA expects to see when there's no forecourt",
+    "breadcrumbGroup": "/articles#authorisation"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-credit-information-services",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-credit-information-services",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/overseas-director-uk-dealer-fca-application",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/overseas-director-uk-dealer-fca-application",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/sale-or-return-dealer-credit-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/consumer-duty-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/consumer-duty-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "status": 200,
+      "finalURL": "https://009compliance.com/downloads/fca-application-document-tracker.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-application-documents-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/fca-authorisation-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/website-compliance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/website-compliance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/apply",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/apply",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/supporting-material-credit-mortgage-consumer-finance",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publications/good-and-poor-practice/digital-design-customers-online-journeys",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publications/good-and-poor-practice/digital-design-customers-online-journeys",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

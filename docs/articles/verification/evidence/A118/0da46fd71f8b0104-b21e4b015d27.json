@@ -1,0 +1,448 @@
+{
+  "stableID": "A118",
+  "captured": "2026-11-25T19:54:59.578063+00:00",
+  "route": "/articles/final-returns-when-cancelling-permission",
+  "sourceSha256": "0da46fd71f8b01043ee3cd1cbc32101e51c73f97e87a7560d48fbf39386d04f0",
+  "renderedSha256": "b21e4b015d278f21398ba6f9943a39fbb4f93e7be2cf742144471ea4714d5636",
+  "visibleText": "H1 Cancelling FCA permission: are final returns still due?\n\nP File returns already due and keep checking the firm’s live regulatory schedule while the cancellation application is being assessed. The FCA asks firms to have filed due returns before cancellation. Whether a further return or a specific final period is required depends on the firm, data item, reporting dates and FCA directions; the application itself does not switch reporting off.\n\nH2 Put the key dates in the right order\n\nP Record the last regulated activity, the last finance agreement entered, the date the dealer applied to cancel, each reporting reference period and due date, and the effective date confirmed in writing. They may be different. A final commission payment received months after an introduction can be relevant to income evidence without making the payment date the last regulated introduction.\n\nP Read the FCA’s cancellation instructions. They ask the firm, among other things, to stop regulated activity or have a plan to stop within six months of applying, pay outstanding regulatory fees and file due returns. The FCA considers customer and liability arrangements and confirms a grant in writing. SUP 6.4 gives more detail on the cancellation assessment. Keep the application receipt separately from the FCA’s grant or any further directions.\n\nP If only some permissions are being removed, the dealer remains authorised for others and its reporting requirements may change. The retain, vary or cancel decision and variation guide help identify the actual change. A firm that merely stops selling vehicles on finance cannot assume all returns disappear.\n\nH2 Which items should the dealer put on the closure list?\n\nP Open the firm’s RegData schedule and list each outstanding, open and forthcoming item with its own period and due date. Flag items already submitted but awaiting action, and save acknowledgements. Include CCR009 and CCR007 where they are scheduled, plus complaints or other items that actually apply. The CCR009 and CCR007 guide explains what separates the activity return from the limited-permission income return.\n\nP For CCR009, the FCA reporting guidance describes calendar-year reporting and the applicable windows. Do not shorten the reporting period to the last day of trading or annualise a number solely because a cancellation application was lodged mid-year. Check the actual assignment, item notes and any specific FCA instruction. For CCR007, identify the applicable period and the fee income field separately. The CCR007 guide explains how to reconcile the tariff data.\n\nP Also identify annual Firm Details Attestation in Connect, any outstanding fee invoice, requests for information and unresolved customer complaints. They are separate obligations on different systems. Clearing a RegData task does not clear the invoicing account or a query from the case team.\n\nCAPTION CLOSURE SCHEDULE TO RETAIN WITH THE CANCELLATION FILE\n\nTH Item\n\nTH Record now\n\nTH Evidence of resolution\n\nTH CCR009 or CCR007\n\nTD Firm, item, period, due date, scheduled status.\n\nTD Submitted return and acknowledgement, or written FCA instruction.\n\nTH Other tasks and fees\n\nTD System, date, amount if invoiced, responsible person.\n\nTD Official receipt or confirmation.\n\nTH Customer liabilities\n\nTD Open complaints, agreements, contacts and records.\n\nTD Agreed route for access and redress.\n\nTH Cancellation\n\nTD Applied date, correspondence, effective date.\n\nTD Written FCA decision and checked Register entry.\n\nH2 What if a return opens while the FCA is assessing us?\n\nP Consider an example where the dealer stops new introductions in November, applies to cancel in December and a calendar-year return later appears for its FRN. The January or February reporting work describes earlier regulated activity. The decision to stop does not erase that history. If the firm is still authorised and the item is assigned, gather the records and deal with it by the applicable deadline. If cancellation has taken effect or the assignment looks inconsistent, ask the FCA for a specific instruction rather than assuming either a nil return or no return.\n\nP Send the FCA the FRN, cancellation status and effective date, item name, reporting period, due date and what RegData displays. Explain any inability to access a closed account. Keep the response with the final file. If a task falls due before an answer, contact the FCA promptly to establish the required action; an enquiry or technical ticket does not itself extend the due date.\n\nP Use the reporting checklist to locate provider statements, proposal logs, bank entries and complaint information. For historical commissions received by a broker, match the named recipient, agreement and period using the broker-chain example. If records are missing, use the reconstruction guide, label uncertainties and seek clarification. Do not create a zero simply because the former finance manager has left.\n\nH2 Keep the evidence and the people needed to finish the work\n\nP Agree who retains lawful access to business records after the website, lender portals or trading premises close. Obtain necessary statements before terminating portal access. Preserve what customers were told and how complaints can reach the correct legal entity. The FCA can ask how customers will be protected after cancellation. Include disputed, contingent or future liabilities in the appropriate wind-down assessment rather than relying on a final bank balance.\n\nP If an administrator or accountant will assist, specify which documents they compile and which authorised person checks the figures, submits and retains the return. The CCR009 internal or external preparation comparison shows how to divide the work. 009’s administrative assistance with CCR009 can help organise supporting information. Ask separately for the FCA’s confirmation where the reporting period or assignment after cancellation is unclear.\n\nP Once the grant arrives, compare the effective date and status with the Register entry, confirm outstanding matters with the FCA and retain copies of every submission, instruction and receipt. Do not describe the duty as finished merely because a provider agreement ended or a draft return vanished from the dashboard.\n\nH2 Frequently asked questions\n\nH3 Does clicking Submit on a cancellation form cancel a scheduled return?\n\nP No. Check the actual RegData assignment and the FCA’s written decision or instructions. Deal with returns already due.\n\nH3 Should the dealer submit a nil return simply because it has stopped trading?\n\nP No. Use the relevant period, field definitions and actual records. The reporting period can include activity before trading stopped.\n\nH3 Must every dealer submit the same final CCR009 after cancellation?\n\nP The answer depends on the firm’s scope, reporting schedule, effective date and any direction. Obtain written clarification for an unexpected or ambiguous final item.\n\nH3 Can we close the lender portal before finishing the figures?\n\nP First obtain the records required for reporting, customer enquiries and any lawful retention or wind-down duties. Agree a route to later information before ending access.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 132,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Cancelling FCA permission: are final returns still due?"
+    ],
+    "opening": "File returns already due and keep checking the firm’s live regulatory schedule while the cancellation application is being assessed. The FCA asks firms to have filed due returns before cancellation. Whether a further return or a specific final period is required depends on the firm, data item, reporting dates and FCA directions; the application itself does not switch reporting off.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Are final FCA returns due when a dealer cancels permission?",
+    "description": "Match returns, fee invoices and customer obligations to the firm’s actual cancellation date and RegData schedule. Record any FCA directions.",
+    "canonical": [
+      "https://009compliance.com/articles/final-returns-when-cancelling-permission"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/cancel",
+        "anchor": "FCA’s cancellation instructions",
+        "context": "dates",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup6/sup6s4",
+        "anchor": "SUP 6.4",
+        "context": "dates",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/cancel-or-retain-unused-fca-permission",
+        "anchor": "retain, vary or cancel decision",
+        "context": "dates",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-variation-of-permission",
+        "anchor": "variation guide",
+        "context": "dates",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/regdata",
+        "anchor": "RegData schedule",
+        "context": "inventory",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-vs-ccr007",
+        "anchor": "CCR009 and CCR007 guide",
+        "context": "inventory",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+        "anchor": "FCA reporting guidance",
+        "context": "inventory",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/what-is-ccr007",
+        "anchor": "CCR007 guide",
+        "context": "inventory",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-firm-details-attestation",
+        "anchor": "Firm Details Attestation",
+        "context": "inventory",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "reporting checklist",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+        "anchor": "broker-chain example",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+        "anchor": "reconstruction guide",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-accountant-specialist-or-in-house",
+        "anchor": "CCR009 internal or external preparation comparison",
+        "context": "access",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+        "anchor": "009’s administrative assistance with CCR009",
+        "context": "access",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-fca-register-entry-check",
+        "anchor": "Register entry",
+        "context": "access",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/articles/cancel-or-retain-unused-fca-permission",
+        "anchor": "Decide whether to vary or cancel permission",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/ccr009-vs-ccr007",
+        "anchor": "Identify CCR009 and CCR007 obligations",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "Collect the evidence for outstanding returns",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Does clicking Submit on a cancellation form cancel a scheduled return?",
+        "No. Check the actual RegData assignment and the FCA’s written decision or instructions. Deal with returns already due."
+      ],
+      [
+        "Should the dealer submit a nil return simply because it has stopped trading?",
+        "No. Use the relevant period, field definitions and actual records. The reporting period can include activity before trading stopped."
+      ],
+      [
+        "Must every dealer submit the same final CCR009 after cancellation?",
+        "The answer depends on the firm’s scope, reporting schedule, effective date and any direction. Obtain written clarification for an unexpected or ambiguous final item."
+      ],
+      [
+        "Can we close the lender portal before finishing the figures?",
+        "First obtain the records required for reporting, customer enquiries and any lawful retention or wind-down duties. Agree a route to later information before ending access."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 18
+        },
+        "total": 18,
+        "per1000": 16.92
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 1
+        },
+        "total": 1,
+        "per1000": 0.94
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 7
+        },
+        "total": 7,
+        "per1000": 6.58
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Cancelling FCA permission: are final returns still due": 1
+        },
+        "total": 1,
+        "per1000": 0.94
+      },
+      "final returns": {
+        "matches": {
+          "final returns": 1,
+          "final return": 0
+        },
+        "total": 1,
+        "per1000": 0.94
+      },
+      "cancellation": {
+        "matches": {
+          "cancellation": 13
+        },
+        "total": 13,
+        "per1000": 12.22
+      },
+      "RegData": {
+        "matches": {
+          "RegData": 4
+        },
+        "total": 4,
+        "per1000": 3.76
+      }
+    },
+    "metrics": {
+      "words": 1064,
+      "bodyLinks": 15,
+      "uniqueDestinations": 15,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 10,
+      "external": 4,
+      "relatedGuidesArticles": 10,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 3,
+        "handbook.fca.org.uk": 1,
+        "009compliance.com": 11
+      },
+      "faqs": 4,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "final returns",
+      "primary": 1,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Cancelling FCA permission: are final returns still due?",
+    "breadcrumbGroup": "/articles#reporting"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/cancel-or-retain-unused-fca-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/cancel-or-retain-unused-fca-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-accountant-specialist-or-in-house",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-accountant-specialist-or-in-house",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-fca-register-entry-check",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-fca-register-entry-check",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-firm-details-attestation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-firm-details-attestation",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-variation-of-permission",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-variation-of-permission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-vs-ccr007",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-vs-ccr007",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/what-is-ccr007",
+      "status": 200,
+      "finalURL": "https://009compliance.com/what-is-ccr007",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup6/sup6s4",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup6/sup6s4",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/cancel",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/cancel",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/regdata",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/regdata",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

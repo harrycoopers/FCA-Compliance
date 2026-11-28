@@ -1,0 +1,458 @@
+{
+  "stableID": "A109",
+  "captured": "2026-11-25T21:02:19.522002+00:00",
+  "route": "/articles/correcting-a-submitted-ccr009",
+  "sourceSha256": "96a7da910f4a2cb36c3c1a1ecc1f4dff772cb5d26f557751bf5749ed5a8842c2",
+  "renderedSha256": "e669935d8a7436c826f22818ac939e71932d3d2eb48fd109b3d3969260ba4348",
+  "visibleText": "H1 Found a mistake after submitting CCR009: how to correct it\n\nP If you discover, or have information reasonably suggesting, that a filed CCR009 was inaccurate, incomplete, false or misleading, notify the FCA immediately and arrange to correct the relevant data item in RegData. Preserve the original, explain the affected fields and why the error arose, and send the corrected information as soon as possible if it is not immediately available.\n\nH2 When does the FCA need to know?\n\nP SUP 15.6.4R and 15.6.5R cover information which the firm knows, or reasonably suspects on the information available, was or may have been false, misleading, incomplete or inaccurate, or has or may have changed in a material particular. The notification should identify the information concerned, explain why it was or may have been given and include the correct information. Where the corrected detail is not immediately available, supply it as soon as possible afterwards.\n\nP Keep a distinction between a new event belonging to a later reporting period and an error in what was reported. A clawback issued after the reporting period, for example, does not by its existence prove the earlier field wrong. Check the field definition, date and original record. If evidence reasonably suggests the earlier information was inaccurate, act on the notification rule while the full calculation is being checked. Commission and clawback reporting gives a practical way to separate these possibilities.\n\nP Use the FCA’s appropriate supervisory or official firm-contact route and the applicable notification requirements. Identify the firm, FRN, return, period, affected fields, known facts and what is still being verified. Where another team is already handling a query, quote its reference too. Keep the communication and its timestamp. Opening a data item for editing is a separate system action; it does not by itself show the regulator received all the information required by the notification rule. If a supervisory question first exposed the mistake, track the FCA query and its stated response deadline alongside the resubmission request.\n\nH2 How do you reopen CCR009 in RegData?\n\nP Follow the FCA’s RegData guide to requesting a resubmission. Sign in under the correct firm and open Submission History. Find the actual CCR009 by code and reporting period, selecting the specific submitted data item. Check its version and save a copy of the original answers and evidence of the original submission.\n\nP Select Request Resubmission, choose the reason and supply further details as instructed. The guide requires an explanation where “Other” is chosen. Confirm the request, then find the data item in the Reporting Schedule. The request puts the item back into the workflow. It does not by itself enter the replacement figures or submit a revised return. Follow the live instructions if the item is unavailable or behaves differently, and contact the FCA with the FRN, code and period.\n\nP Check the user’s permissions. The FCA’s CCR009 instructions distinguish viewing, editing and submitting. A colleague may be able to find the old return but be unable to enter or submit the correction. Use the RegData access and Principal User guide if the expected task or button is missing. Keep the system issue, the regulatory notification and the intended correction distinct in the working log.\n\nCAPTION KEEP FOUR SEPARATE PIECES OF EVIDENCE\n\nTH Record\n\nTH What it establishes\n\nTH Original filed return and receipt\n\nTD The answer and version originally submitted\n\nTH Notification and case reference\n\nTD What the firm told the FCA, and when\n\nTH Correction working paper and approval\n\nTD Why individual fields changed and why related answers were checked\n\nTH Revised submission evidence\n\nTD The revised version was actually delivered for the correct period and FRN\n\nH2 How far should the correction reach?\n\nP Record the original field, proposed value, difference, exact definition and source. Recalculate from the original evidence, not from a desired difference to the lender’s total. The official data-element workbook and CCR009 evidence checklist provide the field-level starting point. Where a worksheet formula or period filter changed, check every field, site or period that uses it.\n\nP For example, suppose two exported rows for one proposal are actually status updates to the same lender introduction. The exported row count was included in an introductions field. Preserve the original rows, check the field’s unit, identify the repeated event and explain exactly which count changes. If another question counts individuals or completed agreements, recalculate it on its own basis rather than subtracting one by default. Counting introductions by field gives the distinction.\n\nP For an income error, trace the amounts from statement to ledger, then to the particular CCR009 field. If the wrong legal entity or accounting year was selected, review other affected sections and any separate regulatory return using the same inputs. The accounts bridge and revenue split guide can reveal knock-on effects. A CCR009 resubmission does not automatically amend CCR007 or any tariff data already provided through another route.\n\nP Have the appropriate dealer owner approve the correction. Where one person does all the work, repeat the check from original records and write down how the result was reproduced. Store a clearly identified original and revised copy. Avoid quietly changing a shared spreadsheet in a way that makes it impossible to explain the original submission.\n\nH2 What does a completed correction look like?\n\nP Enter the revised information in the correct item, review the whole form for dependent questions, address validation messages and submit using the appropriate authorised access. Return to submission history to verify the revised status and save the evidence. If the system rejects a change or the expected revised version is missing, log the issue and follow it up through the FCA. A draft saved without an error message is still a draft.\n\nP Follow up the notification with the corrected information where it was unavailable initially. State precisely what changed, which other periods or data items were reviewed, what remains open and the next action. Where there is an existing FCA query or formal notice, send the response to the named team and observe its separate dates. The formal notice guide explains why a resubmission and a reply to a direction can both be necessary.\n\nP Finally, repair the cause. If the duplicated row arose from merging status history into an introductions report, keep the source export and correct the transformation with a documented test case. If the source was a former provider’s unexplained total, obtain the handover evidence. 009’s CCR009 administrative assistance can support rebuilding a working paper; the dealership remains responsible for the facts, notification and filing.\n\nH2 Frequently asked questions\n\nH3 Should we wait until the final revised figure is known before notifying?\n\nP No. Once the rule is triggered, notify the FCA immediately. Supply the corrected information as soon as possible afterwards if it is not immediately available.\n\nH3 Does pressing Request Resubmission file the correction?\n\nP No. It starts the revision workflow. Complete the item in the Reporting Schedule, submit it and verify the revised version in the submission history.\n\nH3 Can a change in a later month make the original CCR009 wrong?\n\nP A later event does not make an answer wrong if the answer accurately reflected the field and period when filed. Separately, a subsequent change in a material particular may trigger an immediate notification even though the historical answer was correct.\n\nH3 Should we keep the incorrect copy once we correct it?\n\nP Yes. Preserve the original submission, evidence, explanation, revised calculation, approval and revised receipt so the dealership can explain the full correction.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 160,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Found a mistake after submitting CCR009: how to correct it"
+    ],
+    "opening": "If you discover, or have information reasonably suggesting, that a filed CCR009 was inaccurate, incomplete, false or misleading, notify the FCA immediately and arrange to correct the relevant data item in RegData. Preserve the original, explain the affected fields and why the error arose, and send the corrected information as soon as possible if it is not immediately available.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "How to correct a submitted CCR009 return",
+    "description": "Notify the FCA of an inaccurate return, request the correct RegData item for resubmission, and keep evidence of what changed and why.",
+    "canonical": [
+      "https://009compliance.com/articles/correcting-a-submitted-ccr009"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup15",
+        "anchor": "SUP 15.6.4R and 15.6.5R",
+        "context": "notify",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+        "anchor": "Commission and clawback reporting",
+        "context": "notify",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/contact",
+        "anchor": "official firm-contact route",
+        "context": "notify",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/responding-to-ccr009-queries",
+        "anchor": "track the FCA query and its stated response deadline",
+        "context": "notify",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/systems-information/regdata-user-guide-requesting-resubmission.pdf",
+        "anchor": "RegData guide to requesting a resubmission",
+        "context": "request",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+        "anchor": "FCA’s CCR009 instructions",
+        "context": "request",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/regdata-access-after-principal-user-leaves",
+        "anchor": "RegData access and Principal User guide",
+        "context": "request",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+        "anchor": "official data-element workbook",
+        "context": "calculate",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "CCR009 evidence checklist",
+        "context": "calculate",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+        "anchor": "Counting introductions by field",
+        "context": "calculate",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/reconciling-ccr009-with-statutory-accounts",
+        "anchor": "The accounts bridge",
+        "context": "calculate",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-splitting-dealership-revenue",
+        "anchor": "revenue split guide",
+        "context": "calculate",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/fca-unsubmitted-return-notice",
+        "anchor": "formal notice guide",
+        "context": "finish",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-reporting-provider-handover",
+        "anchor": "handover evidence",
+        "context": "finish",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+        "anchor": "009’s CCR009 administrative assistance",
+        "context": "finish",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/articles/regdata-access-after-principal-user-leaves",
+        "anchor": "Recover RegData access and permissions",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+        "anchor": "Check introduction-count definitions",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/reconciling-ccr009-with-statutory-accounts",
+        "anchor": "Reconcile CCR009 to the accounts",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Should we wait until the final revised figure is known before notifying?",
+        "No. Once the rule is triggered, notify the FCA immediately. Supply the corrected information as soon as possible afterwards if it is not immediately available."
+      ],
+      [
+        "Does pressing Request Resubmission file the correction?",
+        "No. It starts the revision workflow. Complete the item in the Reporting Schedule, submit it and verify the revised version in the submission history."
+      ],
+      [
+        "Can a change in a later month make the original CCR009 wrong?",
+        "A later event does not make an answer wrong if the answer accurately reflected the field and period when filed. Separately, a subsequent change in a material particular may trigger an immediate notification even though the historical answer was correct."
+      ],
+      [
+        "Should we keep the incorrect copy once we correct it?",
+        "Yes. Preserve the original submission, evidence, explanation, revised calculation, approval and revised receipt so the dealership can explain the full correction."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 11
+        },
+        "total": 11,
+        "per1000": 9.03
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 10
+        },
+        "total": 10,
+        "per1000": 8.21
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Found a mistake after submitting CCR009: how to correct it": 1
+        },
+        "total": 1,
+        "per1000": 0.82
+      },
+      "return": {
+        "matches": {
+          "return": 6,
+          "returns": 0
+        },
+        "total": 6,
+        "per1000": 4.93
+      },
+      "resubmission": {
+        "matches": {
+          "resubmission": 6,
+          "resubmissions": 0
+        },
+        "total": 6,
+        "per1000": 4.93
+      },
+      "correction": {
+        "matches": {
+          "correction": 8,
+          "corrections": 0
+        },
+        "total": 8,
+        "per1000": 6.57
+      },
+      "field": {
+        "matches": {
+          "field": 10,
+          "fields": 3
+        },
+        "total": 13,
+        "per1000": 10.67
+      }
+    },
+    "metrics": {
+      "words": 1218,
+      "bodyLinks": 15,
+      "uniqueDestinations": 15,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 9,
+      "external": 5,
+      "relatedGuidesArticles": 9,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "handbook.fca.org.uk": 1,
+        "009compliance.com": 10,
+        "www.fca.org.uk": 4
+      },
+      "faqs": 4,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "CCR009",
+      "primary": 10,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Found a mistake after submitting CCR009: how to correct it",
+    "breadcrumbGroup": "/articles#reporting"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-splitting-dealership-revenue",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-splitting-dealership-revenue",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-reporting-provider-handover",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-reporting-provider-handover",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/fca-unsubmitted-return-notice",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/fca-unsubmitted-return-notice",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/reconciling-ccr009-with-statutory-accounts",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/reconciling-ccr009-with-statutory-accounts",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/regdata-access-after-principal-user-leaves",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/regdata-access-after-principal-user-leaves",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/responding-to-ccr009-queries",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/responding-to-ccr009-queries",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup15",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup15",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/contact",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/contact",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/systems-information/regdata-user-guide-requesting-resubmission.pdf",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/systems-information/regdata-user-guide-requesting-resubmission.pdf",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

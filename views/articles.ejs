@@ -1,0 +1,22 @@
+<link rel="stylesheet" href="<%= assetPath('/css/guides-hub.css') %>">
+<link rel="stylesheet" href="<%= assetPath('/css/article-hub.css') %>">
+<div class="guides-hub article-hub">
+  <header class="hub-intro"><div class="wrap">
+    <h1 class="display-xl">Articles for <span class="serif">motor dealers</span></h1>
+    <p class="lede">Compare the options before you apply for authorisation, sign a finance agreement or prepare a return.</p>
+    <nav class="hub-shortcuts" aria-label="Article categories">
+      <% for (const { id, label } of articles.categories) { %><a href="#<%= id %>"><span class="hub-shortcut-name"><%= label %></span><span class="hub-down" aria-hidden="true">↓</span></a><% } %>
+    </nav>
+  </div></header>
+  <% for (const { id, label, sections } of articles.categories) { %>
+    <section class="hub-category" id="<%= id %>" aria-labelledby="heading-<%= id %>"><div class="wrap hub-columns">
+      <div class="hub-category-intro"><h2 id="heading-<%= id %>"><%= label %></h2></div>
+      <div class="article-topics"><% for (const topic of sections) { %>
+      <div class="article-topic"><h3><%= topic.label %></h3>
+      <ul class="hub-rows"><% for (const article of topic.articles) { %>
+        <li><a class="hub-row" href="<%= article.url %>"><span class="hub-row-title"><%= article.title %></span><span class="hub-summary"><%= article.description %></span><span class="hub-arrow" aria-hidden="true">→</span></a></li>
+      <% } %></ul></div>
+      <% } %></div>
+    </div></section>
+  <% } %>
+</div>

@@ -1,0 +1,456 @@
+{
+  "stableID": "A068",
+  "captured": "2026-11-25T21:00:07.684151+00:00",
+  "route": "/articles/first-dealer-finance-transaction-after-authorisation",
+  "sourceSha256": "25126f452aaed81ac9856c5caea9c1ae2a572f12f4c401b568bfa6baa1cee796",
+  "renderedSha256": "a3efbd06f4f7608f6ae02291f9c573067446111f3065ddb0a03a3c4fdee163d7",
+  "visibleText": "H1 Just FCA authorised: how long until we can actually offer finance?\n\nP You can start the relevant finance activity when the dealer’s permission is effective, its scope covers the work and the chosen lender or broker has activated the dealer’s agreed route. There is no universal interval after FCA authorisation. One lender describes setup usually taking a few days after receiving its form and business details, but each partner makes its own decision.\n\nH2 Which date are you trying to predict?\n\nP The Financial Conduct Authority (FCA) decision sets the scope and effective date of the dealer’s own permission. It does not set the date of a lender’s dealer approval, provide a login or approve a customer's proposal. Put three lines on your launch plan: when the firm may carry on the activity, when a finance partner will take proposals from it, and when a particular signed agreement will pay out.\n\nP Read the approval letter and check the Financial Services Register. Match the legal name, trading name where relevant, firm reference number and actual activities with the FCA's motor dealer permissions guidance. Confirm whether the business sells its own stock, sources vehicles, settles part-exchange finance or supplies a different product. A simple permitted hire-purchase introduction does not settle the scope of every activity the showroom may want to offer.\n\nP The partner stage is separate. First Response Finance’s car dealer FAQ describes setup as usually within a few days once the partner form and business details have been supplied. It also describes checking FCA permissions, stock type and business details. That timing comes from one provider. Its willingness to speak to applicants who are still applying does not give them authority to transact, and its estimate does not bind another lender or broker.\n\nH2 What can we do before the first proposal?\n\nP Get the partner’s current dealer onboarding checklist. Compare the documents lenders and brokers actually ask for before sending a pack intended for a different partner. Supply the legal identity, contacts, regulated status, stock profile and the evidence its terms actually require. An applicant that is new to finance but has traded vehicles for years starts from a different position from a newly incorporated company with no trading history. AutoMoney Trust's published partner conditions include at least two years of active trading. Marsh Finance's partner FAQ describes a dealership first stage that includes more than twelve months of trading. These are provider examples, not minimum periods imposed by the FCA.\n\nP Ask who will review the evidence, whether a separate agreement or training is needed, and how the bank account for payouts is verified. Read the dealer agreement checklist before the trading start, including any first-refusal term, commission, withdrawal and complaints arrangements. The person checking the documents should also know who owns the next step when the supplier responds. A pack waiting in an unmonitored inbox can delay the dealer just as effectively as a missing reference.\n\nP Choose who the finance partner is supposed to help. A broker capable of reaching several lenders can reduce the number of individual onboarding tasks, but its route, products and timetable are its own. Consult the broker panel versus direct agreement comparison before approaching a new provider only because a previous timeline has slipped. A second dealer application brings more checking and administrative work, not guaranteed earlier access.\n\nH2 Test the customer journey before promising availability\n\nP Run a rehearsal without submitting a live customer application. Use a fictitious scenario or the provider’s own test facility where available. Where is the disclosure that the dealer is a credit broker? Who explains the route and any relevant commission? Can the salesperson tell a customer what happens after their details are handed over? Who picks up a complaint on a Saturday? The FCA’s commission communications guidance and dealer Consumer Duty guide help set the questions for the rehearsal.\n\nP Check the website and marketplace listings separately. A working showroom login does not prove that a monthly finance illustration is correctly configured online. The website compliance guide can help you check the legal identity, the broker role, displayed information and whether the application button goes to the agreed provider. Keep draft material out of the sales process until the relevant checks are complete. If a public advert went live before the permission did, check which promotions can run while an application is pending.\n\nP Make a one-page launch log showing each dependency, owner and confirmation. Use specific words: partner agreement signed; dealer account active; staff access tested; permitted products confirmed; payout bank verified; customer handover tested. “Approved” on its own could refer to the dealer, partner account, customer or payment.\n\nH2 An example launch with an avoidable gap\n\nP A fictional dealer receives its limited-permission decision on Monday. The lender has reviewed the business but is awaiting a dealer agreement signature. The website shows an illustration created during setup, and a customer asks whether collection on Wednesday is guaranteed. The correct answer depends on several steps still outstanding. The dealer needs the agreement active and its customer process ready before it offers the product. Even after the lender accepts a proposal, outstanding conditions may prevent signature or payout.\n\nP Ask the partner for its actual status and named contact. Record what is outstanding separately from customer documents. If the lender has invited a dealer application but has not accepted the company, tell sales staff not to quote it as a live option. If it has approved the dealer but asks for proof on a particular deal, deal with the customer case rather than repeating firm onboarding. If documents are signed and the remaining question is money reaching the account, track the payout run and remittance instead.\n\nP The dealer launch guide and after-authorisation checklist cover the handover to ongoing management. 009’s motor finance service explains the actual introduction support available; finance providers make their own commercial decisions. A realistic first-transaction date is the one supported by your own effective permission, written partner status and a complete customer case.\n\nH2 Frequently asked questions\n\nH3 Can a lender start dealer onboarding while an FCA application is pending?\n\nP Some providers will discuss the business during application, but the dealer must have a lawful basis for the regulated work and an operational partner route before carrying it on.\n\nH3 Does FCA approval mean every dealer can be onboarded in a few days?\n\nP No. The published few-day example belongs to one provider after specified information is supplied. Other partners have different eligibility, documents and timelines.\n\nH3 Is the first customer payout the same event as dealer approval?\n\nP No. The customer proposal, agreement, conditions and payment run follow the partner’s own acceptance of the dealer.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 160,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Just FCA authorised: how long until we can actually offer finance?"
+    ],
+    "opening": "You can start the relevant finance activity when the dealer’s permission is effective, its scope covers the work and the chosen lender or broker has activated the dealer’s agreed route. There is no universal interval after FCA authorisation. One lender describes setup usually taking a few days after receiving its form and business details, but each partner makes its own decision.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "After FCA approval, when can a dealer offer finance?",
+    "description": "Separate the FCA decision, lender onboarding and first payout. Check which evidence and partner confirmation allow the dealer to take proposals.",
+    "canonical": [
+      "https://009compliance.com/articles/first-dealer-finance-transaction-after-authorisation"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://register.fca.org.uk/",
+        "anchor": "Financial Services Register",
+        "context": "clocks",
+        "host": "register.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA's motor dealer permissions guidance",
+        "context": "clocks",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://dealer.firstresponsefinance.co.uk/car-finance-dealers/",
+        "anchor": "First Response Finance’s car dealer FAQ",
+        "context": "clocks",
+        "host": "dealer.firstresponsefinance.co.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/documents-to-join-a-lender-panel",
+        "anchor": "Compare the documents lenders and brokers actually ask for",
+        "context": "pack",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.automoneytrust.co.uk/apply-centre/partner-with-automoney-trust/",
+        "anchor": "AutoMoney Trust's published partner conditions",
+        "context": "pack",
+        "host": "www.automoneytrust.co.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.marshfinance.com/partner-faq-hub",
+        "anchor": "Marsh Finance's partner FAQ",
+        "context": "pack",
+        "host": "www.marshfinance.com",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+        "anchor": "dealer agreement checklist",
+        "context": "pack",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/finance-broker-panel-or-direct-lenders",
+        "anchor": "broker panel versus direct agreement comparison",
+        "context": "pack",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission",
+        "anchor": "FCA’s commission communications guidance",
+        "context": "rehearse",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/consumer-duty-motor-dealers",
+        "anchor": "dealer Consumer Duty guide",
+        "context": "rehearse",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/website-compliance-motor-dealers",
+        "anchor": "website compliance guide",
+        "context": "rehearse",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/advertising-finance-before-fca-authorisation",
+        "anchor": "which promotions can run while an application is pending",
+        "context": "rehearse",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/how-to-offer-car-finance-dealers",
+        "anchor": "dealer launch guide",
+        "context": "first-deal",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "anchor": "after-authorisation checklist",
+        "context": "first-deal",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/motor-finance-for-dealerships",
+        "anchor": "009’s motor finance service",
+        "context": "first-deal",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/after-fca-approval-motor-dealers",
+        "anchor": "Take ownership of post-approval tasks",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+        "anchor": "Check commercial terms before signing",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/finance-broker-panel-or-direct-lenders",
+        "anchor": "Compare partner routes for an independent dealer",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Can a lender start dealer onboarding while an FCA application is pending?",
+        "Some providers will discuss the business during application, but the dealer must have a lawful basis for the regulated work and an operational partner route before carrying it on."
+      ],
+      [
+        "Does FCA approval mean every dealer can be onboarded in a few days?",
+        "No. The published few-day example belongs to one provider after specified information is supplied. Other partners have different eligibility, documents and timelines."
+      ],
+      [
+        "Is the first customer payout the same event as dealer approval?",
+        "No. The customer proposal, agreement, conditions and payment run follow the partner’s own acceptance of the dealer."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 9
+        },
+        "total": 9,
+        "per1000": 8.22
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 1,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 1,
+        "per1000": 0.91
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 1
+        },
+        "total": 1,
+        "per1000": 0.91
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 1,
+          "motor-finance": 0
+        },
+        "total": 1,
+        "per1000": 0.91
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Just FCA authorised: how long until we can actually offer finance": 1
+        },
+        "total": 1,
+        "per1000": 0.91
+      },
+      "finance partner": {
+        "matches": {
+          "finance partner": 2,
+          "finance partners": 0
+        },
+        "total": 2,
+        "per1000": 1.83
+      },
+      "finance partners": {
+        "matches": {
+          "finance partners": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "onboarding": {
+        "matches": {
+          "onboarding": 4
+        },
+        "total": 4,
+        "per1000": 3.65
+      },
+      "payout": {
+        "matches": {
+          "payout": 4
+        },
+        "total": 4,
+        "per1000": 3.65
+      }
+    },
+    "metrics": {
+      "words": 1095,
+      "bodyLinks": 15,
+      "uniqueDestinations": 15,
+      "ownedPracticalHelp": 0,
+      "otherOwned": 9,
+      "external": 6,
+      "relatedGuidesArticles": 8,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "register.fca.org.uk": 1,
+        "www.fca.org.uk": 2,
+        "dealer.firstresponsefinance.co.uk": 1,
+        "009compliance.com": 9,
+        "www.automoneytrust.co.uk": 1,
+        "www.marshfinance.com": 1
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "finance partner",
+      "primary": 2,
+      "brand": 0
+    },
+    "currentBreadcrumb": "Just FCA authorised: how long until we can actually offer finance?",
+    "breadcrumbGroup": "/articles#finance"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/after-fca-approval-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/advertising-finance-before-fca-authorisation",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/advertising-finance-before-fca-authorisation",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/dealer-broker-and-lender-agreement-checklist",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/documents-to-join-a-lender-panel",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/documents-to-join-a-lender-panel",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/finance-broker-panel-or-direct-lenders",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/finance-broker-panel-or-direct-lenders",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/consumer-duty-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/consumer-duty-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/how-to-offer-car-finance-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/how-to-offer-car-finance-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/motor-finance-for-dealerships",
+      "status": 200,
+      "finalURL": "https://009compliance.com/motor-finance-for-dealerships",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/website-compliance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/website-compliance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://dealer.firstresponsefinance.co.uk/car-finance-dealers/",
+      "status": 200,
+      "finalURL": "https://dealer.firstresponsefinance.co.uk/car-finance-dealers/",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://register.fca.org.uk/",
+      "status": 200,
+      "finalURL": "https://register.fca.org.uk/s/",
+      "redirects": [
+        301
+      ],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.automoneytrust.co.uk/apply-centre/partner-with-automoney-trust/",
+      "status": 200,
+      "finalURL": "https://www.automoneytrust.co.uk/apply-centre/partner-with-automoney-trust/",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/information-firms-motor-finance-complaints/communicating-customers-commission",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.marshfinance.com/partner-faq-hub",
+      "status": 200,
+      "finalURL": "https://www.marshfinance.com/partner-faq-hub",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

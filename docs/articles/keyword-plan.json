@@ -1,0 +1,162 @@
+{
+  "method": "Case-insensitive whole-term matching. Each string in a family is literal; treat straight and curly apostrophes as equivalent and collapse whitespace. Count each listed variant separately then sum. Families can overlap, e.g. FCA authorisation counts in both FCA and FCA authorisation. Brand means the exact phrase 009 Compliance in editorial copy including body links. Count the exact supplied H1 question separately with terminal punctuation optional. Units are per 1,000 counted words.",
+  "shared": {
+    "FCA": [
+      "FCA"
+    ],
+    "FCA authorisation": [
+      "FCA authorisation",
+      "FCA authorisations",
+      "FCA authorization",
+      "FCA authorizations"
+    ],
+    "limited permission": [
+      "limited permission",
+      "limited permissions",
+      "limited-permission"
+    ],
+    "CCR009": [
+      "CCR009"
+    ],
+    "009 Compliance": [
+      "009 Compliance"
+    ],
+    "motor finance": [
+      "motor finance",
+      "motor-finance"
+    ],
+    "finance broker": [
+      "finance broker",
+      "finance brokers"
+    ],
+    "lender panel": [
+      "lender panel",
+      "lender panels"
+    ],
+    "full buyer question": "copy the H1 from the tracker; preserve internal punctuation"
+  },
+  "articles": {
+    "fca-application-diy-or-paid-help": {
+      "primary": "FCA",
+      "question": "Can I do the FCA application myself, or is it worth paying for help?",
+      "supporting": {
+        "FCA application": [
+          "FCA application",
+          "FCA applications"
+        ],
+        "application help": [
+          "application help",
+          "application assistance"
+        ],
+        "application fee": [
+          "application fee",
+          "application fees"
+        ]
+      }
+    },
+    "fca-compliance-software-or-support": {
+      "primary": "compliance software",
+      "question": "FCA compliance software or a compliance support service: what does a dealer actually need?",
+      "supporting": {
+        "compliance software": [
+          "compliance software"
+        ],
+        "compliance support": [
+          "compliance support"
+        ],
+        "software": [
+          "software"
+        ],
+        "evidence": [
+          "evidence"
+        ]
+      }
+    },
+    "finance-broker-panel-or-direct-lenders": {
+      "primary": "finance broker",
+      "question": "Finance broker panel or direct lender agreements: which suits an independent dealer?",
+      "supporting": {
+        "direct lender": [
+          "direct lender",
+          "direct lenders"
+        ],
+        "broker panel": [
+          "broker panel",
+          "broker panels"
+        ],
+        "commission": [
+          "commission",
+          "commissions"
+        ]
+      }
+    },
+    "dealer-broker-and-lender-agreement-checklist": {
+      "primary": "agreement",
+      "question": "Broker and lender agreements: the clauses a dealer should check before signing",
+      "supporting": {
+        "agreement": [
+          "agreement",
+          "agreements"
+        ],
+        "clause": [
+          "clause",
+          "clauses"
+        ],
+        "commission": [
+          "commission",
+          "commissions"
+        ]
+      }
+    },
+    "ccr009-accountant-specialist-or-in-house": {
+      "primary": "CCR009",
+      "question": "CCR009 help: accountant, compliance specialist or do it yourself?",
+      "supporting": {
+        "return": [
+          "return",
+          "returns"
+        ],
+        "accountant": [
+          "accountant",
+          "accountants"
+        ],
+        "RegData": [
+          "RegData"
+        ],
+        "reconciliation": [
+          "reconciliation",
+          "reconciliations"
+        ]
+      }
+    },
+    "rebuild-missing-ccr009-records": {
+      "primary": "CCR009",
+      "question": "No finance records kept this year: rebuilding the data for CCR009 from your DMS and bank statements",
+      "supporting": {
+        "DMS": [
+          "DMS"
+        ],
+        "introduction": [
+          "introduction",
+          "introductions"
+        ],
+        "commission": [
+          "commission",
+          "commissions"
+        ],
+        "return": [
+          "return",
+          "returns"
+        ]
+      }
+    }
+  },
+  "ownedPracticalHelp": [
+    "/downloads/fca-application-document-tracker.xlsx",
+    "/fca-application-documents-motor-dealers",
+    "/ccr009-reporting-checklist-motor-dealers",
+    "/what-information-is-needed-for-ccr009",
+    "/how-to-prepare-for-ccr009-return"
+  ],
+  "purpose": "Mutually exclusive totals by destination path: the listed practical help URLs; other 009 pages, including all articles, guides outside the practical subset and service CTAs; external. Also tag related guides/articles independently as an overlapping purpose and count document downloads separately when useful. Strip fragments for help classification, retain fragments/query in distinct destinations."
+}

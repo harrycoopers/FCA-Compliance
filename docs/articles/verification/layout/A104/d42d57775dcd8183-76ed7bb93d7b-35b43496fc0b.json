@@ -1,0 +1,85 @@
+{
+  "id": "A104",
+  "captured": "2026-11-25T20:16:21.108706+00:00",
+  "contentEvidence": "evidence/A104/d42d57775dcd8183-76ed7bb93d7b.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Check the firm’s live RegData schedule and FCA correspondence today, assign a named owner to each overdue CCR009 and CCR007, and respond separately to any formal notice by its stated deadline.",
+      "technicalSha256": "35b43496fc0b5af62acaa74f48a280f99272f919ae9bbff970e19856c13122cd",
+      "top": 441,
+      "bottom": 525,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#triage",
+          "targets": 1
+        },
+        {
+          "href": "#returns",
+          "targets": 1
+        },
+        {
+          "href": "#notice",
+          "targets": 1
+        },
+        {
+          "href": "#receipt",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 19,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Check the firm’s live RegData schedule and FCA correspondence today, assign a named owner to each overdue CCR009 and CCR007, and respond separately to any formal notice by its stated deadline.",
+      "technicalSha256": "35b43496fc0b5af62acaa74f48a280f99272f919ae9bbff970e19856c13122cd",
+      "top": 410,
+      "bottom": 595,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#triage",
+          "targets": 1
+        },
+        {
+          "href": "#returns",
+          "targets": 1
+        },
+        {
+          "href": "#notice",
+          "targets": 1
+        },
+        {
+          "href": "#receipt",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 19,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "A025",
+  "captured": "2026-11-25T19:13:05.505425+00:00",
+  "contentEvidence": "evidence/A025/982b41c49ee68ae0-18329090d147.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "One FCA authorisation can cover the activities of the authorised legal entity at more than one site, within its permission.",
+      "technicalSha256": "40499349a07efe264c9b729d3cc95dd4c45ae1609bdf7f62ea6b5a793023fd89",
+      "top": 441,
+      "bottom": 494,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#entities",
+          "targets": 1
+        },
+        {
+          "href": "#branches",
+          "targets": 1
+        },
+        {
+          "href": "#control",
+          "targets": 1
+        },
+        {
+          "href": "#operations",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 15,
+      "visibleTables": [
+        {
+          "rows": 6,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "One FCA authorisation can cover the activities of the authorised legal entity at more than one site, within its permission.",
+      "technicalSha256": "40499349a07efe264c9b729d3cc95dd4c45ae1609bdf7f62ea6b5a793023fd89",
+      "top": 463,
+      "bottom": 566,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#entities",
+          "targets": 1
+        },
+        {
+          "href": "#branches",
+          "targets": 1
+        },
+        {
+          "href": "#control",
+          "targets": 1
+        },
+        {
+          "href": "#operations",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 15,
+      "visibleTables": [
+        {
+          "rows": 6,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ]
+}

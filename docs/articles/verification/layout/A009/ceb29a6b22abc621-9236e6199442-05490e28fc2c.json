@@ -1,0 +1,101 @@
+{
+  "id": "A009",
+  "captured": "2026-11-25T19:45:00.988917+00:00",
+  "contentEvidence": "evidence/A009/ceb29a6b22abc621-9236e6199442.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Choose compliance software when your dealership knows what to check and needs a reliable way to record it.",
+      "technicalSha256": "05490e28fc2c77c4e609aa2995b3c60f2516f6101cf9dd2052fdf2150f8d20a2",
+      "top": 441,
+      "bottom": 494,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#job",
+          "targets": 1
+        },
+        {
+          "href": "#software",
+          "targets": 1
+        },
+        {
+          "href": "#support",
+          "targets": 1
+        },
+        {
+          "href": "#demo",
+          "targets": 1
+        },
+        {
+          "href": "#example",
+          "targets": 1
+        },
+        {
+          "href": "#buy",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 15,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 738,
+          "container": 738
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Choose compliance software when your dealership knows what to check and needs a reliable way to record it.",
+      "technicalSha256": "05490e28fc2c77c4e609aa2995b3c60f2516f6101cf9dd2052fdf2150f8d20a2",
+      "top": 429,
+      "bottom": 532,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#job",
+          "targets": 1
+        },
+        {
+          "href": "#software",
+          "targets": 1
+        },
+        {
+          "href": "#support",
+          "targets": 1
+        },
+        {
+          "href": "#demo",
+          "targets": 1
+        },
+        {
+          "href": "#example",
+          "targets": 1
+        },
+        {
+          "href": "#buy",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 15,
+      "visibleTables": [
+        {
+          "rows": 5,
+          "scrollArea": 354,
+          "container": 354
+        }
+      ]
+    }
+  ]
+}

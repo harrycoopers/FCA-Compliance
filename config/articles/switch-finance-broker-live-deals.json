@@ -1,0 +1,113 @@
+{
+  "group": "finance",
+  "title": "Switching finance broker: how to move without losing deals in progress",
+  "metaTitle": "Switching finance broker without losing live dealer deals",
+  "description": "Classify every live application, agree ownership and customer communication, retain statements and records, and activate the replacement broker safely.",
+  "opening": "Switch finance broker with a dated pipeline list and written agreement about who finishes each case. Keep an existing valid offer on its proper route unless the parties and customer agree a lawful change. Activate and test the replacement broker first, and move new enquiries on a clear date without resubmitting the same customer to several lenders.",
+  "sections": [
+    {
+      "id": "contract",
+      "title": "Read the exit and activation terms before setting a cutover date",
+      "paragraphs": [
+        "Check the current dealer-broker agreement for notice, exclusivity, first refusal, outstanding proposals, termination triggers, customer contact, data access, commission, chargebacks and complaints. Record who is entitled to complete an existing case after notice and what authorises the old broker to continue that work. Ask for written clarification if the contract is unclear. The [agreement clause checklist](/articles/dealer-broker-and-lender-agreement-checklist) and [first refusal guide](/articles/dealer-first-refusal-lender-clause) help identify restrictions that may survive notice.",
+        "Next check the incoming arrangement: correct dealership entity, lender and product coverage, permitted staff, commission information, portal access and payout conditions. A new broker signing its dealer agreement does not automatically transfer lender approvals, vehicle eligibility or customer offers. Use the [onboarding evidence guide](/articles/documents-to-join-a-lender-panel) and [broker selection comparison](/articles/selecting-a-dealer-finance-broker) to verify the new arrangement is ready for the business you actually want to move. When two providers nominate the same underlying lender, [test whether the proposed switch adds a usable route](/articles/backup-dealer-lender-panel#gap) before moving live files.",
+        "Check [the regulatory roles](/articles/dealer-lender-compliance-responsibilities). If the old firm was also your principal and the new broker is only a commercial intermediary, ending the old relationship can remove the basis for regulated introductions. Follow the [appointed representative exit guide](/articles/ending-an-appointed-representative-agreement) and make the legal authority timeline explicit. A new broker account cannot bridge a gap in permission."
+      ]
+    },
+    {
+      "id": "cases",
+      "title": "Create one row for each customer and assign a route",
+      "paragraphs": [
+        "Export from the dealer management system and old broker before access ends. Identify enquiry reference, customer, vehicle, proposal destination, actual lender, existing customer permission or communication, current status, expiry of any offer, outstanding documents, contractual owner and latest action. Avoid emailing the entire pipeline to the new provider by default. Information sharing needs a proper lawful basis, purpose and appropriate data controls under the applicable [UK GDPR principles](https://www.legislation.gov.uk/eur/2016/679/article/5) and [lawfulness provisions](https://www.legislation.gov.uk/eur/2016/679/article/6).",
+        "Classify each row: initial enquiry only, proposal already sent, conditionally accepted, agreement signed awaiting payout, completed with commission outstanding, declined or withdrawn, and customer complaint or aftercare. For an initial enquiry, establish what the customer expects before changing recipient. For a signed agreement, confirm with the lender and old broker where final proofs and invoices must go. The [first transaction sequence](/articles/first-dealer-finance-transaction-after-authorisation) distinguishes an offer from a completed agreement and authority to release a vehicle.",
+        "Keep failed or withdrawn enquiries in the inventory where needed so staff do not restart them accidentally. Do not “migrate” a declined deal by simply submitting it again to a lender through the new broker. Check whether there is a legitimate reason for another introduction, whether it is suitable and permitted, and what the customer understands. For a specialist case, test [the lender eligibility gap](/articles/dealer-specialist-finance-poor-credit) before exposing the buyer to a duplicate proposal."
+      ],
+      "table": {
+        "caption": "A practical pipeline cutover decision",
+        "columns": [
+          "Current state",
+          "Usual question before taking action"
+        ],
+        "rows": [
+          [
+            "Enquiry only",
+            "[Has the customer agreed the named recipient](/articles/dealer-or-broker-finance-conversations#handover) or expected route?"
+          ],
+          [
+            "Proposal with old broker",
+            "Will it remain there, and what would justify a new application?"
+          ],
+          [
+            "Accepted or signed",
+            "Which lender owns the decision, what expires, and [who can complete payout](/articles/dealer-finance-payout-timing#stages)?"
+          ],
+          [
+            "Completed or in aftercare",
+            "Who will provide [statements, adjustments](/articles/dealer-commission-paid-through-a-broker#work), records and complaints support?"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "customer",
+      "title": "Work through a near-complete sale before changing anything",
+      "paragraphs": [
+        "An illustrative buyer has paid a vehicle reservation, sent proofs and received a conditional acceptance through the old finance broker. The new broker says it has the same lender on panel. That does not establish the lender will recognise the same application, price, term or verification. Contact the named old-broker and lender contacts first. Confirm the agreement status and whether the old route can finish. Do not tell the customer a fresh quote is identical without checking its actual terms.",
+        "If moving is necessary, agree what happens to the original proposal, whether a new assessment or credit search is involved and how any changed conditions and timing will be explained. Let the customer make an informed decision. Update the file with their communication and the provider’s response. If they decline a new route, record it instead of resubmitting. The [dealer-led or broker-led handover guide](/articles/dealer-or-broker-finance-conversations) helps decide which person can explain the next step.",
+        "Write a short customer message in the dealership’s own voice stating which business handles the existing case, who will contact them, whether action is needed and how to raise a concern. Be specific about the actual case. A customer whose agreement is fully funded may need only a continuing aftercare contact, while a buyer waiting for a new assessment needs to understand the change before it happens."
+      ]
+    },
+    {
+      "id": "money",
+      "title": "Protect historical commission, complaints and reporting records",
+      "paragraphs": [
+        "Obtain final and ongoing statement arrangements for old business. Keep a ledger of commission earned but unpaid, expected reversals, clawbacks under dispute and any [volume override](/articles/lender-volume-bonuses-and-commission#control). The [broker commission guide](/articles/dealer-commission-paid-through-a-broker) explains the difference between a credit on a dealer statement and a payment received. Agree the contact and evidence required if an adjustment appears after the account closes. If an old broker will continue sending commission after cutover, [separate the receipt date from the original introduction](/articles/ccr009-commission-clawbacks-revenue#gross) in your return working file.",
+        "Export enough information to answer old consumer enquiries and applicable reporting fields. Identify original recipients, ultimate lenders where known, products and decisions. The [CCR009 reporting guide for broker introductions](/articles/ccr009-through-a-finance-broker) shows why a list of completed agreements may omit important introductions. The [dealer complaint reporting guide](/articles/which-return-for-dealer-finance-complaints) helps maintain the history of cases that crossed the change date.",
+        "Secure the archive and restrict access to relevant people. Retention needs to follow the applicable record-keeping obligations rather than keeping all personal details indefinitely or deleting everything when a partner closes access. For historical motor finance records within the specific holding rule, read [DISP Appendix 5.3](https://handbook.fca.org.uk/handbook/dispapp5/dispapp5s3) and preserve evidence required for applicable complaint or redress work."
+      ]
+    },
+    {
+      "id": "launch",
+      "title": "Test the replacement and review the first few cases",
+      "paragraphs": [
+        "Change website links, calculators, sales scripts, disclosures and staff access for the agreed effective date. Check [finance advert controls](/articles/advertising-finance-before-fca-authorisation) and [monthly marketplace listings](/articles/monthly-finance-prices-on-autotrader). If the old broker has an embedded tool, confirm whether it can still receive a live enquiry. Review existing appointments separately before removing access needed to complete agreed old cases. If you need outside help with the replacement relationship, [check 009’s broker onboarding process](/motor-finance-for-dealerships#finance-process) before switching the live feed.",
+        "Use an approved test case with the new broker and record how staff obtain a decision, speak to a human, provide additional evidence and receive payout confirmation. Compare current [commission disclosures](/articles/dealer-lender-commission-disclosure) with what the website and staff actually show. Nominate a manager to review the first real cases and close the cutover list as each old case reaches a documented outcome.",
+        "[009’s motor finance service](/motor-finance-for-dealerships) can discuss a broker relationship and proposed setup with the dealership. Written confirmations from the actual old and new providers, the relevant lender and a properly informed customer determine which route an individual live deal can take."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the new broker take over an accepted proposal automatically?",
+      "answer": "No. Confirm with the existing broker and lender whether transfer is possible and what happens to terms, customer information, assessment and payout."
+    },
+    {
+      "question": "Should we send our entire pipeline database to the new broker?",
+      "answer": "No. Identify the proper purpose and lawful basis, the data actually needed and what customers have been told. Agree a case-specific process."
+    },
+    {
+      "question": "Who pays commission on a deal that completes after notice?",
+      "answer": "The applicable agreement and facts determine the entitlement. Obtain written confirmation for pipeline cases and retain evidence of subsequent adjustments."
+    },
+    {
+      "question": "How do we avoid duplicate applications?",
+      "answer": "Assign one owner and route to each case, check the previous submission status and require a documented reason and appropriate customer communication before any new proposal."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/dealer-broker-and-lender-agreement-checklist",
+      "label": "Check exit and pipeline terms"
+    },
+    {
+      "href": "/articles/selecting-a-dealer-finance-broker",
+      "label": "Assess the replacement broker"
+    },
+    {
+      "href": "/articles/dealer-commission-paid-through-a-broker",
+      "label": "Reconcile closing commission statements"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

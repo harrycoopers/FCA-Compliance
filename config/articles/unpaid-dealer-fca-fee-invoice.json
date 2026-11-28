@@ -1,0 +1,103 @@
+{
+  "group": "reporting",
+  "title": "Unpaid FCA fee invoice: how close is a dealer to losing its permission?",
+  "metaTitle": "Does an unpaid FCA invoice put dealer permission at risk?",
+  "description": "Check an overdue FCA annual invoice, the late charge and interest, how to dispute it, and the separate formal process that can affect dealer permission.",
+  "opening": "An unpaid FCA annual fee invoice exposes the dealer to a late charge and interest and can lead the regulator to question whether it is using its permission. It does not automatically cancel authorisation on the due date. Check the invoice and any separate notice today, then pay, resolve a misallocation or raise a documented dispute through the official FCA channel.",
+  "sections": [
+    {
+      "id": "identify",
+      "title": "Which invoice is actually outstanding?",
+      "paragraphs": [
+        "Use the [FCA’s Online Invoicing System](https://www.fca.org.uk/firms/fees/online-invoices) from My FCA to find the invoice, legal entity, FRN, fee year, due date, outstanding balance, credits and any payment already allocated. An annual regulatory fee, levy, application fee, late-return administrative charge and invoice from a private support provider have different bases. Keep each transaction and its corresponding action separate. If the fee and a reporting task appear to share a deadline, [check the separate CCR007 schedule](/when-is-ccr009-due#guide-section-5) before assuming the invoice settled the return.",
+        "The [FCA’s annual fee payment instructions](https://www.fca.org.uk/firms/fees/pay-annual-fee) give the normal due date as 30 days from the date of the annual invoice and instruct firms to use their account number, the firm reference number shown on the invoice, when paying. Check the actual due date and verified payment instructions. A group account paying from a different company under the wrong reference can leave the regulated entity showing unpaid even though money left the bank. Use the [guide to annual FCA fees](/fca-authorisation-cost-car-dealers#guide-section-3) to distinguish an annual charge from an application payment before retrieving the underlying records.",
+        "For annual fees, the official instructions and [FEES 2.2.1R](https://handbook.fca.org.uk/handbook/fees2/fees2s2) provide for a £250 late payment administration charge plus interest calculated daily at an annual rate five percentage points above the Bank of England’s official Bank Rate for the relevant period. FCA fees checked 25 November 2026. Do not confuse that amount with the £100 administrative fee under [SUP 16.3.14R](https://handbook.fca.org.uk/handbook/sup16/sup16s3) for a complete regulatory return not filed by its due date. FCA fees checked 25 November 2026. One concerns payment of an invoice; the other concerns filing a report. Paying either does not file an outstanding return.",
+        "To understand why the underlying annual amount differs from last year, check the period, fee block, tariff data and other bodies’ levies as shown. The [dealer cost guide](/fca-authorisation-cost-car-dealers) and [CCR007 fee-income calculation](/what-is-ccr007) help you trace the figures rather than presuming that the invoice is correct or wrong from its total alone."
+      ]
+    },
+    {
+      "id": "resolve",
+      "title": "Should the dealer pay, query or dispute?",
+      "paragraphs": [
+        "For an undisputed invoice that remains due, pay through the [FCA’s official payment options](https://www.fca.org.uk/firms/fees/pay-annual-fee) and retain proof, reference and amount. Check when the payment is allocated, especially if interest was already accruing. If the money was sent but the account stays outstanding, supply evidence to the invoicing team with the actual payer, date and reference. Ask for the remaining balance after allocation; a bank screen alone cannot confirm the FCA has matched it.",
+        "If the underlying invoice is wrong, use the [official dispute process in Online Invoicing](https://www.fca.org.uk/firms/fees/online-invoices) and explain the specific line, claimed treatment and supporting data. The FCA advises early dispute so it can reply before the due date. Its instructions say an invoice disputed just before it falls due must still be paid in full, with reimbursement available if the invoice proves incorrect. Do not assume that opening a case automatically pauses the due date or stops interest.",
+        "A cash-flow problem is different from a disputed calculation. The FCA’s annual payment page states it does not itself provide payment by instalments and refers firms to external finance providers if they wish to pay that way. Contact the invoicing team promptly about your actual position. A prospective third-party funding agreement is not an agreed settlement of the invoice. If financial difficulty is wider than one bill, involve an appropriate accountant or adviser.",
+        "For example, a dealership pays an invoice from the group bank account, quoting the parent company’s FRN. The regulated subsidiary later receives a reminder. Compare both accounts, retain the transfer evidence and contact the FCA to trace the payment. Separately check whether an administrative fee for a late CCR007 is unpaid and whether CCR007 itself remains open. This exercise can reveal three actions even though someone remembers paying “the FCA bill”."
+      ],
+      "table": {
+        "caption": "Evidence to keep for an unpaid invoice",
+        "columns": [
+          "Position",
+          "Evidence",
+          "Next check"
+        ],
+        "rows": [
+          [
+            "Paid, not allocated",
+            "Bank reference, payer, date, amount, intended FRN",
+            "Written allocation and remaining balance"
+          ],
+          [
+            "[Incorrect tariff or amount](/what-is-ccr007#ccr007-fee-income)",
+            "Invoice line, relevant return and calculation",
+            "Dispute reference, due-date instruction and resolution"
+          ],
+          [
+            "Unable to pay",
+            "Cash position and contact with fees team",
+            "Written response, payment arrangements actually agreed and regulator correspondence"
+          ],
+          [
+            "[Formal notice received](/articles/fca-unsubmitted-return-notice#label)",
+            "Full notice, attachments and date given",
+            "Separate response to each direction by the stated date"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "permission",
+      "title": "When does an unpaid fee threaten permission?",
+      "paragraphs": [
+        "The FCA’s [policy on its expedited cancellation power](https://www.fca.org.uk/publication/policy/ps22-5.pdf) explains why failure to pay a periodic fee or provide information can be evidence that a firm carries on no regulated activity. If the FCA forms the relevant view, [Schedule 6A to FSMA](https://www.legislation.gov.uk/ukpga/2000/8/schedule/6A) provides a specific procedure to vary or cancel permission. The original invoice and a routine reminder are not the statutory first and second notices.",
+        "Where that procedure applies, the second notice cannot be given until at least 14 days after the first, and the proposed action date cannot be less than 14 days after the second notice is given. Read the actual directions and dates. No general countdown starts automatically on invoice day 31. The [dealer guide to a formal FCA notice](/articles/fca-unsubmitted-return-notice) explains how to distinguish stages and respond with evidence of actual business and completed actions. If a register entry has changed, [check the firm’s permissions and effective details](/fca-licence-car-dealers#guide-section-2) before telling a finance partner it can continue to introduce business.",
+        "If payment clears after a formal direction, update the named FCA team, include the payment reference and address every remaining point in the notice. A demand to show that the firm is using its credit-broking permission may require transaction or introduction evidence, even after the balance is settled. If a decision has already taken effect, check the [official Register](https://www.fca.org.uk/firms/financial-services-register), stop any activity outside the authority still held and obtain suitable legal advice promptly.",
+        "If the dealer deliberately stopped offering finance, review [whether to retain or cancel permission](/articles/cancel-or-retain-unused-fca-permission) and [the final return obligations](/articles/final-returns-when-cancelling-permission) rather than simply ceasing payments. Keep a recurring control with an owner, backup contact and current official mailbox. If you use [009 Compliance’s ongoing dealer support](/motor-dealer-compliance), ask whether keeping invoice records or reminders falls within your agreed scope. The dealer should send payment evidence and any response to a formal direction through the FCA’s stated channel."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How long before the FCA automatically cancels permission over an invoice?",
+      "answer": "There is no automatic cancellation interval from the invoice due date. A formal variation or cancellation has a separate legal basis and notice process."
+    },
+    {
+      "question": "Can an overdue annual invoice and a late return both need action?",
+      "answer": "Yes. Resolve the actual invoice, complete the outstanding filing and reply to any notice that asks for more. Check each outcome independently."
+    },
+    {
+      "question": "What if our bank shows the payment but the FCA account does not?",
+      "answer": "Ask the invoicing team to trace it using the payer, payment reference, amount, date and intended FRN. Confirm allocation and any remaining balance in writing."
+    },
+    {
+      "question": "Does a last-minute dispute mean we can withhold the invoice?",
+      "answer": "The FCA says a firm raising a dispute just before the invoice is due must pay in full, with reimbursement if it proves incorrect. Use the official dispute route and obtain instructions for the particular case."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/fca-unsubmitted-return-notice",
+      "label": "Identify a formal FCA notice"
+    },
+    {
+      "href": "/what-is-ccr007",
+      "label": "Check the income behind a dealer fee"
+    },
+    {
+      "href": "/articles/cancel-or-retain-unused-fca-permission",
+      "label": "Review an unused permission"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

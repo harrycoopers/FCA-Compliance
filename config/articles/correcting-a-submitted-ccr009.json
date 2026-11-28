@@ -1,0 +1,105 @@
+{
+  "group": "reporting",
+  "title": "Found a mistake after submitting CCR009: how to correct it",
+  "metaTitle": "How to correct a submitted CCR009 return",
+  "description": "Notify the FCA of an inaccurate return, request the correct RegData item for resubmission, and keep evidence of what changed and why.",
+  "opening": "If you discover, or have information reasonably suggesting, that a filed CCR009 was inaccurate, incomplete, false or misleading, notify the FCA immediately and arrange to correct the relevant data item in RegData. Preserve the original, explain the affected fields and why the error arose, and send the corrected information as soon as possible if it is not immediately available.",
+  "sections": [
+    {
+      "id": "notify",
+      "title": "When does the FCA need to know?",
+      "paragraphs": [
+        "[SUP 15.6.4R and 15.6.5R](https://handbook.fca.org.uk/handbook/sup15) cover information which the firm knows, or reasonably suspects on the information available, was or may have been false, misleading, incomplete or inaccurate, or has or may have changed in a material particular. The notification should identify the information concerned, explain why it was or may have been given and include the correct information. Where the corrected detail is not immediately available, supply it as soon as possible afterwards.",
+        "Keep a distinction between a new event belonging to a later reporting period and an error in what was reported. A clawback issued after the reporting period, for example, does not by its existence prove the earlier field wrong. Check the field definition, date and original record. If evidence reasonably suggests the earlier information was inaccurate, act on the notification rule while the full calculation is being checked. [Commission and clawback reporting](/articles/ccr009-commission-clawbacks-revenue) gives a practical way to separate these possibilities.",
+        "Use the FCA’s appropriate supervisory or [official firm-contact route](https://www.fca.org.uk/contact) and the applicable notification requirements. Identify the firm, FRN, return, period, affected fields, known facts and what is still being verified. Where another team is already handling a query, quote its reference too. Keep the communication and its timestamp. Opening a data item for editing is a separate system action; it does not by itself show the regulator received all the information required by the notification rule. If a supervisory question first exposed the mistake, [track the FCA query and its stated response deadline](/articles/responding-to-ccr009-queries) alongside the resubmission request."
+      ]
+    },
+    {
+      "id": "request",
+      "title": "How do you reopen CCR009 in RegData?",
+      "paragraphs": [
+        "Follow the FCA’s [RegData guide to requesting a resubmission](https://www.fca.org.uk/publication/systems-information/regdata-user-guide-requesting-resubmission.pdf). Sign in under the correct firm and open Submission History. Find the actual CCR009 by code and reporting period, selecting the specific submitted data item. Check its version and save a copy of the original answers and evidence of the original submission.",
+        "Select Request Resubmission, choose the reason and supply further details as instructed. The guide requires an explanation where “Other” is chosen. Confirm the request, then find the data item in the Reporting Schedule. The request puts the item back into the workflow. It does not by itself enter the replacement figures or submit a revised return. Follow the live instructions if the item is unavailable or behaves differently, and contact the FCA with the FRN, code and period.",
+        "Check the user’s permissions. The [FCA’s CCR009 instructions](https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009) distinguish viewing, editing and submitting. A colleague may be able to find the old return but be unable to enter or submit the correction. Use the [RegData access and Principal User guide](/articles/regdata-access-after-principal-user-leaves) if the expected task or button is missing. Keep the system issue, the regulatory notification and the intended correction distinct in the working log."
+      ],
+      "table": {
+        "caption": "Keep four separate pieces of evidence",
+        "columns": [
+          "Record",
+          "What it establishes"
+        ],
+        "rows": [
+          [
+            "Original filed return and receipt",
+            "The answer and version originally submitted"
+          ],
+          [
+            "Notification and case reference",
+            "What the firm told the FCA, and when"
+          ],
+          [
+            "[Correction working paper and approval](/common-ccr009-reporting-mistakes#guide-section-3)",
+            "Why individual fields changed and why related answers were checked"
+          ],
+          [
+            "[Revised submission evidence](/ccr009-reporting-checklist-motor-dealers#guide-section-3)",
+            "The revised version was actually delivered for the correct period and FRN"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calculate",
+      "title": "How far should the correction reach?",
+      "paragraphs": [
+        "Record the original field, proposed value, difference, exact definition and source. Recalculate from the original evidence, not from a desired difference to the [lender’s total](/articles/ccr009-cross-checks-with-lender-data#example). The [official data-element workbook](https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx) and [CCR009 evidence checklist](/ccr009-reporting-checklist-motor-dealers) provide the field-level starting point. Where a worksheet formula or period filter changed, check every field, site or period that uses it.",
+        "For example, suppose two exported rows for one proposal are actually status updates to the same lender introduction. The exported row count was included in an introductions field. Preserve the original rows, check the field’s unit, identify the repeated event and explain exactly which count changes. If another question counts individuals or completed agreements, recalculate it on its own basis rather than subtracting one by default. [Counting introductions by field](/articles/ccr009-introductions-declines-multiple-lenders) gives the distinction.",
+        "For an income error, trace the amounts from statement to ledger, then to the particular CCR009 field. If the wrong legal entity or accounting year was selected, review other affected sections and any separate regulatory return using the same inputs. [The accounts bridge](/articles/reconciling-ccr009-with-statutory-accounts) and [revenue split guide](/articles/ccr009-splitting-dealership-revenue) can reveal knock-on effects. A CCR009 resubmission does not automatically amend CCR007 or any tariff data already provided through another route. For a net statement that affected several answers, [separate the commission and the later reversal](/articles/ccr009-commission-clawbacks-revenue#gross) before recalculating the totals.",
+        "Have the appropriate dealer owner approve the correction. Where one person does all the work, repeat the check from original records and write down how the result was reproduced. Store a clearly identified original and revised copy. Avoid quietly changing a shared spreadsheet in a way that makes it impossible to explain the original submission."
+      ]
+    },
+    {
+      "id": "finish",
+      "title": "What does a completed correction look like?",
+      "paragraphs": [
+        "Enter the revised information in the correct item, review the whole form for dependent questions, address validation messages and submit using the appropriate authorised access. Return to submission history to verify the revised status and save the evidence. If the system rejects a change or the expected revised version is missing, log the issue and follow it up through the FCA. A draft saved without an error message is still a draft.",
+        "Follow up the notification with the corrected information where it was unavailable initially. State precisely what changed, which other periods or data items were reviewed, what remains open and the next action. Where there is an existing [FCA query](/articles/responding-to-ccr009-queries#bridge) or formal notice, send the response to the named team and observe its separate dates. The [formal notice guide](/articles/fca-unsubmitted-return-notice) explains why a resubmission and a reply to a direction can both be necessary. If the figures can be reconstructed in-house but future reviews need an owner, [compare annual preparation with ongoing record support](/services).",
+        "Finally, repair the cause. If the duplicated row arose from merging status history into an introductions report, keep the source export and correct the transformation with a documented test case. If the source was a former provider’s unexplained total, obtain the [handover evidence](/articles/dealer-reporting-provider-handover). [009’s CCR009 administrative assistance](/ccr009-return-assistance-motor-dealers) can support rebuilding a working paper; the dealership remains responsible for the facts, notification and filing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should we wait until the final revised figure is known before notifying?",
+      "answer": "No. Once the rule is triggered, notify the FCA immediately. Supply the corrected information as soon as possible afterwards if it is not immediately available."
+    },
+    {
+      "question": "Does pressing Request Resubmission file the correction?",
+      "answer": "No. It starts the revision workflow. Complete the item in the Reporting Schedule, submit it and verify the revised version in the submission history."
+    },
+    {
+      "question": "Can a change in a later month make the original CCR009 wrong?",
+      "answer": "A later event does not make an answer wrong if the answer accurately reflected the field and period when filed. Separately, a subsequent change in a material particular may trigger an immediate notification even though the historical answer was correct."
+    },
+    {
+      "question": "Should we keep the incorrect copy once we correct it?",
+      "answer": "Yes. Preserve the original submission, evidence, explanation, revised calculation, approval and revised receipt so the dealership can explain the full correction."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/regdata-access-after-principal-user-leaves",
+      "label": "Recover RegData access and permissions"
+    },
+    {
+      "href": "/articles/ccr009-introductions-declines-multiple-lenders",
+      "label": "Check introduction-count definitions"
+    },
+    {
+      "href": "/articles/reconciling-ccr009-with-statutory-accounts",
+      "label": "Reconcile CCR009 to the accounts"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

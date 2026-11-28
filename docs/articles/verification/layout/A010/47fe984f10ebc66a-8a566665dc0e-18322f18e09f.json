@@ -1,0 +1,73 @@
+{
+  "id": "A010",
+  "captured": "2026-11-25T20:53:17.504833+00:00",
+  "contentEvidence": "evidence/A010/47fe984f10ebc66a-8a566665dc0e.json",
+  "sizes": [
+    {
+      "width": 1440,
+      "rootOverflow": 0,
+      "firstSentence": "Choose help by the decision you need to make.",
+      "technicalSha256": "18322f18e09fd34f385769bc8ae020c4d4dadc9be41cf760e7fb4b17966d73a1",
+      "top": 500,
+      "bottom": 523,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#scope",
+          "targets": 1
+        },
+        {
+          "href": "#lender",
+          "targets": 1
+        },
+        {
+          "href": "#alternatives",
+          "targets": 1
+        },
+        {
+          "href": "#example",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 15,
+      "visibleTables": []
+    },
+    {
+      "width": 390,
+      "rootOverflow": 0,
+      "firstSentence": "Choose help by the decision you need to make.",
+      "technicalSha256": "18322f18e09fd34f385769bc8ae020c4d4dadc9be41cf760e7fb4b17966d73a1",
+      "top": 463,
+      "bottom": 510,
+      "duplicateIDs": [],
+      "toc": [
+        {
+          "href": "#scope",
+          "targets": 1
+        },
+        {
+          "href": "#lender",
+          "targets": 1
+        },
+        {
+          "href": "#alternatives",
+          "targets": 1
+        },
+        {
+          "href": "#example",
+          "targets": 1
+        },
+        {
+          "href": "#questions",
+          "targets": 1
+        }
+      ],
+      "linksIntoArticles": 15,
+      "visibleTables": []
+    }
+  ]
+}

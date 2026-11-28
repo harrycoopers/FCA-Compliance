@@ -1,0 +1,73 @@
+{
+  "group": "authorisation",
+  "title": "We introduce customers to personal loans as well as HP and PCP: does that mean full permission?",
+  "metaTitle": "Personal Loans Alongside HP and PCP: Dealer FCA Permission",
+  "description": "Work out how the purpose of the loan, ownership of the vehicle and your lender’s products affect the dealership’s credit broking permission.",
+  "opening": "A personal loan does not automatically mean full permission for every motor dealer. For dealers selling vehicles they own, the purpose of the introduction matters. For dealers selling vehicles they do not own, introductions to lenders offering credit beyond consumer hire or hire purchase can put the business on the full-permission route.",
+  "sections": [
+    {
+      "id": "product",
+      "title": "Identify the agreement behind the sales label",
+      "paragraphs": [
+        "A customer asking for a monthly payment may be considering hire purchase (HP), personal contract purchase (PCP) or a personal loan. Get the actual proposed agreements from the finance partner and identify the legal product and who supplies the vehicle. PCP describes a payment structure; do not assume every brochure or screen label establishes its legal classification. The [dealer guide to offering HP and PCP](/how-to-offer-car-finance-dealers) explains the customer journey. A provider labelling its product differently needs the same scrutiny. For example, [supplying a car and introducing halal finance](/articles/offering-halal-car-finance#two-roles) are distinct roles even on the same sale.",
+        "Write down what the customer can use the loan for. Can they borrow more than the vehicle price or use the funds elsewhere? Can a person apply without buying a vehicle from the dealership? What do your staff and website tell them? A link advertised to anyone visiting the website may produce enquiries well outside the [journey described in the business plan](/fca-application-documents-motor-dealers#guide-section-2). If an online quote offers cash or general borrowing, [check the website sales journey](/articles/online-only-dealer-fca-application) as well as what a salesperson says on the forecourt."
+      ]
+    },
+    {
+      "id": "owner",
+      "title": "If you own the stock, what is the loan financing?",
+      "paragraphs": [
+        "The [FCA’s owned-vehicle guidance](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) describes limited-permission secondary credit broking for a supplier introducing a customer to third-party finance. It also says introductions for purposes other than buying or leasing the vehicles you sell require full permission, because some of the broking is outside the vehicle sale. Look at the intended activity across the business rather than assuming that one familiar HP transaction settles the question.",
+        "Imagine a dealership which owns the car and introduces the buyer to a lender for the purchase price. Compare that with the same dealership advertising a loan to refinance a customer’s existing borrowing with no vehicle sale. Those are different purposes even where the lender uses the same website. Give both examples to the person checking [which credit broking permission fits](/credit-broking-permission-motor-dealers). Where your service offers flexible cash or mixed purposes, obtain advice on the actual arrangement before starting.",
+        "Ask the lender what it requires as proof of purpose, who receives the money and what happens when the vehicle purchase falls through. A product called a car loan on a comparison sheet may have different restrictions from those in its customer agreement. Keep the dated product terms, the [marketing wording](/website-compliance-motor-dealers#guide-section-1) and your own script together."
+      ]
+    },
+    {
+      "id": "non-owner",
+      "title": "If you sell somebody else’s stock, what does the lender offer?",
+      "paragraphs": [
+        "The FCA uses a different test for non-owners. Its [non-owner product table](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers) identifies full permission where the lender offers another form of credit, such as an unsecured personal loan. The narrower limited-permission branch is for introductions to lenders that only ever offer [consumer hire](/articles/long-term-dealer-consumer-hire#agreement) or hire purchase, with no part exchanges involving outstanding finance. The mix offered by the lender is relevant even when a particular customer only asks for HP.",
+        "For [sale-or-return stock](/articles/sale-or-return-dealer-credit-permission), confirm who actually owns each vehicle and what the lender provides. If your role is genuinely [sourcing a vehicle for a customer](/articles/vehicle-sourcing-credit-permission), apply the specific sourcing tests. Document branches separately if the dealership undertakes both activities. Ask about [existing finance on part exchanges](/articles/part-exchange-settlement-permissions#case), as that can bring separate activities into the assessment."
+      ]
+    },
+    {
+      "id": "new-line",
+      "title": "What to do before adding the personal loan option",
+      "paragraphs": [
+        "Ask your manager to list the cases the dealership intends to accept. Include a customer buying your own stock, a [sale-or-return car](/articles/sale-or-return-dealer-credit-permission#tests) and an enquiry for general borrowing. Beside each, write the acceptable purpose, which lenders and products are in scope, and [where the salesperson stops](/articles/dealer-or-broker-finance-conversations#handover). Give a colleague an edge case and see whether the written procedure leads them to the right person to ask.",
+        "Make the comparison concrete with two specimen journeys from the same provider. In one, the vehicle invoice, application and payout all identify the car being bought. In the other, the customer can proceed without a stock number or can borrow for another purpose. Record which option the website exposes, which staff can select it, which a partner can introduce and who can remove it if the model changes. Keep the dated product list and a screenshot or blank proposal as evidence. A stock-only desk procedure is weak evidence when the live portal offers a different option. If the proposed menu goes beyond the existing authority, [prepare the variation before launch](/articles/dealer-variation-of-permission).",
+        "Compare the proposed activity with the firm’s permission and limitations. If a change is needed, the FCA sets out its [variation of permission process](https://www.fca.org.uk/firms/variation-permission). Check the [limited-permission guide](/limited-permission-fca-authorisation-motor-dealers) before describing the business model to a potential partner. Bring the unresolved terms and sample customer journeys to [009 Compliance’s application assistance team](/fca-authorisation-motor-dealers) if the administrative evidence needs organising. Have an appropriately qualified adviser deal with unresolved questions of legal scope."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does writing “car loan” on an advert establish the purpose?",
+      "answer": "No. Check the product terms, the circumstances in which the dealership introduces customers, and what happens if there is no vehicle purchase."
+    },
+    {
+      "question": "We sell on behalf of owners and usually arrange HP. Does the lender’s other business matter?",
+      "answer": "Yes. The FCA’s non-owner table considers whether the lender offers other forms of credit. A history of selecting HP does not establish that the lender only offers hire purchase or consumer hire."
+    },
+    {
+      "question": "Should our staff offer the new loan while we check the permission?",
+      "answer": "Wait until the business has established it can carry out the proposed activity and any necessary permission change has taken effect. Give staff a clear route for enquiries in the meantime."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/limited-permission-fca-authorisation-motor-dealers",
+      "label": "Understanding limited permission"
+    },
+    {
+      "href": "/how-to-offer-car-finance-dealers",
+      "label": "Offering PCP and HP finance"
+    },
+    {
+      "href": "/credit-broking-permission-motor-dealers",
+      "label": "Credit broking permissions for dealers"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

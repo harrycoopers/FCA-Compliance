@@ -1,0 +1,104 @@
+{
+  "group": "authorisation",
+  "title": "Adding a new site or trading name after authorisation: what to tell the FCA",
+  "metaTitle": "A new dealer site or trading name: what to tell the FCA",
+  "description": "Identify whether the change is a branch, principal office, genuine trading name or separate legal person. Check FCA notifications and partner approvals.",
+  "opening": "Tell the FCA about a genuine new trading name or a change to the principal place of business using the applicable firm-details process and give reasonable advance notice where SUP 15.5 requires it. An additional forecourt is a different question from moving the principal office. Check who will operate it, what activities it will carry on and which firm details or permissions change.",
+  "sections": [
+    {
+      "id": "site",
+      "title": "What changes when another forecourt opens?",
+      "paragraphs": [
+        "Record the legal operator, who owns the stock, who employs or directs sales staff, where proposals are submitted and who receives commission. Compare that with the current permission and the existing outlet. If the same company opens a second physical site and carries on the same activity within scope, the address alone does not create a second legal applicant. It can still require changes to regulatory records, partner agreements, supervision and customer communications.",
+        "If the new forecourt is run by a separate company, it cannot simply adopt the first company’s authorisation. The [dealer group examples](/articles/fca-authorisation-for-dealer-groups) and [FCA guidance on trading names](https://www.fca.org.uk/firms/firm-details/trading-names) distinguish branches and separate legal people. If stock transfers to a different company, recheck the [dealer ownership and broking conditions](https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers). If the new outlet will hire out its own stock or lend directly, the change can also be a [variation of permission](/articles/dealer-variation-of-permission).",
+        "For an appointed representative, contact the principal about the named entity, premises, staff and activities before launch. The principal may need to update information or approve the use of a new site or name under the actual appointment. A manufacturer or lender can have its own site-specific commercial conditions even for a directly authorised dealer. Keep [partner activation](/articles/first-dealer-finance-transaction-after-authorisation#clocks) separate from the FCA update."
+      ]
+    },
+    {
+      "id": "notice",
+      "title": "Which names and addresses trigger a notice?",
+      "paragraphs": [
+        "[SUP 15.5.1R and SUP 15.5.4R](https://handbook.fca.org.uk/handbook/sup15/sup15s5) set out advance notification rules for changes in names used for regulated activity and specified addresses, including the principal place of business in the UK. Give the FCA the proposed new details and effective date. The rule uses reasonable advance notice. Avoid assuming that the [annual attestation](/articles/dealer-firm-details-attestation#compare) date gives a firm permission to leave changed information untouched in the meantime.",
+        "Use the [FCA firm information page](https://www.fca.org.uk/firms/firm-information) to choose the correct Connect process for your firm and contact details. Review addresses held for the registered office, principal place of business, relevant branches, invoices and complaints. The precise trigger depends on the type of firm and the detail affected. Opening a second domestic outlet does not by itself make it the company’s principal place of business. If the change also moves the principal office, treat that change explicitly. Ask the FCA about the appropriate update if the record or form does not reflect the actual circumstances.",
+        "If the registered name or registered office is changing, coordinate with Companies House. The FCA identifies details that must first be registered there and core information that firms must keep up to date. A Companies House change alone does not amend all customer-facing FCA records, every principal appointment or [lender agreement](/articles/dealer-broker-and-lender-agreement-checklist#parties). The [Register entry checklist](/articles/dealer-fca-register-entry-check) helps check the outcome."
+      ]
+    },
+    {
+      "id": "name",
+      "title": "Check the trading name before adding it",
+      "paragraphs": [
+        "The FCA’s [trading name guidance](https://www.fca.org.uk/firms/firm-details/trading-names) says to use a genuine name of the authorised firm’s own business. A trading name cannot confer regulated status on a separate company or disguise an unrelated firm. Check whether the proposed name could imply a different authorisation or confuse customers. If it contains a sensitive financial term, follow the FCA’s process for seeking its view before registering or trading under that name.",
+        "For example, a dealer opening a second outlet markets it as “Riverside Motor Finance”. Who is the legal entity, is its real activity broking or lending, and what will a customer think the name means? If a separate finance business owns that brand, obtain appropriate advice on the name and the structure. The [previous trading name guide](/articles/dealer-application-previous-trading-name) explains extra considerations where another company used the name or entered insolvent liquidation.",
+        "Check the name on mobile adverts, signage, disclosures, proposal PDFs, bank details and the complaints page. Put the legal entity and role where the customer needs to understand it. If old and new brands will run together, record which company, site and activity each refers to. Use [the website review checklist](/website-compliance-motor-dealers) to identify embedded partner calculators and templates that might still name the old business. For a dealer managing several live brands, [recurring checks of website, FCA and Companies House details](/motor-dealer-compliance#included) can help spot a name that has reappeared on an old template."
+      ],
+      "table": {
+        "caption": "Four changes often described as opening a branch",
+        "columns": [
+          "What actually changes",
+          "What to check"
+        ],
+        "rows": [
+          [
+            "Same firm opens an additional outlet",
+            "Contact records, partner terms, supervision and customer wording."
+          ],
+          [
+            "Principal UK business address moves",
+            "Reasonable advance notice under the applicable address rule."
+          ],
+          [
+            "Same company adopts a genuine new trading name",
+            "Name checks, Connect notice and effective date."
+          ],
+          [
+            "A new company operates the site",
+            "Separate lawful route, contracts, staff capacity and disclosure."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "launch",
+      "title": "Record the effective details and test the first contact",
+      "paragraphs": [
+        "Prepare a short change file with the legal decision, proposed date, updated trading details, Connect reference and any lender or principal confirmations. List who will update the public site, telephone greeting, customer documents and staff access. Keep copies of the old details for historic customer queries. Agree how a complaint about a pre-move sale reaches the business that handled it.",
+        "Once the change is effective, check the [Financial Services Register](https://register.fca.org.uk/), current permission and public contact routes. Ask someone outside the site project to [test an enquiry](/articles/online-only-dealer-fca-application#walkthrough) and identify the correct legal firm. If a partner site still displays the old entity, contact its [dealer onboarding team](/articles/documents-to-join-a-lender-panel) and avoid routing an affected proposal under the wrong account.",
+        "Review [ongoing management responsibilities](/after-fca-approval-motor-dealers) at both sites. If the new model genuinely needs an application, [009’s administrative assistance](/fca-authorisation-motor-dealers) can organise the evidence. The FCA decides any authorisation or variation, and the firm should retain the paperwork supporting the lawful launch date."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does every additional forecourt need a brand-new FCA authorisation?",
+      "answer": "No. Check which legal person operates it and whether the existing scope and relevant registrations cover the activities."
+    },
+    {
+      "question": "Can we wait until the annual attestation to report a change?",
+      "answer": "Do not wait where an event-driven notification or update is required. Apply the rule for the particular name, address or activity and record the effective date."
+    },
+    {
+      "question": "Can a sister company be added as a trading name?",
+      "answer": "No. A trading name must describe the authorised firm’s own genuine business and cannot authorise another company."
+    },
+    {
+      "question": "What if we also move the principal place of business?",
+      "answer": "Check SUP 15.5.4R and give the required reasonable advance notice with the new address and date. Update the relevant core details and partner records."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/dealer-fca-register-entry-check",
+      "label": "Check the public Register result"
+    },
+    {
+      "href": "/articles/fca-authorisation-for-dealer-groups",
+      "label": "Identify the company behind each site"
+    },
+    {
+      "href": "/articles/dealer-application-previous-trading-name",
+      "label": "Check a previously used name"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

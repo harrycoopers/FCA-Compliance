@@ -1,0 +1,80 @@
+{
+  "group": "authorisation",
+  "title": "Changing from sole trader to limited company after authorisation: do we need a new FCA application?",
+  "metaTitle": "Changing from sole trader to company after FCA approval",
+  "description": "Plan the new company application, cancellation, Deed Poll and customer handover when a motor dealer changes from sole trader to limited company.",
+  "opening": "Yes. The FCA’s change-of-legal-status table requires a new authorisation application when an authorised sole trader becomes a private limited company. Coordinate the old permission’s cancellation with the FCA and keep regulated work in the legal entity authorised to do it until the changeover.",
+  "sections": [
+    {
+      "id": "route",
+      "title": "Why the old permission cannot simply be renamed",
+      "paragraphs": [
+        "As a sole trader, you carry on the business personally. A limited company is a separate person even when you are its only director and shareholder. You may keep the forecourt, branding, staff and mobile number. The legal person entering the sale, making a credit introduction and earning commission can still change. [GOV.UK explains the separate identity of a company](https://www.gov.uk/set-up-business). The [FCA's legal-status table](https://www.fca.org.uk/firms/change-legal-status) marks this specific change as requiring an application.",
+        "Compare your last sole-trader sale and the first proposed company sale. Who owns the vehicle in each case? Who appears on the invoice and receives commission? Which name is on the partner agreement and website? If the new company will make credit introductions while the individual owns the vehicles, check [how ownership changes the permission analysis](/articles/sale-or-return-dealer-credit-permission). Do not copy the old Connect description until staff can identify which facts remain true.",
+        "A record change for a trading name serves a different purpose. Even a new Companies House certificate, company bank account and insurance policy do not authorise the company to introduce credit. Locate the existing [register entry](https://register.fca.org.uk/), opening decision letter and any limitations, then keep the company's new [application reference](/articles/dealer-fca-connect-access-and-submission#receipt) in a separate place."
+      ]
+    },
+    {
+      "id": "process",
+      "title": "Coordinate the new application and the old cancellation",
+      "paragraphs": [
+        "The [FCA's change of legal status instructions](https://www.fca.org.uk/firms/change-legal-status) explain that a new application, Deed Poll declaration and cancellation of the previous entity’s permission are required for this route. The FCA says the previous permission must be cancelled before it can approve the application. Ask how the cancellation and decision will be coordinated for your own case. Do not cancel prematurely because someone has predicted an approval date, or assume that the sole trader can keep introducing after its permission ends.",
+        "The Deed Poll declaration addresses complaints from existing customers. The FCA also requires ongoing customer contractual agreements to be amended by agreement or replaced as appropriate; other customers should be told about the change when you next deal with them. Identify which contracts are actually yours. A finance agreement between a lender and a customer does not become the new dealership's contract simply because you supplied the car. Seek legal input on transfers or unresolved liabilities.",
+        "Build the company’s evidence pack around the planned business. Explain how it is funded, who controls it and who will perform the finance tasks. Use the [FCA applicant instructions](https://www.fca.org.uk/firms/authorisation/apply), the [dealer documentation guide](/fca-application-documents-motor-dealers) and the [application tracker](/downloads/fca-application-document-tracker.xlsx) to check that the applicant's name appears on each relevant document. A historic set of sole-trader accounts can support the story when labelled clearly; it does not become a company account. If nobody can assemble both firms’ evidence and outstanding actions, [009 Compliance’s administrative application assistance](/fca-authorisation-motor-dealers) can organise the new company’s file. The proprietor and company must still confirm the facts with their partners and the FCA."
+      ]
+    },
+    {
+      "id": "pending-cases",
+      "title": "Keep existing customers and live proposals attached to the right firm",
+      "paragraphs": [
+        "Agree a handover list with each broker and lender. Some cases may be awaiting proof of address, others may be [approved but unpaid](/articles/dealer-finance-payout-timing#worksheet), and an old commission adjustment may reach the bank after the switch. For each case record the day it was introduced, the legal introducer, which partner holds it, who may act next and where a complaint would go. Ask the lender which dealer account will show the eventual payment. The [agreement checklist](/articles/dealer-broker-and-lender-agreement-checklist) helps identify notice and record-access terms. For a proposal paid through a broker, [keep the original recipient and later payer identifiable](/articles/ccr009-through-a-finance-broker#records) across the two ledgers. If the split between the proprietor’s records and the company’s records is holding up CCR009, [ask about help organising commission and introductions for the return](/ccr009-return-assistance-motor-dealers#how-we-help).",
+        "A fictional sale makes the risk clear. The company invoices for a car on Monday, a salesperson uses the sole trader’s portal on Tuesday and the lender pays the individual on Friday. The common trading name does not answer which firm did each thing. Sort out ownership, authority and partner onboarding before introducing the customer; keep the evidence in the file. Do not overwrite the old firm's name in historic proposals to make the entries look consistent.",
+        "A buyer calling after completion might quote only the familiar trading name. Mark the [original dealer, partner reference, first introduction](/articles/ccr009-through-a-finance-broker#recipient), payout or adjustment and named person dealing with the enquiry. Then match both sides of the handover with the lender, including any records the individual still needs after retirement. These dates also support [which entity reports CCR009 after a transfer](/articles/ccr009-after-dealer-ownership-change) and [the sole trader’s remaining returns](/articles/final-returns-when-cancelling-permission)."
+      ],
+      "items": [
+        "List outstanding proposals, complaints and unsettled commissions by the original legal person.",
+        "Obtain written partner instructions and an agreed named point of contact for each live case.",
+        "Record when the old activity stops and when each new activity actually becomes possible.",
+        "Check a first completed company deal against the invoice, disclosure, proposal and payment."
+      ]
+    },
+    {
+      "id": "restart",
+      "title": "What can we prepare before the new permission starts?",
+      "paragraphs": [
+        "Draft updated notices, contracts and [website disclosures](/website-compliance-motor-dealers#guide-section-1); set up a distinct partner onboarding file; train staff on the stop and start instruction. Keep the new customer-facing finance application route disabled while the company lacks authority. Allow for a genuine gap and prepare a clear answer for forecourt staff if it occurs. The [FCA timescale guide](/why-fca-applications-get-delayed) explains why an application target is a poor substitute for an effective date.",
+        "After the decision, verify the legal name, effective date, scope and any restrictions. Confirm [the lender or broker will accept business](/articles/documents-to-join-a-lender-panel) in the company's name. Allocate owners for statements, complaint records and the returns that appear on [each firm's reporting schedule](/articles/ccr009-after-dealer-ownership-change#calendar). The [after-approval guide](/after-fca-approval-motor-dealers) covers the work that follows. If the company has not yet been formed and the old firm has not been authorised, the [pre-application incorporation comparison](/articles/incorporate-before-dealer-fca-application) addresses the earlier decision."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can the company use my individual firm reference number?",
+      "answer": "The company needs its own effective authorisation route. Check its decision and register details and update each partner before sending business as the company."
+    },
+    {
+      "question": "Should I cancel my permission as soon as the company is incorporated?",
+      "answer": "Coordinate cancellation with the FCA and the new application. Incorporation alone does not establish when the old business can stop or the new one can start."
+    },
+    {
+      "question": "Do outstanding complaints disappear when the sole trader stops?",
+      "answer": "No. The FCA’s Deed Poll process is intended to protect existing customers. Arrange continuing access to records and a clear contact for each complaint."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/incorporate-before-dealer-fca-application",
+      "label": "Compare incorporating before an application"
+    },
+    {
+      "href": "/fca-application-documents-motor-dealers",
+      "label": "Check the new company application documents"
+    },
+    {
+      "href": "/after-fca-approval-motor-dealers",
+      "label": "Plan what happens once the company is authorised"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

@@ -1,0 +1,73 @@
+{
+  "group": "authorisation",
+  "title": "Waiting for FCA approval: can we operate as an appointed representative in the meantime?",
+  "metaTitle": "Can a dealer act as an AR while its FCA application runs?",
+  "description": "Identify when a current or new appointed representative agreement can cover finance while a dealer waits for an FCA decision, and when activity must pause.",
+  "opening": "Yes, a genuinely effective appointed representative arrangement can cover the activities your principal accepts while the Financial Conduct Authority (FCA) assesses your direct application. A pending application, a conversation with a network or an unsigned agreement gives you no right to start introducing customers.",
+  "sections": [
+    {
+      "id": "existing",
+      "title": "If you already have an appointment",
+      "paragraphs": [
+        "Start with the legal name of the business trading today. Match it to the principal's appointment and the direct applicant. It is easy to assume that an appointment for Jane trading as Example Cars covers a [newly incorporated Example Cars Ltd](/articles/sole-trader-to-company-fca-permission#route) with the same website, stock and owners. Treat each legal person and activity separately and check the agreement and [register entry](/articles/dealer-fca-register-entry-check#identity) that apply to it.",
+        "The [FCA's application guide](https://www.fca.org.uk/firms/authorisation/apply) explains that a firm must not start regulated work during assessment unless an exemption or temporary permission applies. An appointed representative (AR) can rely on the arrangement only for business the principal has agreed to cover. Ask the principal to confirm the continuing scope and any restriction caused by the direct application or notice. An existing route for passing names to the principal does not automatically cover completing applications or introducing to a new lender.",
+        "Map two current sales. For an ordinary sale, can staff state [where the handover occurs](/articles/dealer-or-broker-finance-conversations#handover), which party holds the evidence and who will handle a concern? For a customer needing another product, what tells the salesperson to stop and contact the principal? Compare the answers with the [narrower introducer appointment](/articles/introducer-or-full-appointed-representative). Keep a copy of the principal’s current instructions with the submitted application so a case officer can see how the business operates in the meantime."
+      ]
+    },
+    {
+      "id": "new",
+      "title": "If a network has only offered to appoint you",
+      "paragraphs": [
+        "A willingness to become your principal starts a commercial discussion. The prospective principal must assess the business, agree a written scope and notify the FCA in advance. The [FCA's guide to becoming an AR](https://www.fca.org.uk/firms/principals-appointed-representatives/become) says that notification is required 30 calendar days in advance. Its [onboarding guide for principals](https://www.fca.org.uk/firms/principals-appointed-representatives/onboard-change-terminate) says that the process can take longer. Day 31 on a calendar is not authority to switch on the finance page.",
+        "Ask why a principal wants to take on the business while it is seeking its own permission, how it will monitor the short-term arrangement, and what happens if the direct application is delayed or withdrawn. The principal may decide not to appoint the dealership, or may offer a narrower scope than the business plan assumes. Get the actual effective date and the accepted activity in writing. Check the [Financial Services Register](https://register.fca.org.uk/) alongside the documents.",
+        "While waiting, separate preparation from customer-facing activity. Draft a staff procedure, organise the [application evidence pack](/fca-application-documents-motor-dealers) and review the handover with the prospective principal. Do not treat rehearsing with staff as authority to seek a real customer proposal. If your website already collects customer details for a finance application, review [the published dealer website checks](/website-compliance-motor-dealers) and establish who actually receives them before leaving that process live. The [finance promotions check while an application is pending](/articles/advertising-finance-before-fca-authorisation) covers the point where a prepared advert might become a live invitation."
+      ]
+    },
+    {
+      "id": "notify",
+      "title": "How should the direct application describe the interim route?",
+      "paragraphs": [
+        "Describe the current arrangement and proposed direct business separately. The principal may own the current scripts, file reviews and [complaint routes](/articles/dealer-lender-compliance-responsibilities#complaints). Explain what the applicant will own and how it will operate once it becomes directly authorised. The FCA's [guide to moving from AR to direct authorisation](https://www.fca.org.uk/firms/principals-appointed-representatives/move-to-authorised) explains that the FCA may ask your principal for a reference and that notice can restrict activity. Tell the principal about the application in good time and keep the case officer informed of material changes to the proposal.",
+        "For example, a dealer may intend to take finance applications itself once authorised but only introduce enquiries under the interim arrangement. Record two process diagrams, each with an effective period, responsible legal entity, agreed partners and named staff owner. A director should be able to explain why one version shows the principal handling a proposal while the other shows the dealership. The [after-approval guide](/after-fca-approval-motor-dealers) helps identify which jobs must be supported by the new business itself. If the principal used to compile your figures, decide whether you will keep the new firm’s log yourself or use [monthly help collecting the figures for CCR009](/ccr009-return-assistance-motor-dealers#mi-title)."
+      ]
+    },
+    {
+      "id": "switch",
+      "title": "Agree the switch before promising a customer a date",
+      "paragraphs": [
+        "Plan for three outcomes. If the old appointment remains effective and covers the work, follow that scope until the agreed stop. If the principal withdraws first, pause the affected activity and use its instructions for existing files. If direct permission is granted, check the effective date, scope, new reference number and [finance partner onboarding](/articles/documents-to-join-a-lender-panel#providers) before changing the route. A letter granting direct permission does not rewrite the old network’s contract. Mark the switch date on your reporting calendar too. It determines which sales records you will need for [the first return under your own permission](/articles/first-ccr009-after-appointed-representative#dates).",
+        "Use the [AR exit calendar](/articles/ending-an-appointed-representative-agreement) to assign dates and customer owners. Give the person responsible for the forecourt, website and lender portal the same instructions. For help organising the direct application evidence, [009 Compliance provides administrative and clerical assistance](/fca-authorisation-motor-dealers). The power to grant the direct permission stays with the FCA. Use [the first direct finance transaction checklist](/articles/first-dealer-finance-transaction-after-authorisation) after the decision so the dealership confirms partner activation as well as its new permission."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can we put an appointment date in the business plan and start then?",
+      "answer": "Only start once an actual arrangement is effective and covers the activity. A forecast date or a submitted principal notification is insufficient."
+    },
+    {
+      "question": "Can an existing introducer appointment cover a full proposal while we wait?",
+      "answer": "No, if preparing or completing the proposal goes beyond your permitted introduction or distribution of permitted non-real-time material. An informal instruction from a principal does not widen an introducer appointment."
+    },
+    {
+      "question": "What if our principal stops supporting us before direct permission arrives?",
+      "answer": "Pause activity that no longer has a valid basis. Agree the handover of existing customer cases and restart only when the new route is effective and ready."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/ending-an-appointed-representative-agreement",
+      "label": "Plan a changeover with the principal"
+    },
+    {
+      "href": "/articles/appointed-representative-or-direct-authorisation",
+      "label": "Choose an arrangement for the longer term"
+    },
+    {
+      "href": "/why-fca-applications-get-delayed",
+      "label": "Check how an application is progressing"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}

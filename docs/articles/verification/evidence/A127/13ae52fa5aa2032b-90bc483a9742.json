@@ -1,0 +1,417 @@
+{
+  "stableID": "A127",
+  "captured": "2026-11-25T20:56:07.356212+00:00",
+  "route": "/articles/ccr009-part-exchange-debt-adjusting",
+  "sourceSha256": "13ae52fa5aa2032b7058f9daab070187359431455927700c42d3c46fd5984f46",
+  "renderedSha256": "90bc483a9742c8f87a6b37472abce04ae1e599e349f43b8f692bdc489a615867",
+  "visibleText": "H1 Part exchange settlements: completing the CCR009 debt adjusting section\n\nP For an applicable CCR009 settlement branch, fields 269A and 270A ask for the number and value of your firm’s own settlements involving a part-exchange vehicle or goods on finance. Use actual payments clearing outstanding finance, including applicable fees and interest. Keep settlement quotations, trade-in valuations and appointed representative activity separate.\n\nH2 Which settlement work does the firm actually carry on?\n\nP Open the Debt adjusting and/or debt counselling tab of the FCA’s CCR009 data elements workbook. The first permissions question, 201A, asks which activities the firm performed. Its options include holding the permissions solely for full or partial settlement of credit agreements on vehicles or other goods. Read the choices in the context of the actual activity and use the branch displayed for your firm. Possessing a permission, obtaining a quote and making a payment are three different facts.\n\nP A dealer that helps a customer settle existing finance needs to understand the regulated work as well as the reporting entry. The FCA motor dealer activity table and the dealership guide to settlement permissions explain when debt adjusting and debt counselling permissions are likely to be relevant. Do not use a CCR009 entry to resolve an unexamined permission problem. If past work appears outside the actual scope, retain the records and obtain specialist advice.\n\nP Look past the part-exchange line on the sales invoice. A customer may settle the old agreement personally, the dealer may pay the finance company, or another firm may arrange the transaction. Record the actual paying and responsible party. The settlement question listed for the firm's own activity excludes activity by its appointed representatives. Fields 271A and 272A are the corresponding separate counts and values for appointed representative activity where applicable. Check the FCA’s CCR009 reporting instructions and the exact questions in the live task.\n\nH2 One vehicle, three numbers and one payment trail\n\nP Illustrative example. Example Motors values a part-exchange at £8,000. The relevant settlement letter quotes £6,300 and includes any applicable fees and interest. The dealer transfers £6,300 to the old finance provider to clear the agreement, retains confirmation, and agrees the remaining £1,700 equity with the customer. The vehicle valuation and customer's equity are not the settlement value. For the firm’s own settlement in this example the evidence supports one settlement and £6,300.\n\nP Now change the facts. The original letter expires, a new figure is issued and no payment has yet been made. The preparer has two quotations but no completed payment event. Do not count either quote merely because the DMS created a settlement record. If the eventual payment differs from the quote, reconcile the difference to the actual remittance, fees, interest and closure confirmation. Retain the earlier letter for the audit trail, marked as superseded. If the old balance exceeds the part-exchange valuation, work through the negative-equity shortfall on the sale file before reconciling the payment.\n\nP The workbook describes a settlement in terms of each occasion money is paid to clear the outstanding loan, until repaid in full, including applicable fees and interest. If an unusual case involves part-payments, rejected transfers or a refund, keep separate dated events and evidence of their effect. Read the Handbook completion guidance for the applicable field and seek clarification where the event cannot be classified reliably. Do not force every vehicle with a settlement reference to be exactly one completed payment.\n\nH2 What should be in the settlement reconciliation?\n\nP Request the DMS part-exchange and settlement export, original agreement or lender reference, settlement letter, bank remittance and evidence that the payment was applied. Use the CCR009 source report checklist to keep dates and legal entities consistent. A DMS report that includes every quotation will overstate activity unless the payment status is checked; a bank search alone may miss a valid lender payment in a batch.\n\nP Create a row for each candidate event. Link the dealer reference, part-exchange vehicle, customer or agreement reference, old finance provider, expected figure, actual amount, payment date, confirmation, relevant legal person and final treatment. Keep a text reason for excluded quotes or reversed transactions. Summarise the accepted rows into the number and value requested, then bridge the result to the original extracts.\n\nCAPTION TRANSACTIONS TO CHALLENGE BEFORE APPROVING THE CCR009 FIGURES\n\nTH Record\n\nTH Question for the reviewer\n\nTH An open settlement quote with no bank match\n\nTD Did money move, and if so who paid it and under which agreement?\n\nTH The DMS amount equals the trade-in value\n\nTD Is this the asset valuation or the money actually paid to clear outstanding finance?\n\nTH A bulk lender remittance\n\nTD Can each component be tied to an agreement and a qualifying settlement event?\n\nTH A principal and its representative appear in both exports\n\nTD Which events belong on the firm’s own line, and which on the separate appointed representative line?\n\nTH An amount appears near year end\n\nTD What dates and confirmation establish the activity falling within the return’s reporting period?\n\nH2 Keep the new finance agreement out of the old settlement total\n\nP A sale may produce a settlement of old finance, a new agreement for the replacement vehicle and commission paid to the dealership. Trace each separately. The introduction counting guide deals with the new proposal; commission and clawbacks deals with the dealer’s remuneration. Those figures may arise from the same customer but answer different CCR009 questions.\n\nP A broker may provide documentation for the new agreement while an entirely different lender holds the old debt. The broker relationship guide helps keep the actual recipient clear. If settlement evidence is missing, request the relevant lender or bank record using the dealer recovery checklist. A trade-in allowance or salesperson’s recollection is a lead for investigation, not proof of the amount paid.\n\nP Finally ask the person approving the return to reproduce one accepted line and one excluded quotation from the underlying records. Leave an unresolved list if either cannot be supported and seek guidance. 009 Compliance’s CCR009 return assistance can organise the administrative work; the reporting firm remains accountable for the answers it submits.\n\nH2 Frequently asked questions\n\nH3 Does a settlement figure requested from the lender count by itself?\n\nP No. A quotation alone does not show that money was paid to settle the outstanding agreement. Look for the payment and evidence of its application.\n\nH3 Is the trade-in allowance the value for field 270A?\n\nP No. Use the actual value of qualifying settlements, including applicable fees and interest, supported by evidence. The vehicle valuation is a different figure.\n\nH3 Should settlements by our appointed representatives be included in our own line?\n\nP No. The workbook separates the firm’s activity in 269A–270A from representative activity in 271A–272A where that branch applies.",
+  "sitemapOccurrences": 1,
+  "sitemapCountAtReview": 160,
+  "status": 200,
+  "checks": {
+    "h1": [
+      "Part exchange settlements: completing the CCR009 debt adjusting section"
+    ],
+    "opening": "For an applicable CCR009 settlement branch, fields 269A and 270A ask for the number and value of your firm’s own settlements involving a part-exchange vehicle or goods on finance. Use actual payments clearing outstanding finance, including applicable fees and interest. Keep settlement quotations, trade-in valuations and appointed representative activity separate.",
+    "byline": "By 009 Compliance",
+    "date": "2026-11-25",
+    "title": "Reporting part-exchange settlements in CCR009",
+    "description": "Reconcile part-exchange settlement counts and values in CCR009. Separate dealer and appointed representative activity using payment evidence.",
+    "canonical": [
+      "https://009compliance.com/articles/ccr009-part-exchange-debt-adjusting"
+    ],
+    "robots": [
+      [
+        "robots",
+        "index,follow,max-image-preview:large"
+      ]
+    ],
+    "xRobotsTag": null,
+    "schemaChecks": {
+      "articleCount": 1,
+      "organisationAuthor": true,
+      "breadcrumbs": 1,
+      "faqCount": 1,
+      "faqMatches": true
+    },
+    "links": [
+      {
+        "href": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+        "anchor": "FCA’s CCR009 data elements workbook",
+        "context": "activity",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+        "anchor": "FCA motor dealer activity table",
+        "context": "activity",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+        "anchor": "dealership guide to settlement permissions",
+        "context": "activity",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+        "anchor": "FCA’s CCR009 reporting instructions",
+        "context": "activity",
+        "host": "www.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/negative-equity-part-exchange-finance",
+        "anchor": "work through the negative-equity shortfall",
+        "context": "example",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+        "anchor": "Handbook completion guidance",
+        "context": "example",
+        "host": "handbook.fca.org.uk",
+        "purpose": "external",
+        "relatedArticle": false,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "CCR009 source report checklist",
+        "context": "records",
+        "host": "009compliance.com",
+        "purpose": "owned practical help",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+        "anchor": "introduction counting guide",
+        "context": "related-amounts",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+        "anchor": "commission and clawbacks",
+        "context": "related-amounts",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+        "anchor": "broker relationship guide",
+        "context": "related-amounts",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+        "anchor": "dealer recovery checklist",
+        "context": "related-amounts",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": true,
+        "serviceCTA": false
+      },
+      {
+        "href": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+        "anchor": "009 Compliance’s CCR009 return assistance",
+        "context": "related-amounts",
+        "host": "009compliance.com",
+        "purpose": "other owned",
+        "relatedArticle": false,
+        "serviceCTA": true
+      }
+    ],
+    "readMore": [
+      {
+        "href": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+        "anchor": "Understand the permission to assist with a settlement",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+        "anchor": "Identify the source records for a return",
+        "context": ""
+      },
+      {
+        "href": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+        "anchor": "Separate the new introduction from the old settlement",
+        "context": ""
+      }
+    ],
+    "faqs": [
+      [
+        "Does a settlement figure requested from the lender count by itself?",
+        "No. A quotation alone does not show that money was paid to settle the outstanding agreement. Look for the payment and evidence of its application."
+      ],
+      [
+        "Is the trade-in allowance the value for field 270A?",
+        "No. Use the actual value of qualifying settlements, including applicable fees and interest, supported by evidence. The vehicle valuation is a different figure."
+      ],
+      [
+        "Should settlements by our appointed representatives be included in our own line?",
+        "No. The workbook separates the firm’s activity in 269A–270A from representative activity in 271A–272A where that branch applies."
+      ]
+    ],
+    "terms": {
+      "FCA": {
+        "matches": {
+          "FCA": 3
+        },
+        "total": 3,
+        "per1000": 2.73
+      },
+      "FCA authorisation": {
+        "matches": {
+          "FCA authorisation": 0,
+          "FCA authorisations": 0,
+          "FCA authorization": 0,
+          "FCA authorizations": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "limited permission": {
+        "matches": {
+          "limited permission": 0,
+          "limited permissions": 0,
+          "limited-permission": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "CCR009": {
+        "matches": {
+          "CCR009": 9
+        },
+        "total": 9,
+        "per1000": 8.2
+      },
+      "009 Compliance": {
+        "matches": {
+          "009 Compliance": 1
+        },
+        "total": 1,
+        "per1000": 0.91
+      },
+      "motor finance": {
+        "matches": {
+          "motor finance": 0,
+          "motor-finance": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "finance broker": {
+        "matches": {
+          "finance broker": 0,
+          "finance brokers": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "lender panel": {
+        "matches": {
+          "lender panel": 0,
+          "lender panels": 0
+        },
+        "total": 0,
+        "per1000": 0.0
+      },
+      "full buyer question": {
+        "matches": {
+          "Part exchange settlements: completing the CCR009 debt adjusting section": 1
+        },
+        "total": 1,
+        "per1000": 0.91
+      },
+      "settlement": {
+        "matches": {
+          "settlement": 22,
+          "settlements": 4
+        },
+        "total": 26,
+        "per1000": 23.68
+      },
+      "settlements": {
+        "matches": {
+          "settlements": 4
+        },
+        "total": 4,
+        "per1000": 3.64
+      },
+      "debt adjusting": {
+        "matches": {
+          "debt adjusting": 3
+        },
+        "total": 3,
+        "per1000": 2.73
+      },
+      "debt counselling": {
+        "matches": {
+          "debt counselling": 2
+        },
+        "total": 2,
+        "per1000": 1.82
+      },
+      "part exchange": {
+        "matches": {
+          "part exchange": 1
+        },
+        "total": 1,
+        "per1000": 0.91
+      },
+      "part-exchange": {
+        "matches": {
+          "part-exchange": 6
+        },
+        "total": 6,
+        "per1000": 5.46
+      }
+    },
+    "metrics": {
+      "words": 1098,
+      "bodyLinks": 12,
+      "uniqueDestinations": 12,
+      "ownedPracticalHelp": 1,
+      "otherOwned": 7,
+      "external": 4,
+      "relatedGuidesArticles": 7,
+      "serviceOrContactPricing": 1,
+      "hosts": {
+        "www.fca.org.uk": 3,
+        "009compliance.com": 8,
+        "handbook.fca.org.uk": 1
+      },
+      "faqs": 3,
+      "readMore": 3,
+      "readMoreUnique": 3,
+      "primaryTerm": "settlement",
+      "primary": 26,
+      "brand": 1
+    },
+    "currentBreadcrumb": "Part exchange settlements: completing the CCR009 debt adjusting section",
+    "breadcrumbGroup": "/articles#reporting"
+  },
+  "editorialScope": {
+    "extraVisibleBlocksOutsideMarkers": [],
+    "markersMatchIndependentVisibleText": true,
+    "invalidMarkers": 0
+  },
+  "excludedLinkCounts": {
+    "globalHeader": 77,
+    "footer": 23,
+    "articleBreadcrumb": 3,
+    "contents": 5,
+    "templatePromotion": 0,
+    "skipLink": 1
+  },
+  "targetChecks": [
+    {
+      "target": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-commission-clawbacks-revenue",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-introductions-declines-multiple-lenders",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/negative-equity-part-exchange-finance",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/negative-equity-part-exchange-finance",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/part-exchange-settlement-permissions",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "status": 200,
+      "finalURL": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-reporting-checklist-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "status": 200,
+      "finalURL": "https://009compliance.com/ccr009-return-assistance-motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+      "status": 200,
+      "finalURL": "https://handbook.fca.org.uk/handbook/sup16/sup16s153",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers/motor-dealers",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/firms/consumer-credit-reporting/ccr009",
+      "redirects": [],
+      "fragmentFound": true
+    },
+    {
+      "target": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "status": 200,
+      "finalURL": "https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx",
+      "redirects": [],
+      "fragmentFound": true
+    }
+  ]
+}

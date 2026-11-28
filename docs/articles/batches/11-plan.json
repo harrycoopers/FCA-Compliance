@@ -1,0 +1,167 @@
+{
+  "batch": "11",
+  "checked": "2026-11-25",
+  "sources": [
+    {
+      "url": "https://www.fca.org.uk/firms/authorisation/apply/exemptions-exclusions",
+      "application": "Supplier-only fixed-sum instalment exemption, 15 July 2026 update",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2001/544/article/60F",
+      "application": "RAO 60F July 2026 conditions and exceptions",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2001/544/article/60B",
+      "application": "RAO 60B regulated lending and exercising lender rights",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/2001/544/article/89A",
+      "application": "RAO 89A(1)–(4) steps on behalf of customer or advice",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://handbook.fca.org.uk/handbook/perg2/perg2s7",
+      "application": "Perimeter July 2026 credit and hire",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/publications/good-and-poor-practice/digital-design-customers-online-journeys",
+      "application": "Evidence on digital consumer journeys; practical guidance",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/regulatory-guide-credit-brokers",
+      "application": "FCA small credit broker pilot guidance, 20 May 2026",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/authorisation/consumer-credit-brokers",
+      "application": "Secondary credit broking and full vs limited tests",
+      "date": "Reviewed 25 November 2026"
+    },
+    {
+      "url": "https://www.fca.org.uk/firms/variation-permission",
+      "application": "Adding or changing regulated activities",
+      "date": "Reviewed 25 November 2026"
+    }
+  ],
+  "articles": {
+    "dealer-interest-free-instalments": {
+      "id": "A035",
+      "primary": "instalments",
+      "question": "Offering our own interest-free instalments: when a dealer can stay on limited permission",
+      "supporting": {
+        "instalments": [
+          "instalments"
+        ],
+        "interest-free": [
+          "interest-free"
+        ],
+        "limited permission": [
+          "limited permission"
+        ],
+        "credit agreement": [
+          "credit agreement"
+        ]
+      }
+    },
+    "dealer-lending-own-money": {
+      "id": "A036",
+      "primary": "lending",
+      "question": "Lending our own money to customers: what changes in a dealer's FCA application",
+      "supporting": {
+        "lending": [
+          "lending"
+        ],
+        "lender": [
+          "lender"
+        ],
+        "broking": [
+          "broking"
+        ],
+        "creditworthiness": [
+          "creditworthiness"
+        ]
+      }
+    },
+    "dealer-credit-information-services": {
+      "id": "A038",
+      "primary": "credit information services",
+      "question": "Do motor dealers need credit information services permission?",
+      "supporting": {
+        "credit information services": [
+          "credit information services"
+        ],
+        "credit file": [
+          "credit file"
+        ],
+        "credit broking": [
+          "credit broking"
+        ],
+        "credit reference agency": [
+          "credit reference agency"
+        ]
+      }
+    },
+    "motorcycle-dealer-fca-authorisation-routes": {
+      "id": "A039",
+      "primary": "motorcycle dealer",
+      "question": "Motorcycle dealers: own FCA permission, appointed representative or a manufacturer's finance scheme?",
+      "supporting": {
+        "motorcycle dealer": [
+          "motorcycle dealer"
+        ],
+        "appointed representative": [
+          "appointed representative"
+        ],
+        "manufacturer scheme": [
+          "manufacturer scheme"
+        ],
+        "credit broking": [
+          "credit broking"
+        ]
+      }
+    },
+    "caravan-motorhome-finance-authorisation": {
+      "id": "A040",
+      "primary": "leisure vehicle finance",
+      "question": "Caravan and motorhome dealers: getting authorised to offer leisure vehicle finance",
+      "supporting": {
+        "leisure vehicle finance": [
+          "leisure vehicle finance"
+        ],
+        "caravan": [
+          "caravan"
+        ],
+        "motorhome": [
+          "motorhome"
+        ],
+        "permission": [
+          "permission"
+        ]
+      }
+    },
+    "online-only-dealer-fca-application": {
+      "id": "A041",
+      "primary": "online dealer",
+      "question": "Online-only car dealers: what the FCA expects to see when there's no forecourt",
+      "supporting": {
+        "online dealer": [
+          "online dealer"
+        ],
+        "customer journey": [
+          "customer journey"
+        ],
+        "website": [
+          "website"
+        ],
+        "credit broking": [
+          "credit broking"
+        ]
+      }
+    }
+  }
+}

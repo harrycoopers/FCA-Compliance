@@ -1,0 +1,75 @@
+{
+  "group": "reporting",
+  "title": "Salespeople earn finance bonuses: answering the CCR009 staff and incentive questions",
+  "metaTitle": "How to report dealer staff bonuses and commission on CCR009",
+  "description": "Identify eligible sales staff, bonuses, the pay model and full-time equivalents for CCR009. Separate dealer commission from salesperson remuneration.",
+  "opening": "Answer CCR009’s staff remuneration questions from your actual sales roles and pay arrangements. Distinguish staff who sell regulated products, whether they can receive finance-related remuneration, their full-time equivalent and whether bonuses reward vehicle sales, finance agreements or both. Commission received by the dealership is a separate figure.",
+  "sections": [
+    {
+      "id": "people",
+      "title": "Who belongs in the sales staff population?",
+      "paragraphs": [
+        "Read the staff remuneration section in the [FCA’s CCR009 workbook](https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx), particularly fields 170A to 176A. Field 170A asks whether staff are involved in selling regulated financial products; 171A asks about the remuneration basis. The workbook describes sales staff by what they actually do: staff interacting with individuals and selling credit agreements, even when that is only part of their job. A business card saying “sales executive” or “administrator” is a poor substitute for checking the role. Where a group has a shared sales team, [map staff activity to the reporting firm](/articles/ccr009-for-dealer-groups#map) before totalling the headcount.",
+        "Begin with a list of people and the actual work done during the period. Who helps a customer choose finance, hands over an introduction or only completes the vehicle sale? A staff member might sell several cars and handle some finance agreements, while a colleague arranges delivery and has no finance conversation. Check trainees, part-time cover, staff who changed roles and a proprietor working without employees. Follow the specific instructions for each question. The [CCR009 information guide](/what-information-is-needed-for-ccr009) helps assign a source report or named owner to each answer.",
+        "Use [recent sales files](/articles/dealer-lender-compliance-audit#pack), job descriptions, the pay scheme and payroll entries together. A staff contract permits a bonus; payroll shows what was actually paid; an eligibility list indicates who could receive it. Each answers a different question. If a salesperson eligible for finance commission did not happen to earn one in the period, this fact alone does not remove them from a question framed in terms of who can receive it."
+      ]
+    },
+    {
+      "id": "pay",
+      "title": "Does a vehicle bonus also count as a finance incentive?",
+      "paragraphs": [
+        "Find the trigger. A fixed bonus per vehicle sold regardless of payment method is different from an extra payment for every funded agreement. A scheme can contain both. In the workbook, 175A and 176A ask separately about commission on goods or services and on finance agreements. Compare the scheme terms and actual calculation before answering those questions. If calling everything a “sales bonus” conceals different triggers, break out the components.",
+        "For field 171A, distinguish salary, salary plus commission and commission-only arrangements as the applicable form requests. Field 172A–B asks for the average percentage split between salary and commission. Retain your population, period, pay elements and calculation. The guidance for this field asks for percentages; it does not give a universal answer for every mixed pay scheme. Ask the FCA how to report a genuinely ambiguous mix rather than averaging headcounts and pound amounts together. For 171A, the current [FCA 2026/26 amendment, page 15](https://api-handbook.fca.org.uk/files/instrument/SYSC-SUP/FCA%202026/26-2026-05-29.pdf) directs the firm to select all remuneration arrangements that apply. The FCA’s downloadable 2025 workbook still shows the older single-selection wording. If different staff groups are paid on different bases, use the current instruction and retain the supporting breakdown. A [lender volume payment](/articles/lender-volume-bonuses-and-commission#amount) and the bonus passed to a salesperson can be two different amounts. Keep both calculations.",
+        "Field 174A concerns the sales staff commission model and allows more than one applicable option. Compare a percentage related to product value, a payment per unit and a payment on hitting a target with the actual descriptions and guidance. The terminology used by payroll may differ. Keep the signed plan and an example calculation with the [CCR009 preparation file](/how-to-prepare-for-ccr009-return). If nobody owns the routine review of the sales process, [compare the documentation and periodic checks included in ongoing support](/motor-dealer-compliance#included) with the work payroll already does.",
+        "[Volume bonuses from lenders](/articles/lender-volume-bonuses-and-commission) can also affect the dealership’s income. The dealership’s own commission from a broker is a different transaction. When the dealer earns £250 and later pays an employee a contractual £30 bonus, retain both lines and their different purposes. The [CCR009 earned and paid commission guide](/articles/ccr009-commission-clawbacks-revenue) explains the partner revenue fields. An employee bonus is not automatically a merchant fee paid to a broker simply because it relates to the same vehicle."
+      ]
+    },
+    {
+      "id": "fte",
+      "title": "How to calculate full-time equivalents",
+      "paragraphs": [
+        "Field 173A asks how many full-time equivalent sales staff can receive commission or direct remuneration in connection with regulated activity. The FCA's guidance compares average hours worked to average full-time hours and specifically instructs a sole proprietor with no additional staff to enter 0.00. Use the [workbook guidance for 173A](https://www.fca.org.uk/publication/consumer-credit-information/credit-agreement-ccr009-data-elements.xlsx) and the applicable task in RegData. Do not use the number of payroll employees as a proxy. Record the working-hours basis beside the reported figure in the [CCR009 data dictionary](/what-information-is-needed-for-ccr009#guide-section-2).",
+        "Illustrative example. A dealer’s full-time week is 40 hours. One eligible salesperson normally works 40 hours and another 20 hours. Their combined full-time equivalent is 1.50. A third person who works 40 hours in the workshop and cannot receive the relevant remuneration does not become an extra sales FTE because they share the payroll. If a salesperson changed their average hours or eligibility during the year, document the applicable timing and basis in the working file and clarify uncertainty.",
+        "Keep staff-level details in a secure internal file. The return asks for specified aggregate answers. An independent reviewer needs to see how the figure was produced, not a customer-facing document containing personal payroll data. Use the [final reporting checklist](/ccr009-reporting-checklist-motor-dealers) to save the calculation alongside the version of the pay scheme on which it relies."
+      ]
+    },
+    {
+      "id": "review",
+      "title": "What does a sensible dealer check look like?",
+      "paragraphs": [
+        "Pick one transaction financed through a direct lender, one passed through a broker if relevant, and one cash sale. Trace the dealer’s income and the salesperson’s pay on each. Ask a manager to explain any target or incentive that affects which product staff discuss. The [FCA credit brokers’ Consumer Duty letter](https://www.fca.org.uk/publication/correspondence/consumer-duty-letter-credit-brokers.pdf) explains why the way a firm sells and monitors outcomes matters. The [dealer Consumer Duty guide](/consumer-duty-motor-dealers) can help translate that review into the ordinary showroom process. For help maintaining the underlying records between returns, see [009’s monthly information collection](/ccr009-return-assistance-motor-dealers#mi-title).",
+        "Compare the partner evidence against your [broker or lender agreement](/articles/dealer-broker-and-lender-agreement-checklist). A lender-paid commission model and a staff bonus can coexist with different terms, dates and recipients. Check the [guide to CCR009 broker relationships](/articles/ccr009-through-a-finance-broker) when one business pays the dealership while another supplies the finance. Record any genuine uncertainty and the evidence used to resolve it. [009 Compliance’s CCR009 service](/ccr009-return-assistance-motor-dealers) can organise records and prepare a draft; the dealership verifies what its staff actually do and how they are paid. If the review uncovers a questionable incentive, [test its effect on actual customer outcomes](/articles/dealer-commission-fair-value#outcomes) before changing the payroll description."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do we count all directors and employees as sales staff?",
+      "answer": "No. Apply the definition for the field, including actual customer-facing sales duties and the relevant remuneration eligibility."
+    },
+    {
+      "question": "Does a bonus for every car sold automatically mean staff earn finance commission?",
+      "answer": "No. Check whether the bonus is triggered by the vehicle sale irrespective of funding, by a finance agreement or by both under separate terms."
+    },
+    {
+      "question": "What does a sole proprietor with no other staff put in 173A?",
+      "answer": "The FCA workbook says to enter 0.00 in 173A for a sole proprietor with no additional staff. Answer the other questions that apply to the firm on their own terms."
+    }
+  ],
+  "readMore": [
+    {
+      "href": "/articles/ccr009-commission-clawbacks-revenue",
+      "label": "Separate staff pay from dealer commission income"
+    },
+    {
+      "href": "/ccr009-reporting-checklist-motor-dealers",
+      "label": "Gather the underlying reports"
+    },
+    {
+      "href": "/consumer-duty-motor-dealers",
+      "label": "Review how incentives affect customer outcomes"
+    }
+  ],
+  "modified": "2026-11-28",
+  "status": "published"
+}
