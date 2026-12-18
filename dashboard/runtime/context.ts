@@ -8,6 +8,8 @@ export interface Statement {
 export interface Runtime {
   db:{prepare(sql:string):Statement;batch(statements:Statement[]):Promise<any[]>};
   config:Record<string,string>;
+  /** Private, read-only Word masters. Never served and never written. */
+  templatesDir:string;
   bucket:{put(key:string,value:Uint8Array,options?:any):Promise<void>;get(key:string):Promise<{body:Uint8Array<ArrayBuffer>;arrayBuffer():Promise<ArrayBuffer>}|null>;delete(key:string):Promise<void>};
   bookings:()=>Promise<any>;
   unavailability?:{listBlocks:()=>Promise<any[]>;saveBlock:(input:any,owner:string)=>Promise<any>;removeBlock:(input:any)=>Promise<void>};

@@ -6,7 +6,11 @@ const terms='009/13-2026-11-01-revision-2026-10-29';
 const months=Array.from({length:20},(_,i)=>{const d=new Date();d.setUTCDate(1);d.setUTCMonth(d.getUTCMonth()-i);return d.toISOString().slice(0,7);});
 test('security and backend regression suite (isolated SQLite, no external services)',async t=>{
  const temp=fs.mkdtempSync(path.join(os.tmpdir(),'009-security-')),dbPath=path.join(temp,'test.sqlite');
- const tables={Dealers:[['DealerID','Name','Email','Phone','Firm','Active','Created']],Submissions:[['ReportID','DealerID']]},calls=[],mail=[];
+ const headers=['report_id','user_id','name','email','Mobile Number','reporting_month','createdAt',
+  'total_vehicles_sold','funded_deals','lenders_brokers_used','finance_commission','total_turnover','finance_complaints',
+  'finance_complaints_cases','finance_complaints_details','fees_paid_brokers','px_settlements_number','px_settlements_value',
+  'changes_since_last_month','changes_details','total_finance_proposals'];
+ const tables={Dealers:[['DealerID','Name','Email','Phone','Firm','Active','Created']],Submissions:[[...headers]]},calls=[],mail=[];
  let failWrites=false,failAfterWrite=false;
  const column=s=>[...s].reduce((n,c)=>n*26+c.charCodeAt(0)-64,0)-1;
  const values={
@@ -14,7 +18,23 @@ test('security and backend regression suite (isolated SQLite, no external servic
   async append(a){calls.push({method:'append',...a});if(failWrites)throw Error('mock failure');tables[a.range.split('!')[0]].push([...a.requestBody.values[0]]);if(failAfterWrite){failAfterWrite=false;throw Error('ambiguous transport response');}return {};},
   async update(a){calls.push({method:'update',...a});if(failWrites)throw Error('mock failure');const [sheet,range]=a.range.split('!'),match=range.match(/^([A-Z]+)(\d+)/),row=Number(match[2])-1,start=column(match[1]);tables[sheet][row]||=[];a.requestBody.values[0].forEach((v,i)=>tables[sheet][row][start+i]=v);return {};}
  };
- const google={auth:{JWT:class{}},sheets:()=>({spreadsheets:{values}})};
+ function cell(value){
+  if(value===undefined||value==='')return {};
+  if(typeof value==='object')return value; // Formula or spill fixture.
+  const literal=typeof value==='number'?{numberValue:value}:{stringValue:value};
+  return {userEnteredValue:literal,effectiveValue:literal,formattedValue:String(value)};
+ }
+ async function getGrid({spreadsheetId,ranges}){
+  assert.equal(spreadsheetId,'mock');
+  const data=ranges.map(range=>{
+   if(range==='Submissions!U2:U')return {rowData:tables.Submissions.slice(1).map(row=>({values:[cell(row[20])]}))};
+   const match=range.match(/^Submissions!A(\d+):U\1$/);
+   assert(match,range);
+   return {rowData:[{values:tables.Submissions[Number(match[1])-1].slice(0,21).map(cell)}]};
+  });
+  return {data:{spreadsheetId,sheets:[{properties:{title:'Submissions'},data}]}};
+ }
+ const google={auth:{JWT:class{}},sheets:()=>({spreadsheets:{values,get:getGrid}})};
  const oldEnv={...process.env};for(const key of Object.keys(process.env))if(/^(GOOGLE_|EMAIL_|SMTP_|BOOKING_|DB_PATH|SESSION_SECRET|BASE_URL|NODE_ENV|TRUST_PROXY)/.test(key))delete process.env[key];
  Object.assign(process.env,{NODE_ENV:'test',DB_PATH:dbPath,SESSION_SECRET:'isolated-tests-not-a-production-secret-123456',BASE_URL:'http://localhost:3000',GOOGLE_SERVICE_ACCOUNT_EMAIL:'mock@example.invalid',GOOGLE_PRIVATE_KEY:'mock',GOOGLE_SHEETS_SPREADSHEET_ID:'production-must-not-be-used',GOOGLE_SHEETS_TEST_SPREADSHEET_ID:'mock',GOOGLE_SHEETS_TEST_SYNC_ENABLED:'true'});
  // A pre-security database: legacy account/hash, duplicate reports and plaintext old links.
@@ -97,12 +117,113 @@ test('security and backend regression suite (isolated SQLite, no external servic
    assert.equal(calls.length,count);
    const typed=await request(a,'/reports/new',{method:'POST',headers:{'content-type':'application/json','x-csrf-token':a.csrf},body:JSON.stringify(body(months[1],{total_vehicles_sold:['10','20']}))});assert.equal(typed.status,400);
   });
+  const lenders='Example Finance Ltd\nFunded deals: 5\nCommission received: £1,000\nFees paid: £100\n\n'+
+   'Example Motor Finance Ltd\nFunded deals: 3\nCommission received: £600\nFees paid: £50';
+  const sample=body(months[5],{total_vehicles_sold:'15',funded_deals:'8',total_finance_proposals:'12',lenders_brokers_used:lenders,
+   finance_commission:'£1,600',total_turnover:'100000',finance_complaints:'Yes',finance_complaints_cases:'1',finance_complaints_details:'Details',
+   fees_paid_brokers:'150',px_settlements_number:'2',px_settlements_value:'7000',changes_since_last_month:'Yes',changes_details:'Changes'});
+  await caseTest('invalid proposals are rejected and other validation errors retain the proposal and lender values',async()=>{
+   const count=calls.length;
+   for(const value of ['-1','2.5','2.0','1e2','abc','=2+3','9007199254740992']){
+    const response=await post(a,'/reports/new',{...sample,total_finance_proposals:value});
+    assert.equal(response.status,400,value);
+   }
+   const response=await post(a,'/reports/new',{...sample,finance_commission:'invalid'});
+   assert.equal(response.status,400);
+   assert.match(response.text,/name="total_finance_proposals"[^>]*value="12"/);
+   assert(response.text.includes(lenders));
+   assert.equal(calls.length,count);
+   assert.equal(await q.get('SELECT id FROM reports WHERE user_id=? AND reporting_month=?',[userA.id,months[5]]),undefined);
+  });
+  await caseTest('report append and owner edit keep A:T aligned, multiline J and numeric U including zero',async()=>{
+   assert.equal((await post(a,'/reports/new',sample)).status,302);
+   const saved=await q.get('SELECT * FROM reports WHERE user_id=? AND reporting_month=?',[userA.id,months[5]]);
+   const data=JSON.parse(saved.data);
+   assert.equal(data.total_finance_proposals,'12');
+   assert.equal(data.funded_deals,'8');
+   assert.equal(data.lenders_brokers_used,lenders);
+   const index=tables.Submissions.findIndex(row=>row[0]===String(saved.id));
+   const row=tables.Submissions[index];
+   assert.deepEqual(row,[String(saved.id),String(userA.id),userA.name,userA.email,userA.mobile_number,months[5],saved.updated_at,
+    '15','8',lenders,'1600','100000','Yes','1','Details','150','2','7000','Yes','Changes',12]);
+   assert.equal(calls.at(-1).range,'Submissions!A1:U1');
+   assert.equal(calls.at(-1).insertDataOption,'INSERT_ROWS');
+   assert.equal(calls.at(-1).valueInputOption,'RAW');
+   const url=`/reports/${saved.id}/edit`, edit=await get(a,url);
+   assert.match(edit.text,/name="total_finance_proposals"[^>]*value="12"/);
+   assert.equal(edit.text.match(/name="lenders_brokers_used"/g).length,1);
+   assert(edit.text.includes(lenders));
+   const formula={userEnteredValue:{formulaValue:'=ARRAYFORMULA(H2:H)'}};
+   row[21]=formula; // V must remain outside the update.
+   const changed={...sample,revision:'0',total_finance_proposals:'0',lenders_brokers_used:lenders+'\n\nUpdated\n'};
+   assert.equal((await post(a,url,changed)).status,302);
+   assert.equal(calls.at(-1).range,`Submissions!A${index+1}:U${index+1}`);
+   assert.equal(calls.at(-1).valueInputOption,'RAW');
+   assert.equal(row[8],'8');assert.equal(row[9],changed.lenders_brokers_used);assert.equal(row[20],0);assert.equal(row[21],formula);
+   assert.equal(tables.Submissions.filter(r=>r[0]===String(saved.id)).length,1);
+   assert.match((await get(a,url)).text,/name="total_finance_proposals"[^>]*value="0"/);
+   const revisions=await q.all('SELECT data FROM report_history WHERE report_id=? ORDER BY revision',[saved.id]);
+   assert.deepEqual(revisions.map(r=>JSON.parse(r.data).total_finance_proposals),['12','0']);
+  });
+  await caseTest('a historical report opens and saves with blank proposals and its original multiline lender text',async()=>{
+   const month='2019-03', original=JSON.stringify({funded_deals:'8',lenders_brokers_used:lenders});
+   const {id}=await q.run('INSERT INTO reports(user_id,reporting_month,data) VALUES(?,?,?)',[userA.id,month,original]);
+   await sync.flush();
+   const row=tables.Submissions.find(r=>r[0]===String(id));
+   assert.equal(row[20],'');
+   const url=`/reports/${id}/edit`, edit=await get(a,url);
+   assert.equal(edit.status,200);
+   assert.match(edit.text,/name="total_finance_proposals"[^>]*value=""/);
+   assert(edit.text.includes(lenders));
+   const changes=body(month,{revision:'0',funded_deals:'8',lenders_brokers_used:lenders,total_finance_proposals:''});
+   assert.equal((await post(a,url,changes)).status,302);
+   assert.equal(row[20],'');assert.equal(row[9],lenders);
+   assert.equal((await post(a,url,{...changes,revision:'1',total_finance_proposals:'12'})).status,302);
+   assert.equal(row[20],12);assert.equal(row[5],month);assert.equal(row[9],lenders);
+   assert.equal((await q.get('SELECT data FROM report_history WHERE report_id=? AND revision=0',[id])).data,original);
+  });
   await caseTest('duplicate month guard remains atomic under simultaneous submissions',async()=>{
    const responses=await Promise.all([post(a,'/reports/new',body(months[1])),post(a,'/reports/new',body(months[1]))]);assert.deepEqual(responses.map(x=>x.status).sort(),[302,409]);assert.equal((await q.get('SELECT count(*) n FROM reports WHERE user_id=? AND reporting_month=?',[userA.id,months[1]])).n,1);
   });
   await caseTest('ambiguous Sheets response retries without duplicating the appended report',async()=>{
-   failAfterWrite=true;const r=await post(a,'/reports/new',body(months[2]));assert.equal(r.status,302);const row=await q.get('SELECT * FROM reports WHERE user_id=? AND reporting_month=?',[userA.id,months[2]]);assert.equal(row.sync_status,'pending');assert(await q.get("SELECT * FROM sheet_jobs WHERE kind='report' AND entity_id=?",[row.id]));
+   failAfterWrite=true;const r=await post(a,'/reports/new',{...sample,reporting_month:months[2]});assert.equal(r.status,302);const row=await q.get('SELECT * FROM reports WHERE user_id=? AND reporting_month=?',[userA.id,months[2]]);assert.equal(row.sync_status,'pending');assert(await q.get("SELECT * FROM sheet_jobs WHERE kind='report' AND entity_id=?",[row.id]));
    await q.run('UPDATE sheet_jobs SET next_attempt=0');await sync.flush(100);assert.equal(tables.Submissions.filter(x=>String(x[0])===String(row.id)).length,1);assert.equal((await q.get('SELECT sync_status FROM reports WHERE id=?',[row.id])).sync_status,'synced');
+   const retried=tables.Submissions.find(x=>x[0]===String(row.id));
+   assert.equal(retried[20],12);assert.equal(retried[9],lenders);
+  });
+  await caseTest('mismatched headers, formulas and spill results block writes and preserve pending reports for retry',async()=>{
+   const count=calls.length, sheet=tables.Submissions;
+   const formula={userEnteredValue:{formulaValue:'=ARRAYFORMULA(H2:H)'},effectiveValue:{numberValue:15}};
+   const spill={effectiveValue:{stringValue:''}};
+   sheet[0][20]='unrelated';
+   const submission={...sample,reporting_month:months[8]};
+   assert.equal((await post(a,'/reports/new',submission)).status,302);
+   const {id}=await q.get('SELECT id FROM reports WHERE user_id=? AND reporting_month=?',[userA.id,months[8]]);
+   const retry=async()=>{await q.run("UPDATE sheet_jobs SET next_attempt=0 WHERE kind='report' AND entity_id=?",[id]);await sync.flush();};
+   const pending=async expected=>{
+    assert.equal(calls.length,expected);
+    assert.equal((await q.get('SELECT sync_status FROM reports WHERE id=?',[id])).sync_status,'pending');
+    assert(await q.get("SELECT * FROM sheet_jobs WHERE kind='report' AND entity_id=? AND attempts>0",[id]));
+   };
+   await pending(count);
+   sheet[0][20]=headers[20];
+   const old=sheet[1][20];
+   sheet[1][20]=formula;
+   await retry();await pending(count);
+   assert.equal(sheet[1][20],formula);
+   sheet[1][20]=old;
+   await retry();
+   const row=sheet.find(r=>r[0]===String(id));
+   assert.equal(row[20],12);
+   row[20]=spill;
+   assert.equal((await post(a,`/reports/${id}/edit`,{...submission,revision:'0',total_finance_proposals:'13'})).status,302);
+   await pending(count+1);assert.equal(row[20],spill);
+   row[20]=12;row[9]=formula;
+   await retry();await pending(count+1);assert.equal(row[9],formula);
+   row[9]=lenders;
+   await retry();
+   assert.equal(row[20],13);assert.equal(row[9],lenders);
+   assert.equal((await q.get('SELECT sync_status FROM reports WHERE id=?',[id])).sync_status,'synced');
   });
   await caseTest('Sheets owner-ID conflict fails closed instead of overwriting another dealer',async()=>{
    const sheetRow=tables.Submissions.find(x=>String(x[0])===String(owned.id));sheetRow[1]=String(userB.id);const before=[...sheetRow];

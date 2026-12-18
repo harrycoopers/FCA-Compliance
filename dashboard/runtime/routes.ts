@@ -5,6 +5,7 @@ import * as route3 from '../source/app/api/data/route';
 import * as route4 from '../source/app/api/devices/route';
 import * as route5 from '../source/app/api/documents/download/route';
 import * as route6 from '../source/app/api/documents/generate/route';
+import * as masterDocuments from '../source/app/api/documents/master/route';
 import * as route7 from '../source/app/api/documents/route';
 import * as route8 from '../source/app/api/meetings/route';
 import * as route9 from '../source/app/api/notifications/route';
@@ -19,6 +20,7 @@ export const routes:Record<string,Record<string,any>>={
   '/api/devices':route4,
   '/api/documents/download':route5,
   '/api/documents/generate':route6,
+  '/api/documents/master':masterDocuments,
   '/api/documents':route7,
   '/api/meetings':route8,
   '/api/notifications':route9,

@@ -2,6 +2,7 @@
 const crypto = require('node:crypto');
 const { query } = require('./security');
 const { fields } = require('./report-validation');
+const submissionHeaders = ['report_id','user_id','name','email','Mobile Number','reporting_month','createdAt', ...fields];
 function createSheetsSync({ db, google, ready, env = process.env }) {
   const q = query(db), owner = crypto.randomBytes(24).toString('hex');
   let running = null, timer, client;
@@ -16,12 +17,12 @@ function createSheetsSync({ db, google, ready, env = process.env }) {
     if (!client) client = new google.auth.JWT({ email: env.GOOGLE_SERVICE_ACCOUNT_EMAIL, key: env.GOOGLE_PRIVATE_KEY.replace(/\\n/g,'\n'), scopes: ['https://www.googleapis.com/auth/spreadsheets'] });
     // Google API request timeout also bounds reads/writes; OAuth transport has its own timeout.
     client.transporter?.defaults && (client.transporter.defaults.timeout = 15000);
-    return google.sheets({ version: 'v4', auth: client }).spreadsheets.values;
+    return google.sheets({ version: 'v4', auth: client }).spreadsheets;
   }
   const options = { timeout: 15000 };
   async function read(values, range) { return (await values.get({ spreadsheetId: spreadsheetId(), range }, options)).data.values || []; }
   async function update(values, range, row) { await values.update({ spreadsheetId: spreadsheetId(), range, valueInputOption: 'RAW', requestBody: { values: [row] } }, options); }
-  async function append(values, sheet, row) { await values.append({ spreadsheetId: spreadsheetId(), range: `${sheet}!A1`, valueInputOption: 'RAW', insertDataOption: 'INSERT_ROWS', requestBody: { values: [row] } }, options); }
+  async function append(values, range, row) { await values.append({ spreadsheetId: spreadsheetId(), range, valueInputOption: 'RAW', insertDataOption: 'INSERT_ROWS', requestBody: { values: [row] } }, options); }
   const email = value => String(value || '').trim().toLowerCase();
   async function checkedDealers(values) {
     const rows = await read(values, 'Dealers!A2:C');
@@ -36,32 +37,60 @@ function createSheetsSync({ db, google, ready, env = process.env }) {
     }
     return rows;
   }
+  async function checkSubmissionRange(sheets, updateRange, matchedRow) {
+    // INSERT_ROWS preserves existing rows. Check the new column for spill formulas
+    // before appending, or the exact cells that would be replaced on an edit.
+    const { data } = await sheets.get({
+      spreadsheetId: spreadsheetId(),
+      ranges: ['Submissions!A1:U1', updateRange || 'Submissions!U2:U'],
+      fields: 'spreadsheetId,sheets(properties(title),data(rowData(values(userEnteredValue,effectiveValue,formattedValue))))'
+    }, options);
+    const sheet = data.sheets?.[0];
+    const [header, target] = sheet?.data || [];
+    const cells = header?.rowData?.[0]?.values;
+    if (data.spreadsheetId !== spreadsheetId() || sheet?.properties?.title !== 'Submissions' || !target ||
+        submissionHeaders.some((name, i) => cells?.[i]?.userEnteredValue?.stringValue !== name)) throw Error('sheet_header_mismatch');
+    // Recheck the identity in case the sheet was sorted after the initial lookup.
+    if (matchedRow && [0, 1, 3, 5].some(i => target.rowData?.[0]?.values?.[i]?.formattedValue !== String(matchedRow[i]))) throw Error('sheet_identity_conflict');
+    for (const row of target.rowData || []) {
+      // A computed cell without literal input can be part of an ARRAYFORMULA.
+      // A RAW string starting with '=' is still ordinary report text.
+      if (row.values?.some(cell => cell.userEnteredValue?.formulaValue || (cell.effectiveValue && !cell.userEnteredValue))) throw Error('sheet_formula_conflict');
+    }
+  }
   async function syncReport(id) {
     const report = await q.get('SELECT * FROM reports WHERE id=?', [id]);
     if (!report) return;
     const user = await q.get('SELECT * FROM users WHERE id=?', [report.user_id]);
     if (!user) throw Error('missing_owner');
-    const data = JSON.parse(report.data), values = await api();
+    const data = JSON.parse(report.data), sheets = await api(), { values } = sheets;
     await checkedDealers(values);
     const rows = await read(values, 'Submissions!A:F');
     const matches = rows.map((row, index) => ({ row, index })).filter(x => String(x.row[0]).trim() === String(report.id));
     // Fail closed on conflicting or ambiguous sheet identities. Never overwrite another dealer.
     if (matches.length > 1 || matches.some(x => String(x.row[1]).trim() !== String(user.id) || email(x.row[3]) !== email(user.email) || String(x.row[5]).trim() !== report.reporting_month)
       || rows.some(row => String(row[1]).trim() === String(user.id) && String(row[5]).trim() === report.reporting_month && String(row[0]).trim() !== String(report.id))) throw Error('sheet_identity_conflict');
-    const row = [String(report.id), String(user.id), user.name, user.email, user.mobile_number || '', report.reporting_month, report.updated_at || report.created_at, ...fields.map(key => data[key] ?? '')];
-    if (matches.length) await update(values, `Submissions!A${matches[0].index + 1}:T${matches[0].index + 1}`, row);
-    else await append(values, 'Submissions', row);
+    const answers = fields.map(key => {
+      const value = data[key] ?? '';
+      return key === 'total_finance_proposals' && value !== '' ? Number(value) : value;
+    });
+    const row = [String(report.id), String(user.id), user.name, user.email, user.mobile_number || '', report.reporting_month, report.updated_at || report.created_at, ...answers];
+    const rowNumber = matches.length ? matches[0].index + 1 : null;
+    const updateRange = rowNumber && `Submissions!A${rowNumber}:U${rowNumber}`;
+    await checkSubmissionRange(sheets, updateRange, matches[0]?.row);
+    if (updateRange) await update(values, updateRange, row);
+    else await append(values, 'Submissions!A1:U1', row);
     await q.run("UPDATE reports SET sync_status='synced' WHERE id=? AND revision=?", [id, report.revision]);
   }
   async function syncDealer(id) {
     const user = await q.get('SELECT * FROM users WHERE id=?', [id]);
     if (!user) return;
-    const values = await api(), rows = await checkedDealers(values);
+    const { values } = await api(), rows = await checkedDealers(values);
     const matches = rows.map((r, i) => ({ id: String(r[0]).trim(), row: i + 2 })).filter(x => x.id === String(id));
     if (matches.length > 1) throw Error('sheet_identity_conflict');
     // Always read the authoritative DB record, never a partial form/session object.
     const base = [String(id), user.name, user.email, user.mobile_number || '', user.firm_name || '', user.is_active === 0 ? 'FALSE' : 'TRUE', user.created_at];
-    if (!matches.length) return append(values, 'Dealers', [...base, '', '', '', '', '', user.unsubscribe_token || '', '', '', user.terms_accepted_at || '', user.terms_version || '']);
+    if (!matches.length) return append(values, 'Dealers!A1', [...base, '', '', '', '', '', user.unsubscribe_token || '', '', '', user.terms_accepted_at || '', user.terms_version || '']);
     const row = matches[0].row;
     // Preserve original Sheets creation metadata and administrator-managed H:L / N:O columns.
     await update(values, `Dealers!B${row}:F${row}`, base.slice(1, 6));

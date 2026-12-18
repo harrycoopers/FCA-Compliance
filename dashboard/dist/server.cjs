@@ -3003,7 +3003,7 @@ var require_reporter = __commonJS({
       if (state.obj !== null)
         state.obj[key] = value;
     };
-    Reporter.prototype.path = function path2() {
+    Reporter.prototype.path = function path3() {
       return this._reporterState.path.join("/");
     };
     Reporter.prototype.enterObject = function enterObject() {
@@ -3044,8 +3044,8 @@ var require_reporter = __commonJS({
         errors: state.errors
       };
     };
-    function ReporterError(path2, msg) {
-      this.path = path2;
+    function ReporterError(path3, msg) {
+      this.path = path3;
       this.rethrow(msg);
     }
     inherits(ReporterError, Error);
@@ -3452,7 +3452,7 @@ var require_node = __commonJS({
       state.contains = item;
       return this;
     };
-    Node.prototype._decode = function decode(input, options) {
+    Node.prototype._decode = function decode2(input, options) {
       const state = this._baseState;
       if (state.parent === null)
         return input.wrapResult(state.children[0]._decode(input, options));
@@ -4070,7 +4070,7 @@ var require_der3 = __commonJS({
       this.tree._init(entity.body);
     }
     module2.exports = DERDecoder;
-    DERDecoder.prototype.decode = function decode(data, options) {
+    DERDecoder.prototype.decode = function decode2(data, options) {
       if (!DecoderBuffer.isDecoderBuffer(data)) {
         data = new DecoderBuffer(data, options);
       }
@@ -4338,7 +4338,7 @@ var require_pem2 = __commonJS({
     }
     inherits(PEMDecoder, DERDecoder);
     module2.exports = PEMDecoder;
-    PEMDecoder.prototype.decode = function decode(data, options) {
+    PEMDecoder.prototype.decode = function decode2(data, options) {
       const lines = data.toString().split(/[\r\n]+/g);
       const label = options.label.toUpperCase();
       const re = /^-----(BEGIN|END) ([^-]+)-----$/;
@@ -4415,7 +4415,7 @@ var require_api = __commonJS({
         this.decoders[enc] = this._createNamed(decoders[enc]);
       return this.decoders[enc];
     };
-    Entity.prototype.decode = function decode(data, enc, options) {
+    Entity.prototype.decode = function decode2(data, enc, options) {
       return this._getDecoder(enc).decode(data, options);
     };
     Entity.prototype._getEncoder = function _getEncoder(enc) {
@@ -5473,7 +5473,7 @@ var require_ece = __commonJS({
         return k;
       };
     }
-    function decode(b) {
+    function decode2(b) {
       if (typeof b === "string") {
         return Buffer.from(b, "base64url");
       }
@@ -5672,14 +5672,14 @@ var require_ece = __commonJS({
         throw new Error("The rs parameter has to be greater than " + overhead);
       }
       if (params2.salt) {
-        header.salt = decode(params2.salt);
+        header.salt = decode2(params2.salt);
         if (header.salt.length !== KEY_LENGTH) {
           throw new Error("The salt parameter must be " + KEY_LENGTH + " bytes");
         }
       }
       header.keyid = params2.keyid;
       if (params2.key) {
-        header.key = decode(params2.key);
+        header.key = decode2(params2.key);
       } else {
         header.privateKey = params2.privateKey;
         if (!header.privateKey) {
@@ -5689,11 +5689,11 @@ var require_ece = __commonJS({
           header.keylabel = params2.keylabel || "P-256";
         }
         if (params2.dh) {
-          header.dh = decode(params2.dh);
+          header.dh = decode2(params2.dh);
         }
       }
       if (params2.authSecret) {
-        header.authSecret = decode(params2.authSecret);
+        header.authSecret = decode2(params2.authSecret);
       }
       return header;
     }
@@ -7810,12 +7810,12 @@ var require_grammar = __commonJS({
     function reg(args) {
       var self = this;
       return new RegExp(
-        Array.prototype.slice.call(arguments).map(function(part) {
-          var isStr = typeof part === "string";
-          if (isStr && self === void 0 && part === "|") {
+        Array.prototype.slice.call(arguments).map(function(part2) {
+          var isStr = typeof part2 === "string";
+          if (isStr && self === void 0 && part2 === "|") {
             throw new Error("use regg instead of reg to wrap expressions with `|`!");
           }
-          return isStr ? part : part.source;
+          return isStr ? part2 : part2.source;
         }).join(""),
         UNICODE_SUPPORT ? "u" : ""
       );
@@ -10059,26 +10059,26 @@ var require_dom = __commonJS({
     }
     CharacterData.prototype = {
       data: "",
-      substringData: function(offset, count) {
-        return this.data.substring(offset, offset + count);
+      substringData: function(offset, count2) {
+        return this.data.substring(offset, offset + count2);
       },
-      appendData: function(text) {
-        text = this.data + text;
-        this.nodeValue = this.data = text;
-        this.length = text.length;
+      appendData: function(text3) {
+        text3 = this.data + text3;
+        this.nodeValue = this.data = text3;
+        this.length = text3.length;
       },
-      insertData: function(offset, text) {
-        this.replaceData(offset, 0, text);
+      insertData: function(offset, text3) {
+        this.replaceData(offset, 0, text3);
       },
-      deleteData: function(offset, count) {
-        this.replaceData(offset, count, "");
+      deleteData: function(offset, count2) {
+        this.replaceData(offset, count2, "");
       },
-      replaceData: function(offset, count, text) {
+      replaceData: function(offset, count2, text3) {
         var start = this.data.substring(0, offset);
-        var end = this.data.substring(offset + count);
-        text = start + text + end;
-        this.nodeValue = this.data = text;
-        this.length = text.length;
+        var end = this.data.substring(offset + count2);
+        text3 = start + text3 + end;
+        this.nodeValue = this.data = text3;
+        this.length = text3.length;
       }
     };
     _extends(CharacterData, Node);
@@ -10089,11 +10089,11 @@ var require_dom = __commonJS({
       nodeName: "#text",
       nodeType: TEXT_NODE,
       splitText: function(offset) {
-        var text = this.data;
-        var newText = text.substring(offset);
-        text = text.substring(0, offset);
-        this.data = this.nodeValue = text;
-        this.length = text.length;
+        var text3 = this.data;
+        var newText = text3.substring(offset);
+        text3 = text3.substring(0, offset);
+        this.data = this.nodeValue = text3;
+        this.length = text3.length;
         var newNode = this.ownerDocument.createTextNode(newText);
         if (this.parentNode) {
           this.parentNode.insertBefore(newNode, this.nextSibling);
@@ -12888,12 +12888,12 @@ var require_sax = __commonJS({
             }
             if (!source.substring(start).match(/^\s*$/)) {
               var doc = domBuilder.doc;
-              var text = doc.createTextNode(source.substring(start));
+              var text3 = doc.createTextNode(source.substring(start));
               if (doc.documentElement) {
                 return errorHandler.error("Extra content at the end of the document");
               }
-              doc.appendChild(text);
-              domBuilder.currentElement = text;
+              doc.appendChild(text3);
+              domBuilder.currentElement = text3;
             }
             return;
           }
@@ -13278,11 +13278,11 @@ var require_sax = __commonJS({
         if (elEndStart < 0) {
           return elStartEnd + 1;
         }
-        var text = source.substring(elStartEnd + 1, elEndStart);
+        var text3 = source.substring(elStartEnd + 1, elEndStart);
         if (isEscapableRaw) {
-          text = text.replace(ENTITY_REG, entityReplacer);
+          text3 = text3.replace(ENTITY_REG, entityReplacer);
         }
-        domBuilder.characters(text, 0, text.length);
+        domBuilder.characters(text3, 0, text3.length);
         return elEndStart;
       }
       return elStartEnd + 1;
@@ -13319,11 +13319,11 @@ var require_sax = __commonJS({
       function substringFromIndex() {
         return source.substring(index);
       }
-      function substringStartsWith(text) {
-        return source.substring(index, index + text.length) === text;
+      function substringStartsWith(text3) {
+        return source.substring(index, index + text3.length) === text3;
       }
-      function substringStartsWithCaseInsensitive(text) {
-        return source.substring(index, index + text.length).toUpperCase() === text.toUpperCase();
+      function substringStartsWithCaseInsensitive(text3) {
+        return source.substring(index, index + text3.length).toUpperCase() === text3.toUpperCase();
       }
       function getMatch(args) {
         var expr = g.reg("^", args);
@@ -13589,7 +13589,7 @@ var require_dom_parser = __commonJS({
     function normalizeLineEndings(input) {
       return input.replace(/\r[\n\u0085]/g, "\n").replace(/[\r\u0085\u2028\u2029]/g, "\n");
     }
-    function DOMParser2(options) {
+    function DOMParser3(options) {
       options = options || {};
       if (options.locator === void 0) {
         options.locator = true;
@@ -13606,7 +13606,7 @@ var require_dom_parser = __commonJS({
       this.locator = !!options.locator;
       this.xmlns = this.assign(/* @__PURE__ */ Object.create(null), options.xmlns);
     }
-    DOMParser2.prototype.parseFromString = function(source, mimeType) {
+    DOMParser3.prototype.parseFromString = function(source, mimeType) {
       if (!isValidMimeType(mimeType)) {
         throw new TypeError('DOMParser.parseFromString: the provided mimeType "' + mimeType + '" is not valid.');
       }
@@ -13830,7 +13830,7 @@ var require_dom_parser = __commonJS({
       throw "onWarningStopParsing";
     }
     exports2.__DOMHandler = DOMHandler;
-    exports2.DOMParser = DOMParser2;
+    exports2.DOMParser = DOMParser3;
     exports2.normalizeLineEndings = normalizeLineEndings;
     exports2.onErrorStopParsing = onErrorStopParsing;
     exports2.onWarningStopParsing = onWarningStopParsing;
@@ -13967,7 +13967,7 @@ var require_react_production = __commonJS({
     function isValidElement(object) {
       return "object" === typeof object && null !== object && object.$$typeof === REACT_ELEMENT_TYPE;
     }
-    function escape(key) {
+    function escape2(key) {
       var escaperLookup = { "=": "=0", ":": "=2" };
       return "$" + key.replace(/[=:]/g, function(match) {
         return escaperLookup[match];
@@ -13975,7 +13975,7 @@ var require_react_production = __commonJS({
     }
     var userProvidedKeyEscapeRegex = /\/+/g;
     function getElementKey(element, index) {
-      return "object" === typeof element && null !== element && null != element.key ? escape("" + element.key) : index.toString(36);
+      return "object" === typeof element && null !== element && null != element.key ? escape2("" + element.key) : index.toString(36);
     }
     function resolveThenable(thenable) {
       switch (thenable.status) {
@@ -14076,9 +14076,9 @@ var require_react_production = __commonJS({
     }
     function mapChildren(children2, func, context2) {
       if (null == children2) return children2;
-      var result = [], count = 0;
+      var result = [], count2 = 0;
       mapIntoArray(children2, result, "", "", function(child) {
-        return func.call(context2, child, count++);
+        return func.call(context2, child, count2++);
       });
       return result;
     }
@@ -14672,15 +14672,15 @@ var require_react_dom_server_legacy_node_production = __commonJS({
       ["xHeight", "x-height"]
     ]);
     var matchHtmlRegExp = /["'&<>]/;
-    function escapeTextForBrowser(text) {
-      if ("boolean" === typeof text || "number" === typeof text || "bigint" === typeof text)
-        return "" + text;
-      text = "" + text;
-      var match = matchHtmlRegExp.exec(text);
+    function escapeTextForBrowser(text3) {
+      if ("boolean" === typeof text3 || "number" === typeof text3 || "bigint" === typeof text3)
+        return "" + text3;
+      text3 = "" + text3;
+      var match = matchHtmlRegExp.exec(text3);
       if (match) {
         var html = "", index, lastIndex = 0;
-        for (index = match.index; index < text.length; index++) {
-          switch (text.charCodeAt(index)) {
+        for (index = match.index; index < text3.length; index++) {
+          switch (text3.charCodeAt(index)) {
             case 34:
               match = "&quot;";
               break;
@@ -14699,13 +14699,13 @@ var require_react_dom_server_legacy_node_production = __commonJS({
             default:
               continue;
           }
-          lastIndex !== index && (html += text.slice(lastIndex, index));
+          lastIndex !== index && (html += text3.slice(lastIndex, index));
           lastIndex = index + 1;
           html += match;
         }
-        text = lastIndex !== index ? html + text.slice(lastIndex, index) : html;
+        text3 = lastIndex !== index ? html + text3.slice(lastIndex, index) : html;
       }
-      return text;
+      return text3;
     }
     var uppercasePattern = /([A-Z])/g;
     var msPattern = /^ms-/;
@@ -16675,10 +16675,10 @@ var require_react_dom_server_legacy_node_production = __commonJS({
         generateStaticMarkup
       };
     }
-    function pushTextInstance(target, text, renderState, textEmbedded) {
+    function pushTextInstance(target, text3, renderState, textEmbedded) {
       if (renderState.generateStaticMarkup)
-        return target.push(escapeTextForBrowser(text)), false;
-      "" === text ? target = textEmbedded : (textEmbedded && target.push("<!-- -->"), target.push(escapeTextForBrowser(text)), target = true);
+        return target.push(escapeTextForBrowser(text3)), false;
+      "" === text3 ? target = textEmbedded : (textEmbedded && target.push("<!-- -->"), target.push(escapeTextForBrowser(text3)), target = true);
       return target;
     }
     function pushSegmentFinale(target, renderState, lastPushedText, textEmbedded) {
@@ -19640,15 +19640,15 @@ var require_react_dom_server_node_production = __commonJS({
       ["xHeight", "x-height"]
     ]);
     var matchHtmlRegExp = /["'&<>]/;
-    function escapeTextForBrowser(text) {
-      if ("boolean" === typeof text || "number" === typeof text || "bigint" === typeof text)
-        return "" + text;
-      text = "" + text;
-      var match = matchHtmlRegExp.exec(text);
+    function escapeTextForBrowser(text3) {
+      if ("boolean" === typeof text3 || "number" === typeof text3 || "bigint" === typeof text3)
+        return "" + text3;
+      text3 = "" + text3;
+      var match = matchHtmlRegExp.exec(text3);
       if (match) {
         var html = "", index, lastIndex = 0;
-        for (index = match.index; index < text.length; index++) {
-          switch (text.charCodeAt(index)) {
+        for (index = match.index; index < text3.length; index++) {
+          switch (text3.charCodeAt(index)) {
             case 34:
               match = "&quot;";
               break;
@@ -19667,13 +19667,13 @@ var require_react_dom_server_node_production = __commonJS({
             default:
               continue;
           }
-          lastIndex !== index && (html += text.slice(lastIndex, index));
+          lastIndex !== index && (html += text3.slice(lastIndex, index));
           lastIndex = index + 1;
           html += match;
         }
-        text = lastIndex !== index ? html + text.slice(lastIndex, index) : html;
+        text3 = lastIndex !== index ? html + text3.slice(lastIndex, index) : html;
       }
-      return text;
+      return text3;
     }
     var uppercasePattern = /([A-Z])/g;
     var msPattern = /^ms-/;
@@ -19948,10 +19948,10 @@ var require_react_dom_server_node_production = __commonJS({
       );
     }
     var textSeparator = stringToPrecomputedChunk("<!-- -->");
-    function pushTextInstance(target, text, renderState, textEmbedded) {
-      if ("" === text) return textEmbedded;
+    function pushTextInstance(target, text3, renderState, textEmbedded) {
+      if ("" === text3) return textEmbedded;
       textEmbedded && target.push(textSeparator);
-      target.push(escapeTextForBrowser(text));
+      target.push(escapeTextForBrowser(text3));
       return true;
     }
     var styleNameCache = /* @__PURE__ */ new Map();
@@ -25363,8 +25363,8 @@ __export(server_exports, {
 });
 module.exports = __toCommonJS(server_exports);
 var import_express = __toESM(require("express"));
-var import_node_path = __toESM(require("node:path"));
-var import_promises = __toESM(require("node:fs/promises"));
+var import_node_path2 = __toESM(require("node:path"));
+var import_promises2 = __toESM(require("node:fs/promises"));
 var import_node_stream = require("node:stream");
 
 // runtime/context.ts
@@ -25491,8 +25491,8 @@ async function verifyPassword(password, stored) {
   const valid = parts.length === 3 && parts[0] === "scrypt-16384-8-5" && /^[a-f0-9]{32}$/.test(parts[1]) && /^[a-f0-9]{64}$/.test(parts[2]);
   const salt = valid ? parts[1] : "00000000000000000000000000000000";
   const actual = await derive(typeof password === "string" && password.length <= 128 ? password : "", salt);
-  const expected = Buffer.from(valid ? parts[2] : "0".repeat(64), "hex");
-  return (0, import_node_crypto.timingSafeEqual)(actual, expected) && valid;
+  const expected5 = Buffer.from(valid ? parts[2] : "0".repeat(64), "hex");
+  return (0, import_node_crypto.timingSafeEqual)(actual, expected5) && valid;
 }
 var digest = (value) => (0, import_node_crypto.createHash)("sha256").update(value).digest("hex");
 var sessionToken = () => (0, import_node_crypto.randomBytes)(32).toString("hex");
@@ -26139,8 +26139,8 @@ function getErrorMap() {
 
 // node_modules/zod/v3/helpers/parseUtil.js
 var makeIssue = (params2) => {
-  const { data, path: path2, errorMaps, issueData } = params2;
-  const fullPath = [...path2, ...issueData.path || []];
+  const { data, path: path3, errorMaps, issueData } = params2;
+  const fullPath = [...path3, ...issueData.path || []];
   const fullIssue = {
     ...issueData,
     path: fullPath
@@ -26256,11 +26256,11 @@ var errorUtil;
 
 // node_modules/zod/v3/types.js
 var ParseInputLazyPath = class {
-  constructor(parent, value, path2, key) {
+  constructor(parent, value, path3, key) {
     this._cachedPath = [];
     this.parent = parent;
     this.data = value;
-    this._path = path2;
+    this._path = path3;
     this._key = key;
   }
   get path() {
@@ -27993,9 +27993,9 @@ var ZodArray = class _ZodArray extends ZodType {
     return this.min(1, message);
   }
 };
-ZodArray.create = (schema3, params2) => {
+ZodArray.create = (schema4, params2) => {
   return new ZodArray({
-    type: schema3,
+    type: schema4,
     minLength: null,
     maxLength: null,
     exactLength: null,
@@ -28003,30 +28003,30 @@ ZodArray.create = (schema3, params2) => {
     ...processCreateParams(params2)
   });
 };
-function deepPartialify(schema3) {
-  if (schema3 instanceof ZodObject) {
+function deepPartialify(schema4) {
+  if (schema4 instanceof ZodObject) {
     const newShape = {};
-    for (const key in schema3.shape) {
-      const fieldSchema = schema3.shape[key];
+    for (const key in schema4.shape) {
+      const fieldSchema = schema4.shape[key];
       newShape[key] = ZodOptional.create(deepPartialify(fieldSchema));
     }
     return new ZodObject({
-      ...schema3._def,
+      ...schema4._def,
       shape: () => newShape
     });
-  } else if (schema3 instanceof ZodArray) {
+  } else if (schema4 instanceof ZodArray) {
     return new ZodArray({
-      ...schema3._def,
-      type: deepPartialify(schema3.element)
+      ...schema4._def,
+      type: deepPartialify(schema4.element)
     });
-  } else if (schema3 instanceof ZodOptional) {
-    return ZodOptional.create(deepPartialify(schema3.unwrap()));
-  } else if (schema3 instanceof ZodNullable) {
-    return ZodNullable.create(deepPartialify(schema3.unwrap()));
-  } else if (schema3 instanceof ZodTuple) {
-    return ZodTuple.create(schema3.items.map((item) => deepPartialify(item)));
+  } else if (schema4 instanceof ZodOptional) {
+    return ZodOptional.create(deepPartialify(schema4.unwrap()));
+  } else if (schema4 instanceof ZodNullable) {
+    return ZodNullable.create(deepPartialify(schema4.unwrap()));
+  } else if (schema4 instanceof ZodTuple) {
+    return ZodTuple.create(schema4.items.map((item) => deepPartialify(item)));
   } else {
-    return schema3;
+    return schema4;
   }
 }
 var ZodObject = class _ZodObject extends ZodType {
@@ -28242,8 +28242,8 @@ var ZodObject = class _ZodObject extends ZodType {
   //   }) as any;
   //   return merged;
   // }
-  setKey(key, schema3) {
-    return this.augment({ [key]: schema3 });
+  setKey(key, schema4) {
+    return this.augment({ [key]: schema4 });
   }
   // merge<Incoming extends AnyZodObject>(
   //   merging: Incoming
@@ -28689,10 +28689,10 @@ var ZodTuple = class _ZodTuple extends ZodType {
       status.dirty();
     }
     const items = [...ctx.data].map((item, itemIndex) => {
-      const schema3 = this._def.items[itemIndex] || this._def.rest;
-      if (!schema3)
+      const schema4 = this._def.items[itemIndex] || this._def.rest;
+      if (!schema4)
         return null;
-      return schema3._parse(new ParseInputLazyPath(ctx, item, ctx.path, itemIndex));
+      return schema4._parse(new ParseInputLazyPath(ctx, item, ctx.path, itemIndex));
     }).filter((x) => !!x);
     if (ctx.common.async) {
       return Promise.all(items).then((results) => {
@@ -29206,9 +29206,9 @@ var ZodPromise = class extends ZodType {
     }));
   }
 };
-ZodPromise.create = (schema3, params2) => {
+ZodPromise.create = (schema4, params2) => {
   return new ZodPromise({
-    type: schema3,
+    type: schema4,
     typeName: ZodFirstPartyTypeKind.ZodPromise,
     ...processCreateParams(params2)
   });
@@ -29336,17 +29336,17 @@ var ZodEffects = class extends ZodType {
     util.assertNever(effect);
   }
 };
-ZodEffects.create = (schema3, effect, params2) => {
+ZodEffects.create = (schema4, effect, params2) => {
   return new ZodEffects({
-    schema: schema3,
+    schema: schema4,
     typeName: ZodFirstPartyTypeKind.ZodEffects,
     effect,
     ...processCreateParams(params2)
   });
 };
-ZodEffects.createWithPreprocess = (preprocess, schema3, params2) => {
+ZodEffects.createWithPreprocess = (preprocess, schema4, params2) => {
   return new ZodEffects({
-    schema: schema3,
+    schema: schema4,
     effect: { type: "preprocess", transform: preprocess },
     typeName: ZodFirstPartyTypeKind.ZodEffects,
     ...processCreateParams(params2)
@@ -29707,7 +29707,11 @@ var str = external_exports.string().max(4e3);
 var date = external_exports.string().regex(/^\d{4}-\d{2}-\d{2}$/).refine((s) => !isNaN(Date.parse(s)) && new Date(s).toISOString().slice(0, 10) === s);
 var time = external_exports.string().regex(/^([01]\d|2[0-3]):[0-5]\d$/);
 var offsets = external_exports.array(external_exports.union([external_exports.literal(30), external_exports.literal(14), external_exports.literal(7), external_exports.literal(3), external_exports.literal(1)])).max(5);
-var schema = external_exports.object({ revision: external_exports.number().int().nonnegative(), data: external_exports.object({ pendingDeadlines: external_exports.array(external_exports.object({ id: str, companyId: str, title: str.min(1), type: str.min(1), notes: str })).max(1e4).optional(), calendarImportIds: external_exports.array(str).max(2e4).optional(), companies: external_exports.array(external_exports.object({ id: str, tradingName: str.optional(), addressLine1: str.optional(), addressLine2: str.optional(), city: str.optional(), postcode: str.optional(), vat: str.optional(), jobTitle: str.optional(), name: str.min(1), contact: str, email: external_exports.union([external_exports.literal(""), external_exports.string().email()]), phone: str, registration: str, fca: str, notes: str, archived: external_exports.boolean() })).max(5e3), returns: external_exports.array(external_exports.object({ id: str, companyId: str, contact: str, title: str.min(1), type: str.min(1), due: date, time: external_exports.union([external_exports.literal(""), time]), status: external_exports.enum(["Not started", "In progress", "Awaiting information", "Completed"]), notes: str, offsets, recurrence: external_exports.number().int().min(0).max(120), completedAt: external_exports.union([external_exports.literal(""), date]), reference: str, version: str, scheduled: external_exports.array(external_exports.object({ offset: external_exports.number(), at: external_exports.string() })), series: str.optional() })).max(1e4), activity: external_exports.array(external_exports.object({ id: str, text: str, at: str })).max(200), settings: external_exports.object({ brand: str.min(1), name: str.min(1), timezone: external_exports.string().refine((s) => {
+var short = external_exports.string().max(400);
+var person = external_exports.object({ id: external_exports.string().min(1).max(100), name: short, role: short.optional(), experienceYears: external_exports.string().max(20).optional(), experienceAreas: short.optional() }).strict();
+var held = external_exports.object({ holder: external_exports.string().max(100), oversight: external_exports.boolean().optional() }).strict().optional();
+var proposal = external_exports.object({ companyId: str, reference: short, confirmed: external_exports.boolean(), stockCount: external_exports.string().max(40), priceMin: external_exports.string().max(40), priceMax: external_exports.string().max(40), directors: external_exports.array(person).max(20), staff: external_exports.array(person).max(20), smf29DirectorId: external_exports.string().max(100), smf29Status: external_exports.enum(["applicant", "holder"]), responsibilities: external_exports.object({ compliance: held, sales: held, finance: held, customerService: held, management: held, mlro: held }).strict() }).strict();
+var schema = external_exports.object({ revision: external_exports.number().int().nonnegative(), data: external_exports.object({ pendingDeadlines: external_exports.array(external_exports.object({ id: str, companyId: str, title: str.min(1), type: str.min(1), notes: str })).max(1e4).optional(), calendarImportIds: external_exports.array(str).max(2e4).optional(), companies: external_exports.array(external_exports.object({ id: str, proposal: proposal.optional(), tradingAddressSame: external_exports.enum(["", "yes", "no"]).optional(), tradingAddressLine1: str.optional(), tradingAddressLine2: str.optional(), tradingCity: str.optional(), tradingPostcode: str.optional(), smf29Director: str.optional(), vatRegistered: external_exports.enum(["", "yes", "no"]).optional(), tradingName: str.optional(), addressLine1: str.optional(), addressLine2: str.optional(), city: str.optional(), postcode: str.optional(), vat: str.optional(), jobTitle: str.optional(), name: str.min(1), contact: str, email: external_exports.union([external_exports.literal(""), external_exports.string().email()]), phone: str, registration: str, fca: str, notes: str, archived: external_exports.boolean() })).max(5e3), returns: external_exports.array(external_exports.object({ id: str, companyId: str, contact: str, title: str.min(1), type: str.min(1), due: date, time: external_exports.union([external_exports.literal(""), time]), status: external_exports.enum(["Not started", "In progress", "Awaiting information", "Completed"]), notes: str, offsets, recurrence: external_exports.number().int().min(0).max(120), completedAt: external_exports.union([external_exports.literal(""), date]), reference: str, version: str, scheduled: external_exports.array(external_exports.object({ offset: external_exports.number(), at: external_exports.string() })), series: str.optional() })).max(1e4), activity: external_exports.array(external_exports.object({ id: str, text: str, at: str })).max(200), settings: external_exports.object({ brand: str.min(1), name: str.min(1), timezone: external_exports.string().refine((s) => {
   try {
     new Intl.DateTimeFormat("en", { timeZone: s });
     return true;
@@ -29735,6 +29739,12 @@ async function handlePOST(request) {
     data.calendarImportIds ??= old.calendarImportIds || [];
     if (new Set(data.pendingDeadlines.map((r) => r.id)).size !== data.pendingDeadlines.length || data.pendingDeadlines.some((r) => !data.companies.some((c) => c.id === r.companyId))) throw Error("Invalid pending deadline");
     if (new Set(data.companies.map((c) => c.id)).size !== data.companies.length || new Set(data.returns.map((r) => r.id)).size !== data.returns.length) throw new Error("Duplicate identifiers");
+    for (const c of data.companies) {
+      const p = c.proposal;
+      if (!p) continue;
+      const ids = [...p.directors, ...p.staff].map((x) => x.id);
+      if (p.companyId !== c.id || new Set(ids).size !== ids.length || p.smf29DirectorId && !p.directors.some((d) => d.id === p.smf29DirectorId)) throw new Error("The proposal details do not belong to this company or name the same person twice. Reload and try again.");
+    }
     for (const r of data.returns) {
       if (!data.companies.some((c) => c.id === r.companyId)) throw new Error("Select an existing company");
       const prev = old.returns.find((x) => x.id === r.id);
@@ -30837,8 +30847,8 @@ var documentFields = [["name", "Company legal name"], ["tradingName", "Trading n
 function companyValues(company) {
   return Object.fromEntries(documentFields.map(([key]) => [key, key === "registeredAddress" ? [company.addressLine1, company.addressLine2, company.city, company.postcode].filter(Boolean).join(", ") : String(company[key] || "")]));
 }
-function suggestedField(text) {
-  const key = text.toLowerCase().trim().replace(/^\[\s*|\s*\]$/g, "").replace(/[_-]+/g, " ").replace(/\s+/g, " ").replace(/^insert\s+/, "").replace(/\s+here$/, "").trim();
+function suggestedField(text3) {
+  const key = text3.toLowerCase().trim().replace(/^\[\s*|\s*\]$/g, "").replace(/[_-]+/g, " ").replace(/\s+/g, " ").replace(/^insert\s+/, "").replace(/\s+here$/, "").trim();
   const map = { "name": "name", "company name": "name", "company legal name": "name", "legal name": "name", "trading name": "tradingName", "company number": "registration", "registration number": "registration", "company registration number": "registration", "registered number": "registration", "vat": "vat", "vat number": "vat", "vat registration number": "vat", "registered address": "registeredAddress", "registered office address": "registeredAddress", "fca number": "fca", "fca reference": "fca", "fca reference number": "fca", "contact name": "contact", "main contact name": "contact", "email": "email", "email address": "email", "telephone": "phone", "telephone number": "phone", "phone": "phone", "phone number": "phone", "job title": "jobTitle", "contact job title": "jobTitle", "address line 1": "addressLine1", "address line 2": "addressLine2", "city": "city", "town": "city", "postcode": "postcode", "post code": "postcode" };
   return map[key] || "";
 }
@@ -30874,11 +30884,11 @@ function open(bytes) {
   }
   if (end < 0) throw Error("This is not a valid DOCX ZIP file.");
   if (view.getUint16(end + 4, true) || view.getUint16(end + 6, true)) throw Error("Multipart archives are not supported.");
-  const count = view.getUint16(end + 10, true);
+  const count2 = view.getUint16(end + 10, true);
   let pos = view.getUint32(end + 16, true), total = 0;
   const names = /* @__PURE__ */ new Set();
-  if (count > 1200 || count === 65535) throw Error("Document contains too many files.");
-  for (let i = 0; i < count; i++) {
+  if (count2 > 1200 || count2 === 65535) throw Error("Document contains too many files.");
+  for (let i = 0; i < count2; i++) {
     if (pos + 46 > end || view.getUint32(pos, true) !== 33639248) throw Error("Invalid archive directory.");
     const flags = view.getUint16(pos + 8, true), method = view.getUint16(pos + 10, true), size = view.getUint32(pos + 24, true), nameLen = view.getUint16(pos + 28, true), extra = view.getUint16(pos + 30, true), comment = view.getUint16(pos + 32, true);
     if (flags & 1) throw Error("Encrypted documents are not supported.");
@@ -30935,23 +30945,23 @@ function runsOf(p, lookup) {
   const pPr = children(p).find((x) => x.namespaceURI === W && x.localName === "pPr");
   const pStyle = attr(pPr && elements(pPr, "pStyle")[0], "val");
   for (const run of rs) {
-    let text = "";
+    let text3 = "";
     const marker = elements(run, "fldChar")[0];
     if (attr(marker, "fldCharType") === "begin") fieldDepth++;
     let inField = fieldDepth > 0;
     for (let parent = run.parentNode; parent && parent !== p; parent = parent.parentNode) if (parent.namespaceURI === W && parent.localName === "fldSimple") inField = true;
     for (const node of children(run)) {
       if (node.namespaceURI !== W) continue;
-      if (node.localName === "t") text += node.textContent;
-      else if (["tab", "br", "cr", "drawing", "pict", "sym"].includes(node.localName)) text += "\uFFFC";
+      if (node.localName === "t") text3 += node.textContent;
+      else if (["tab", "br", "cr", "drawing", "pict", "sym"].includes(node.localName)) text3 += "\uFFFC";
     }
     const start = full.length;
-    full += text;
+    full += text3;
     const rp = children(run).find((x) => x.namespaceURI === W && x.localName === "rPr");
     const direct = attr(rp && elements(rp, "highlight")[0], "val");
     const rStyle = attr(rp && elements(rp, "rStyle")[0], "val");
     const highlight = direct || lookup(rStyle) || lookup(pStyle) || lookup("__defaults");
-    segments.push({ run, start, end: full.length, text, yellow: highlight === "yellow", simple: !inField && children(run).every((x) => x.nodeType !== 1 || x.namespaceURI === W && ["rPr", "t"].includes(x.localName)) });
+    segments.push({ run, start, end: full.length, text: text3, yellow: highlight === "yellow", simple: !inField && children(run).every((x) => x.nodeType !== 1 || x.namespaceURI === W && ["rPr", "t"].includes(x.localName)) });
     if (attr(marker, "fldCharType") === "end") fieldDepth = Math.max(0, fieldDepth - 1);
   }
   return { full, segments };
@@ -30960,14 +30970,14 @@ function scanDocx(bytes) {
   const files = open(bytes), lookup = styleHighlights(files);
   const occurrences = [];
   let paragraphCount = 0;
-  for (const part of Object.keys(files).filter((n) => /^word\/(document|header\d*|footer\d*)\.xml$/.test(n)).sort()) {
-    const doc = parse(strFromU8(files[part]));
+  for (const part2 of Object.keys(files).filter((n) => /^word\/(document|header\d*|footer\d*)\.xml$/.test(n)).sort()) {
+    const doc = parse(strFromU8(files[part2]));
     elements(doc, "p").forEach((p, paragraph) => {
       paragraphCount++;
       if (paragraphCount > 15e3) throw Error("Document has too many paragraphs.");
       const { full, segments } = runsOf(p, lookup);
-      const ranges = [];
-      for (const match of full.matchAll(/\[[^\[\]\r\n\uFFFC]{1,400}\]/g)) ranges.push({ start: match.index, end: match.index + match[0].length, kind: "placeholder" });
+      const ranges2 = [];
+      for (const match of full.matchAll(/\[[^\[\]\r\n\uFFFC]{1,400}\]/g)) ranges2.push({ start: match.index, end: match.index + match[0].length, kind: "placeholder" });
       let spans = [];
       for (const s of segments.filter((s2) => s2.yellow && s2.text)) {
         const prev = spans[spans.length - 1];
@@ -30976,16 +30986,16 @@ function scanDocx(bytes) {
       }
       for (const span of spans) {
         let pos = span.start;
-        for (const placeholder of ranges.filter((r) => r.end > span.start && r.start < span.end).sort((a, b) => a.start - b.start)) {
-          if (placeholder.start > pos && full.slice(pos, placeholder.start).trim()) ranges.push({ start: pos, end: placeholder.start, kind: "highlight" });
+        for (const placeholder of ranges2.filter((r) => r.end > span.start && r.start < span.end).sort((a, b) => a.start - b.start)) {
+          if (placeholder.start > pos && full.slice(pos, placeholder.start).trim()) ranges2.push({ start: pos, end: placeholder.start, kind: "highlight" });
           pos = Math.max(pos, placeholder.end);
         }
-        if (pos < span.end && full.slice(pos, span.end).trim()) ranges.push({ start: pos, end: span.end, kind: "highlight" });
+        if (pos < span.end && full.slice(pos, span.end).trim()) ranges2.push({ start: pos, end: span.end, kind: "highlight" });
       }
-      for (const r of ranges.sort((a, b) => a.start - b.start)) {
+      for (const r of ranges2.sort((a, b) => a.start - b.start)) {
         if (segments.some((s) => s.start < r.end && s.end > r.start && !s.simple)) throw Error("An editable passage overlaps a drawing, line break or other complex Word run. Separate that passage into ordinary text before uploading.");
-        const text = full.slice(r.start, r.end);
-        occurrences.push({ id: `${part}:${paragraph}:${r.start}:${r.end}`, part, paragraph, ...r, text, context: full.slice(Math.max(0, r.start - 65), Math.min(full.length, r.end + 65)), suggested: r.kind === "placeholder" ? suggestedField(text) : "", ambiguous: text.toLowerCase().replace(/\s+/g, " ") === "[insert name here]" });
+        const text3 = full.slice(r.start, r.end);
+        occurrences.push({ id: `${part2}:${paragraph}:${r.start}:${r.end}`, part: part2, paragraph, ...r, text: text3, context: full.slice(Math.max(0, r.start - 65), Math.min(full.length, r.end + 65)), suggested: r.kind === "placeholder" ? suggestedField(text3) : "", ambiguous: text3.toLowerCase().replace(/\s+/g, " ") === "[insert name here]" });
         if (occurrences.length > 500) throw Error("Maximum 500 editable occurrences per template.");
       }
     });
@@ -31003,10 +31013,10 @@ function replaceDocx(bytes, replacements, removeYellow = true) {
     if (!e.value.trim() || e.value.length > 4e3 || /[\u0000-\u0008\u000B\u000C\u000E-\u001F]/.test(e.value)) throw Error("Replacement must contain valid non-empty text (maximum 4,000 characters).");
     return { ...occurrence, value: e.value };
   });
-  for (const part of new Set(edits.map((e) => e.part))) {
-    const doc = parse(strFromU8(files[part]));
+  for (const part2 of new Set(edits.map((e) => e.part))) {
+    const doc = parse(strFromU8(files[part2]));
     elements(doc, "p").forEach((p, paragraph) => {
-      const selected = edits.filter((e) => e.part === part && e.paragraph === paragraph).sort((a, b) => a.start - b.start);
+      const selected = edits.filter((e) => e.part === part2 && e.paragraph === paragraph).sort((a, b) => a.start - b.start);
       if (!selected.length) return;
       for (let i = 1; i < selected.length; i++) if (selected[i].start < selected[i - 1].end) throw Error("Overlapping replacements are not permitted.");
       const { segments } = runsOf(p, lookup);
@@ -31048,7 +31058,7 @@ function replaceDocx(bytes, replacements, removeYellow = true) {
         s.run.parentNode.removeChild(s.run);
       }
     });
-    files[part] = strToU8(serializer.serializeToString(doc));
+    files[part2] = strToU8(serializer.serializeToString(doc));
   }
   return zipSync(files, { level: 6 });
 }
@@ -31102,14 +31112,1063 @@ async function handlePOST3(r) {
 }
 var POST6 = withApiErrors(async (request) => sameOrigin(request) ? handlePOST3(request) : json({ error: "Invalid request origin." }, 403));
 
-// source/app/api/documents/route.ts
+// source/app/api/documents/master/route.ts
 var route_exports8 = {};
 __export(route_exports8, {
   GET: () => GET3,
-  PATCH: () => PATCH,
   POST: () => POST7
 });
-async function handleGET3() {
+
+// source/lib/master-documents/engine.ts
+var import_xmldom2 = __toESM(require_lib());
+var import_node_crypto2 = require("node:crypto");
+var import_promises = __toESM(require("node:fs/promises"));
+var import_node_path = __toESM(require("node:path"));
+var DocumentError = class extends Error {
+  constructor(message, status = 400, missing = []) {
+    super(message);
+    this.status = status;
+    this.missing = missing;
+  }
+  status;
+  missing;
+};
+var MasterMismatch = class extends DocumentError {
+  constructor(detail) {
+    super(`The master document does not match its expected structure (${detail}). No document was produced. The master has not been changed.`, 500);
+  }
+};
+var decode = (s) => s.replace(/&(#x[0-9a-fA-F]+|#\d+|amp|lt|gt|quot|apos);/g, (_, e) => e === "amp" ? "&" : e === "lt" ? "<" : e === "gt" ? ">" : e === "quot" ? '"' : e === "apos" ? "'" : String.fromCodePoint(e[1] === "x" ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10)));
+var escape = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+var SEPARATOR = "\uFFFC";
+function ranges(xml, tag, from = 0, to = xml.length) {
+  const re = new RegExp(`<w:${tag}(?:\\s[^>]*?)?(/)?>`, "g"), close = `</w:${tag}>`, out = [];
+  re.lastIndex = from;
+  for (let m; (m = re.exec(xml)) && m.index < to; ) {
+    let end = m.index + m[0].length;
+    if (!m[1]) {
+      let depth = 1;
+      const inner = new RegExp(`<w:${tag}(?:\\s[^>]*?)?(/)?>|${close}`, "g");
+      inner.lastIndex = end;
+      for (let n; depth && (n = inner.exec(xml)); ) {
+        if (n[0] === close) depth--;
+        else if (!n[1]) depth++;
+        end = n.index + n[0].length;
+      }
+      if (depth) throw new MasterMismatch(`unclosed <w:${tag}> element`);
+    }
+    out.push({ start: m.index, end });
+    re.lastIndex = end;
+  }
+  return out;
+}
+function readParagraphs(xml) {
+  return ranges(xml, "p").map(({ start, end }, index) => {
+    const nodes = [];
+    let text3 = "";
+    const re = /<w:t(\s[^>]*)?>([^<]*)<\/w:t>|<w:(?:br|tab|cr|noBreakHyphen|sym|drawing|pict)(?:\s[^>]*)?\/?>/g;
+    re.lastIndex = start;
+    for (let m; (m = re.exec(xml)) && m.index < end; ) {
+      if (m[2] === void 0) {
+        text3 += SEPARATOR;
+        continue;
+      }
+      const value = decode(m[2]), contentStart = m.index + m[0].length - "</w:t>".length - m[2].length;
+      nodes.push({ tagStart: m.index, attrs: m[1] || "", contentStart, contentEnd: contentStart + m[2].length, start: text3.length, end: text3.length + value.length, text: value });
+      text3 += value;
+    }
+    return { index, start, end, text: text3, nodes };
+  });
+}
+var PAGE_BREAK = "<w:pageBreakBefore/>";
+var PARA_ID = / w14:paraId="[0-9A-Fa-f]{8}"/;
+var NOT_COPIED = /<w:lastRenderedPageBreak\/>|<w:bookmark(?:Start|End)\s[^>]*\/>/g;
+var BOOKMARKS = /<w:bookmark(?:Start|End)\s[^>]*\/>/g;
+function applyEdits(xml, edits, offset = 0) {
+  let limit = Infinity;
+  for (const e of [...edits].sort((a, b) => b.start - a.start || b.end - a.end)) {
+    if (e.end > limit) throw new MasterMismatch("conflicting edits");
+    xml = xml.slice(0, e.start - offset) + e.text + xml.slice(e.end - offset);
+    limit = e.start;
+  }
+  return xml;
+}
+function nodeEdits(p, found) {
+  const edits = [];
+  for (const node of p.nodes) {
+    const touching = found.filter((m) => m.start < node.end && m.end > node.start);
+    if (!touching.length) continue;
+    let out = "", pos = node.start;
+    for (const m of touching) {
+      if (m.start > pos) out += node.text.slice(pos - node.start, m.start - node.start);
+      if (m.start >= node.start) out += m.value;
+      pos = Math.min(node.end, Math.max(pos, m.end));
+    }
+    out += node.text.slice(pos - node.start);
+    const keepSpaces = out !== out.trim() && !/\sxml:space=/.test(node.attrs);
+    edits.push({ start: node.tagStart, end: node.contentEnd, text: `<w:t${node.attrs}${keepSpaces ? ' xml:space="preserve"' : ""}>${escape(out)}` });
+  }
+  return edits;
+}
+var textAfter = (p, found) => {
+  let out = "", pos = 0;
+  for (const m of found) {
+    out += p.text.slice(pos, m.start) + m.value;
+    pos = m.end;
+  }
+  return out + p.text.slice(pos);
+};
+function findAll(p, search, value, found) {
+  let count2 = 0;
+  for (let at = p.text.indexOf(search); at >= 0; at = p.text.indexOf(search, at + search.length)) {
+    if (found.some((m) => m.start < at + search.length && m.end > at)) throw new MasterMismatch("overlapping replacements");
+    found.push({ start: at, end: at + search.length, value });
+    count2++;
+  }
+  found.sort((a, b) => a.start - b.start);
+  return count2;
+}
+function pageBreakPosition(xml, p) {
+  const slice = xml.slice(p.start, p.end), open2 = /^<w:p(?:\s[^>]*)?><w:pPr>/.exec(slice);
+  if (!open2) throw new MasterMismatch("a page-start heading has no paragraph properties");
+  if (slice.includes(PAGE_BREAK)) throw new MasterMismatch("a page-start heading already has a page break");
+  let at = open2[0].length;
+  for (let m; m = /^<w:(?:pStyle|keepNext|keepLines)(?:\s[^>]*)?\/>/.exec(slice.slice(at)); ) at += m[0].length;
+  return p.start + at;
+}
+var DocumentEditor = class {
+  constructor(xml) {
+    this.xml = xml;
+    if (/<w:txbxContent[\s>]|<w:(?:ins|del|moveFrom|moveTo)\s/.test(xml)) throw new MasterMismatch("text boxes or tracked changes are present");
+    this.paragraphs = readParagraphs(xml);
+  }
+  xml;
+  paragraphs;
+  matches = /* @__PURE__ */ new Map();
+  removals = [];
+  removed = /* @__PURE__ */ new Set();
+  breaks = /* @__PURE__ */ new Set();
+  inserts = /* @__PURE__ */ new Map();
+  ids = /* @__PURE__ */ new Set();
+  expect(what, actual, expected5) {
+    if (actual !== expected5) throw new MasterMismatch(`${what}: expected ${JSON.stringify(expected5)}, found ${JSON.stringify(actual)}`);
+  }
+  paragraphsIn(start, end) {
+    return this.paragraphs.filter((p) => p.start >= start && p.end <= end);
+  }
+  /** Every table in document order (nested tables included), with rows, cells and cell paragraphs. */
+  tables() {
+    return ranges(this.xml, "tbl").map((t) => ({ ...t, rows: ranges(this.xml, "tr", t.start, t.end).map((r) => ({ ...r, cells: ranges(this.xml, "tc", r.start, r.end).map((c) => {
+      const paragraphs = this.paragraphsIn(c.start, c.end);
+      return { ...c, paragraphs, text: paragraphs.map((p) => p.text).join("\n") };
+    }) })) }));
+  }
+  /**
+   * Replaces every literal occurrence of `search` in one paragraph, matching across formatting runs.
+   * Only the matched characters change: the first text node touched receives the value, the others
+   * lose their matched characters, and all run properties and surrounding text stay as they are.
+   */
+  replaceText(p, search, value) {
+    const found = this.matches.get(p.index) || [], count2 = findAll(p, search, value, found);
+    if (count2) this.matches.set(p.index, found);
+    return count2;
+  }
+  /**
+   * Deletes one whole paragraph (for example a line that does not apply, or an empty spacer).
+   * Bookmark anchors inside it stay in the document at the same position.
+   */
+  removeParagraph(p) {
+    if (this.matches.has(p.index) || this.breaks.has(p.index)) throw new MasterMismatch("a removed paragraph also has other edits");
+    this.removed.add(p.index);
+  }
+  /** Makes a paragraph the first content on a new page with Word's own paragraph property. */
+  pageBreakBefore(p) {
+    if (this.removed.has(p.index)) throw new MasterMismatch("a removed paragraph also has other edits");
+    pageBreakPosition(this.xml, p);
+    this.breaks.add(p.index);
+  }
+  /**
+   * Adds a copy of the original paragraph `source` straight after `anchor` (after earlier copies
+   * added there). The copy keeps the source's paragraph and run formatting; `replacements` are
+   * applied to its text exactly like replaceText (each must be found), every `remove` element is
+   * stripped, and it gets its own paragraph id. Returns the copy's text.
+   */
+  insertAfter(anchor, source, replacements, remove = []) {
+    const found = [];
+    for (const [search, value] of replacements) if (!findAll(source, search, value, found)) throw new MasterMismatch(`\u201C${search}\u201D is not in the paragraph being copied`);
+    const edits = nodeEdits(source, found);
+    for (const element of remove) for (let at = this.xml.indexOf(element, source.start); at >= 0 && at < source.end; at = this.xml.indexOf(element, at + element.length)) edits.push({ start: at, end: at + element.length, text: "" });
+    let xml = applyEdits(this.xml.slice(source.start, source.end), edits, source.start).replace(NOT_COPIED, "");
+    if (PARA_ID.test(xml)) {
+      let id = "";
+      do {
+        id = (0, import_node_crypto2.randomInt)(1, 2147483647).toString(16).toUpperCase().padStart(8, "0");
+      } while (this.ids.has(id) || this.xml.includes(`"${id}"`));
+      this.ids.add(id);
+      xml = xml.replace(PARA_ID, ` w14:paraId="${id}"`);
+    }
+    const text3 = textAfter(source, found), list = this.inserts.get(anchor.index) || [];
+    list.push({ xml, planned: { text: text3, skeleton: this.skeleton(this.xml.slice(source.start, source.end).replace(NOT_COPIED, ""), remove, true) } });
+    this.inserts.set(anchor.index, list);
+    return text3;
+  }
+  /** Removes exact elements (for example a yellow highlight) from one paragraph. Returns the count. */
+  removeElement(p, element) {
+    let count2 = 0;
+    for (let at = this.xml.indexOf(element, p.start); at >= 0 && at < p.end; at = this.xml.indexOf(element, at + element.length)) {
+      if (!this.removals.some((r) => r.start === at)) {
+        this.removals.push({ start: at, end: at + element.length });
+        count2++;
+      }
+    }
+    return count2;
+  }
+  /** Paragraph XML with text and the permitted removals blanked; copies also ignore their new id. */
+  skeleton(xml, removable, copy = false) {
+    for (const element of removable) xml = xml.split(element).join("");
+    xml = xml.replace(/<w:t(?:\s[^>]*)?>[^<]*<\/w:t>/g, "<w:t/>");
+    return copy ? xml.replace(PARA_ID, ' w14:paraId=""') : xml;
+  }
+  /**
+   * What the finished document must contain, derived from the original and the recorded edits:
+   * every paragraph in order (text and formatting skeleton) and everything between paragraphs.
+   */
+  plan(removable) {
+    const paragraphs = [];
+    let between = "", pos = 0;
+    for (const p of this.paragraphs) {
+      const slice = this.xml.slice(p.start, p.end);
+      between += this.xml.slice(pos, p.start);
+      pos = p.end;
+      if (this.removed.has(p.index)) between += (slice.match(BOOKMARKS) || []).join("");
+      else {
+        let skeleton = this.skeleton(slice, removable);
+        if (this.breaks.has(p.index)) {
+          const at = this.skeleton(this.xml.slice(p.start, pageBreakPosition(this.xml, p)), removable).length;
+          skeleton = skeleton.slice(0, at) + PAGE_BREAK + skeleton.slice(at);
+        }
+        paragraphs.push({ text: textAfter(p, this.matches.get(p.index) || []), skeleton, copy: false });
+        between += "\0";
+      }
+      for (const copy of this.inserts.get(p.index) || []) {
+        paragraphs.push({ ...copy.planned, copy: true });
+        between += "\0";
+      }
+    }
+    return { paragraphs, between: between + this.xml.slice(pos) };
+  }
+  build() {
+    let xml = this.xml;
+    for (const p of [...this.paragraphs].reverse()) {
+      const found = this.matches.get(p.index), removals = this.removals.filter((r) => r.start >= p.start && r.end <= p.end), copies = this.inserts.get(p.index) || [];
+      if (!found && !removals.length && !copies.length && !this.removed.has(p.index) && !this.breaks.has(p.index)) continue;
+      const slice = this.xml.slice(p.start, p.end);
+      let out;
+      if (this.removed.has(p.index)) out = (slice.match(BOOKMARKS) || []).join("");
+      else {
+        const edits = [...removals.map((r) => ({ ...r, text: "" })), ...nodeEdits(p, found || [])];
+        if (this.breaks.has(p.index)) {
+          const at = pageBreakPosition(this.xml, p);
+          edits.push({ start: at, end: at, text: PAGE_BREAK });
+        }
+        out = applyEdits(slice, edits, p.start);
+      }
+      xml = xml.slice(0, p.start) + out + copies.map((c) => c.xml).join("") + xml.slice(p.end);
+    }
+    if (this.removals.some((r) => !this.paragraphs.some((p) => r.start >= p.start && r.end <= p.end))) throw new MasterMismatch("an edit falls outside every paragraph");
+    return xml;
+  }
+};
+function readValues(template, company) {
+  const values = {}, missing = [];
+  for (const field of template.fields) {
+    const raw = field.read(company), result = raw && typeof raw === "object" ? raw : null;
+    const text3 = result ? result.value : raw, value = typeof text3 === "string" ? text3.trim() : "", fix = field.fix || field.key, limit = field.maxLength || 160;
+    const need = (message, at = fix) => missing.push({ key: field.key, label: field.label, message, fix: at });
+    values[field.key] = value;
+    if (result && typeof result.missing === "string") need(result.missing, result.fix || fix);
+    else if (result?.problems?.length) for (const problem of result.problems) need(problem.message, problem.fix || result.fix || fix);
+    else if (result && result.pending) {
+    } else if (!value) need(field.missing);
+    else if (value.length > limit) need(`${field.label} is longer than ${limit} characters. Shorten it in Company Details and save.`);
+    else if (/[\u0000-\u001F\u007F-\u009F\u2028\u2029\uFFFC-\uFFFF]/.test(value) || !value.isWellFormed()) need(`${field.label} contains a line break or an unsupported character. Re-enter it in Company Details and save.`);
+  }
+  return { values, missing };
+}
+function downloadName(base) {
+  const clean = base.normalize("NFC").replace(/[\u0000-\u001F\u007F-\u009F<>:"/\\|?*]/g, " ").replace(/\s+/g, " ").trim().slice(0, 180).replace(/[. ]+$/, "");
+  return (clean || "Document") + ".docx";
+}
+function contentDisposition(filename) {
+  const ascii = filename.normalize("NFKD").replace(/[^\x20-\x7E]/g, "").replace(/["\\]/g, "").replace(/\s+/g, " ").trim() || "Document.docx";
+  return `attachment; filename="${ascii}"; filename*=UTF-8''${encodeURIComponent(filename).replace(/['()*]/g, (c) => "%" + c.charCodeAt(0).toString(16).toUpperCase())}`;
+}
+function describe(template, company) {
+  const { values, missing } = readValues(template, company);
+  return { id: template.id, name: template.name, notes: template.notes || [], fields: template.fields.map((f) => ({ key: f.key, label: f.label, value: values[f.key], hint: f.hint?.(company) || "" })), missing, filename: missing.length ? "" : downloadName(template.filename(values)), warnings: missing.length ? [] : template.review?.(values, company) || [] };
+}
+async function generate(template, company, templatesDir) {
+  const { values, missing } = readValues(template, company);
+  if (missing.length) throw new DocumentError(missing.map((m) => m.message).join(" "), 422, missing);
+  let master;
+  try {
+    master = await import_promises.default.readFile(import_node_path.default.join(templatesDir, import_node_path.default.basename(template.file)));
+  } catch {
+    throw new DocumentError(`The ${template.name} master document is not installed on the server.`, 500);
+  }
+  if ((0, import_node_crypto2.createHash)("sha256").update(master).digest("hex") !== template.sha256) throw new MasterMismatch("the stored file is not the approved master");
+  const files = unzipSync(new Uint8Array(master)), part2 = "word/document.xml";
+  if (!files[part2]) throw new MasterMismatch("word/document.xml is missing");
+  const original = strFromU8(files[part2]), editor = new DocumentEditor(original);
+  template.apply(editor, values, company);
+  const xml = editor.build(), expected5 = editor.plan(template.removableElements);
+  const output = zipSync({ ...files, [part2]: strToU8(xml) }, { level: 6 });
+  const check = unzipSync(output), names = Object.keys(files);
+  if (Object.keys(check).join("\n") !== names.join("\n")) throw new MasterMismatch("package contents changed");
+  for (const name of names) if (name !== part2 && Buffer.compare(Buffer.from(check[name]), Buffer.from(files[name])) !== 0) throw new MasterMismatch(`${name} changed`);
+  const produced = strFromU8(check[part2]);
+  let malformed = false;
+  new import_xmldom2.DOMParser({ onError: () => {
+    malformed = true;
+  } }).parseFromString(produced, "application/xml");
+  if (malformed) throw new MasterMismatch("the generated XML is not well formed");
+  for (const element of template.removableElements) if (produced.includes(element)) throw new MasterMismatch(`${element} remains in the finished copy`);
+  const finished = readParagraphs(produced);
+  let between = "", pos = 0;
+  for (const p of finished) {
+    between += produced.slice(pos, p.start) + "\0";
+    pos = p.end;
+  }
+  if (between + produced.slice(pos) !== expected5.between || finished.length !== expected5.paragraphs.length) throw new MasterMismatch("formatting or structure outside the replaced text changed");
+  finished.forEach((p, i) => {
+    const want = expected5.paragraphs[i];
+    if (editor.skeleton(produced.slice(p.start, p.end), template.removableElements, want.copy) !== want.skeleton) throw new MasterMismatch("formatting or structure outside the replaced text changed");
+    if (p.text !== want.text) throw new MasterMismatch("the finished text differs from the planned replacements");
+  });
+  return { bytes: output, filename: downloadName(template.filename(values)), values, warnings: template.review?.(values, company) || [] };
+}
+
+// source/lib/master-documents/company-fields.ts
+var part = (v) => typeof v === "string" ? v.trim() : "";
+var joined = (c, keys) => keys.map((k) => part(c[k])).filter(Boolean).join(", ");
+var vatMask = "XXXXXXXXX";
+var registeredCompanyName = { key: "name", label: "Company name", missing: "Add the company legal name in Company Details and save it.", read: (c) => c.name };
+var registrationNumber = { key: "registration", label: "Company registration number", missing: "Add the company registration number in Company Details and save it.", maxLength: 40, read: (c) => c.registration };
+var registeredAddress = { key: "registeredAddress", label: "Registered office address", missing: "Add the registered office address in Company Details and save it.", fix: "addressLine1", maxLength: 400, read: (c) => joined(c, ["addressLine1", "addressLine2", "city", "postcode"]) };
+var vatNumber = { key: "vat", label: "VAT number", missing: "The company is VAT registered: add its VAT number in Company Details and save it.", maxLength: 40, read: (c) => c.vatRegistered === "no" ? vatMask : c.vatRegistered === "yes" ? c.vat : { missing: "Set VAT registered to Yes or No in Company Details and save it.", fix: "vatRegistered" }, hint: (c) => c.vatRegistered === "no" ? "Not VAT registered" : "" };
+var tradingAddress = {
+  key: "tradingAddress",
+  label: "Trading address",
+  missing: "Add the trading address in Company Details and save it.",
+  fix: "tradingAddressLine1",
+  maxLength: 400,
+  read: (c) => c.tradingAddressSame === "yes" ? joined(c, ["addressLine1", "addressLine2", "city", "postcode"]) || { missing: "The trading address is set to the registered office, which is blank. Add the registered office address in Company Details and save it.", fix: "addressLine1" } : c.tradingAddressSame === "no" ? joined(c, ["tradingAddressLine1", "tradingAddressLine2", "tradingCity", "tradingPostcode"]) : { missing: "Set whether the trading address is the same as the registered office in Company Details and save it.", fix: "tradingAddressSame" },
+  hint: (c) => c.tradingAddressSame === "yes" ? "Same as the registered office" : ""
+};
+var phoneNumber = { key: "phone", label: "Telephone number", missing: "Add the company phone number in Company Details and save it.", maxLength: 40, read: (c) => c.phone };
+var emailAddress = { key: "email", label: "Email address", missing: "Add the company email address in Company Details and save it.", maxLength: 160, read: (c) => c.email };
+
+// source/lib/master-documents/proposal.ts
+var RESPONSIBILITIES = [
+  { key: "compliance", line: "FCA Compliance officer" },
+  { key: "sales", line: "Sales" },
+  { key: "finance", line: "Finance" },
+  { key: "customerService", line: "Customer Service" },
+  { key: "management", line: "General Management" },
+  { key: "mlro", line: "Money Laundering Reporting Officer" }
+];
+var NOT_APPLICABLE = "none";
+var text = (v) => typeof v === "string" ? v.trim() : "";
+var people = (v) => Array.isArray(v) ? v.filter((x) => x && typeof x === "object").map((x) => {
+  const r = x;
+  return { id: text(r.id), name: text(r.name), role: text(r.role), experienceYears: text(r.experienceYears), experienceAreas: text(r.experienceAreas) };
+}) : [];
+function proposalOf(company) {
+  const raw = company.proposal;
+  if (!raw || typeof raw !== "object") return null;
+  const r = raw, responsibilities = {};
+  if (r.responsibilities && typeof r.responsibilities === "object") for (const { key } of RESPONSIBILITIES) {
+    const a = r.responsibilities[key];
+    if (a && typeof a === "object") responsibilities[key] = { holder: text(a.holder), oversight: a.oversight === true };
+  }
+  return { companyId: text(r.companyId), reference: text(r.reference), confirmed: r.confirmed === true, stockCount: text(r.stockCount), priceMin: text(r.priceMin), priceMax: text(r.priceMax), directors: people(r.directors), staff: people(r.staff), smf29DirectorId: text(r.smf29DirectorId), smf29Status: text(r.smf29Status), responsibilities };
+}
+function proposalStatus(company) {
+  const proposal2 = proposalOf(company);
+  if (!proposal2) return { proposal: proposal2, problems: [{ message: "No proposal details are saved for this company. Add them from the company\u2019s proposal and save.", fix: "proposal:reference" }] };
+  if (proposal2.companyId !== text(company.id)) return { proposal: null, problems: [{ message: "The saved proposal details belong to a different company record. Re-enter them from this company\u2019s own proposal and save.", fix: "proposal:reference" }] };
+  if (!proposal2.confirmed) return { proposal: proposal2, problems: [{ message: "The proposal details have not been confirmed. Check them against the company\u2019s proposal, tick the confirmation and save.", fix: "proposal:confirmed" }] };
+  return { proposal: proposal2, problems: [] };
+}
+function directorList(proposal2) {
+  if (!proposal2) return { directors: [], problems: [] };
+  const problems2 = [], seen = /* @__PURE__ */ new Set();
+  if (!proposal2.directors.length) problems2.push({ message: "No directors are saved. Add every director named on the proposal.", fix: "proposal:directors" });
+  proposal2.directors.forEach((d, i) => {
+    if (!d.id || seen.has(d.id)) problems2.push({ message: `Director ${i + 1} is saved twice or has no record id. Remove the duplicate row and save.`, fix: "proposal:directors" });
+    seen.add(d.id);
+    if (!d.name) problems2.push({ message: `Enter the full name of director ${i + 1}.`, fix: `proposal:director:${d.id}:name` });
+  });
+  return { directors: proposal2.directors, problems: problems2 };
+}
+var WHOLE = /^\d{1,9}$/;
+var wholeNumber = (v) => WHOLE.test(v) ? Number(v) : null;
+var pounds = (n) => "\xA3" + n.toLocaleString("en-GB");
+var duration = (years) => years === 1 ? "1 year\u2019s" : `${years} years\u2019`;
+
+// source/lib/master-documents/compliance-monitoring-programme.ts
+var COMPANY_PLACEHOLDER = "(Insert Dealer Name)";
+var DIRECTOR_PLACEHOLDER = "(Directors Name SMF29)";
+var DIRECTOR_PREFIX = "Director \u2013 ";
+var SCHEDULE_HEADING = "Compliance Monitoring Schedule \u2013 Checks, Frequency and Responsible Person";
+var YELLOW = '<w:highlight w:val="yellow"/>';
+var expected = { companyNames: 4, scheduleRows: 14, scheduleColumns: 4, directorCells: 13, completedFields: 17, highlights: 47 };
+var reviewedLengths = { name: 80, smf29Director: 60 };
+function apply(doc, values) {
+  let highlights = 0, fields = 0;
+  const complete = (p) => {
+    highlights += doc.removeElement(p, YELLOW);
+    fields++;
+  };
+  const named = doc.paragraphs.filter((p) => p.text.includes(COMPANY_PLACEHOLDER));
+  doc.expect("company name placeholders", named.length, expected.companyNames);
+  const cover = doc.xml.slice(named[0].start, named[0].end);
+  doc.expect("cover name text", named[0].text.replace(/\uFFFC/g, ""), COMPANY_PLACEHOLDER);
+  doc.expect("cover name formatting (centred, italic, underlined, 24 pt Times New Roman)", ['<w:jc w:val="center"/>', "<w:i/>", '<w:u w:val="single"/>', '<w:sz w:val="48"/>', 'w:ascii="Times New Roman"'].every((x) => cover.includes(x)), true);
+  for (const p of named) {
+    doc.expect("company name occurrences in one paragraph", doc.replaceText(p, COMPANY_PLACEHOLDER, values.name), 1);
+    complete(p);
+  }
+  const tables = doc.tables(), schedule3 = tables[tables.length - 1];
+  if (!schedule3) throw new MasterMismatch("the schedule table is missing");
+  const before = doc.paragraphs.filter((p) => p.end <= schedule3.start && p.text.trim()).pop();
+  doc.expect("schedule heading", before?.text, SCHEDULE_HEADING);
+  doc.expect("schedule rows", schedule3.rows.length, expected.scheduleRows);
+  for (const row of schedule3.rows) doc.expect("schedule columns", row.cells.length, expected.scheduleColumns);
+  doc.expect("schedule fourth column header", schedule3.rows[0].cells[3].text.trim(), "Person Responsible");
+  for (const row of schedule3.rows.slice(1)) {
+    const cell = row.cells[3];
+    doc.expect("person responsible cell", cell.text, DIRECTOR_PREFIX + DIRECTOR_PLACEHOLDER);
+    doc.expect("person responsible paragraphs", cell.paragraphs.length, 1);
+    doc.expect("person responsible size (9 pt)", (doc.xml.slice(cell.start, cell.end).match(/<w:sz w:val="18"\/>/g) || []).length, (doc.xml.slice(cell.start, cell.end).match(/<w:r[\s>]/g) || []).length);
+    doc.expect("director placeholders in one cell", doc.replaceText(cell.paragraphs[0], DIRECTOR_PLACEHOLDER, values.smf29Director), 1);
+    complete(cell.paragraphs[0]);
+  }
+  doc.expect("director placeholders", doc.paragraphs.filter((p) => p.text.includes(DIRECTOR_PLACEHOLDER)).length, expected.directorCells);
+  doc.expect("completed fields", fields, expected.completedFields);
+  doc.expect("yellow highlights removed", highlights, expected.highlights);
+  doc.expect("yellow highlights in the master", doc.xml.split(YELLOW).length - 1, expected.highlights);
+}
+var complianceMonitoringProgramme = {
+  id: "compliance-monitoring-programme",
+  name: "Compliance Monitoring Programme",
+  file: "compliance-monitoring-programme.master.docx",
+  sha256: "6845a643d0e47695eff5c9845de12bd9277f1ca01f3fd6e52c07e6a0a42cad89",
+  fields: [
+    registeredCompanyName,
+    { key: "smf29Director", label: "Director applying for SMF29", missing: "Add the director applying for SMF29 in Company Details and save it.", read: (c) => c.smf29Director }
+  ],
+  removableElements: [YELLOW],
+  filename: (v) => `Compliance Monitoring Programme - ${v.name}`,
+  apply,
+  review: (v, c) => [
+    // The Organisational Structure Chart takes its SMF29 director from the proposal details: flag a disagreement here too.
+    ...(() => {
+      const p = proposalOf(c), d = p?.directors.find((x) => x.id === p.smf29DirectorId);
+      return d?.name && d.name !== v.smf29Director ? [`The proposal details name \u201C${d.name}\u201D as the SMF29 director, but this document uses \u201C${v.smf29Director}\u201D from Company Details. Check which is correct.`] : [];
+    })(),
+    ...v.name.length > reviewedLengths.name ? [`The company name is longer than ${reviewedLengths.name} characters. Open the Word file and check the cover and page breaks before use.`] : [],
+    ...v.smf29Director.length > reviewedLengths.smf29Director ? [`The director\u2019s name is longer than ${reviewedLengths.smf29Director} characters. Open the Word file and check the schedule table still fits on its final page before use.`] : []
+  ]
+};
+
+// source/lib/master-documents/compliance-procedures-document.ts
+var COMPANY_PLACEHOLDER2 = "(Insert Dealer Name)";
+var NUMBER_PLACEHOLDER = "(Insert Company Number)";
+var ADDRESS_PLACEHOLDER = "(Insert Registered Office Address)";
+var VAT_PLACEHOLDER = "(Insert Vat Number \u2013 if not vat registered replace the numbers with x\u2019s)";
+var YELLOW2 = '<w:highlight w:val="yellow"/>';
+var BREAK = "\uFFFC";
+var literal = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+var REGISTRATION = new RegExp(`^Registered in England and Wales: ${literal(NUMBER_PLACEHOLDER)}${BREAK}Registered Office: ${literal(ADDRESS_PLACEHOLDER)} +${BREAK}VAT No: ${literal(VAT_PLACEHOLDER)}$`);
+var expected2 = { companyNames: 6, companyNumbers: 1, registeredAddresses: 1, vatNumbers: 1, replacements: 9, paragraphs: 7, highlights: 13, tables: 0 };
+var reviewedLengths2 = { name: 100 };
+function apply2(doc, values) {
+  let highlights = 0;
+  const completed = /* @__PURE__ */ new Set();
+  const replace = (what, p, placeholder, value) => {
+    doc.expect(`${what} in one paragraph`, doc.replaceText(p, placeholder, value), 1);
+    if (!completed.has(p.index)) {
+      completed.add(p.index);
+      highlights += doc.removeElement(p, YELLOW2);
+    }
+  };
+  doc.expect("tables", doc.tables().length, expected2.tables);
+  const named = doc.paragraphs.filter((p) => p.text.includes(COMPANY_PLACEHOLDER2));
+  doc.expect("company name placeholders", named.length, expected2.companyNames);
+  doc.expect("title", doc.paragraphs[named[0].index - 1]?.text, "Compliance Procedures Document");
+  doc.expect("name beneath the title", named[0].text, COMPANY_PLACEHOLDER2);
+  const heading = doc.xml.slice(named[0].start, named[0].end);
+  doc.expect("name beneath the title formatting (14 pt bold italic)", (heading.match(/<w:b\/><w:bCs\/><w:i\/><w:iCs\/><w:sz w:val="28"\/><w:szCs w:val="28"\/>/g) || []).length, 3);
+  for (const [i, start] of ["is committed to maintaining full compliance", "is committed to achieving", "is built.", "is committed to fostering a diverse and inclusive", "is a credit broker, not a lender."].entries()) doc.expect("company name sentence", named[i + 1].text.includes(`${COMPANY_PLACEHOLDER2} ${start}`), true);
+  const footer = named[5], fca = doc.xml.slice(footer.start, footer.end).match(/<w:r[\s>](?:(?!<\/w:r>).)*\(FCA No\. XXXXX\)\.<\/w:t><\/w:r>/s);
+  doc.expect("website footer heading", doc.paragraphs[footer.index - 1]?.text, "Website footer");
+  doc.expect("unhighlighted \u201CFCA No. XXXXX\u201D in the website footer", !!fca && !fca[0].includes("w:highlight"), true);
+  for (const p of named) replace("company name", p, COMPANY_PLACEHOLDER2, values.name);
+  const registration = doc.paragraphs.filter((p) => p.text.includes("(Insert Company Number)") || p.text.includes("(Insert Registered Office Address)") || p.text.includes("(Insert Vat Number"));
+  doc.expect("registration paragraphs", registration.length, 1);
+  doc.expect("registration paragraph wording", REGISTRATION.test(registration[0].text), true);
+  replace("company number", registration[0], NUMBER_PLACEHOLDER, values.registration);
+  replace("registered office address", registration[0], ADDRESS_PLACEHOLDER, values.registeredAddress);
+  replace("VAT number", registration[0], VAT_PLACEHOLDER, values.vat);
+  doc.expect("\u201C(Insert \u2026)\u201D instructions", doc.paragraphs.reduce((n, p) => n + (p.text.match(/\(Insert\b/g) || []).length, 0), expected2.replacements);
+  doc.expect("completed paragraphs", completed.size, expected2.paragraphs);
+  doc.expect("yellow highlights removed", highlights, expected2.highlights);
+  doc.expect("yellow highlights in the master", doc.xml.split(YELLOW2).length - 1, expected2.highlights);
+  if (/w:highlight\s/.test(doc.xml.split(YELLOW2).join(""))) throw new MasterMismatch("highlighting other than the thirteen yellow fields is present");
+}
+var complianceProceduresDocument = {
+  id: "compliance-procedures-document",
+  name: "Compliance Procedures Document",
+  file: "compliance-procedures-document.master.docx",
+  sha256: "116c956cd406af9a79bb7095f6a157d91ac8f8ef18f49b606c9d11efbfdd10e2",
+  fields: [
+    registeredCompanyName,
+    registrationNumber,
+    registeredAddress,
+    vatNumber
+  ],
+  removableElements: [YELLOW2],
+  filename: (v) => `Compliance Procedures Document - ${v.name}`,
+  apply: apply2,
+  notes: ["Before use, check the \u201CWebsite footer\u201D section. It says the firm is authorised and regulated by the FCA (FCA No. XXXXX) and registered in England and Wales, while the opening describes a firm seeking authorisation. That wording and the FCA number are left exactly as in the master."],
+  review: (v) => [
+    ...v.name.length > reviewedLengths2.name ? [`The company name is longer than ${reviewedLengths2.name} characters. Open the Word file and check the page breaks before use.`] : []
+  ]
+};
+
+// source/lib/master-documents/regulatory-business-plan.ts
+var YELLOW3 = '<w:highlight w:val="yellow"/>';
+var BREAK2 = "\uFFFC";
+var NAME_FIELDS = [["(Insert Dealer Name)", 27], ["(Insert Dealer name)", 1], ["(Insert Company Name)", 3], ["(Insert company name)", 1]];
+var TITLE = "Regulatory Business Plan \u2013 (Insert company name)";
+var STOCK_SENTENCE = "Increase vehicle stock levels to 60+ vehicles within the next 12-18 months.";
+var PRICE_SENTENCE = "Currently I offer a selection of cars ranging from \xA310,000 - \xA350,000";
+var PRICE_SAMPLE = "\xA310,000 - \xA350,000";
+var PRICE_FIELD = "(insert stock range amounts from proposal)";
+var BULLET = "\u2022 [Insert Name] \u2013 [Insert number of years] experience in [car sales/finance/customer service/management, depending on background].";
+var BULLET_NAME = "[Insert Name]";
+var BULLET_YEARS = "[Insert number of years]";
+var BULLET_AREAS = "[car sales/finance/customer service/management, depending on background]";
+var VAT_FIELD = "(Insert vat number, if not vat registered put x\u2019s in the numbers place)";
+var PAGE_STARTS = [
+  ["Customer Journey \u2013 (Insert Dealer Name)", 8],
+  ["Suitability Policy for (Insert Dealer Name)", 14],
+  ["Vulnerable Customer Policy \u2013 (Insert Dealer name)", 1],
+  ["Complaints Policy \u2013 (Insert Dealer Name)", 6],
+  ["Initial Disclosure Document (Example)", 15],
+  ["Positioning in the Credit Market and Competitor Comparison", 6]
+];
+var expected3 = { companyNames: 32, highlights: 74, highlightedParagraphs: 42, tables: 5, instructions: 45, pageStarts: 6, spacersRemoved: 50 };
+var stockIncrease = 10;
+var limits = { directorName: 120, experienceAreas: 200, years: 80 };
+var count = (text3, part2) => text3.split(part2).length - 1;
+var areasOf = (v) => v.replace(/[.\s]+$/, "");
+function stock(company) {
+  const { proposal: proposal2 } = proposalStatus(company);
+  if (!proposal2) return { pending: true };
+  if (!proposal2.stockCount) return { missing: "Add the current vehicle stock count from the proposal.", fix: "proposal:stockCount" };
+  const n = wholeNumber(proposal2.stockCount);
+  if (n === null || n > 999999) return { missing: `The current vehicle stock count \u201C${proposal2.stockCount}\u201D is not one exact whole number. Enter the exact number of vehicles on the proposal (for example 37). If the proposal gives a range, confirm the exact count.`, fix: "proposal:stockCount" };
+  return { value: `${n + stockIncrease}+`, count: n };
+}
+function prices(company) {
+  const { proposal: proposal2 } = proposalStatus(company);
+  if (!proposal2) return { pending: true };
+  const found = [], read2 = (raw, which, fix) => {
+    if (!raw) {
+      found.push({ message: `Add the ${which} vehicle selling price from the proposal.`, fix });
+      return null;
+    }
+    const n = wholeNumber(raw);
+    if (n === null || n < 1) {
+      found.push({ message: `The ${which} vehicle selling price \u201C${raw}\u201D is not a whole number of pounds. Enter it as digits only (for example 7500).`, fix });
+      return null;
+    }
+    return n;
+  };
+  const min = read2(proposal2.priceMin, "lowest", "proposal:priceMin"), max2 = read2(proposal2.priceMax, "highest", "proposal:priceMax");
+  if (min !== null && max2 !== null && min > max2) found.push({ message: `The lowest vehicle selling price (${pounds(min)}) is higher than the highest (${pounds(max2)}). Check both against the proposal.`, fix: "proposal:priceMin" });
+  if (found.length || min === null || max2 === null) return { problems: found };
+  return { value: `${pounds(min)} - ${pounds(max2)}`, min, max: max2 };
+}
+function experience(company) {
+  const { proposal: proposal2 } = proposalStatus(company);
+  if (!proposal2) return { pending: true };
+  const { directors, problems: found } = directorList(proposal2), bullets = [];
+  directors.forEach((d, i) => {
+    const who = d.name || `director ${i + 1}`, years = wholeNumber(d.experienceYears), areas = areasOf(d.experienceAreas);
+    if (d.name.length > limits.directorName) found.push({ message: `The name of ${who} is longer than ${limits.directorName} characters.`, fix: `proposal:director:${d.id}:name` });
+    if (!d.experienceYears) found.push({ message: `Add the number of years of relevant experience for ${who}.`, fix: `proposal:director:${d.id}:years` });
+    else if (years === null || years < 1 || years > limits.years) found.push({ message: `The years of relevant experience for ${who} (\u201C${d.experienceYears}\u201D) must be a whole number from 1 to ${limits.years}.`, fix: `proposal:director:${d.id}:years` });
+    if (!areas) found.push({ message: `Add the areas of experience for ${who} (for example \u201Ccar sales and management\u201D).`, fix: `proposal:director:${d.id}:areas` });
+    else if (areas.length > limits.experienceAreas) found.push({ message: `The areas of experience for ${who} are longer than ${limits.experienceAreas} characters.`, fix: `proposal:director:${d.id}:areas` });
+    if (d.name && years !== null && years >= 1 && areas) bullets.push({ name: d.name, years: duration(years), areas });
+  });
+  const value = directors.map((d, i) => bullets.find((b) => b.name === d.name) ? `${d.name} \u2013 ${duration(wholeNumber(d.experienceYears) || 0)} experience in ${areasOf(d.experienceAreas)}` : d.name || `Director ${i + 1}`).join("; ");
+  return found.length ? { value, problems: found } : { value, bullets };
+}
+function details(company) {
+  const s = stock(company), p = prices(company), e = experience(company);
+  if (s.count === void 0 || p.min === void 0 || p.max === void 0 || !e.bullets?.length) throw new DocumentError("The proposal details for this company are incomplete.", 422);
+  return { target: s.count + stockIncrease, min: p.min, max: p.max, bullets: e.bullets };
+}
+function apply3(doc, values, company) {
+  const d = details(company), touched = /* @__PURE__ */ new Set();
+  const slice = (p) => doc.xml.slice(p.start, p.end);
+  const replace = (what, p, token, value, times = 1) => {
+    doc.expect(what, doc.replaceText(p, token, value), times);
+    touched.add(p.index);
+  };
+  const only = (what, token) => {
+    const found = doc.paragraphs.filter((p) => p.text.includes(token));
+    doc.expect(what, found.length, 1);
+    return found[0];
+  };
+  doc.expect("tables", (doc.xml.match(/<w:tbl[\s>]/g) || []).length, expected3.tables);
+  doc.expect("title", doc.paragraphs[0].text, TITLE);
+  const closing = only("Section 1 closing sentence", "These documents set out"), sectionOne = doc.paragraphs.slice(1, closing.index);
+  doc.expect("Section 1 heading", sectionOne[0]?.text, "1.Background of the Business");
+  doc.expect("Section 2 heading", doc.paragraphs.slice(closing.index + 1).find((p) => p.text)?.text, "2. Reason for Applying for FCA Authorisation");
+  doc.expect("highlighted fields inside Section 1", sectionOne.filter((p) => slice(p).includes(YELLOW3)).length, 0);
+  for (const prompt of ["[Director Name]", "[Company Name]", "[VAT Number]", "[Incorporation Date]"]) doc.expect(`Section 1 prompt ${prompt}`, sectionOne.some((p) => p.text.includes(prompt)), true);
+  doc.expect("Section 1 closing sentence field", count(closing.text, "(Insert Company Name)"), 1);
+  let names = 0;
+  for (const [token, times] of NAME_FIELDS) {
+    let found = 0;
+    for (const p of doc.paragraphs) {
+      const n = count(p.text, token);
+      if (n) {
+        replace(`\u201C${token}\u201D in one paragraph`, p, token, values.name, n);
+        found += n;
+      }
+    }
+    doc.expect(`\u201C${token}\u201D fields`, found, times);
+    names += found;
+  }
+  doc.expect("company name fields", names, expected3.companyNames);
+  for (const heading of [TITLE, ...PAGE_STARTS.slice(0, 4).map(([h]) => h)]) {
+    const p = only(`heading \u201C${heading}\u201D`, heading), runs = slice(p).match(/<w:r[\s>](?:(?!<\/w:r>).)*<w:highlight w:val="yellow"\/>(?:(?!<\/w:r>).)*<\/w:r>/gs) || [];
+    doc.expect(`\u201C${heading}\u201D (centred, underlined name)`, p.text === heading && slice(p).includes('<w:jc w:val="center"/>') && runs.length > 0 && runs.every((r) => r.includes('<w:u w:val="single"/>')), true);
+  }
+  const stockSentence = only("Section 4 stock sentence", "Increase vehicle stock levels to");
+  doc.expect("Section 4 stock sentence wording", stockSentence.text, STOCK_SENTENCE);
+  replace("Section 4 stock figure", stockSentence, "60+", `${d.target}+`);
+  const priceSentence = only("Section 7 price sentence", "Currently I offer a selection of cars ranging from");
+  doc.expect("Section 7 price sentence wording", priceSentence.text, PRICE_SENTENCE);
+  replace("Section 7 price range", priceSentence, PRICE_SAMPLE, `${pounds(d.min)} - ${pounds(d.max)}`);
+  const priceField = only("market positioning price field", PRICE_FIELD);
+  doc.expect("market positioning price sentence", priceField.text.includes(`typically priced between ${PRICE_FIELD}. `), true);
+  replace("market positioning price range", priceField, PRICE_FIELD, `${pounds(d.min)} and ${pounds(d.max)}`);
+  const bullet = only("Section 8 sample bullet", BULLET_NAME);
+  doc.expect("Section 8 sample bullet wording", bullet.text, BULLET);
+  doc.expect("Section 8 \u201CKey personnel include:\u201D", doc.paragraphs[bullet.index - 1]?.text.trim(), "Key personnel include:");
+  doc.expect("\u201CKey personnel include:\u201D lines", doc.paragraphs.filter((p) => p.text.includes("Key personnel include:")).length, 1);
+  const person2 = (b) => [[BULLET_NAME, b.name], [BULLET_YEARS, b.years], [BULLET_AREAS, b.areas]];
+  for (const [token, value] of person2(d.bullets[0])) replace("Section 8 bullet field", bullet, token, value);
+  for (const b of d.bullets.slice(1)) doc.insertAfter(bullet, bullet, person2(b), [YELLOW3]);
+  const fields = [
+    ["telephone number", "(Insert Phone Number)", values.phone],
+    ["telephone number", "(Insert contact number)", values.phone],
+    ["email address", "(Insert Email Address)", values.email],
+    ["email address", "(Insert email address)", values.email],
+    ["trading address", "(Insert Trading Address)", values.tradingAddress],
+    ["trading address", "(Insert trading address)", values.tradingAddress],
+    ["trading address", "(Insert Company Trading Address)", values.tradingAddress],
+    ["company number", "(Insert Company Number)", values.registration],
+    ["company number", "(Insert company number)", values.registration],
+    ["registered office address", "(Insert Registered office address)", values.registeredAddress],
+    ["VAT number", VAT_FIELD, values.vat]
+  ];
+  for (const [what, token, value] of fields) replace(what, only(`\u201C${token}\u201D`, token), token, value);
+  doc.expect("registration lines", only("registration lines", "Registered in England and Wales:").text, `Registered in England and Wales: (Insert company number)${BREAK2}Registered Office: (Insert Registered office address)${BREAK2}VAT No: ${VAT_FIELD}`);
+  doc.expect("disclosure wording", only("disclosure paragraph", "is a Limited company registered in England and Wales").text.replace(/\u00A0/g, " "), "(Insert Company Name) is a Limited company registered in England and Wales,  Business address of (Insert trading address)  Company number (Insert Company Number)");
+  for (const example of ["Firm Reference Number xxxxxx", "(FCA No. XXXXX)", "(insert link to privacy policy)"]) {
+    const p = only(`example \u201C${example}\u201D`, example), runs = slice(p).match(/<w:r[\s>](?:(?!<\/w:r>).)*<\/w:r>/gs) || [];
+    doc.expect(`unhighlighted example \u201C${example}\u201D`, runs.filter((r) => r.includes(YELLOW3)).every((r) => !/x{5,}|privacy/i.test(r.replace(/<[^>]+>/g, ""))), true);
+  }
+  doc.expect("\u201C(Insert \u2026)\u201D instructions", doc.paragraphs.reduce((n, p) => n + (p.text.match(/\(insert\b/gi) || []).length, 0), expected3.instructions);
+  let highlights = 0, highlighted = 0;
+  for (const p of doc.paragraphs) {
+    if (!slice(p).includes(YELLOW3)) continue;
+    if (!touched.has(p.index)) throw new MasterMismatch(`an unexpected highlighted passage is present (\u201C${p.text.slice(0, 60)}\u201D)`);
+    highlights += doc.removeElement(p, YELLOW3);
+    highlighted++;
+  }
+  doc.expect("yellow highlights removed", highlights, expected3.highlights);
+  doc.expect("highlighted paragraphs", highlighted, expected3.highlightedParagraphs);
+  if (/w:highlight\s/.test(doc.xml.split(YELLOW3).join(""))) throw new MasterMismatch("highlighting other than the yellow fields is present");
+  const tables = doc.tables();
+  let spacers = 0;
+  for (const [heading, above] of PAGE_STARTS) {
+    const found = doc.paragraphs.filter((p) => p.text === heading && slice(p).includes('<w:jc w:val="center"/>'));
+    doc.expect(`page-start heading \u201C${heading}\u201D`, found.length, 1);
+    let removed = 0;
+    for (let i = found[0].index - 1; i > 0; i--) {
+      const p = doc.paragraphs[i];
+      if (p.text !== "" || /<w:(?:sectPr|drawing|pict|object|br)[\s>/]/.test(slice(p)) || tables.some((t) => p.start >= t.start && p.end <= t.end)) break;
+      doc.removeParagraph(p);
+      removed++;
+    }
+    doc.expect(`empty spacer lines above \u201C${heading}\u201D`, removed, above);
+    doc.pageBreakBefore(found[0]);
+    spacers += removed;
+  }
+  doc.expect("spacer lines removed", spacers, expected3.spacersRemoved);
+}
+var regulatoryBusinessPlan = {
+  id: "regulatory-business-plan",
+  name: "Regulatory Business Plan",
+  file: "regulatory-business-plan.master.docx",
+  sha256: "cefb4c23f3b14fc9af38da6713a4c0ed46cd4647ba0786faffd26ac12199e054",
+  fields: [
+    registeredCompanyName,
+    { key: "proposal", label: "Proposal details", missing: "Add this company\u2019s proposal details and save them.", fix: "proposal:reference", read: (c) => {
+      const { proposal: proposal2, problems: problems2 } = proposalStatus(c);
+      return problems2.length ? { problems: problems2 } : { value: "Confirmed against the proposal" + (proposal2?.reference ? ` (${proposal2.reference})` : "") };
+    } },
+    { key: "stockTarget", label: "Vehicle stock target (Section 4)", missing: "Add the current vehicle stock count from the proposal.", fix: "proposal:stockCount", maxLength: 20, read: stock, hint: (c) => {
+      const s = stock(c);
+      return s.count === void 0 ? "" : `Current stock on the proposal: ${s.count}, plus ${stockIncrease}`;
+    } },
+    { key: "priceRange", label: "Vehicle selling prices", missing: "Add the lowest and highest vehicle selling prices from the proposal.", fix: "proposal:priceMin", maxLength: 40, read: prices },
+    { key: "directors", label: "Directors\u2019 experience (Section 8)", missing: "Add every director from the proposal with their experience.", fix: "proposal:directors", maxLength: 6e3, read: experience },
+    phoneNumber,
+    emailAddress,
+    tradingAddress,
+    registrationNumber,
+    registeredAddress,
+    vatNumber
+  ],
+  removableElements: [YELLOW3],
+  filename: (v) => `Regulatory Business Plan - ${v.name}`,
+  apply: apply3,
+  notes: [
+    "Section 1 is left for manual completion in Word.",
+    "Also left exactly as in the master for manual review: \u201CFirm Reference Number xxxxxx\u201D, \u201CFCA No. XXXXX\u201D, the privacy policy link prompt, and the example names, dates and commission figures.",
+    "In the Complaints Policy the master has no space in \u201Cplease contact(Insert Dealer Name)\u201D, so the company name follows \u201Ccontact\u201D directly. Add the space in Word."
+  ]
+};
+
+// source/lib/master-documents/name-only.ts
+var PLACEHOLDER = "(Insert Company Name)";
+var YELLOW4 = '<w:highlight w:val="yellow"/>';
+var highlightedRun = (doc, p) => doc.xml.slice(p.start, p.end).match(/<w:r[\s>](?:(?!<\/w:r>).)*<w:highlight w:val="yellow"\/>(?:(?!<\/w:r>).)*<\/w:r>/s)?.[0] || "";
+var has = (xml, ...parts) => parts.every((x) => xml.includes(x));
+function nameOnlyTemplate(o) {
+  const expected5 = 1 + o.bodyHeadings.length;
+  function apply5(doc, values) {
+    const named = doc.paragraphs.filter((p) => p.text.includes(PLACEHOLDER));
+    doc.expect("company name placeholders", named.length, expected5);
+    doc.expect("tables", doc.xml.split("<w:tbl>").length - 1, 0);
+    doc.expect("title", named[0] === doc.paragraphs[0] && named[0].text, o.title);
+    doc.expect("title alignment (centred)", doc.xml.slice(named[0].start, named[0].end).includes('<w:jc w:val="center"/>'), true);
+    doc.expect("title name formatting (bold, italic, underlined, 14 pt)", has(highlightedRun(doc, named[0]), "<w:b/>", "<w:i/>", '<w:u w:val="single"/>', '<w:sz w:val="28"/>'), true);
+    o.bodyHeadings.forEach((heading, i) => {
+      const p = named[i + 1], run = highlightedRun(doc, p);
+      doc.expect("heading above a company name", doc.paragraphs[p.index - 1]?.text, heading);
+      doc.expect(`\u201C${heading}\u201D name formatting (italic, 14 pt, not bold or underlined)`, has(run, "<w:i/>", '<w:sz w:val="28"/>') && !run.includes("<w:b/>") && !run.includes("<w:u "), true);
+    });
+    let highlights = 0;
+    for (const p of named) {
+      doc.expect("company name occurrences in one paragraph", doc.replaceText(p, PLACEHOLDER, values.name), 1);
+      highlights += doc.removeElement(p, YELLOW4);
+    }
+    doc.expect("yellow highlights removed", highlights, expected5);
+    doc.expect("yellow highlights in the master", doc.xml.split(YELLOW4).length - 1, expected5);
+    doc.expect("\u201C(Insert \u2026)\u201D instructions", doc.paragraphs.reduce((n, p) => n + (p.text.match(/\(insert\b/gi) || []).length, 0), expected5);
+    if (/w:highlight\s/.test(doc.xml.split(YELLOW4).join(""))) throw new MasterMismatch("highlighting other than the yellow company name fields is present");
+  }
+  return {
+    id: o.id,
+    name: o.name,
+    file: o.file,
+    sha256: o.sha256,
+    fields: [registeredCompanyName],
+    removableElements: [YELLOW4],
+    filename: (v) => `${o.name} - ${v.name}`,
+    apply: apply5,
+    review: (v) => v.name.length > o.reviewedName ? [`The company name is longer than ${o.reviewedName} characters. Open the Word file and check it still runs to ${o.pages} pages before use.`] : []
+  };
+}
+
+// source/lib/master-documents/financial-crime-procedures.ts
+var financialCrimeProcedures = nameOnlyTemplate({
+  id: "financial-crime-procedures",
+  name: "Financial Crime Procedures",
+  file: "financial-crime-procedures.master.docx",
+  sha256: "499108296de4d7e506cdd21fd33fe85b42cb3fb8b0ab0ca04408a9668e83cf12",
+  title: "Financial Crime Procedures \u2013 (Insert Company Name)",
+  bodyHeadings: ["Introduction", "Policy Statement", "Certification of Compliance"],
+  reviewedName: 100,
+  pages: 5
+});
+
+// source/lib/master-documents/mitigation-statement.ts
+var mitigationStatement = nameOnlyTemplate({
+  id: "mitigation-statement",
+  name: "Mitigation Statement",
+  file: "mitigation-statement.master.docx",
+  sha256: "892067468195ad615748c63ceaa8aec05e402d35077f59fc12f50afc70a6cc49",
+  title: "Mitigation Statement \u2013 (Insert Company Name)",
+  bodyHeadings: [],
+  reviewedName: 100,
+  pages: 3
+});
+
+// source/lib/master-documents/organisational-structure-chart.ts
+var YELLOW5 = '<w:highlight w:val="yellow"/>';
+var COMPANY_PLACEHOLDER3 = "(Insert Company Name)";
+var MASTER_TEXT = ["Organisational Structure Chart for (Insert Company Name)", "", "Director \u2013(Insert Directors name)", "Sole Director", "Responsibilities ", ...RESPONSIBILITIES.map((r) => r.line)];
+var expected4 = { paragraphs: 11, highlights: 2, tables: 0 };
+var reviewed = { lines: 23, name: 45, companyName: 60 };
+var limits2 = { name: 120, role: 80 };
+var text2 = (v) => typeof v === "string" ? v.trim() : "";
+function people2(company) {
+  const { proposal: proposal2 } = proposalStatus(company);
+  if (!proposal2) return { proposal: null, directors: [], problems: [], pending: true };
+  const list = directorList(proposal2);
+  for (const d of list.directors) if (d.name.length > limits2.name) list.problems.push({ message: `The name of ${d.name.slice(0, 40)}\u2026 is longer than ${limits2.name} characters.`, fix: `proposal:director:${d.id}:name` });
+  return { proposal: proposal2, directors: list.directors, problems: list.problems, pending: false };
+}
+function applicant(company) {
+  const { proposal: proposal2, directors, pending } = people2(company);
+  if (!proposal2) return { problems: [], pending };
+  const fix = "proposal:smf29DirectorId", saved = text2(company.smf29Director);
+  if (!proposal2.smf29DirectorId) return { pending: false, problems: [{ message: saved ? `Choose which director on the proposal is applying for SMF29. Company Details currently says \u201C${saved}\u201D.` : "Choose which director on the proposal is applying for SMF29.", fix }] };
+  const person2 = directors.find((d) => d.id === proposal2.smf29DirectorId);
+  if (!person2) return { pending: false, problems: [{ message: "The director saved as applying for SMF29 is no longer on the director list. Choose the SMF29 director again.", fix }] };
+  if (!person2.name) return { pending: false, problems: [] };
+  if (proposal2.smf29Status !== "applicant" && proposal2.smf29Status !== "holder") return { person: person2, pending: false, problems: [{ message: `Confirm whether ${person2.name} is applying for SMF29 or already holds it.`, fix: "proposal:smf29Status" }] };
+  if (saved && saved !== person2.name) return { person: person2, pending: false, problems: [{ message: `The SMF29 director does not agree: Company Details says \u201C${saved}\u201D, the proposal details say \u201C${person2.name}\u201D. Check the proposal, then save the correct director in the proposal details.`, fix }] };
+  return { person: person2, holder: proposal2.smf29Status === "holder", pending: false, problems: [] };
+}
+function allocate(company) {
+  const { proposal: proposal2, directors, problems: listed, pending } = people2(company);
+  if (!proposal2) return { problems: [], pending };
+  const smf = applicant(company);
+  if (listed.length || smf.problems.length || !smf.person || smf.holder === void 0) return { problems: [], pending: true };
+  const problems2 = [], own = [], unused = [], groups = [];
+  const everyone = [...directors.map((person2) => ({ person: person2, role: "Director" })), ...proposal2.staff.map((person2) => ({ person: person2, role: person2.role }))];
+  for (const { key, line } of RESPONSIBILITIES) {
+    const a = proposal2.responsibilities[key], fix = `proposal:responsibility:${key}`;
+    if (!a?.holder) {
+      problems2.push({ message: `Confirm from the proposal who is responsible for \u201C${line}\u201D.`, fix });
+      continue;
+    }
+    if (a.holder === NOT_APPLICABLE) {
+      unused.push(line);
+      continue;
+    }
+    if (a.holder === smf.person.id) {
+      own.push(line);
+      continue;
+    }
+    const who = everyone.find((x) => x.person.id === a.holder);
+    if (!who) {
+      problems2.push({ message: `The person saved for \u201C${line}\u201D is no longer on the proposal details. Confirm who is responsible for it.`, fix });
+      continue;
+    }
+    if (!who.person.name || !who.role) {
+      problems2.push({ message: `Enter the full name and role of the member of staff responsible for \u201C${line}\u201D.`, fix: "proposal:staff" });
+      continue;
+    }
+    if (who.person.name.length > limits2.name || who.role.length > limits2.role) {
+      problems2.push({ message: `The name or role of the person responsible for \u201C${line}\u201D is too long.`, fix: "proposal:staff" });
+      continue;
+    }
+    let group = groups.find((g) => g.person.id === who.person.id && g.oversight === a.oversight);
+    if (!group) groups.push(group = { person: who.person, role: who.role, oversight: a.oversight, lines: [] });
+    group.lines.push(line);
+  }
+  if (!problems2.length && !own.length) problems2.push({ message: `No responsibility is allocated to ${smf.person.name}, the SMF29 director. Check the allocation against the proposal.`, fix: "proposal:responsibility:compliance" });
+  if (problems2.length) return { problems: problems2, pending: false };
+  groups.sort((a, b) => everyone.findIndex((x) => x.person.id === a.person.id) - everyone.findIndex((x) => x.person.id === b.person.id) || Number(a.oversight) - Number(b.oversight));
+  return { chart: { directors, applicant: smf.person, holder: smf.holder, own, groups, unused }, problems: [], pending: false };
+}
+function statements(chart) {
+  const { applicant: a, holder } = chart;
+  return {
+    applicant: holder ? `${a.name}, the director holding SMF29, is responsible for the following.` : `${a.name}, the director applying for SMF29, will assume the following responsibilities.`,
+    group: (g) => g.oversight ? `${g.person.name}, ${g.role}, ${holder ? "carries" : "will carry"} out the following day to day, with ${a.name} retaining oversight.` : `${g.person.name}, ${g.role}, ${holder ? "is" : "will be"} responsible for the following.`
+  };
+}
+var summary = (chart) => [`${chart.applicant.name}: ${chart.own.join(", ")}`, ...chart.groups.map((g) => `${g.person.name} (${g.role}${g.oversight ? `, overseen by ${chart.applicant.name}` : ""}): ${g.lines.join(", ")}`), ...chart.unused.length ? [`Not applicable: ${chart.unused.join(", ")}`] : []].join("; ");
+var lineCount = (chart) => 2 + chart.directors.length + (chart.directors.length === 1 ? 1 : 0) + 2 + chart.own.length + chart.groups.reduce((n, g) => n + 2 + g.lines.length, 0);
+function apply4(doc, values, company) {
+  const { chart } = allocate(company);
+  if (!chart) throw new DocumentError("The directors, SMF29 director or responsibilities for this company are not confirmed.", 422);
+  const slice = (p) => doc.xml.slice(p.start, p.end), run = (p) => slice(p).match(/<w:r[\s>](?:(?!<\/w:r>).)*<w:highlight w:val="yellow"\/>(?:(?!<\/w:r>).)*<\/w:r>/s)?.[0] || "";
+  const has2 = (xml, ...parts) => parts.every((x) => xml.includes(x));
+  doc.expect("paragraphs", doc.paragraphs.length, expected4.paragraphs);
+  doc.paragraphs.forEach((p, i) => doc.expect(`paragraph ${i + 1}`, p.text, MASTER_TEXT[i]));
+  doc.expect("tables, shapes or pictures", /<w:(?:tbl|drawing|pict|object)[\s>]/.test(doc.xml), false);
+  doc.expect("yellow highlights in the master", doc.xml.split(YELLOW5).length - 1, expected4.highlights);
+  doc.expect("bookmark", [doc.xml.split("<w:bookmarkStart ").length - 1, doc.xml.split("<w:bookmarkEnd ").length - 1].join(), "1,1");
+  const [title, blank, director, sole, heading, ...lines] = doc.paragraphs;
+  doc.expect("title (centred, 18 pt bold italic underlined)", slice(title).includes('<w:jc w:val="center"/>') && has2(run(title), "<w:b/>", "<w:i/>", '<w:u w:val="single"/>', '<w:sz w:val="36"/>'), true);
+  doc.expect("director name (14 pt bold italic)", has2(run(director), "<w:b/>", "<w:i/>", '<w:sz w:val="28"/>'), true);
+  doc.expect("director label (14 pt italic, not bold)", /^<w:p[\s>](?:(?!<w:r[\s>]).)*<w:r[\s>](?:(?!<\/w:r>).)*<w:t xml:space="preserve">Director <\/w:t>/s.test(slice(director)) && !slice(director).slice(0, slice(director).indexOf("Director </w:t>")).includes("<w:b/>"), true);
+  doc.expect("\u201CResponsibilities\u201D (18 pt bold italic underlined)", has2(slice(heading), "<w:b/>", "<w:i/>", '<w:u w:val="single"/>', '<w:sz w:val="36"/>'), true);
+  let highlights = 0;
+  doc.expect("company name placeholder", doc.replaceText(title, COMPANY_PLACEHOLDER3, values.name), 1);
+  highlights += doc.removeElement(title, YELLOW5);
+  const named = (name) => [["(", " "], ["Insert Directors name)", name]];
+  for (const [token, value] of named(chart.directors[0].name)) doc.expect("director line", doc.replaceText(director, token, value), 1);
+  highlights += doc.removeElement(director, YELLOW5);
+  for (const d of chart.directors.slice(1)) doc.insertAfter(director, director, named(d.name), [YELLOW5]);
+  if (chart.directors.length > 1) doc.removeParagraph(sole);
+  doc.expect("yellow highlights removed", highlights, expected4.highlights);
+  const say = statements(chart), body2 = lines[0];
+  doc.insertAfter(heading, body2, [[body2.text, say.applicant]]);
+  lines.forEach((p, i) => {
+    if (!chart.own.includes(RESPONSIBILITIES[i].line)) doc.removeParagraph(p);
+  });
+  const last = lines[lines.length - 1];
+  for (const g of chart.groups) {
+    doc.insertAfter(last, blank, []);
+    doc.insertAfter(last, body2, [[body2.text, say.group(g)]]);
+    for (const line of g.lines) doc.insertAfter(last, lines[RESPONSIBILITIES.findIndex((r) => r.line === line)], []);
+  }
+  if (/w:highlight\s/.test(doc.xml.split(YELLOW5).join(""))) throw new MasterMismatch("highlighting other than the two yellow fields is present");
+}
+var organisationalStructureChart = {
+  id: "organisational-structure-chart",
+  name: "Organisational Structure Chart",
+  file: "organisational-structure-chart.master.docx",
+  sha256: "ad789896b0e52e7f3257b2ebd43add46ca0f9986d685f315f3beb60e0ef836e9",
+  fields: [
+    registeredCompanyName,
+    { key: "proposal", label: "Proposal details", missing: "Add this company\u2019s proposal details and save them.", fix: "proposal:reference", read: (c) => {
+      const { proposal: proposal2, problems: problems2 } = proposalStatus(c);
+      return problems2.length ? { problems: problems2 } : { value: "Confirmed against the proposal" + (proposal2?.reference ? ` (${proposal2.reference})` : "") };
+    } },
+    { key: "directors", label: "Directors", missing: "Add every director named on the proposal.", fix: "proposal:directors", maxLength: 4e3, read: (c) => {
+      const p = people2(c);
+      return p.pending ? { pending: true } : p.problems.length ? { value: p.directors.map((d) => d.name).filter(Boolean).join("; "), problems: p.problems } : { value: p.directors.map((d) => d.name).join("; ") };
+    }, hint: (c) => {
+      const n = people2(c).directors.length;
+      return n === 1 ? "1 director: \u201CSole Director\u201D is kept" : n > 1 ? `${n} directors: \u201CSole Director\u201D is removed` : "";
+    } },
+    { key: "smf29", label: "SMF29 director", missing: "Choose which director on the proposal is applying for SMF29.", fix: "proposal:smf29DirectorId", maxLength: 200, read: (c) => {
+      const a = applicant(c);
+      return a.pending ? { pending: true } : a.problems.length ? { value: a.person?.name || "", problems: a.problems } : a.person?.name ? { value: a.person.name } : { pending: true };
+    }, hint: (c) => {
+      const a = applicant(c);
+      return a.holder === void 0 ? "" : a.holder ? "Holds SMF29" : "Applying for SMF29";
+    } },
+    { key: "responsibilities", label: "Responsibilities", missing: "Confirm from the proposal who holds each responsibility.", fix: "proposal:responsibility:compliance", maxLength: 4e3, read: (c) => {
+      const a = allocate(c);
+      return a.pending ? { pending: true } : a.problems.length ? { problems: a.problems } : { value: summary(a.chart) };
+    } }
+  ],
+  removableElements: [YELLOW5],
+  filename: (v) => `Organisational Structure Chart - ${v.name}`,
+  apply: apply4,
+  review: (v, c) => {
+    const { chart } = allocate(c);
+    if (!chart) return [];
+    const names = [...chart.directors, ...chart.groups.map((g) => g.person)].map((p) => p.name), same = chart.directors.filter((d, i) => chart.directors.findIndex((x) => x.name === d.name) !== i).map((d) => d.name);
+    return [
+      ...lineCount(chart) > reviewed.lines || names.some((n) => n.length > reviewed.name) || v.name.length > reviewed.companyName ? ["This chart is longer than the ones checked on a single page. Nothing has been shortened: open the Word file and check the layout before use."] : [],
+      ...same.length ? [`More than one director is named \u201C${same[0]}\u201D. They are listed separately: check the chart reads clearly.`] : []
+    ];
+  }
+};
+
+// source/lib/master-documents/registry.ts
+var masterTemplates = [complianceMonitoringProgramme, complianceProceduresDocument, regulatoryBusinessPlan, financialCrimeProcedures, mitigationStatement, organisationalStructureChart];
+var masterTemplate = (id) => masterTemplates.find((t) => t.id === id);
+
+// source/lib/master-documents/categories.ts
+var documentCategories = [
+  { id: "fca-application-documents", title: "FCA Application Documents", templateIds: [
+    "compliance-monitoring-programme",
+    "compliance-procedures-document",
+    "regulatory-business-plan",
+    "financial-crime-procedures",
+    "mitigation-statement",
+    "organisational-structure-chart"
+  ] }
+];
+function categoryProblems(categories = documentCategories, templateIds = masterTemplates.map((t) => t.id)) {
+  const problems2 = [], seen = /* @__PURE__ */ new Map(), ids = /* @__PURE__ */ new Set(), titles = /* @__PURE__ */ new Set();
+  for (const c of categories) {
+    if (!c.id || ids.has(c.id)) problems2.push(`Category ID \u201C${c.id}\u201D is missing or used twice.`);
+    ids.add(c.id);
+    if (!c.title.trim() || titles.has(c.title)) problems2.push(`Category title \u201C${c.title}\u201D is missing or used twice.`);
+    titles.add(c.title);
+    for (const t of c.templateIds) {
+      if (!templateIds.includes(t)) problems2.push(`\u201C${t}\u201D in \u201C${c.title}\u201D is not a registered document.`);
+      if (seen.has(t)) problems2.push(`\u201C${t}\u201D is in both \u201C${seen.get(t)}\u201D and \u201C${c.title}\u201D. A document appears once.`);
+      else seen.set(t, c.title);
+    }
+  }
+  return problems2;
+}
+var problems = categoryProblems();
+if (problems.length) throw Error("Document categories are not set up correctly. " + problems.join(" "));
+var categoryList = () => documentCategories.map((c) => ({ id: c.id, title: c.title, templateIds: [...c.templateIds] }));
+
+// source/app/api/documents/master/route.ts
+var DOCX = "application/vnd.openxmlformats-officedocument.wordprocessingml.document";
+var schema3 = external_exports.object({ templateId: external_exports.string().min(1).max(100), companyId: external_exports.string().min(1).max(4e3) }).strict();
+async function ownCompany(owner, companyId) {
+  const { data } = await read(owner);
+  return data.companies.find((c) => c.id === companyId);
+}
+async function handleGET3(request) {
+  const user = await getPortalUser();
+  if (!user) return json({ error: "Sign in required." }, 401);
+  const companyId = new URL(request.url).searchParams.get("companyId");
+  if (companyId === null) return json({ templates: masterTemplates.map((t) => ({ id: t.id, name: t.name })), categories: categoryList() });
+  const company = await ownCompany(user.userId, companyId);
+  if (!company) return json({ error: "Company not found." }, 404);
+  return json({ templates: masterTemplates.map((t) => describe(t, company)), categories: categoryList() });
+}
+async function handlePOST4(request) {
+  const user = await getPortalUser();
+  if (!user) return json({ error: "Sign in required." }, 401);
+  let body2;
+  try {
+    body2 = schema3.parse(await request.json());
+  } catch {
+    return json({ error: "Choose a company and a document to generate." }, 400);
+  }
+  const template = masterTemplate(body2.templateId);
+  if (!template) return json({ error: "Document not found." }, 404);
+  const company = await ownCompany(user.userId, body2.companyId);
+  if (!company) return json({ error: "Company not found." }, 404);
+  try {
+    const document2 = await generate(template, company, runtime().templatesDir);
+    return new Response(document2.bytes, { headers: { "Content-Type": DOCX, "Content-Disposition": contentDisposition(document2.filename), "Content-Length": String(document2.bytes.byteLength), "Cache-Control": "private, no-store", "Pragma": "no-cache", "X-Content-Type-Options": "nosniff" } });
+  } catch (e) {
+    if (!(e instanceof DocumentError)) throw e;
+    if (e.status >= 500) console.error(`[009 dashboard] ${template.id}: ${e.message}`);
+    return json({ error: e.message, missing: e.missing }, e.status);
+  }
+}
+var GET3 = withApiErrors(handleGET3);
+var POST7 = withApiErrors(async (request) => sameOrigin(request) ? handlePOST4(request) : json({ error: "Invalid request origin." }, 403));
+
+// source/app/api/documents/route.ts
+var route_exports9 = {};
+__export(route_exports9, {
+  GET: () => GET4,
+  PATCH: () => PATCH,
+  POST: () => POST8
+});
+async function handleGET4() {
   const u = await getPortalUser();
   if (!u) return jsonError(Error("Sign in required."), 401);
   try {
@@ -31120,7 +32179,7 @@ async function handleGET3() {
     return jsonError(e, 500);
   }
 }
-async function handlePOST4(r) {
+async function handlePOST5(r) {
   const u = await getPortalUser();
   if (!u) return jsonError(Error("Sign in required."), 401);
   try {
@@ -31205,15 +32264,15 @@ async function handlePATCH(r) {
     return jsonError(e);
   }
 }
-var GET3 = withApiErrors(handleGET3);
-var POST7 = withApiErrors(async (request) => sameOrigin(request) ? handlePOST4(request) : json({ error: "Invalid request origin." }, 403));
+var GET4 = withApiErrors(handleGET4);
+var POST8 = withApiErrors(async (request) => sameOrigin(request) ? handlePOST5(request) : json({ error: "Invalid request origin." }, 403));
 var PATCH = withApiErrors(async (request) => sameOrigin(request) ? handlePATCH(request) : json({ error: "Invalid request origin." }, 403));
 
 // source/app/api/meetings/route.ts
-var route_exports9 = {};
-__export(route_exports9, {
-  GET: () => GET4,
-  POST: () => POST8
+var route_exports10 = {};
+__export(route_exports10, {
+  GET: () => GET5,
+  POST: () => POST9
 });
 
 // source/lib/booking-server.ts
@@ -31259,7 +32318,7 @@ async function syncMeetings() {
 }
 
 // source/app/api/meetings/route.ts
-async function handleGET4() {
+async function handleGET5() {
   const user = await getPortalUser();
   if (!user) return Response.json({ error: "Sign in required" }, { status: 401 });
   if (user.userId !== await bookingOwnerId()) return Response.json({ meetings: [], error: "Booking owner is not configured for this account.", accountId: user.userId }, { headers: { "Cache-Control": "no-store" } });
@@ -31270,22 +32329,22 @@ async function handleGET4() {
     return Response.json({ meetings: await meetingList(user.userId), error: String(e) }, { headers: { "Cache-Control": "no-store" } });
   }
 }
-async function handlePOST5(request) {
+async function handlePOST6(request) {
   const user = await getPortalUser();
   if (!user || user.userId !== await bookingOwnerId()) return Response.json({ error: "Owner access required" }, { status: 403 });
   if (request.headers.get("origin") !== new URL(request.url).origin) return Response.json({ error: "Invalid origin" }, { status: 403 });
   return Response.json({ error: "Google connections are no longer used. Phone calls are read from the website." }, { status: 410, headers: { "Cache-Control": "no-store" } });
 }
-var GET4 = withApiErrors(handleGET4);
-var POST8 = withApiErrors(async (request) => sameOrigin(request) ? handlePOST5(request) : json({ error: "Invalid request origin." }, 403));
+var GET5 = withApiErrors(handleGET5);
+var POST9 = withApiErrors(async (request) => sameOrigin(request) ? handlePOST6(request) : json({ error: "Invalid request origin." }, 403));
 
 // source/app/api/notifications/route.ts
-var route_exports10 = {};
-__export(route_exports10, {
-  GET: () => GET5,
-  POST: () => POST9
+var route_exports11 = {};
+__export(route_exports11, {
+  GET: () => GET6,
+  POST: () => POST10
 });
-async function handlePOST6(r) {
+async function handlePOST7(r) {
   const u = await getPortalUser();
   if (!u) return Response.json({ error: "Sign in required" }, { status: 401 });
   const b = await r.json();
@@ -31293,26 +32352,26 @@ async function handlePOST6(r) {
   await db().prepare("UPDATE deliveries SET read=1 WHERE owner=?").bind(u.userId).run();
   return Response.json({ ok: true });
 }
-async function handleGET5() {
+async function handleGET6() {
   const u = await getPortalUser();
   if (!u) return Response.json({ error: "Sign in required" }, { status: 401 });
   const notifications = (await db().prepare("SELECT * FROM deliveries WHERE owner=? ORDER BY date DESC LIMIT 200").bind(u.userId).all()).results;
   return Response.json({ notifications }, { headers: { "Cache-Control": "no-store" } });
 }
-var POST9 = withApiErrors(async (request) => sameOrigin(request) ? handlePOST6(request) : json({ error: "Invalid request origin." }, 403));
-var GET5 = withApiErrors(handleGET5);
+var POST10 = withApiErrors(async (request) => sameOrigin(request) ? handlePOST7(request) : json({ error: "Invalid request origin." }, 403));
+var GET6 = withApiErrors(handleGET6);
 
 // source/app/api/tick/route.ts
-var route_exports11 = {};
-__export(route_exports11, {
-  GET: () => GET6,
-  POST: () => POST10
+var route_exports12 = {};
+__export(route_exports12, {
+  GET: () => GET7,
+  POST: () => POST11
 });
 function allowed(r) {
   const secret = config().DASHBOARD_MAINTENANCE_KEY;
   return !!secret && secret.length >= 32 && digest(r.headers.get("authorization") || "") === digest("Bearer " + secret);
 }
-var POST10 = withApiErrors(async (r) => {
+var POST11 = withApiErrors(async (r) => {
   if (!allowed(r)) return json({ error: "Unauthorized" }, 401);
   const result = await processReminders();
   let meetings;
@@ -31323,18 +32382,18 @@ var POST10 = withApiErrors(async (r) => {
   }
   return json({ ...result, meetings, checkedAt: (/* @__PURE__ */ new Date()).toISOString() });
 });
-var GET6 = withApiErrors(async (r) => {
+var GET7 = withApiErrors(async (r) => {
   if (!allowed(r)) return json({ error: "Unauthorized" }, 401);
   const row = await db().prepare("SELECT COUNT(*) AS count FROM deliveries").first();
   return json({ notificationCount: row?.count || 0 });
 });
 
 // source/app/api/unavailability/route.ts
-var route_exports12 = {};
-__export(route_exports12, {
+var route_exports13 = {};
+__export(route_exports13, {
   DELETE: () => DELETE,
-  GET: () => GET7,
-  POST: () => POST11
+  GET: () => GET8,
+  POST: () => POST12
 });
 async function handle(request) {
   const user = await getPortalUser();
@@ -31361,8 +32420,8 @@ async function handle(request) {
     throw e;
   }
 }
-var GET7 = withApiErrors(handle);
-var POST11 = withApiErrors(handle);
+var GET8 = withApiErrors(handle);
+var POST12 = withApiErrors(handle);
 var DELETE = withApiErrors(handle);
 
 // runtime/routes.ts
@@ -31371,14 +32430,15 @@ var routes = {
   "/api/auth/logout": route_exports2,
   "/api/auth/password": route_exports3,
   "/api/data": route_exports4,
-  "/api/unavailability": route_exports12,
+  "/api/unavailability": route_exports13,
   "/api/devices": route_exports5,
   "/api/documents/download": route_exports6,
   "/api/documents/generate": route_exports7,
-  "/api/documents": route_exports8,
-  "/api/meetings": route_exports9,
-  "/api/notifications": route_exports10,
-  "/api/tick": route_exports11
+  "/api/documents/master": route_exports8,
+  "/api/documents": route_exports9,
+  "/api/meetings": route_exports10,
+  "/api/notifications": route_exports11,
+  "/api/tick": route_exports12
 };
 
 // source/lib/portal-redirect.ts
@@ -31399,7 +32459,7 @@ function safeReturnTo(value) {
 }
 
 // runtime/server.ts
-var import_server11 = __toESM(require_server_node());
+var import_server12 = __toESM(require_server_node());
 var import_react2 = __toESM(require_react());
 
 // source/app/login/login-form.tsx
@@ -31407,10 +32467,10 @@ var import_react = __toESM(require_react());
 
 // source/lib/client-response.ts
 async function readJson(response) {
-  const text = await response.text();
+  const text3 = await response.text();
   let data;
   try {
-    data = text ? JSON.parse(text) : null;
+    data = text3 ? JSON.parse(text3) : null;
   } catch {
     throw Error("The server returned an unreadable response. Check that the dashboard server is running and its database is set up.");
   }
@@ -31479,7 +32539,7 @@ async function createDashboard({ root, website, env = process.env }) {
     await db2.close();
     throw e;
   }
-  const runtime2 = { db: db2, config: opts.config, bucket: fileBucket(import_node_path.default.join(opts.dataDir, "documents")), unavailability: website.locals.bookings, bookings: async () => {
+  const runtime2 = { db: db2, config: opts.config, templatesDir: import_node_path2.default.join(root, "master-templates"), bucket: fileBucket(import_node_path2.default.join(opts.dataDir, "documents")), unavailability: website.locals.bookings, bookings: async () => {
     await website.locals.databaseReady;
     const bookings = await new Promise((resolve, reject) => website.locals.db.all("SELECT id,name,email,company,phone,kind,date,time,topic,status,start,created,updated,error,email_status AS confirmationEmail FROM meeting_bookings ORDER BY start DESC LIMIT 2000", (e, rows) => e ? reject(e) : resolve(rows)));
     let configured = false;
@@ -31492,15 +32552,15 @@ async function createDashboard({ root, website, env = process.env }) {
   } };
   const app = (0, import_express.default)();
   app.disable("x-powered-by");
-  const html = await import_promises.default.readFile(import_node_path.default.join(root, "dist/client/index.html"), "utf8");
+  const html = await import_promises2.default.readFile(import_node_path2.default.join(root, "dist/client/index.html"), "utf8");
   const csp = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'";
   app.use((_req, res, next) => {
     res.set({ "Cache-Control": "private, no-store", "X-Robots-Tag": "noindex, nofollow, noarchive", "X-Content-Type-Options": "nosniff", "Referrer-Policy": "same-origin", "X-Frame-Options": "DENY", "Content-Security-Policy": csp });
     next();
   });
   app.get("/robots.txt", (_req, res) => res.type("text").send("User-agent: *\nDisallow: /\n"));
-  app.use("/assets", import_express.default.static(import_node_path.default.join(root, "dist/client/assets"), { dotfiles: "deny", index: false, fallthrough: false, redirect: false }));
-  for (const file of ["009-logo-transparent.png", "favicon.svg", "manifest.json", "sw.js"]) app.get("/" + file, (_req, res) => res.sendFile(import_node_path.default.join(root, "dist/client", file)));
+  app.use("/assets", import_express.default.static(import_node_path2.default.join(root, "dist/client/assets"), { dotfiles: "deny", index: false, fallthrough: false, redirect: false }));
+  for (const file of ["009-logo-transparent.png", "favicon.svg", "manifest.json", "sw.js"]) app.get("/" + file, (_req, res) => res.sendFile(import_node_path2.default.join(root, "dist/client", file)));
   app.use((req, res, next) => context.run({ ...runtime2, requestHeaders: new Headers(Object.entries(req.headers).filter(([, v]) => typeof v === "string")) }, () => void handle2(req, res).catch(next)));
   async function handle2(req, res) {
     const pathname = new URL(req.originalUrl, opts.origin).pathname;
@@ -31515,7 +32575,7 @@ async function createDashboard({ root, website, env = process.env }) {
         return res.redirect(303, target === "/" ? "/login" : "/login?returnTo=" + encodeURIComponent(target));
       }
       if (pathname === "/login" && user) return res.redirect(303, safeReturnTo(new URL(req.originalUrl, opts.origin).searchParams.get("returnTo")));
-      return res.type("html").send(html.replace("<!--LOGIN-->", pathname === "/login" ? (0, import_server11.renderToString)((0, import_react2.createElement)(LoginForm)) : ""));
+      return res.type("html").send(html.replace("<!--LOGIN-->", pathname === "/login" ? (0, import_server12.renderToString)((0, import_react2.createElement)(LoginForm)) : ""));
     }
     if (!route[method]) return res.set("Allow", Object.keys(route).join(", ")).status(405).json({ error: "Method not allowed." });
     if (!["/api/auth/login", "/api/tick"].includes(pathname) && !await userFromCookie(req.headers.cookie || null)) return res.status(401).json({ error: "Sign in required." });

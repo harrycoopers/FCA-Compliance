@@ -168,9 +168,26 @@
         </div>
 
         <div>
-          <label class="block text-sm font-medium text-slate-300 mb-2" for="field-lenders_brokers_used">Lenders / Brokers Used This Month (with commission received per lender)</label>
-          <textarea id="field-lenders_brokers_used" name="lenders_brokers_used" rows="3"
-             class="w-full rounded-lg bg-slate-950 border border-slate-700 px-4 py-3 text-base text-slate-50 focus:outline-none focus:ring-2 focus:ring-emerald-500/70"><%= (formData.lenders_brokers_used ?? dataObj.lenders_brokers_used ?? '') %></textarea>
+          <label class="block text-sm font-medium text-slate-300 mb-2" for="field-total_finance_proposals">Total Finance Proposals Submitted This Month</label>
+          <p id="finance-proposals-help" class="text-sm text-slate-400 mb-2">(Including successful and unsuccessful proposals.)</p>
+          <input id="field-total_finance_proposals" type="number" min="0" step="1" inputmode="numeric" name="total_finance_proposals"
+            aria-describedby="finance-proposals-help" value="<%= (formData.total_finance_proposals ?? dataObj.total_finance_proposals ?? '') %>"
+            class="w-full h-[52px] rounded-lg bg-slate-950 border border-slate-700 px-4 text-base text-slate-50 focus:outline-none focus:ring-2 focus:ring-emerald-500/70" />
+          <script>
+            document.getElementById('field-total_finance_proposals').addEventListener('input', function () {
+              // Number inputs also accept exponent notation and decimals such as 2.0.
+              const valid = !this.value || (/^\d+$/.test(this.value) && Number.isSafeInteger(this.valueAsNumber));
+              this.setCustomValidity(valid ? '' : 'Enter a whole number of proposals, zero or more.');
+            });
+          </script>
+        </div>
+
+        <div>
+          <label class="block text-sm font-medium text-slate-300 mb-2" for="field-lenders_brokers_used">Lenders and Brokers Used This Month</label>
+          <p id="lenders-brokers-help" class="text-sm text-slate-400 mb-2">Please list each finance company and broker used, confirming the number of funded deals, commission received and any fees paid to each.</p>
+          <textarea id="field-lenders_brokers_used" name="lenders_brokers_used" rows="10" aria-describedby="lenders-brokers-help"
+             class="w-full rounded-lg bg-slate-950 border border-slate-700 px-4 py-3 text-base text-slate-50 focus:outline-none focus:ring-2 focus:ring-emerald-500/70">
+<%= (formData.lenders_brokers_used ?? dataObj.lenders_brokers_used ?? '') %></textarea>
         </div>
 
         <div class="grid md:grid-cols-2 gap-6">
