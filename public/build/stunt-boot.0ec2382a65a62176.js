@@ -1,0 +1,1 @@
+(function(){var d=document.documentElement;if(!window.requestAnimationFrame||!("IntersectionObserver"in window))return;if(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;d.classList.add("js-stunt");setTimeout(function(){if(!window.__stunt)d.classList.remove("js-stunt")},5e3)})();

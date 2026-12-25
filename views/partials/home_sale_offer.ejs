@@ -1,0 +1,19 @@
+<%
+  /* Homepage hero feature: the fixed-fee offer on the price stage, where the
+     supercar drifts through the old price. Shown whenever a price is on offer;
+     the sale labels and the countdown appear only while the campaign runs.
+     All facts are plain HTML text. */
+%><% if (c.showPrice) { %><section id="offer" data-home-offer class="sale-panel<%= c.active ? ' is-sale' : '' %>" aria-labelledby="offer-head">
+  <span class="sale-panel__grid" aria-hidden="true"></span>
+  <div class="sale-panel__head">
+    <% if (c.active) { %><p class="sale-panel__tag"><span class="tag-dot" aria-hidden="true"></span><%= c.saleName %></p><%- include('sale_countdown') %><% } else { %><p class="sale-panel__tag sale-panel__tag--plain">Fixed fee</p><% } %>
+  </div>
+  <h2 id="offer-head">Your FCA application. <em>Start with support.</em></h2>
+  <p class="sale-panel__description">FCA authorisation assistance for car, motorcycle, van and commercial vehicle dealers.</p>
+  <%- include('sale_stage', { stageId: 'home-stage' }) %>
+  <p class="sale-panel__price" id="offer-terms"><% if (c.showReference) { %><s>Was <%= c.standardText %></s> <% } %><strong><%= c.showReference ? 'Now ' : '' %><%= c.priceText %> fixed fee.</strong> <%= offer.vatShort %>. FCA application fee payable separately.<% if (c.active) { %> Offer ends <time datetime="<%= c.closingDateIso %>"><%= c.closingLabel %></time>.<% } %><% if (c.afterSentence) { %> <%= c.afterSentence %><% } %></p>
+  <div class="sale-panel__actions">
+    <%- include('call_button', { classes: 'btn--lg', about: 'offer-terms' }) %>
+    <a class="sale-panel__button" href="/fca-authorisation-motor-dealers">Check Out The Offer <span aria-hidden="true">↗</span></a>
+  </div>
+</section><% } %>

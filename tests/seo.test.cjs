@@ -11,7 +11,8 @@ process.env.DB_PATH = path.join(temp, 'test.sqlite');
 process.env.SESSION_SECRET = 'isolated-seo-regression-test-only';
 process.env.TRUST_PROXY = 'loopback'; // This test explicitly simulates the known local reverse proxy.
 process.env.CANONICAL_BASE_URL = 'https://009compliance.com';
-process.env.CAMPAIGN_NOW = '2026-11-01T12:00:00Z';
+// Default clock: mid-way through the January Sale. Individual tests move it.
+process.env.CAMPAIGN_NOW = '2027-01-15T12:00:00Z';
 process.env.RELEASE_DATE_PREVIEW = '2026-12-01'; // config/release.js keeps its placeholder until deploy day
 for (const key of Object.keys(process.env)) if (/^(GOOGLE_|SMTP_|BOOKING_)/.test(key)) delete process.env[key];
 const delivered = [];
@@ -41,26 +42,47 @@ test('analytics stays disabled with no consent interface or tracking hooks', asy
   }
 });
 
-test('Pricing paragraph and FAQ/schema prices follow confirmed campaign states', async () => {
-  const campaign = require('../config/campaign'), mode = campaign.postCampaign.mode, now = process.env.CAMPAIGN_NOW;
+// The three campaign phases every price-bearing test walks through.
+const PHASES = [
+  { name: 'before', now: '2026-12-28T12:00:00Z', show: false },
+  { name: 'sale', now: '2027-01-15T12:00:00Z', show: true, price: '£500', sale: true },
+  { name: 'last minute', now: '2027-01-31T23:59:59Z', show: true, price: '£500', sale: true },
+  { name: 'after', now: '2027-02-01T00:00:01Z', show: true, price: '£1,000', sale: false }
+];
+test('Pricing paragraph and FAQ/schema prices follow the campaign phases and the reference-price switch', async () => {
+  const offer = require('../config/offer'), now = process.env.CAMPAIGN_NOW, reference = offer.showReferencePrice;
   try {
-    for (const scenario of [
-      {now:'2026-11-12T12:00:00Z', mode:'continue', show:true},
-      {now:'2026-12-26T00:00:01Z', mode:'continue', show:true},
-      {now:'2026-12-26T00:00:01Z', mode:'unconfirmed', show:false},
-      {now:'2026-12-26T00:00:01Z', mode:'custom', show:false}
-    ]) {
-      campaign.postCampaign.mode = scenario.mode; process.env.CAMPAIGN_NOW = scenario.now;
+    for (const scenario of [...PHASES, { name: 'sale, switch off', now: '2027-01-15T12:00:00Z', show: true, price: '£500', sale: true, reference: false }]) {
+      process.env.CAMPAIGN_NOW = scenario.now; offer.showReferencePrice = scenario.reference !== false;
       const html = await (await get('/pricing')).text();
-      assert.equal(html.includes('Following FCA authorisation, the existing £100 monthly subscription continues'), scenario.show);
-      assert.equal(/£\s*\d/.test(html), scenario.show, scenario.mode + ' no price leakage in HTML/schema');
+      assert.equal(/£\s*\d/.test(html), scenario.show, scenario.name + ': no price leakage in HTML/schema');
+      assert.equal(html.includes('Following FCA authorisation, the existing £100 monthly subscription continues'), false);
+      assert(!/£100\b|£600\b|six-month|Direct Debit|Christmas/i.test(html), scenario.name + ': old offer removed');
       assert(!html.includes('How does this compare with your previous'), 'previous-price FAQ removed');
-      assert(!/£1,?000\b/.test(html), 'no £1,000 figure in /pricing HTML or schema');
       assert(html.includes('The FCA application fee, which is paid separately.'));
-      assert(html.includes('Current pricing confirmed before you start.'));
-      assert(html.includes('href="#book-meeting"'));
+      // The neutral line is shown only while no price is published (the hidden client-side copy of it is gone).
+      assert.equal(html.includes('Current pricing confirmed before you start.'), !scenario.show, scenario.name);
+      // Booking calls to action are direct telephone links now; the old anchor still lands on the call section.
+      assert(html.includes('href="tel:+443300432377"') && html.includes('id="book-meeting"'));
+      assert(!html.includes('data-booking-studio') && !/Book a 15-minute call/i.test(html), 'no public booking calendar or booking wording');
+      const service = schemasFrom(await (await get('/fca-authorisation-motor-dealers')).text()).find(s => s['@type'] === 'Service');
+      const serviceOffer = service && service.offers;
+      if (!scenario.show) { assert(!serviceOffer || serviceOffer.price === undefined, 'no Offer price before the sale'); continue; }
+      assert(html.includes(scenario.price + ' fixed fee'), scenario.name);
+      assert(html.includes('No VAT is charged on this fee.'), scenario.name);
+      assert.equal(html.includes('January Sale'), scenario.sale, scenario.name);
+      assert.equal(html.includes('£500'), scenario.sale, scenario.name + ': sale price only during the sale');
+      // The was-price, the percentage and the saving all follow the one switch.
+      const referenceShown = scenario.sale && scenario.reference !== false;
+      assert.equal(/<s>(?:Was )?£1,000<\/s>/.test(html), referenceShown, scenario.name);
+      assert.equal(/reduced from £1,000|50% OFF|Save £500/i.test(html), referenceShown, scenario.name);
+      if (scenario.sale && !referenceShown) assert(!html.includes('£1,000'), 'switch off: £500 fixed fee on its own');
+      assert.equal(serviceOffer.priceCurrency, 'GBP');
+      assert.equal(serviceOffer.price, scenario.sale ? '500' : '1000', scenario.name);
+      assert.equal(serviceOffer.priceValidUntil, scenario.sale ? '2027-01-31' : undefined, scenario.name);
+      assert.equal(serviceOffer.priceSpecification.valueAddedTaxIncluded, false);
     }
-  } finally { campaign.postCampaign.mode = mode; process.env.CAMPAIGN_NOW = now; }
+  } finally { offer.showReferencePrice = reference; process.env.CAMPAIGN_NOW = now; }
 });
 before(async () => { server = app.listen(0, '127.0.0.1'); await new Promise(r => server.once('listening', r)); base = 'http://127.0.0.1:' + server.address().port; });
 after(async () => { await new Promise(r => server.close(r)); await app.locals.stopBackgroundTasks(); await new Promise((resolve,reject)=>app.locals.db.close(e=>e?reject(e):resolve())); fs.rmSync(temp,{recursive:true,force:true}); });
@@ -95,9 +117,8 @@ test('all public pages have unique metadata, canonical URLs, valid schema, conte
 });
 test('offer metadata follows the configured amounts, fee year and price visibility', async () => {
   const offer = require('../config/offer');
-  const campaign = require('../config/campaign');
-  const oldOffer = { startPayment: offer.startPayment, monthlyPayment: offer.monthlyPayment, minimumTermMonths: offer.minimumTermMonths };
-  const oldFees = { ...offer.fcaFees }, oldMode = campaign.postCampaign.mode, oldNow = process.env.CAMPAIGN_NOW;
+  const oldOffer = { salePrice: offer.salePrice, standardPrice: offer.standardPrice };
+  const oldFees = { ...offer.fcaFees }, oldNow = process.env.CAMPAIGN_NOW;
   const read = async url => {
     const html = await (await get(url)).text();
     const schema = schemasFrom(html).find(s => s['@type'] === 'WebPage');
@@ -107,21 +128,18 @@ test('offer metadata follows the configured amounts, fee year and price visibili
     return schema;
   };
   try {
-    Object.assign(offer, { startPayment: 115, monthlyPayment: 120, minimumTermMonths: 9 });
+    Object.assign(offer, { salePrice: 450, standardPrice: 900 });
     Object.assign(offer.fcaFees, { application: 580, minimumAnnual: 1200, feeYear: '2027/28' });
-    for (const [now, mode, visible] of [
-      ['2026-11-21', 'unconfirmed', true], ['2026-12-26', 'continue', true],
-      ['2026-12-26', 'unconfirmed', false], ['2026-12-26', 'custom', false]
-    ]) {
-      process.env.CAMPAIGN_NOW = now; campaign.postCampaign.mode = mode;
+    for (const [now, price] of [['2026-12-28T12:00:00Z', null], ['2027-01-15T12:00:00Z', '£450'], ['2027-02-15T12:00:00Z', '£900']]) {
+      process.env.CAMPAIGN_NOW = now;
+      const visible = Boolean(price);
       const service = await read('/fca-authorisation-motor-dealers');
       const pricing = await read('/pricing');
       const cost = await read('/fca-authorisation-cost-car-dealers');
-      assert.equal(service.name.includes('£115'), visible);
       const serviceHtml = await (await get('/fca-authorisation-motor-dealers')).text();
       const heading = serviceHtml.match(/<h1\b[^>]*>(.*?)<\/h1>/s)[1].replace(/<[^>]+>/g, '');
       if (visible) {
-        assert.equal(heading, 'FCA Authorisation Motor Dealers | Get Started For £115');
+        assert.equal(heading, 'FCA Authorisation Motor Dealers | ' + price + ' Fixed Fee');
         assert.equal(service.name, heading);
         assert(serviceHtml.includes('<meta property="og:title" content="' + heading + '">'));
         assert(serviceHtml.includes('<meta name="twitter:title" content="' + heading + '">'));
@@ -129,21 +147,22 @@ test('offer metadata follows the configured amounts, fee year and price visibili
         assert(!heading.includes('£'));
       }
       const reference = await (await get('/ai-info')).text();
-      const subscription = reference.match(/<section aria-labelledby="subscription-title">([\s\S]*?)<\/section>/)[1];
-      assert.equal(subscription.includes('£115 to start, followed by £120 a month'), visible);
-      assert.equal(subscription.includes('The current campaign runs through'), now < '2026-12-26');
-      if (!visible) assert(!subscription.includes('£'));
+      const pricingFacts = reference.match(/<section aria-labelledby="pricing-title">([\s\S]*?)<\/section>/)[1];
+      assert.equal(pricingFacts.includes((price || '£') + ' fixed fee'), visible);
+      assert.equal(pricingFacts.includes('January Sale'), price === '£450');
+      assert(pricingFacts.includes('We prepare your application forms and supporting documents.'));
+      if (!visible) assert(!pricingFacts.includes('£'));
       for (const meta of [service, pricing]) {
-        for (const term of ['£115', '£120/month', '9-month']) assert.equal(meta.description.includes(term), visible);
+        assert.equal(meta.description.includes((price || '£') + ' fixed fee'), visible);
+        assert(!/£100|£600|month/.test(meta.description));
         if (!visible) assert(!meta.description.includes('£'));
       }
-      assert.equal(pricing.description.includes('£580'), visible);
       assert(cost.name.endsWith('(2027/28)') && cost.description.includes('2027/28'));
       assert(cost.description.includes('£580') && cost.description.includes('£1,200'));
     }
   } finally {
     Object.assign(offer, oldOffer); Object.assign(offer.fcaFees, oldFees);
-    process.env.CAMPAIGN_NOW = oldNow; campaign.postCampaign.mode = oldMode;
+    process.env.CAMPAIGN_NOW = oldNow;
   }
 });
 test('one-hop production redirects retain tracking and referral parameters; preview stays local', async () => {
@@ -216,10 +235,11 @@ test('no shadowed GET routes and repaired payments anchor', async () => {
   assert((await (await get('/pricing')).text()).includes('id="payments"'));
   assert(Object.keys(manifest).length > 50);
   const guide = await (await get('/what-is-ccr009')).text();
-  assert(!guide.includes(manifest['/js/christmas-arrival.js']));
+  assert(!manifest['/js/christmas-arrival.js'] && !manifest['/css/home-christmas-van.css'], 'Christmas assets are gone from the build');
+  assert(!guide.includes(manifest['/js/sale-stunt.js']));
   assert(!guide.includes(manifest['/js/campaign.js']));
   const fca = await (await get('/fca-authorisation-motor-dealers')).text();
-  assert(fca.includes(manifest['/js/christmas-arrival.js']));
+  assert(fca.includes(manifest['/js/sale-stunt.js']) && fca.includes(manifest['/css/january.css']) && fca.includes(manifest['/js/january.js']));
   assert(fca.includes(manifest['/js/campaign.js']));
 });
 
@@ -295,25 +315,26 @@ test('all 24 guides preserve visible FAQs and render appropriate schema and rele
     assert(html.includes('id="guide-end-cta"'), url);
     const offerBlock = html.match(/<(section|aside) class="(?:guide-original-offer|gx-help)[\s\S]*?<\/\1>/)?.[0] || '';
     if (guide.group === 'fca') {
-      assert(offerBlock.includes('class="offer-card__orbit"'), url);
-      assert(offerBlock.includes('£600 minimum service commitment'), url);
+      assert(offerBlock.includes('data-stunt'), url);
+      assert(offerBlock.includes('£500') && offerBlock.includes('Fixed Fee'), url);
       assert(offerBlock.includes('FCA application fee payable separately'), url);
-      assert(offerBlock.includes('Your first payment counts as month one.'), url);
-      assert(offerBlock.includes('Direct Debit'), url);
+      assert(offerBlock.includes('We’ll confirm the payment schedule with you before you start.'), url);
+      assert(!/£100\b|£600|Direct Debit|month one/.test(offerBlock), url);
     } else if (guide.group === 'ccr') {
       assert(offerBlock.includes('Priced to scope'), url);
       assert(offerBlock.includes('/ccr009-return-assistance-motor-dealers'), url);
-      assert(!offerBlock.includes('£100'), url);
+      assert(!/£100|£500|£1,000/.test(offerBlock), url);
     } else {
       assert(offerBlock.includes('Ongoing compliance support'), url);
-      assert(!offerBlock.includes('£100'), url);
+      assert(!/£100|£500|£1,000/.test(offerBlock), url);
     }
     const topic = guide.group === 'fca' ? 'authorisation' : guide.group === 'ccr' ? 'ccr009' : 'ongoing';
-    assert(html.includes('href="/contact?topic=' + topic + '#book-meeting"'), url);
+    // Guide calls to action are direct telephone links; none opens the old booking section.
+    assert(html.includes('href="tel:+443300432377"') && !html.includes('#book-meeting') && !/Book a 15-minute/i.test(html), url + ' (' + topic + ')');
     assert(html.includes('id="guide-navigation"'), url);
     assert(!html.includes('id="guide-finance-title"'), 'no competing motor-finance promotion in guides: ' + url);
     assert.equal((html.match(/data-guide-offer\b/g) || []).length, 1, url);
-    assert(html.includes('class="gx-btn gx-btn--gold"'), url);
+    assert(/class="gx-btn gx-btn--gold[ "]/.test(html), url);
     assert(!html.includes('data-guide-event=') && !html.includes('data-guide-placement='), url);
     // Inert template content has its own document fragment, not live-page IDs.
     const liveHtml=html.replace(/<template\b[^>]*>[\s\S]*?<\/template>/g,'');
@@ -446,20 +467,17 @@ test('contextual links preserve every paragraph and render escaped, crawlable an
   assert.deepEqual(paragraphParts('/unknown','none',0,'<script> & "text"'),[{text:'<script> & "text"'}]);
 });
 
-test('guides preserve the offer expiry fallback and omit competing finance promotions', async () => {
-  const campaign = require('../config/campaign');
-  const previous = campaign.postCampaign.mode;
-  process.env.CAMPAIGN_NOW = '2026-12-26T00:00:01Z';
-  campaign.postCampaign.mode = 'unconfirmed';
+test('guides keep the no-price fallback before the sale and omit competing finance promotions', async () => {
+  const previous = process.env.CAMPAIGN_NOW;
+  process.env.CAMPAIGN_NOW = '2026-12-28T12:00:00Z';
   try {
     const html = await (await get('/credit-broking-permission-motor-dealers')).text();
     assert(html.includes('Talk through your FCA application'));
-    assert(!html.includes('Get started for <span class="gradient-text">£100'));
+    assert(!html.includes('data-stunt') && !/£500|£1,000/.test(html));
     assert(!html.includes('id="guide-finance-title"'));
     assert(html.includes('Administrative assistance; FCA approval and timing are not guaranteed.'));
   } finally {
-    campaign.postCampaign.mode = previous;
-    process.env.CAMPAIGN_NOW = '2026-11-01T12:00:00Z';
+    process.env.CAMPAIGN_NOW = previous;
   }
 });
 
@@ -487,59 +505,59 @@ test('FCA guides reuse original artwork with a same-page offer target and no obs
       assert(!html.includes('data-guide-gift') && !html.includes('data-guide-full-post'),route);
       // The full card sits at the guide's decision point: after the quick answer, before the FAQs.
       assert(html.indexOf('id="guide-application-offer"') > html.indexOf('id="quick-answer"') && html.indexOf('id="guide-application-offer"') < html.indexOf('id="guide-faq"'),route);
-      assert(html.includes('data-guide-arrival')&&html.includes('data-offer-countdown')&&html.includes('data-referral-base="100"'),route);
+      assert(html.includes('data-stunt')&&!html.includes('data-guide-arrival')&&!html.includes('data-offer-countdown')&&!html.includes('data-referral-base'),route);
       const block=html.match(/<section class="guide-original-offer[\s\S]*?<\/section>/)[0];
       assert(!block.includes('FCA applications can take 6–12 months.'),route);
-    }else assert(!html.includes('data-guide-gift')&&!html.includes('data-guide-arrival'),route);
+    }else assert(!html.includes('data-guide-gift')&&!html.includes('data-guide-arrival')&&!html.includes('data-stunt'),route);
   }
 });
 
-test('every FCA guide gates the complete offer on confirmed pricing in every campaign state', async () => {
-  const campaign = require('../config/campaign');
-  const previousMode = campaign.postCampaign.mode, previousNow = process.env.CAMPAIGN_NOW;
+test('every FCA guide gates the complete offer on a confirmed price in every campaign phase', async () => {
+  const previousNow = process.env.CAMPAIGN_NOW;
   const routes = Object.entries(require('../config/guide-content.json')).filter(([,g]) => g.group === 'fca').map(([url]) => url);
   try {
-    for (const scenario of [
-      { now: '2026-11-12T12:00:00Z', mode: 'continue', show: true },
-      { now: '2026-12-26T00:00:01Z', mode: 'continue', show: true },
-      { now: '2026-12-26T00:00:01Z', mode: 'unconfirmed', show: false },
-      { now: '2026-12-26T00:00:01Z', mode: 'custom', show: false }
-    ]) {
-      process.env.CAMPAIGN_NOW = scenario.now; campaign.postCampaign.mode = scenario.mode;
+    for (const scenario of PHASES) {
+      process.env.CAMPAIGN_NOW = scenario.now;
       for (const url of routes) {
         const html = await (await get(url)).text();
         const block = html.match(/<section class="guide-original-offer[\s\S]*?<\/section>/)[0];
-        assert.equal((block.match(/data-offer-countdown\b/g) || []).length, scenario.now < campaign.DEADLINE_ISO ? 1 : 0);
+        assert.equal((block.match(/data-stunt\b/g) || []).length, scenario.show ? 1 : 0, url);
+        assert(!/data-offer-countdown|santa|Christmas/i.test(block), url);
         const faqBlock = html.match(/<section class="gx-section gx-faq[\s\S]*?<\/section>/)[0];
         // No 009 Compliance price in any FCA guide FAQ or FAQPage schema, in any campaign state.
         // The cost guide may state the FCA's own fees (approved), never 009 Compliance's.
         const faq = schemasFrom(html).find(s => s['@type'] === 'FAQPage');
-        for (const text of [faqBlock, JSON.stringify(faq)]) assert(!/£\s?(?:100|600|1,000)\b(?!,)|starting payment/.test(text), url + ': no 009 price in FAQs');
+        for (const text of [faqBlock, JSON.stringify(faq)]) assert(!/£\s?(?:100|500|600|1,000)\b(?!,)|starting payment|fixed fee/.test(text), url + ': no 009 price in FAQs');
         if (url === '/fca-application-documents-motor-dealers') {
           assert(faqBlock.includes('Is the FCA application fee included in 009 Compliance’s fees?'));
           assert(faqBlock.includes('Does every motor dealer need the same documents?'), 'non-price educational FAQ remains');
         }
         if (scenario.show) {
-          for (const text of ['£100', '£600', 'month one', 'Direct Debit', 'six monthly payments', 'FCA application fee payable separately']) assert(block.includes(text), url + ': ' + text);
+          for (const text of [scenario.price, 'Fixed Fee', 'No VAT', '009 Compliance’s assistance fee, not an FCA fee.', 'FCA application fee payable separately']) assert(block.includes(text), url + ': ' + text);
+          assert.equal(block.includes('January Sale'), scenario.sale, url);
+          assert.equal(block.includes('£500'), scenario.sale, url);
+          assert(!/£100\b|£600|month one|Direct Debit|six monthly payments/.test(block), url + ': old offer removed');
         } else {
           assert(!/£|&#(?:163|xA3);|six monthly payments|Payments are by/i.test(block), url + ': all price-bearing copy hidden');
           assert(block.includes('Talk through your FCA application'));
-          assert(block.includes('/contact?topic=authorisation#book-meeting'));
+          assert(block.includes('href="tel:+443300432377"'));
           assert(block.includes('Administrative assistance; FCA approval and timing are not guaranteed.'));
         }
       }
       const service = await (await get('/fca-authorisation-motor-dealers')).text();
       if (scenario.show) {
-        assert(service.includes('£100') && service.includes('£600'));
-        assert(service.includes('data-calc-monthly'));
+        assert(service.includes(scenario.price + ' fixed fee') && !/£100\b|£600/.test(service));
+        assert(service.includes('data-calc-pct'));
+        // Referral discounts are shown as percentages only until the fee they apply to is confirmed.
+        assert(!/data-monthly=|data-calc-monthly|data-fixed=/.test(service));
+        assert(service.includes('The fixed fee for FCA authorisation assistance is not reduced by referral discounts.'));
       } else {
         assert(!/£|&#(?:163|xA3);|data-monthly=|data-calc-monthly/i.test(service), 'service page must not leak hidden prices, including referral and continuing subscription copy');
         assert(service.includes('We’ll confirm current pricing and the payment schedule with you before you start.'));
-        assert(service.includes('href="#book-meeting"'));
+        assert(service.includes('href="tel:+443300432377"') && service.includes('id="book-meeting"'));
       }
     }
   } finally {
-    campaign.postCampaign.mode = previousMode;
     if (previousNow === undefined) delete process.env.CAMPAIGN_NOW; else process.env.CAMPAIGN_NOW = previousNow;
   }
 });
@@ -638,35 +656,35 @@ test('an open guide hides the expired campaign and requests the server-rendered 
 
 test('audit fixes: metrics endpoint removed; FCA-fee and homepage cost copy follow config and campaign state', async () => {
   assert.equal((await get('/api/metrics')).status, 404);
-  const campaign = require('../config/campaign'), offer = require('../config/offer');
-  const previousMode = campaign.postCampaign.mode, previousNow = process.env.CAMPAIGN_NOW;
+  const campaign = require('../config/campaign');
+  const previousNow = process.env.CAMPAIGN_NOW;
   try {
-    for (const scenario of [
-      { now: '2026-11-21T12:00:00Z', mode: 'continue', show: true },
-      { now: '2026-12-26T00:00:01Z', mode: 'continue', show: true },
-      { now: '2026-12-26T00:00:01Z', mode: 'unconfirmed', show: false },
-      { now: '2026-12-26T00:00:01Z', mode: 'custom', show: false }
-    ]) {
-      process.env.CAMPAIGN_NOW = scenario.now; campaign.postCampaign.mode = scenario.mode;
+    for (const scenario of PHASES) {
+      process.env.CAMPAIGN_NOW = scenario.now;
       const home = await (await get('/')).text();
       const faq = schemasFrom(home).find(s => s['@type'] === 'FAQPage');
       const cost = faq.mainEntity.find(q => q.name === 'How much will the support cost?');
       assert(home.includes('<summary>How much will the support cost?</summary>'));
       assert(home.includes(require('ejs').escapeXML(cost.acceptedAnswer.text)), 'visible answer equals schema answer');
       assert(home.includes('href="/fca-authorisation-cost-car-dealers"'));
-      assert.equal(cost.acceptedAnswer.text.includes(`£${offer.startPayment} to get started, then £${offer.monthlyPayment} a month by Direct Debit, with a six-month minimum (£${offer.minimumTotal.amount})`), scenario.show);
-      if (!scenario.show) assert(!/£/.test(cost.acceptedAnswer.text));
+      assert.equal(cost.acceptedAnswer.text.includes(scenario.price + ' fixed fee'), scenario.show);
+      if (scenario.show) {
+        assert(cost.acceptedAnswer.text.includes(campaign.state().priceSentence));
+        assert(cost.acceptedAnswer.text.includes('No VAT is charged on this fee.'));
+        assert(!/£100\b|£600|Direct Debit|six-month/.test(cost.acceptedAnswer.text));
+      } else assert(!/£/.test(cost.acceptedAnswer.text));
       const service = await (await get('/fca-authorisation-motor-dealers')).text();
       const fees = service.match(/<div class="fee-split"[\s\S]*?<\/div>\s*<\/div>\s*<\/section>/)?.[0] || service.match(/<div class="fee-split"[\s\S]*?Our fees and the FCA[\s\S]*?<\/p>/)[0];
       assert(fees.includes('Our fees and the FCA’s fees') && fees.includes('href="/fca-authorisation-cost-car-dealers"'));
       assert.equal(/£560/.test(fees) && /£1,100/.test(fees) && /FCA fees checked/.test(fees), scenario.show);
+      assert.equal(fees.includes('On submission through FCA Connect'), scenario.show);
+      assert(!fees.includes('When you submit in Connect'));
       if (!scenario.show) assert(!/£/.test(fees));
       const pricing = await (await get('/pricing')).text();
       assert(pricing.includes('href="/fca-authorisation-cost-car-dealers">FCA application and annual fees</a>'));
       assert.equal(pricing.includes('FCA fees checked'), scenario.show);
     }
   } finally {
-    campaign.postCampaign.mode = previousMode;
     if (previousNow === undefined) delete process.env.CAMPAIGN_NOW; else process.env.CAMPAIGN_NOW = previousNow;
   }
 });

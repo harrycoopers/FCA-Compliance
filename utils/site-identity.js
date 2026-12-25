@@ -1,5 +1,6 @@
 'use strict';
 const identity = require('../config/site-identity.json');
+const contact = require('../config/contact');
 
 function filled(value) {
   return typeof value === 'string' && !/[{}]/.test(value) && value.trim() ? value.trim() : undefined;
@@ -36,7 +37,7 @@ function organization(origin) {
     identifier: { '@type': 'PropertyValue', propertyID: 'Companies House company number', value: '16910484' },
     sameAs: ['https://find-and-update.company-information.service.gov.uk/company/16910484',
       profileUrl(identity.companyLinkedIn), profileUrl(identity.googleBusinessProfile)].filter(Boolean),
-    email: 'info@009compliance.com', telephone: '03300432377', address: { '@type': 'PostalAddress',
+    email: contact.email, telephone: contact.phoneTel, address: { '@type': 'PostalAddress',
       streetAddress: 'Hilton Jones Hollinwood Business Centre, Albert Street', addressLocality: 'Oldham', postalCode: 'OL8 3QL', addressCountry: 'GB' } };
 }
 

@@ -11,7 +11,7 @@
   <p class="gx-end__title"><%= _endCopy[0] %></p>
   <p class="gx-end__text"><%= _endCopy[1] %></p>
   <div class="gx-end__actions">
-    <a class="gx-btn gx-btn--gold" href="<%= guideBookingHref %>">Book a 15-minute call <span aria-hidden="true">→</span></a>
+    <a class="gx-btn gx-btn--gold gx-btn--call" href="<%= contact.phoneHref %>" data-call-cta>Call Us <span class="gx-btn__num"><%= contact.phoneDisplay %></span></a>
     <a class="gx-btn gx-btn--ghost" href="/contact#send-message">Send a message</a>
   </div>
   <p class="gx-end__note">An introductory conversation, not legal or regulatory advice.</p>

@@ -11,7 +11,7 @@ const temp = fs.mkdtempSync(path.join(os.tmpdir(), '009-guide-design-'));
 process.env.DB_PATH = path.join(temp, 'test.sqlite');
 process.env.SESSION_SECRET = 'isolated-guide-design-test-only';
 process.env.CANONICAL_BASE_URL = 'https://009compliance.com';
-process.env.CAMPAIGN_NOW = '2026-11-21T12:00:00Z';
+process.env.CAMPAIGN_NOW = '2027-01-15T12:00:00Z';
 for (const key of Object.keys(process.env)) if (/^(GOOGLE_|SMTP_|BOOKING_)/.test(key)) delete process.env[key];
 const load = Module._load;
 Module._load = function(id, parent) {
@@ -44,7 +44,7 @@ after(async () => {
   fs.rmSync(temp, { recursive: true, force: true });
 });
 
-test('the £100 offer card appears only on the 11 listed FCA authorisation guides, at most twice per guide', () => {
+test('the fixed-fee offer card appears only on the 11 listed FCA authorisation guides, at most twice per guide', () => {
   assert.equal(offerGuides.size, 11);
   for (const [url, html] of Object.entries(pages)) {
     const full = (html.match(/<section class="guide-original-offer/g) || []).length;
@@ -55,7 +55,7 @@ test('the £100 offer card appears only on the 11 listed FCA authorisation guide
     } else {
       assert.equal(full + compact, 0, url);
       // The CCR007 guide may state the FCA's own £100 late-reporting fee; 009's offer terms never appear.
-      assert.ok(!/data-offer-card|offer-card__amount|£600|to get started|per month by Direct Debit/.test(html.slice(html.indexOf('<div class="gx-layout">'), html.indexOf('<div class="gx-trust"'))), url + ': no 009 price on non-FCA guides');
+      assert.ok(!/data-offer-card|offer-card__amount|data-sale-instrument|£600|£500 fixed fee|to get started|per month by Direct Debit/.test(html.slice(html.indexOf('<div class="gx-layout">'), html.indexOf('<div class="gx-trust"'))), url + ': no 009 price on non-FCA guides');
     }
   }
   // Cost guide: end of the article only, never beside the FCA fee figures (S04).
@@ -71,9 +71,10 @@ test('every offer card says the fee is 009 Compliance’s, not the FCA’s, and 
     const html = pages[url];
     const full = html.match(/<section class="guide-original-offer[\s\S]*?<\/section>/)[0];
     assert.ok(full.includes('009 Compliance’s assistance fee, not an FCA fee.'), url);
-    assert.ok(full.includes(escape(guideText(offer.qualifier))) || full.includes(escape(offer.qualifier)), url + ': existing terms line kept');
+    assert.ok(full.includes('FCA application fee payable separately.'), url + ': existing terms line kept');
+    assert.ok(full.includes(escape(offer.vatStatement)), url + ': the one VAT sentence');
     const compact = (html.match(/<aside class="guide-offer-banner[\s\S]*?<\/aside>/) || [''])[0];
-    if (compact) { assert.ok(compact.includes('009 Compliance’s assistance fee, not an FCA fee.'), url); assert.ok(compact.includes(escape(offer.qualifier)), url); }
+    if (compact) { assert.ok(compact.includes('009 Compliance’s assistance fee, not an FCA fee.'), url); assert.ok(compact.includes('FCA application fee payable separately.'), url); }
     assert.ok(!/not an FCA fee\. FCA application fee payable separately/.test(html), url + ': no repeated fee phrase');
   }
 });

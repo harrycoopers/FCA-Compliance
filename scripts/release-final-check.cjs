@@ -47,7 +47,7 @@ const unescapeHtml = s => s.replace(/&(amp|lt|gt|quot|apos|#x[0-9a-f]+|#\d+);/gi
 const decode = s => unescapeHtml(s.replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ').trim();
 const schemasFrom = html => [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1]));
 // 009 Compliance's own prices (config/offer.js). FCA fees and regulatory thresholds are allowed.
-const ownPrices = [...new Set([offer.startPayment, offer.monthlyPayment, offer.minimumTotal.amount, offer.reportingMonthly])].map(n => n.toLocaleString('en-GB'));
+const ownPrices = [...new Set([offer.salePrice, offer.standardPrice])].map(n => n.toLocaleString('en-GB'));
 const ownPrice = new RegExp('£\\s?(?:' + ownPrices.map(p => p.replace(',', ',')).join('|') + ')(?![\\d,])');
 const fcaGuides = Object.keys(guides).filter(p => guides[p].group === 'fca' && !offerLinks.bannerExcluded.includes(p));
 const compactGuides = experience.offerGuides.filter(p => (experience.guides[p] || {}).compactOffer !== false);
@@ -59,7 +59,7 @@ const compactGuides = experience.offerGuides.filter(p => (experience.guides[p] |
   const get = async url => { const r = await fetch(base + url, { redirect: 'manual' }); return { status: r.status, location: r.headers.get('location'), text: await r.text() }; };
   const html = {};
   try {
-    process.env.CAMPAIGN_NOW = '2026-11-21T12:00:00Z';
+    process.env.CAMPAIGN_NOW = '2027-01-15T12:00:00Z';
     for (const url of Object.keys(pages)) html[url] = (await get(url)).text;
     const extra = { '/sitemap.xml': (await get('/sitemap.xml')).text, '/llms.txt': (await get('/llms.txt')).text };
 
@@ -181,8 +181,14 @@ const compactGuides = experience.offerGuides.filter(p => (experience.guides[p] |
     check('CCR009 guides keep the CCR009 CTA primary with one small text link to the FCA offer page', !placement.some(p => p.includes('CCR009')));
     check('Every guide link to /fca-authorisation-motor-dealers uses a rotated descriptive anchor', anchorIssues.length === 0 && used.size === offerLinks.anchors.length, anchorIssues.join('; ') || 'anchors used: ' + [...used].join(' | '));
     check('No "click here" anchors on public pages', !Object.values(html).some(t => /click here/i.test(t)));
-    const thousand = Object.keys(html).filter(url => /£1,?000(?![\d,])/.test(html[url]));
-    check('No public page HTML contains "£1,000" or "£1000"', thousand.length === 0, thousand.join(', ') || 'none');
+    // The 21 November 2026 rule "no £1,000 on public pages" was replaced for the January Sale:
+    // £1,000 may appear only as the sale's reference/after-sale price, i.e. only when
+    // config/offer.js → showReferencePrice is on, and never the unformatted "£1000".
+    const thousand = Object.keys(html).filter(url => /£1000(?![\d,])/.test(html[url]) || (!offer.showReferencePrice && /£1,000(?![\d,])/.test(html[url])));
+    check('"£1,000" appears on public pages only as the January Sale reference price (showReferencePrice), never as "£1000"', thousand.length === 0, thousand.join(', ') || 'none');
+    // /terms is the customer agreement and is not part of this check; articles may use £600 in worked examples.
+    const oldOffer = Object.keys(html).filter(url => url !== '/terms' && /Christmas|\bsanta\b|£600 minimum|six-month minimum|£100 to get started|£100 a month by Direct Debit/i.test(decode(html[url])));
+    check('No public page carries the Christmas campaign or the old £100/£600 offer', oldOffer.length === 0, oldOffer.join(', ') || 'none');
     // Vague anchors in the page content (main, including asides; site menus inside <nav> are excluded).
     const vague = [];
     for (const [url, t] of Object.entries(html)) {
@@ -197,21 +203,19 @@ const compactGuides = experience.offerGuides.filter(p => (experience.guides[p] |
     const feeFigure = Object.keys(html).filter(url => /£\s?(?:560|1,100)\b/.test(decode(html[url])) && !/FCA fees checked/.test(decode(html[url])));
     check('Pages showing "£560" or "£1,100" also show "FCA fees checked"', feeFigure.length === 0, feeFigure.join(', ') || 'offer page, /pricing, cost guide');
 
-    // 6. Campaign fallback when the date is mocked to 26 December 2026.
+    // 6. Campaign phases: before the sale (no price), after the sale (standard price, no sale copy).
     const fallback = [];
-    for (const mode of ['continue', 'unconfirmed', 'custom']) {
-      const previous = campaign.postCampaign.mode; campaign.postCampaign.mode = mode; process.env.CAMPAIGN_NOW = '2026-12-26T00:00:01Z';
-      try {
-        for (const url of compactGuides) {
-          const t = (await get(url)).text, aside = (t.match(/<aside class="guide-offer-banner[\s\S]*?<\/aside>/) || [''])[0];
-          if (!aside || /Christmas|closes|is-festive/i.test(aside)) fallback.push(mode + ' ' + url + ' festive copy');
-          if (mode === 'continue' && !(aside.includes('Monthly subscription') && aside.includes(offer.qualifier))) fallback.push(mode + ' ' + url + ' price');
-          if (mode !== 'continue' && /£/.test(aside)) fallback.push(mode + ' ' + url + ' price leak');
-        }
-      } finally { campaign.postCampaign.mode = previous; }
+    for (const [phase, now] of [['before', '2026-12-28T12:00:00Z'], ['after', '2027-02-01T00:00:01Z']]) {
+      process.env.CAMPAIGN_NOW = now;
+      for (const url of compactGuides) {
+        const t = (await get(url)).text, aside = (t.match(/<aside class="guide-offer-banner[\s\S]*?<\/aside>/) || [''])[0];
+        if (!aside || /January Sale|closes|£500/i.test(aside)) fallback.push(phase + ' ' + url + ' sale copy');
+        if (phase === 'after' && !aside.includes(offer.money(offer.standardPrice) + ' fixed fee')) fallback.push(phase + ' ' + url + ' price');
+        if (phase === 'before' && /£/.test(aside)) fallback.push(phase + ' ' + url + ' price leak');
+      }
     }
-    process.env.CAMPAIGN_NOW = '2026-11-21T12:00:00Z';
-    check('Offer fallback renders when the date is mocked to 26 Dec 2026 (continue, unconfirmed, custom)', fallback.length === 0, fallback.join('; ') || compactGuides.length * 3 + ' renders');
+    process.env.CAMPAIGN_NOW = '2027-01-15T12:00:00Z';
+    check('Offer banner follows the campaign phases (no price before 1 January 2027, standard price from 1 February 2027)', fallback.length === 0, fallback.join('; ') || compactGuides.length * 2 + ' renders');
 
     // 7. Browser: reduced motion and no layout shift from the banner.
     let chromium;

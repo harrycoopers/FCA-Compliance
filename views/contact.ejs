@@ -3,39 +3,20 @@
 %>
 <div class="contact">
 
-  <section class="sec" id="book-meeting" aria-labelledby="book-title" style="padding-top:clamp(32px,5vw,64px)">
-    <div class="wrap booking">
-      <div class="booking__intro">
-        
-        <h1 class="display-l" id="book-title">See if 009 Compliance is <span class="serif">the right fit for you.</span></h1>
-        <p class="lede">Schedule a quick, 15-minute call to explore how 009 Compliance can support your dealership with FCA authorisation, CCR009 returns and ongoing compliance administration.</p>
-        <ul class="check-list">
-          <li><span class="tick"><%- tick %></span>How your dealership operates and what help it needs</li>
-          <li><span class="tick"><%- tick %></span>How our support could fit<% if (campaign.showPrice) { %>, including FCA authorisation assistance from £<%= offer.startPayment %> to get started<% } %></li>
-          <li><span class="tick"><%- tick %></span>The proposed scope, payments and commitment</li>
-          <li><span class="tick"><%- tick %></span>Next steps, if the service is right for you</li>
-        </ul>
-        <p class="note" style="margin-top:26px">
-          <% if (bookingUrl) { %>
-            Choose a time in the scheduler. Your booking is confirmed by the scheduling service, which will email you the details.
-          <% } else { %>
-            Choose an available time and enter your name, email address, company and phone number. We’ll call you at that time.
-          <% } %>
-        </p>
-        <p class="fine" style="margin-top:16px">The call is a conversation to help you decide. It isn’t regulatory advice and doesn’t confirm eligibility.</p>
-      </div>
-
-      <%- include('partials/meeting_form') %>
-    </div>
-  </section>
+  <%- include('partials/call_section', { headingTag: 'h1', callList: [
+    'How your dealership operates and what help it needs',
+    'How our support could fit' + (campaign.showPrice ? ', including FCA authorisation assistance for a ' + campaign.priceText + ' fixed fee' : ''),
+    'The proposed scope, payments and commitment',
+    'Next steps, if the service is right for you'
+  ] }) %>
 
   <section class="sec sec--tight sec--flush-top" aria-labelledby="details-title">
     <div class="wrap">
       <h2 class="display-m" id="details-title" style="margin-bottom:18px">Other ways to reach us</h2>
       <div class="contact-cards">
-        <div class="contact-card"><b>Phone</b><a href="tel:03300432377">03300432377</a></div>
-        <div class="contact-card"><b>Email</b><a href="mailto:info@009compliance.com">info@009compliance.com</a></div>
-        <div class="contact-card"><b>Hours</b><p>Monday–Friday: 8:30AM - 6:30PM</p></div>
+        <div class="contact-card"><b>Phone</b><a href="<%= contact.phoneHref %>"><%= contact.phoneDisplay %></a></div>
+        <div class="contact-card"><b>Email</b><a href="<%= contact.emailHref %>"><%= contact.email %></a></div>
+        <div class="contact-card"><b>Hours</b><p><%= contact.hours %></p></div>
         <div class="contact-card"><b>Address</b><p>C/O Hilton Jones Hollinwood Business Centre, Albert Street, OL8 3QL, Oldham</p></div>
       </div>
     </div>

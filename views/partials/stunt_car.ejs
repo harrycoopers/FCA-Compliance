@@ -1,0 +1,124 @@
+<%
+  /* The 009 supercar seen from directly above (nose to the right). Original,
+     unbranded artwork drawn for this site. Decoration only: aria-hidden by the
+     caller. Groups are separate so the stunt script can steer the front wheels,
+     shift the body on its suspension and light the lamps.
+     Param: carId (unique prefix for gradient ids). */
+  const _k = (typeof carId !== 'undefined' && carId) ? carId : 'sc';
+%><svg class="stunt-car" viewBox="0 0 260 120" focusable="false">
+  <defs>
+    <linearGradient id="<%= _k %>-paint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#061A63"/><stop offset=".13" stop-color="#1443D2"/><stop offset=".3" stop-color="#2F6BFF"/>
+      <stop offset=".5" stop-color="#5C93FF"/><stop offset=".7" stop-color="#2F6BFF"/><stop offset=".87" stop-color="#1443D2"/><stop offset="1" stop-color="#061A63"/>
+    </linearGradient>
+    <linearGradient id="<%= _k %>-nose" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#020A2C" stop-opacity=".55"/><stop offset=".22" stop-color="#020A2C" stop-opacity="0"/>
+      <stop offset=".72" stop-color="#fff" stop-opacity="0"/><stop offset=".9" stop-color="#BFE0FF" stop-opacity=".34"/><stop offset="1" stop-color="#fff" stop-opacity=".1"/>
+    </linearGradient>
+    <linearGradient id="<%= _k %>-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050912"/><stop offset=".5" stop-color="#0F1C36"/><stop offset="1" stop-color="#27477E"/>
+    </linearGradient>
+    <linearGradient id="<%= _k %>-screen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0B1528"/><stop offset=".55" stop-color="#1E3B6E"/><stop offset="1" stop-color="#7FB4FF"/>
+    </linearGradient>
+    <linearGradient id="<%= _k %>-beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#EAF6FF" stop-opacity=".85"/><stop offset=".35" stop-color="#9FD4FF" stop-opacity=".3"/><stop offset="1" stop-color="#5BE1FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="<%= _k %>-gloss" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="<%= _k %>-tail" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FF4658" stop-opacity=".9"/><stop offset="1" stop-color="#FF4658" stop-opacity="0"/></radialGradient>
+    <pattern id="<%= _k %>-carbon" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#0B0F17"/><rect width="2" height="2" fill="#1A2231"/><rect x="2" y="2" width="2" height="2" fill="#1A2231"/></pattern>
+    <pattern id="<%= _k %>-tread" width="5" height="4" patternUnits="userSpaceOnUse"><rect width="5" height="4" fill="#0A0D13"/><path d="M0 0l2.5 4M2.5 0l2.5 4" stroke="#232B38" stroke-width=".9"/></pattern>
+    <clipPath id="<%= _k %>-body"><path d="M18 60V30c0-8 3-13 10-14 12-2.5 32-2.5 50-2 17 .5 30 5 44 5 16 0 36-3.500 54-3 14 .4 24 1 31 2.500 14 3 26 8.500 33 16.500 6 7 10 16 10 25s-4 18-10 25c-7 8-19 13.500-33 16.500-7 1.500-17 2.100-31 2.500-18 .5-38-3-54-3-14 0-27 4.500-44 5-18 .5-38 .5-50-2-7-1-10-6-10-14Z"/></clipPath>
+  </defs>
+
+  <!-- Headlight beams, off until the stunt script lights them -->
+  <g class="stunt-car__beams">
+    <path d="M239 34 470 -30v70L243 44Z" fill="url(#<%= _k %>-beam)"/>
+    <path d="M239 86 470 150V80L243 76Z" fill="url(#<%= _k %>-beam)"/>
+  </g>
+
+  <!-- Running gear: tyres, front pair steer -->
+  <g class="stunt-car__gear">
+    <rect class="stunt-car__tyre" x="40" y="9" width="38" height="18" rx="5" fill="url(#<%= _k %>-tread)"/>
+    <rect class="stunt-car__tyre" x="40" y="93" width="38" height="18" rx="5" fill="url(#<%= _k %>-tread)"/>
+    <g class="stunt-car__steer" style="transform-origin:190px 21px"><rect x="173" y="12.500" width="34" height="16" rx="5" fill="url(#<%= _k %>-tread)"/></g>
+    <g class="stunt-car__steer" style="transform-origin:190px 99px"><rect x="173" y="91.500" width="34" height="16" rx="5" fill="url(#<%= _k %>-tread)"/></g>
+  </g>
+
+  <!-- Sprung body: everything below moves together on the suspension -->
+  <g class="stunt-car__shell">
+    <!-- carbon splitter and diffuser peeking out from under the paint -->
+    <path d="M212 15.500c16 3 28 9 36 18 7 8 11 17 11 26.500s-4 18.500-11 26.500c-8 9-20 15-36 18l-2-6c14-3 24-8 31-16 6-7 9-14 9-22.500s-3-15.500-9-22.500c-7-8-17-13-31-16Z" fill="#0C1119" stroke="#2F3B4F" stroke-width=".8"/>
+    <path d="M12 34h10v52H12l-4-5V39Z" fill="#0C1119" stroke="#2A3445" stroke-width=".8"/>
+    <path d="M9 44h9M9 52h9M9 60h9M9 68h9M9 76h9" stroke="#3A475C" stroke-width="1.100"/>
+    <!-- exhausts -->
+    <circle cx="14" cy="54" r="2.600" fill="#05070B" stroke="#8FA3BD" stroke-width="1"/><circle cx="14" cy="66" r="2.600" fill="#05070B" stroke="#8FA3BD" stroke-width="1"/>
+
+    <!-- paint -->
+    <path class="stunt-car__paint" d="M18 60V30c0-8 3-13 10-14 12-2.500 32-2.500 50-2 17 .5 30 5 44 5 16 0 36-3.500 54-3 14 .4 24 1 31 2.500 14 3 26 8.500 33 16.500 6 7 10 16 10 25s-4 18-10 25c-7 8-19 13.500-33 16.500-7 1.500-17 2.100-31 2.500-18 .5-38-3-54-3-14 0-27 4.500-44 5-18 .5-38 .5-50-2-7-1-10-6-10-14Z" fill="url(#<%= _k %>-paint)"/>
+    <path d="M18 60V30c0-8 3-13 10-14 12-2.500 32-2.500 50-2 17 .5 30 5 44 5 16 0 36-3.500 54-3 14 .4 24 1 31 2.500 14 3 26 8.500 33 16.500 6 7 10 16 10 25s-4 18-10 25c-7 8-19 13.500-33 16.500-7 1.500-17 2.100-31 2.500-18 .5-38-3-54-3-14 0-27 4.500-44 5-18 .5-38 .5-50-2-7-1-10-6-10-14Z" fill="url(#<%= _k %>-nose)"/>
+
+    <g clip-path="url(#<%= _k %>-body)">
+      <!-- haunch and wing shading -->
+      <path d="M22 20c16-4 40-4 58-3 14 1 24 5 36 6-14 3-30 3-46 2-18-1-36 0-48 4Z" fill="#fff" opacity=".2"/>
+      <path d="M22 100c16 4 40 4 58 3 14-1 24-5 36-6-14-3-30-3-46-2-18 1-36 0-48-4Z" fill="#fff" opacity=".1"/>
+      <path d="M150 19c14-2 34-2 52 1 14 3 26 10 34 20-10-7-22-12-36-14-16-3-34-3-50-1Z" fill="#fff" opacity=".24"/>
+      <path d="M150 101c14 2 34 2 52-1 14-3 26-10 34-20-10 7-22 12-36 14-16 3-34 3-50 1Z" fill="#fff" opacity=".1"/>
+      <!-- bonnet creases running to the nose -->
+      <path d="M182 36c20 2 40 10 58 22M182 84c20-2 40-10 58-22" fill="none" stroke="#0A2A8C" stroke-width="1.200" opacity=".7"/>
+      <path d="M184 38c20 2 38 9 54 20M184 82c20-2 38-9 54-20" fill="none" stroke="#9CC2FF" stroke-width=".7" opacity=".7"/>
+      <path d="M196 60h48" stroke="#0A2A8C" stroke-width=".9" opacity=".5"/>
+      <!-- bonnet vents -->
+      <path d="M197 45l15 3.500v5.500l-15-2.500ZM197 75l15-3.500v-5.500l-15 2.500Z" fill="#05080F"/>
+      <path d="M200 47.500l10 2.300M200 72.500l10-2.300" stroke="#2E3B52" stroke-width=".8"/>
+      <!-- nose intakes -->
+      <path d="M233 44c5 4 8 9 9 14l-7-2c-1-4-3-7-5-10ZM233 76c5-4 8-9 9-14l-7 2c-1 4-3 7-5 10Z" fill="#05080F"/>
+      <!-- midnight navy stripe with the 009 mark -->
+      <path d="M22 56h76v8H22Z" fill="#081233" opacity=".85"/>
+      <!-- gloss sweep (idle highlight) -->
+      <rect class="stunt-car__gloss" x="-60" y="0" width="46" height="120" fill="url(#<%= _k %>-gloss)" transform="skewX(-24)"/>
+    </g>
+
+    <!-- side intakes cut into the waist -->
+    <path d="M96 17.500c8 1.500 16 2.500 26 2.500l-6 6.500c-8-.5-14-2-20-4.500ZM96 102.500c8-1.500 16-2.500 26-2.500l-6-6.500c-8 .5-14 2-20 4.500Z" fill="#04070D"/>
+    <path d="M100 20.500c5 1 10 1.800 16 2.100M100 99.500c5-1 10-1.800 16-2.100" stroke="#33415A" stroke-width=".8" fill="none"/>
+
+    <!-- engine cover: glass louvres over a carbon spine -->
+    <path d="M100 38c-12-2-26-3-38-3-4 0-6 3-6 7v36c0 4 2 7 6 7 12 0 26-1 38-3Z" fill="#070B14" stroke="#1D2A44" stroke-width=".8"/>
+    <path d="M64 39v42M72 38.500v43M80 38v44M88 37.500v45" stroke="#2B3A58" stroke-width="2.200"/>
+    <path d="M64 39v42M72 38.500v43M80 38v44M88 37.500v45" stroke="#5C7FB8" stroke-width=".5" transform="translate(1.200 0)"/>
+    <path d="M56 55h44v10H56Z" fill="url(#<%= _k %>-carbon)"/>
+
+    <!-- cabin glass -->
+    <path d="M184 60c0-12-2-22-8-29-14-3.500-34-4-50-2-10 1.500-18 4-22 8-2 7-2 15-2 23s0 16 2 23c4 4 12 6.500 22 8 16 2 36 1.500 50-2 6-7 8-17 8-29Z" fill="url(#<%= _k %>-glass)" stroke="#040810" stroke-width="1.200"/>
+    <!-- windscreen -->
+    <path d="M152 33.500c8 .5 16 1.500 22 3 4 6 6 14 6 23.500s-2 17.500-6 23.500c-6 1.500-14 2.500-22 3 4-8 6-17 6-26.500s-2-18.500-6-26.500Z" fill="url(#<%= _k %>-screen)"/>
+    <path d="M162 39c5 .8 9 1.700 12 2.600 2 4.400 3 9.400 3.300 14.400Z" fill="#fff" opacity=".3"/>
+    <!-- carbon roof -->
+    <path d="M118 38.500c11-1.500 23-1.500 34-.5 4 7 5.500 14 5.500 22s-1.500 15-5.500 22c-11 1-23 1-34-.5-3-7-4-14-4-21.500s1-14.500 4-21.500Z" fill="url(#<%= _k %>-carbon)" stroke="#2A3445" stroke-width=".8"/>
+    <path d="M120 41c10-1.200 20-1.200 30-.4" stroke="#fff" stroke-width="1" opacity=".3" fill="none"/>
+    <text class="stunt-car__mark" x="135.500" y="64.200" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="11.500" letter-spacing=".6" fill="#EAF1FA">009</text>
+
+    <!-- mirrors -->
+    <path d="M170 17.500l3-8.500c3-.8 7-.3 9 1.500l-2 4.500-6 3ZM170 102.500l3 8.500c3 .8 7 .3 9-1.500l-2-4.500-6-3Z" fill="#1443D2" stroke="#061A63" stroke-width=".8"/>
+    <path d="M174 10.500c2.500-.5 5 0 6.500 1M174 109.500c2.500 .5 5 0 6.500-1" stroke="#9CC2FF" stroke-width=".8" fill="none"/>
+
+    <!-- headlights -->
+    <path class="stunt-car__lamp" d="M219 24.500c9 2.500 16 6.500 21 12.500l-5 2c-5-5-11-8-18-10ZM219 95.500c9-2.500 16-6.500 21-12.500l-5-2c-5 5-11 8-18 10Z" fill="#EAF6FF"/>
+    <path d="M221 27.500c6 2 11 5 15 9M221 92.500c6-2 11-5 15-9" stroke="#5BE1FF" stroke-width="1" fill="none"/>
+
+    <!-- tail lights and their glow -->
+    <g class="stunt-car__brake" opacity=".4"><ellipse cx="18" cy="32" rx="15" ry="20" fill="url(#<%= _k %>-tail)"/><ellipse cx="18" cy="88" rx="15" ry="20" fill="url(#<%= _k %>-tail)"/></g>
+    <path d="M19 21c1.500-1.500 3-2.300 5-2.700v28h-5ZM19 99c1.500 1.500 3 2.300 5 2.700v-28h-5Z" fill="#FF4658"/>
+    <path d="M20.500 24v21M20.500 96V75" stroke="#FFB3BB" stroke-width=".8"/>
+
+    <!-- rear wing -->
+    <path d="M36 30v-4M36 90v4" stroke="#0B0F17" stroke-width="3"/>
+    <path d="M25 9h11c2.500 0 4 1.500 4.500 4l1.500 14v66l-1.500 14c-.5 2.500-2 4-4.500 4H25c-2 0-3-1-3-3V12c0-2 1-3 3-3Z" fill="#0C1119" stroke="#3B485E" stroke-width=".9"/>
+    <path d="M26 12v96M30 12v96M34 12.500v95" stroke="#1B2433" stroke-width="1.400"/>
+    <path d="M40 14l1.500 13v66L40 106" stroke="#8FA3BD" stroke-width=".9" opacity=".9" fill="none"/>
+    <path d="M20 7h23l1 4.500H20ZM20 113h23l1-4.500H20Z" fill="#1443D2" stroke="#061A63" stroke-width=".7"/>
+  </g>
+</svg>

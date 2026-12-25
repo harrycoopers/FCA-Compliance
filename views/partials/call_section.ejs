@@ -1,0 +1,36 @@
+<%
+  /* Closing contact section: call 009 Compliance directly. It replaces the
+     public booking calendar and keeps the old #book-meeting anchor so existing
+     links still land here. The number, email and hours come from config/contact.js.
+     Params (optional): headingTag ('h2' default, 'h1' on the contact page),
+     callList (array of short points shown as a check list). */
+  const _hTag = (typeof headingTag !== 'undefined' && headingTag) ? headingTag : 'h2';
+  const _list = (typeof callList !== 'undefined' && Array.isArray(callList)) ? callList : [];
+  const _tk = '<svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 6.2 5 8.5l4.5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+%>
+<section class="sec call-sec" id="book-meeting" aria-labelledby="book-title" data-call-section>
+  <span class="call-sec__anchor" id="call-us"></span>
+  <span class="call-sec__glow" aria-hidden="true"></span>
+  <div class="wrap call-sec__grid">
+    <div class="call-sec__copy">
+      <<%= _hTag %> class="display-l" id="book-title">See if 009 Compliance is <span class="serif">the right fit for you.</span></<%= _hTag %>>
+      <p class="lede">Call us to explore how 009 Compliance can support your dealership with FCA authorisation, CCR009 returns, ongoing compliance administration or motor finance.</p>
+      <% if (_list.length) { %><ul class="check-list call-sec__list"><% _list.forEach(item => { %><li><span class="tick"><%- _tk %></span><%= item %></li><% }) %></ul><% } %>
+      <div class="call-sec__dial">
+        <p class="call-sec__label">Call us on</p>
+        <a class="call-sec__number" href="<%= contact.phoneHref %>" data-call-cta><%= contact.phoneDisplay %></a>
+        <p class="call-sec__hours"><%= contact.hours %></p>
+        <div class="call-sec__actions">
+          <%- include('call_button', { classes: 'btn--lg', number: false }) %>
+          <button type="button" class="call-sec__copybtn" data-copy-number="<%= contact.phoneDisplay %>" hidden><svg viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false"><rect x="7" y="7" width="10" height="10" rx="2.500" stroke="currentColor" stroke-width="1.600"/><path d="M13 4.500V4a1.500 1.500 0 0 0-1.500-1.500h-7A1.500 1.500 0 0 0 3 4v7a1.500 1.500 0 0 0 1.500 1.500H5" stroke="currentColor" stroke-width="1.600" stroke-linecap="round"/></svg><span data-copy-label>Copy number</span></button>
+        </div>
+      </div>
+      <ul class="call-sec__alt">
+        <li><a href="/contact#send-message"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M4 4h16v12H9l-5 4V4Z" stroke="currentColor" stroke-width="1.800" stroke-linejoin="round"/><path d="M8 8h8M8 12h5" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/></svg><span>Or send us a message</span></a></li>
+        <li><a href="<%= contact.emailHref %>"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="3" stroke="currentColor" stroke-width="1.800"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"/></svg><span><%= contact.email %></span></a></li>
+      </ul>
+      <p class="call-sec__note">The call is a conversation to help you decide. It isn’t regulatory advice and doesn’t confirm eligibility.</p>
+    </div>
+    <div class="call-sec__art" aria-hidden="true"><%- include('call_art') %></div>
+  </div>
+</section>

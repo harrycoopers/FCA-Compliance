@@ -1,0 +1,15 @@
+<%
+  /* Live countdown to the real end of the sale (config/campaign.js, UK time).
+     Shown only while the sale runs. The closing date is always written in
+     plain text beside the price; this timer is an enhancement that the
+     countdown script reveals and keeps in step with the server's clock.
+     Without JavaScript it stays hidden, so no stale figure is ever shown. */
+  const _cc = campaign;
+  if (_cc.active) {
+    const _s = Math.floor(_cc.remainingMs / 1000);
+    const _parts = [['d', 'days', Math.floor(_s / 86400)], ['h', 'hrs', Math.floor(_s % 86400 / 3600)], ['m', 'min', Math.floor(_s % 3600 / 60)], ['s', 'sec', _s % 60]];
+%><div class="sale-count" data-sale-countdown hidden>
+  <p class="sale-count__label" data-count-label>Ends in</p>
+  <p class="sale-count__sr sr-only" data-count-sr></p>
+  <div class="sale-count__tiles" aria-hidden="true"><% _parts.forEach(([key, unit, value], i) => { %><% if (i) { %><i class="sale-count__sep">:</i><% } %><span class="sale-count__tile"><b data-count="<%= key %>"><%= String(value).padStart(2, '0') %></b><small><%= unit %></small></span><% }) %></div>
+</div><% } %>

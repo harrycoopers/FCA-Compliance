@@ -1,13 +1,17 @@
 {
   "/": {
     "title": "Motor Dealer FCA Compliance Support | 009 Compliance",
-    "description": "FCA paperwork taking up time? We help car, van and motorcycle dealers with FCA authorisation, CCR009 returns and ongoing compliance. Book a 15-min call.",
-    "lastmod": "2026-11-21"
+    "description": "FCA paperwork taking up time? We help car, van and motorcycle dealers with FCA authorisation, CCR009 returns and ongoing compliance. Call 0330 043 2377.",
+    "lastmod": "2026-12-24",
+    "sale": {
+      "description": "FCA authorisation support for motor dealers from 009 Compliance. {saleName} {price} fixed fee, no VAT. CCR009 returns and ongoing compliance support."
+    },
+    "campaign": true
   },
   "/referral": {
     "title": "Motor Dealer Referral Programme | 009 Compliance",
-    "description": "Refer a motor dealer: 25% off eligible monthly subscription fees per qualifying referral, up to 100%. Initial payment and FCA fees excluded. Terms apply.",
-    "lastmod": "2026-11-21"
+    "description": "Refer a motor dealer: 25% off eligible monthly subscription fees per qualifying referral, up to 100%. Fixed fee and FCA fees excluded. Terms apply.",
+    "lastmod": "2026-12-24"
   },
   "/terms": {
     "title": "Terms of Service | 009 Compliance",
@@ -17,22 +21,23 @@
   "/about": {
     "title": "About 009 Compliance | Team: 30+ Years in the Motor Trade",
     "description": "Fair-priced help with FCA paperwork for UK motor dealers. Our team brings 30+ years in the motor trade. See who we are, how we work and who we support.",
-    "lastmod": "2026-11-21"
+    "lastmod": "2026-12-24"
   },
   "/ai-info": {
     "title": "Company Facts, Services and Pricing | 009 Compliance",
-    "description": "Company details, services for UK motor dealers and current subscription terms for 009 Compliance, including who prepares, checks and approves the work.",
-    "lastmod": "2026-11-28"
+    "description": "Company details, services for UK motor dealers and current pricing for 009 Compliance, including who prepares, checks and approves the work.",
+    "lastmod": "2026-12-24",
+    "campaign": true
   },
   "/testimonials": {
     "title": "Motor Dealer Reviews | 009 Compliance",
     "description": "Read what dealers say about getting FCA authorised and receiving ongoing compliance support from 009 Compliance, in their own words.",
-    "lastmod": "2026-11-21"
+    "lastmod": "2026-12-24"
   },
   "/contact": {
-    "title": "Contact 009 Compliance | Book a 15-Minute Call",
-    "description": "Questions about FCA authorisation or CCR009? Book a 15-minute call, email or send an enquiry, and get plain-English answers about your dealership.",
-    "lastmod": "2026-11-02"
+    "title": "Contact 009 Compliance | Call 0330 043 2377",
+    "description": "Questions about FCA authorisation or CCR009? Call 0330 043 2377, email or send an enquiry, and get plain-English answers about your dealership.",
+    "lastmod": "2026-12-24"
   },
   "/privacy-policy": {
     "title": "Privacy Policy | 009 Compliance",
@@ -52,13 +57,13 @@
   "/services": {
     "title": "FCA Compliance Services for Motor Dealers | 009 Compliance",
     "description": "Applying, reporting or staying compliant? Find the right support for your stage: FCA authorisation, CCR009 returns, ongoing compliance and motor finance.",
-    "lastmod": "2026-11-21"
+    "lastmod": "2026-12-24"
   },
   "/ccr009-return-assistance-motor-dealers": {
     "title": "CCR009 Return Help for Motor Dealers | 009 Compliance",
-    "description": "CCR009 due and not sure what the FCA wants? We help you organise records and prepare the information for your return. Book a 15-minute call.",
+    "description": "CCR009 due and not sure what the FCA wants? We help you organise records and prepare the information for your return. Call 0330 043 2377.",
     "service": "CCR009 Return Assistance",
-    "lastmod": "2026-11-21"
+    "lastmod": "2026-12-24"
   },
   "/what-is-ccr009": {
     "title": "What Is CCR009? The FCA Return for Car Dealers",
@@ -133,34 +138,40 @@
     "description": "New to FCA rules? Find the right guide for your stage: getting authorised, choosing permissions, CCR009 reporting and staying compliant after approval."
   },
   "/fca-authorisation-motor-dealers": {
-    "title": "FCA Authorisation Motor Dealers | Get Started For {startPayment}",
-    "description": "Stuck on your FCA application? We organise your documents and help you answer the FCA. {startPayment} to start, then {monthlyPayment}/month, {minimumTermMonths}-month minimum. FCA fee separate.",
+    "title": "FCA Authorisation Motor Dealers | {price} Fixed Fee",
+    "description": "Get FCA authorisation support for motor dealers for a {price} fixed fee. No VAT. Includes document preparation, business plans and FCA Connect support.",
     "service": "FCA Authorisation Assistance",
-    "lastmod": "2026-11-28",
+    "lastmod": "2026-12-24",
     "withoutPrice": {
       "title": "FCA Authorisation for Motor Dealers | 009 Compliance",
       "description": "FCA authorisation assistance for car, motorcycle, van and commercial vehicle dealers. Help with applications, documents and FCA information requests."
-    }
+    },
+    "campaign": true
   },
   "/motor-finance-for-dealerships": {
     "title": "Motor Finance for Dealerships | 009 Compliance",
     "description": "Want to offer your customers finance? Start with a conversation about broker support and your next steps. Our team brings 30+ years in the motor trade.",
     "service": "Motor Finance for Dealerships",
-    "lastmod": "2026-11-21"
+    "lastmod": "2026-12-24"
   },
   "/motor-dealer-compliance": {
     "title": "Car Dealer Compliance Support | 009 Compliance",
     "description": "Authorised but buried in FCA admin? Monthly help with documents, reporting prep, Consumer Duty and website checks, so you can get back to selling cars.",
     "service": "Ongoing Motor Dealer Compliance Support",
-    "lastmod": "2026-11-21"
+    "lastmod": "2026-12-24"
   },
   "/pricing": {
-    "title": "Pricing: FCA Authorisation & CCR009 Help | 009 Compliance",
-    "description": "{startPayment} to start, then {monthlyPayment}/month ({minimumTermMonths}-month minimum). The FCA's {applicationFee} limited permission application fee is separate. CCR009 support is quoted to scope.",
-    "lastmod": "2026-11-21",
+    "title": "Pricing | 009 Compliance",
+    "description": "Explore our FCA application assistance pricing. {price} fixed fee. No VAT. FCA application fee payable separately.",
+    "lastmod": "2026-12-24",
     "withoutPrice": {
+      "title": "Pricing | 009 Compliance",
       "description": "Explore FCA authorisation assistance pricing and service terms. CCR009 return assistance and ongoing compliance support are scoped and priced separately."
-    }
+    },
+    "sale": {
+      "description": "Explore our FCA application assistance pricing. {saleName} {price} fixed fee{reduced}. No VAT. FCA application fee payable separately."
+    },
+    "campaign": true
   },
   "/guides": {
     "title": "Free Guides on FCA Rules for Motor Dealers | 009 Compliance",

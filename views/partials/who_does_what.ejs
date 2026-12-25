@@ -1,0 +1,37 @@
+<%
+  /* Who does what in the application: the four agreed sentences from
+     config/offer.js (whoDoesWhat), one per stage, followed by the customer's
+     own responsibilities and the FCA's part. No sentence is reworded. */
+  const _w = offer.whoDoesWhat.match(/[^.]+\./g).map(part => part.trim());
+  const _t = offer.fcaTimescales;
+  const _stages = [
+    ['Application preparation', '009 Compliance', '<path d="M11 5h13l7 7v23H11zM24 5v8h7M16 21h10M16 27h10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>'],
+    ['Review and approval', 'You', '<path d="M6 20s5-10 14-10 14 10 14 10-5 10-14 10S6 20 6 20Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m15 20 4 4 7-8" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/>'],
+    ['FCA Connect submission', 'Agreed together', '<path d="M20 28V8m-7 7 7-7 7 7M8 25v8h24v-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>'],
+    ['Customer declarations', 'You', '<path d="M8 30c5-1 6-9 9-9s2 6 5 6 3-4 5-4 2 3 5 3M9 13h14M9 8h20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>']
+  ];
+%>
+<div class="who-does" id="who-does-what" aria-labelledby="who-does-title">
+  <h3 class="who-does__title" id="who-does-title">Who does what</h3>
+  <ol class="who-does__stages">
+    <% _stages.forEach(([title, owner, icon], i) => { %>
+    <li class="who-does__stage<%= owner === 'You' ? ' is-you' : owner === '009 Compliance' ? ' is-us' : ' is-both' %>" style="--i:<%= i %>">
+      <span class="who-does__icon" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none" focusable="false"><%- icon %></svg></span>
+      <p class="who-does__owner"><%= owner %></p>
+      <h4><%= title %></h4>
+      <p class="who-does__text"><%= _w[i] %></p>
+    </li>
+    <% }) %>
+  </ol>
+  <div class="who-does__split">
+    <div class="who-does__panel">
+      <h4>Your responsibilities</h4>
+      <p>You provide accurate information and approve your documents. <a href="#fees">See our fees and the FCA’s fees</a>.</p>
+    </div>
+    <div class="who-does__panel who-does__panel--fca">
+      <h4>The FCA’s decision</h4>
+      <p>We provide administrative assistance. The FCA alone decides the outcome and timescale, and approval is not guaranteed.</p>
+      <p class="who-does__time"><strong><%= offer.fcaTimescaleSentence %></strong> <%= offer.fcaTimescaleNote %> <a href="<%= _t.source %>">FCA: apply for authorisation</a>, checked <time datetime="<%= _t.checked %>"><%= _t.checkedLabel %></time>.</p>
+    </div>
+  </div>
+</div>

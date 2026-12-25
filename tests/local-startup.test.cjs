@@ -62,6 +62,8 @@ test('local startup runs normal migrations, serves guides and blocks bookings an
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'009-local-startup-'));
  const file=path.join(dir,'preview','db.sqlite');
  process.env.DEV_DB_PATH=file;process.env.DEV_PORT='0';
+ // Fixed campaign clock (mid January Sale), so this test does not depend on the day it runs.
+ const clock=process.env.CAMPAIGN_NOW;process.env.CAMPAIGN_NOW='2027-01-15T12:00:00Z';t.after(()=>{if(clock===undefined)delete process.env.CAMPAIGN_NOW;else process.env.CAMPAIGN_NOW=clock;});
  configureLocalDevelopment(root);
  const app=require('../server');t.after(async()=>{await app.locals.close();fs.rmSync(dir,{recursive:true,force:true});});
  const server=await app.locals.start(),base='http://127.0.0.1:'+server.address().port;
@@ -69,7 +71,7 @@ test('local startup runs normal migrations, serves guides and blocks bookings an
  const q=query(app.locals.db),tables=(await q.all("SELECT name FROM sqlite_master WHERE type='table'")).map(r=>r.name);
  for(const table of ['users','reports','portal_sessions','report_history','sheet_jobs','meeting_bookings','booking_blocks'])assert(tables.includes(table),table);
  const guide=await fetch(base+'/do-motor-dealers-need-fca-authorisation');assert.equal(guide.status,200);const html=await guide.text();
- assert(html.includes('Do Car Dealers Need FCA Authorisation to Offer Finance?'));assert(html.includes('£600'));assert(html.includes('FCA application fee payable separately'));
+ assert(html.includes('Do Car Dealers Need FCA Authorisation to Offer Finance?'));assert(html.includes('£500')&&!/£600|Christmas/.test(html));assert(html.includes('FCA application fee payable separately'));
  const status=await app.locals.bookings.status();assert.equal(status.configured,false);assert.equal(status.confirmationEmailEnabled,false);assert.equal(app.locals.sheetsSync.configured(),false);
  assert.equal((await fetch(base+'/api/bookings/availability?date=2026-11-20')).status,503);
  // Exercise the denial with a valid local CSRF token, but no real booking data.

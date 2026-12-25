@@ -1,0 +1,29 @@
+<%
+  /* The fixed fee in full: every price fact on its own line (from
+     config/offer.js and config/campaign.js), the supercar rolling in beside
+     it, then how the fee is paid and what comes after authorisation.
+     Confirmed terms only; unconfirmed points use the neutral wording. */
+  const _o = offer, _c = campaign;
+%>
+<div class="fixed-fee" data-fixed-fee data-reveal>
+  <div class="fixed-fee__stage">
+    <div class="fixed-fee__figure">
+      <div class="fixed-fee__head"><p class="fixed-fee__label"><%= _c.active ? _c.saleName : 'Fixed fee' %></p><%- include('sale_countdown') %></div>
+      <p class="fixed-fee__amount"><% if (_c.showReference) { %><s><%= _c.standardText %></s><% } %><strong><%= _c.priceText %></strong></p>
+      <ul class="fixed-fee__chips"><% if (_c.showReference) { %><li class="is-accent"><%= _c.percentOff %>% OFF</li><li>Save <%= _c.savingText %></li><% } %><li><%= _o.vatShort %></li></ul>
+      <dl class="fixed-fee__facts">
+        <div><dt>Our fee</dt><dd>FCA authorisation application assistance is a <strong><%= _c.priceText %> fixed fee</strong><% if (_c.active) { %> in our <%= _c.saleName %><% } %>.</dd></div>
+        <% if (_c.showReference) { %><div><dt>Standard price</dt><dd><%= _c.standardText %>. You save <%= _c.savingText %>.</dd></div><% } %>
+        <% if (_c.active) { %><div><dt>Sale ends</dt><dd><time datetime="<%= _c.closingDateIso %>"><%= _c.closingLabel %></time>.<% if (_c.afterSentence) { %> <%= _c.afterSentence %><% } %></dd></div><% } %>
+        <div><dt>VAT</dt><dd><%= _o.vatStatement %></dd></div>
+        <div><dt>FCA fee</dt><dd><%= _o.fcaFeeStatement %></dd></div>
+      </dl>
+    </div>
+    <div class="fixed-fee__art" aria-hidden="true"><span class="fixed-fee__road"></span><%- include('sale_car', { carId: 'fee-car' }) %></div>
+  </div>
+  <div class="fixed-fee__notes">
+    <div class="fixed-fee__note"><span class="fixed-fee__ico" aria-hidden="true">01</span><p><strong>One fixed fee.</strong> <%= _o.paymentSentence %></p></div>
+    <div class="fixed-fee__note"><span class="fixed-fee__ico" aria-hidden="true">02</span><p><strong>Paid separately:</strong> the FCA application fee. It isn’t part of our fixed fee.</p></div>
+    <div class="fixed-fee__note"><span class="fixed-fee__ico" aria-hidden="true">03</span><p><strong>After authorisation.</strong> <%= _o.afterAuthorisationSentence %></p></div>
+  </div>
+</div>

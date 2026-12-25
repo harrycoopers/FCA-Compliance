@@ -1,0 +1,27 @@
+<%
+  /* The price stage: a studio floor seen from above where the 009 supercar
+     drifts through the old price and leaves the new one behind.
+     Every figure is ordinary HTML text and the finished composition is what
+     the markup shows by default: the script (public/js/sale-stunt.js) only
+     stages and plays the sequence, once, when the stage scrolls into view.
+     Params: stageId (unique), compact (smaller stage, used in cards). */
+  const _sc = campaign, _so = offer;
+  const _sid = (typeof stageId !== 'undefined' && stageId) ? stageId : 'stage';
+  const _compact = typeof compact !== 'undefined' && compact;
+%><div class="stunt<%= _compact ? ' stunt--compact' : '' %><%= _sc.showReference ? ' has-was' : '' %><%= _sc.priceText.length > 4 ? ' stunt--long' : '' %>" data-stunt>
+  <div class="stunt__stage">
+    <span class="stunt__floor" aria-hidden="true"></span>
+    <canvas class="stunt__marks" aria-hidden="true"></canvas>
+    <% if (_sc.showReference) { %><span class="stunt__old" aria-hidden="true"><span class="stunt__old-a"><%= _sc.standardText %></span><span class="stunt__old-b"><%= _sc.standardText %></span><i class="stunt__slash"></i></span><% } %>
+    <canvas class="stunt__smoke" aria-hidden="true"></canvas>
+    <div class="stunt__read">
+      <% if (_sc.showReference) { %><p class="stunt__was">Was <s><%= _sc.standardText %></s></p><% } %>
+      <p class="stunt__now"><strong><%= _sc.priceText %></strong><span class="stunt__ring" aria-hidden="true"></span></p>
+      <p class="stunt__basis">Fixed Fee</p>
+    </div>
+    <span class="stunt__shadow" aria-hidden="true"></span>
+    <div class="stunt__rig" aria-hidden="true"><%- include('stunt_car', { carId: _sid + '-car' }) %></div>
+    <button type="button" class="stunt__replay" data-replay-stunt hidden><svg viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false"><path d="M4 10a6 6 0 1 0 2-4.500M4 3.500v3h3" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Replay</span></button>
+  </div>
+  <ul class="stunt__chips"><% if (_sc.showReference) { %><li class="is-accent"><%= _sc.percentOff %>% OFF</li><li>Save <%= _sc.savingText %></li><% } %><li><%= _so.vatShort %></li></ul>
+</div>

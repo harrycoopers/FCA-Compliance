@@ -4,6 +4,6 @@
   <p class="services-p"><%= text %></p>
   <div class="ccr009-actions ccr009-actions--section">
     <a class="ccr009-btn ccr009-btn--primary" href="<%= href %>"><%= primaryLabel %></a>
-    <a class="ccr009-btn ccr009-btn--secondary" href="/contact#book-meeting">Book a 15-minute call</a>
+    <a class="ccr009-btn ccr009-btn--secondary" href="<%= contact.phoneHref %>" data-call-cta>Call Us <span class="gx-btn__num"><%= contact.phoneDisplay %></span></a>
   </div>
 </section>

@@ -1,4 +1,5 @@
 'use strict';
+const contactDetails = require('../config/contact');
 const { people, organization, identity } = require('./site-identity');
 const navigation = require('./guide-navigation');
 const { toSchema } = require('../data/faqs');
@@ -15,6 +16,8 @@ const offerLinks = require('../config/guide-offer-links.json');
 const experience = require('../config/guide-experience.json');
 const testimonials = require('../data/testimonials');
 const downloads = require('../config/downloads.json');
+const offer = require('../config/offer');
+const campaign = require('../config/campaign');
 const origin = new URL(process.env.CANONICAL_BASE_URL || 'https://009compliance.com').origin;
 const indexable = new Set(Object.keys(pages));
 const serialize = value => JSON.stringify(value).replace(/</g, '\\u003c');
@@ -59,7 +62,7 @@ function templateSeo(req, res, next) {
     const valid = Boolean(page) && res.statusCode === 200;
     const guide = valid ? guides[req.path] : null;
     if (valid) {
-      const metadata = pageMetadata(page, data.campaign.showPrice);
+      const metadata = pageMetadata(page, data.campaign);
       data.pageTitle = metadata.title;
       data.pageDescription = metadata.description;
       if (Object.hasOwn(articles.published, req.path)) {
@@ -91,7 +94,7 @@ function templateSeo(req, res, next) {
         // Offer links use a descriptive anchor rotated by the guide's position in the registry.
         data.guideOfferAnchor = offerLinks.anchors[Object.keys(guides).indexOf(req.path) % offerLinks.anchors.length];
         data.guideOfferBanner = guide.group === 'fca' && !offerLinks.bannerExcluded.includes(req.path);
-        // Template placements (config/guide-experience.json). The £100 offer card appears only on the
+        // Template placements (config/guide-experience.json). The fixed-fee offer card appears only on the
         // listed FCA authorisation guides; every other guide gets its own relevant help box.
         const placement = experience.guides[req.path] || {};
         const showOffer = experience.offerGuides.includes(req.path);
@@ -132,8 +135,8 @@ function templateSeo(req, res, next) {
             '@type': 'ListItem', position: index + 1, name: item.name, item: origin + item.path
           })) });
         data.guideBookingTopic = guide.group === 'ccr' ? 'ccr009' : guide.group === 'fca' ? 'authorisation' : 'ongoing';
-        data.guideBookingHref = '/contact?topic=' + data.guideBookingTopic + '#book-meeting';
-        data.guideBookingLabel = guide.group === 'ccr' ? 'Book a 15-minute meeting about your CCR009 return' : guide.group === 'fca' ? 'Book a 15-minute meeting about your application' : 'Book a 15-minute meeting about ongoing support';
+        data.guideBookingHref = contactDetails.phoneHref;
+        data.guideBookingLabel = 'Call Us';
         data.guideBookingLabel = guideText(data.guideBookingLabel);
         data.ogType = 'article';
       }
@@ -175,8 +178,12 @@ function templateSeo(req, res, next) {
 function robots(req, res) {
   res.type('text/plain').send(`User-agent: *\nAllow: /\n\nSitemap: ${origin}/sitemap.xml\n`);
 }
-function sitemapXml(base = origin) {
-  return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + [...indexable].map(p => `  <url><loc>${xml(base + p)}</loc><lastmod>${xml(release.resolve(guides[p]?.modified || pages[p].lastmod))}</lastmod></url>`).join('\n') + '\n</urlset>\n';
+// Pages marked "campaign" in config/seo-pages.json show the price, so they genuinely
+// change on the day a campaign phase begins: their lastmod follows that date.
+function sitemapXml(base = origin, state = campaign.state()) {
+  const phaseDate = state.phase === 'sale' ? state.startIso.slice(0, 10) : state.phase === 'after' ? state.afterFromDateIso : '';
+  const lastmod = p => { const own = release.resolve(guides[p]?.modified || pages[p].lastmod); return pages[p].campaign && phaseDate > own ? phaseDate : own; };
+  return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + [...indexable].map(p => `  <url><loc>${xml(base + p)}</loc><lastmod>${xml(lastmod(p))}</lastmod></url>`).join('\n') + '\n</urlset>\n';
 }
 function sitemap(req, res) {
   res.type('application/xml').send(sitemapXml());
@@ -184,8 +191,13 @@ function sitemap(req, res) {
 function llms(req, res) {
   const link = path => '- [' + (guides[path]?.title || pages[path].title.split(' | ')[0]) + '](' + origin + path + ')';
   const services = Object.keys(pages).filter(path => pages[path].service);
+  const c = campaign.state();
+  // The same sentences as the visible pages and /ai-info, from the same config.
+  const pricing = ['', '## Pricing and who does what',
+    ...(c.showPrice ? ['- ' + c.summary + ' ' + offer.paymentSentence] : ['- Contact 009 Compliance for the current price and terms before starting an application. ' + offer.fcaFeeStatement]),
+    '- ' + offer.whoDoesWhat, '- ' + offer.afterAuthorisationSentence];
   res.type('text/plain').send(['# 009 Compliance', '', '> 009 Compliance is the trading name of 009 Compliance Ltd. ' + organization(origin).description,
-    '', '## Company reference', link('/ai-info'),
+    '', '## Company reference', link('/ai-info'), ...pricing,
     '', '## Articles', '- [Articles for UK motor dealers](' + origin + articles.hub + '): Buyer questions, service comparisons, worked examples and practical checklists for UK motor dealers.',
     '', '## Services', ...[...new Set(['/services', ...services, '/pricing'])].map(link),
     '', '## Guides', link(navigation.hub), link(navigation.overview),

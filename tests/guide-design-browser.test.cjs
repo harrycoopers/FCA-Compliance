@@ -12,7 +12,7 @@ const temp = fs.mkdtempSync(path.join(os.tmpdir(), '009-guide-browser-'));
 process.env.DB_PATH = path.join(temp, 'test.sqlite');
 process.env.SESSION_SECRET = 'isolated-guide-browser-test-only';
 process.env.CANONICAL_BASE_URL = 'https://009compliance.com';
-process.env.CAMPAIGN_NOW = '2026-11-21T12:00:00Z';
+process.env.CAMPAIGN_NOW = '2027-01-15T12:00:00Z';
 for (const key of Object.keys(process.env)) if (/^(GOOGLE_|SMTP_|BOOKING_)/.test(key)) delete process.env[key];
 const load = Module._load;
 Module._load = function(id, parent) {

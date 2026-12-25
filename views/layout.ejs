@@ -41,6 +41,7 @@
 
   <meta name="csrf-token" content="<%= csrfToken %>">
   <script src="<%= assetPath('/js/analytics-disabled.js') %>"></script>
+  <% if (/data-stunt\b/.test(body)) { %><script src="<%= assetPath('/js/stunt-boot.js') %>"></script><% } %>
 
   <!-- A default for clients without colour-scheme support, followed by themed alternatives. -->
    <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="/favicon.ico">
@@ -56,16 +57,17 @@
   <link rel="stylesheet" href="<%= assetPath('/css/redesign.css') %>" />
   <link rel="stylesheet" href="<%= assetPath('/css/site.css') %>" />
   <link rel="stylesheet" href="<%= assetPath('/css/campaign.css') %>" />
+  <link rel="stylesheet" href="<%= assetPath('/css/january.css') %>" />
   <!-- Match the original CDN insertion order, using compiled local CSS. -->
   <link rel="stylesheet" href="<%= assetPath('/css/tailwind.css') %>" />
 </head>
 
 <% const isSales = typeof salesPage !== 'undefined' && salesPage;
    const path = typeof currentPath !== 'undefined' ? currentPath : '';
-   const meetingHref = (typeof inPageMeeting !== 'undefined' && inPageMeeting) ? '#book-meeting' : '/contact#book-meeting';
-   const festive = isSales && campaign.active;
+   /* Milliseconds until the next campaign phase begins (sale start or sale end); 0 when none is ahead. */
+   const phaseMs = campaign.active ? campaign.remainingMs : campaign.upcoming ? campaign.startsInMs : 0;
    const navActive = (href) => (path === href || (href !== '/' && path.indexOf(href) === 0)) ? ' aria-current="page"' : ''; %>
-<body class="nine-site site-v8 site-v9 <%= isSales ? 'is-sales-page' : 'is-app-page' %><%= festive ? ' is-festive' : '' %> min-h-screen flex flex-col">
+<body class="nine-site site-v8 site-v9 <%= isSales ? 'is-sales-page' : 'is-app-page' %> min-h-screen flex flex-col"<% if (isSales && phaseMs) { %> data-phase-ms="<%= phaseMs %>"<% } %>>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="gh" data-site-header>
   <div class="gh__bar">
@@ -82,7 +84,7 @@
         <a href="/services" aria-haspopup="true"<%- (['/services','/fca-authorisation-motor-dealers','/ccr009-return-assistance-motor-dealers','/motor-dealer-compliance','/motor-finance-for-dealerships'].includes(path) ? ' aria-current="page"' : '') %>>Services <span aria-hidden="true" class="gh__caret">▾</span></a>
         <div class="gh__dropdown">
           <div>
-            <a href="/fca-authorisation-motor-dealers"><strong>FCA Authorisation Assistance</strong><span><%= campaign.showPrice ? '£' + offer.startPayment + ' to get started, then £' + offer.monthlyPayment + ' a month' : 'Application support for motor dealers' %></span></a>
+            <a href="/fca-authorisation-motor-dealers"><strong>FCA Authorisation Assistance</strong><span><%= campaign.showPrice ? (campaign.active ? campaign.saleName + ': ' : '') + campaign.priceText + ' fixed fee' : 'Application support for motor dealers' %></span></a>
             <a href="/ccr009-return-assistance-motor-dealers"><strong>CCR009 Return Assistance</strong><span>Organised annual reporting preparation</span></a>
             <a href="/motor-dealer-compliance"><strong>Ongoing Compliance Support</strong><span>Practical help after authorisation</span></a>
             <a href="/motor-finance-for-dealerships"><strong>Motor Finance for Dealerships</strong><span>Explore customer finance with broker support</span></a>
@@ -105,7 +107,7 @@
       <% } else { %>
         <a href="/login" class="gh__quiet">Client login</a>
       <% } %>
-      <a href="<%= meetingHref %>" class="btn btn--primary btn--sm" data-meeting-cta>Book a 15-minute call</a>
+      <%- include('partials/call_button', { classes: 'btn--sm gh__call' }) %>
     </div>
 
     <button id="mobileMenuBtn" aria-controls="mobileMenu" aria-expanded="false" class="gh__burger" aria-label="Open menu" type="button">
@@ -135,7 +137,7 @@
           <a href="/register">Register for the client portal</a>
         <% } %>
       </div>
-      <a href="<%= meetingHref %>" class="btn btn--primary btn--block">Book a 15-minute call</a>
+      <%- include('partials/call_button', { classes: 'btn--block' }) %>
     </nav>
   </div>
 </header>
@@ -170,7 +172,7 @@
         <span class="brand__text"><span class="brand__name">009 Compliance</span><span class="brand__tag">FCA support for motor dealers</span></span>
       </a>
       <p>Practical, plain-English FCA authorisation and compliance support from people who understand the motor trade.</p>
-      <a href="<%= meetingHref %>" class="btn btn--primary btn--sm">Book a 15-minute call</a>
+      <%- include('partials/call_button', { classes: 'btn--sm gh__call' }) %>
     </div>
     <nav class="gf__col" aria-label="Services">
       <div class="gf__label">Services</div>
@@ -192,10 +194,10 @@
     </nav>
     <div class="gf__col">
       <div class="gf__label">Contact</div>
-      <a href="mailto:info@009compliance.com">info@009compliance.com</a>
-      <a href="tel:03300432377">03300432377</a>
+      <a href="<%= contact.emailHref %>"><%= contact.email %></a>
+      <a href="<%= contact.phoneHref %>"><%= contact.phoneDisplay %></a>
       <p>C/O Hilton Jones Hollinwood Business Centre, Albert Street, OL8 3QL, Oldham</p>
-      <p>Monday–Friday: 8:30AM - 6:30PM</p>
+      <p><%= contact.hours %></p>
       <% if (currentUser) { %>
         <a href="/dashboard">Client dashboard</a>
       <% } else { %>
@@ -220,7 +222,7 @@
 
 <% if (isSales && !(typeof hideStickyCta !== 'undefined' && hideStickyCta)) { %>
   <div class="mobile-cta-bar" data-mobile-cta aria-hidden="true" inert>
-    <a href="<%= meetingHref %>" class="btn btn--primary btn--block">Book a 15-minute call</a>
+    <%- include('partials/call_button', { classes: 'btn--block' }) %>
   </div>
 <% } %>
 
@@ -241,11 +243,12 @@
 <% } %>
   <script defer src="<%= assetPath('/js/main.js') %>"></script>
   <script defer src="<%= assetPath('/js/site.js') %>"></script>
-  <% if (isSales || /data-(campaign-bar|offer-countdown|santa|road|ladder|calc|growing-reward|referral-steps)\b/.test(body)) { %>
+  <% if (isSales || /data-(road|ladder|calc|growing-reward|referral-steps)\b/.test(body)) { %>
   <script defer src="<%= assetPath('/js/campaign.js?v=75') %>"></script>
   <% } %>
-  <% if (body.includes('data-christmas-arrival') && !body.includes('data-guide-full-slot')) { %>
-  <script defer src="<%= assetPath('/js/christmas-arrival.js') %>"></script>
+  <script defer src="<%= assetPath('/js/january.js') %>"></script>
+  <% if (/data-(stunt|sale-countdown|sale-car)\b/.test(body) && !body.includes('data-guide-full-slot')) { %>
+  <script defer src="<%= assetPath('/js/sale-stunt.js') %>"></script>
   <% } %>
 </body>
 </html>

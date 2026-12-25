@@ -24,6 +24,7 @@ const referral = require('./config/referral');
 // The 15-minute call booking link lives in ONE setting: config/booking.js (or BOOKING_URL in .env).
 // When unset, the site uses an honestly labelled meeting-request form instead of live booking.
 const BOOKING_URL = require('./config/booking');
+const contactDetails = require('./config/contact');
 // Version must identify the exact agreement displayed, not a stale environment value.
 const CURRENT_TERMS_VERSION = '009/13-2026-11-01-revision-2026-10-29';
 
@@ -210,6 +211,7 @@ app.use((req, res, next) => {
 
   // Sales-site data shared by templates.
   res.locals.offer = offer;
+  res.locals.contact = contactDetails;
   res.locals.testimonials = testimonialData;
   res.locals.bookingUrl = BOOKING_URL;
   res.locals.campaign = campaign.state();
@@ -246,8 +248,9 @@ function ensureTerms(req, res, next) {
   next();
 }
 
-// Structured data for the lead offer. Uses confirmed terms only, and drops the
-// price entirely once the Christmas campaign ends unless a post-campaign offer is confirmed.
+// Structured data for the lead offer. It describes only what the page shows:
+// the fixed fee on offer today, how long that price is valid and the VAT
+// position. Before the sale starts no price is published, so none is emitted.
 function authorisationServiceSchema() {
   const c = campaign.state();
   const service = {
@@ -266,23 +269,28 @@ function authorisationServiceSchema() {
     '@type': 'Offer',
     url: 'https://009compliance.com/fca-authorisation-motor-dealers',
     priceCurrency: 'GBP',
-    price: String(offer.monthlyPayment),
-    description: `${offer.summary} The first £${offer.startPayment} is the first monthly payment. Minimum service commitment £${offer.minimumTotal.amount}. Payments continue monthly until cancellation. The FCA application fee is payable separately. FCA approval and timescales are decided by the FCA and are not guaranteed.`,
-    priceSpecification: [
-      { '@type': 'UnitPriceSpecification', name: 'Monthly payment (the first payment is due when you start)', price: String(offer.monthlyPayment), priceCurrency: 'GBP', unitCode: 'MON', referenceQuantity: { '@type': 'QuantitativeValue', value: 1, unitCode: 'MON' } }
-    ],
-    eligibleDuration: { '@type': 'QuantitativeValue', minValue: offer.minimumTermMonths, unitCode: 'MON', description: 'Minimum term' }
+    price: String(c.price),
+    description: `${c.summary} FCA approval and timescales are decided by the FCA and are not guaranteed.`,
+    priceSpecification: { '@type': 'UnitPriceSpecification', name: 'Fixed fee', price: String(c.price), priceCurrency: 'GBP', valueAddedTaxIncluded: false }
   };
-  if (c.active) service.offers.validThrough = c.deadlineIso;
+  if (c.active) {
+    // The sale price is valid from the first to the last day of the campaign.
+    service.offers.validFrom = c.startIso;
+    service.offers.validThrough = c.deadlineIso;
+    service.offers.priceValidUntil = c.closingDateIso;
+  }
   return service;
 }
 
 if (offer.unconfirmed.length) {
-  console.warn('[009 Compliance] Offer terms awaiting confirmation (hidden from visitors until set in config/offer.js):\n  - ' + offer.unconfirmed.join('\n  - '));
+  console.warn('[009 Compliance] Offer terms awaiting confirmation (neutral wording is shown until set in config/offer.js):\n  - ' + offer.unconfirmed.join('\n  - '));
 }
 // Referral scheme terms are configured in config/referral.js; billing is not connected.
-if (campaign.postCampaign.mode === 'unconfirmed') {
-  console.warn(`[009 Compliance] Christmas campaign ends ${campaign.CLOSING_LABEL}. The post-campaign offer is unconfirmed (config/campaign.js → postCampaign).`);
+if (referral.unresolved.length) {
+  console.warn('[009 Compliance] Referral decisions awaiting confirmation:\n  - ' + referral.unresolved.join('\n  - '));
+}
+if (campaign.beforeSale.mode === 'unconfirmed') {
+  console.warn(`[009 Compliance] ${campaign.SALE_NAME} runs ${campaign.STARTS_LABEL} to ${campaign.CLOSING_LABEL}. The price before it starts is unconfirmed, so no price is shown until then (config/campaign.js → beforeSale).`);
 }
 if (!BOOKING_URL) {
   console.info('[009 Compliance] Using the phone-booking card. Configure BOOKING_ENABLED, BOOKING_PUBLIC_URL and BOOKING_API_KEY, and connect the private dashboard before accepting calls.');
@@ -293,8 +301,8 @@ if (!BOOKING_URL) {
 // Sales-page metadata. Price claims appear only while a price is actually on offer.
 function priceSentence() {
   const c = campaign.state();
-  if (!c.showPrice) return 'Book a 15-minute call to discuss current pricing.';
-  return `${offer.summary} Minimum service commitment £${offer.minimumTotal.amount}. FCA application fee payable separately.${c.active ? ` Christmas offer closes ${c.closingLabel}.` : ''}`;
+  if (!c.showPrice) return 'Call us to discuss current pricing.';
+  return c.summary;
 }
 
 // Homepage
@@ -304,13 +312,19 @@ app.get('/', (req, res) => {
     salesPage: true,
     inPageMeeting: true,
     pageTitle: 'Motor Dealer Compliance Support | 009 Compliance',
-    pageDescription: 'FCA authorisation assistance, CCR009 returns, ongoing compliance and motor-finance broker support for motor dealers. Explore our services and book a 15-minute call.',
+    pageDescription: 'FCA authorisation assistance, CCR009 returns, ongoing compliance and motor-finance broker support for motor dealers. Explore our services and call us on ' + contactDetails.phoneDisplay + '.',
     ogTitle: 'Compliance support for motor dealers | 009 Compliance',
     ogDescription: 'Practical support for your dealership: FCA authorisation assistance, CCR009 returns, ongoing compliance administration and motor-finance broker support.',
     canonicalUrl: `${CANONICAL_BASE_URL}/`,
     faqs,
     pageSchema: [faqData.toSchema(faqs)]
   });
+});
+
+// /referrals is a common mistyping of the programme URL: send it to the real page for good.
+app.get('/referrals', (req, res) => {
+  const queryAt = req.originalUrl.indexOf('?');
+  res.redirect(301, '/referral' + (queryAt < 0 ? '' : req.originalUrl.slice(queryAt)));
 });
 
 // Public referral savings calculator; no live referral tracking or billing ledger.
@@ -326,9 +340,9 @@ app.get('/referral', (req, res) => {
     salesPage: true,
     inPageMeeting: true,
     pageTitle: 'Referral Programme | Refer a Dealer, Reduce Your Monthly Subscription | 009 Compliance',
-    pageDescription: 'Refer a motor dealer to 009 Compliance. Each successful referral adds 25% off eligible authorisation and continuing reporting subscription fees, up to 100%. Continues into reporting on the same subscription while referrals remain active and paid up. Initial payment and FCA fees excluded.',
+    pageDescription: 'Refer a motor dealer to 009 Compliance. Each successful referral adds 25% off eligible monthly subscription fees, up to 100%. Continues into reporting on the same subscription while referrals remain active and paid up. Fixed fee and FCA fees excluded.',
     ogTitle: 'Refer a dealer. Reduce your monthly subscription. | 009 Compliance',
-    ogDescription: '25% off eligible authorisation and continuing reporting subscription fees for every successful referral, up to 100%. Discounts continue into reporting; each ends from the next invoice if its referral cancels or stops qualifying. Initial payment and FCA fees excluded.',
+    ogDescription: '25% off eligible monthly subscription fees for every successful referral, up to 100%. Discounts continue into reporting; each ends from the next invoice if its referral cancels or stops qualifying. Fixed fee and FCA fees excluded.',
     canonicalUrl: `${CANONICAL_BASE_URL}/referral`,
     faqs,
     pageSchema: [
@@ -385,8 +399,8 @@ app.get('/contact', (req, res) => {
   res.render('contact', {
     salesPage: true,
     hideStickyCta: true,
-    pageTitle: 'Book a 15-Minute Call | Contact 009 Compliance',
-    pageDescription: 'Book a 15-minute call with 009 Compliance to talk through FCA authorisation assistance, CCR009 support or ongoing compliance for your dealership. Or call, email or send an enquiry.'
+    pageTitle: 'Call ' + contactDetails.phoneDisplay + ' | Contact 009 Compliance',
+    pageDescription: 'Call 009 Compliance on ' + contactDetails.phoneDisplay + ' to talk through FCA authorisation assistance, CCR009 support or ongoing compliance for your dealership. Or email or send an enquiry.'
   });
 });
 
@@ -658,7 +672,7 @@ app.get('/services', (req, res) => {
   res.render('services', {
     salesPage: true,
     pageTitle: 'Motor Dealer Services | Compliance & Motor Finance | 009 Compliance',
-    pageDescription: 'Services for motor dealers: FCA authorisation assistance, CCR009 return assistance, ongoing compliance support and motor-finance broker support. Book a 15-minute call to find the right fit.',
+    pageDescription: 'Services for motor dealers: FCA authorisation assistance, CCR009 return assistance, ongoing compliance support and motor-finance broker support. Call us on ' + contactDetails.phoneDisplay + ' to find the right fit.',
     canonicalUrl: 'https://009compliance.com/services',
     robots: 'index,follow',
     ogTitle: 'Services | 009 Compliance',
@@ -982,7 +996,7 @@ const ccr009GuidePages = [
       title: 'Two returns, different information',
       stats: [
         { label: 'CCR009', value: 'Credit activity' },
-        { label: 'CCR007', value: 'Complaints' },
+        { label: 'CCR007', value: 'Key data' },
         { label: 'Records', value: 'Both matter' },
         { label: 'Audience', value: 'Dealers' }
       ]
@@ -991,8 +1005,8 @@ const ccr009GuidePages = [
     sections: [
       { heading: 'Why firms confuse CCR009 and CCR007', text: ['The names look similar and both relate to FCA reporting, so it is easy to mix them up.', 'The important point is that the returns focus on different information.'] },
       { heading: 'CCR009 explained briefly', text: ['CCR009 is connected with consumer credit activity. For motor dealers, that often means finance introductions, income linked to regulated activity and related operational information.'] },
-      { heading: 'CCR007 explained briefly', text: ['CCR007 is generally associated with complaints reporting. It focuses on complaint volumes, categories and outcomes rather than finance introduction activity.'] },
-      { heading: 'Main difference between the returns', text: ['CCR009 looks at consumer credit activity. CCR007 looks at complaints information.', 'A dealership should avoid treating one as a substitute for the other.'] },
+      { heading: 'CCR007 explained briefly', text: ['CCR007 collects key data from limited permission credit firms, including financial, transaction and complaints information.'] },
+      { heading: 'Main difference between the returns', text: ['CCR009 covers certain activities such as credit broking. CCR007 collects key data, including financial, transaction and complaints information.', 'A dealership should avoid treating one as a substitute for the other.'] },
       { heading: 'Why motor dealers should not treat them as the same', text: ['A dealer may need finance records for one return and complaints records for another.', 'Using one set of records for both without review can lead to confusion. For wider help, see our <a href="/motor-dealer-compliance">motor dealer compliance support</a>.'] },
       {
         heading: 'CCR009 vs CCR007 comparison table',
@@ -1026,7 +1040,7 @@ const ccr009GuidePages = [
     faqs: [
       { question: 'Is CCR009 the same as CCR007?', answer: 'No. CCR009 and CCR007 are different FCA returns and focus on different information.' },
       { question: 'Can a motor dealer need both CCR009 and CCR007?', answer: 'Yes. A dealer may need to consider both depending on its permissions, activity and reporting schedule.' },
-      { question: 'Does CCR007 relate to complaints?', answer: 'Yes. CCR007 is generally associated with complaints reporting.' },
+      { question: 'Does CCR007 relate to complaints?', answer: 'Partly. CCR007 collects key data from limited permission credit firms, including financial, transaction and complaints information.' },
       { question: 'Does CCR009 relate to consumer credit activity?', answer: 'Yes. CCR009 relates to consumer credit activity and may include information linked to finance introductions.' },
       { question: 'Can 009 Compliance help with reporting preparation?', answer: 'Yes. 009 Compliance can help motor dealers organise records for CCR009 and broader FCA reporting preparation.' }
     ]
@@ -3270,7 +3284,7 @@ app.get('/fca-authorisation-motor-dealers', (req, res) => {
     inPageMeeting: true,
     pageDescription: `FCA authorisation assistance for motor dealers: application organisation, supporting documents and help with FCA information requests. ${priceSentence()}`,
     robots: 'index,follow',
-    ogDescription: `Spread the cost of your FCA authorisation assistance, with reporting and compliance support continuing after approval. ${priceSentence()}`,
+    ogDescription: `FCA authorisation assistance for motor dealers. ${priceSentence()}`,
     ogType: 'website',
     ogImage: 'https://009compliance.com/images/logo1resized.png',
     canonicalUrl: 'https://009compliance.com/fca-authorisation-motor-dealers',
@@ -3301,25 +3315,18 @@ app.get('/motor-dealer-compliance', (req, res) => {
 });
 
 app.get('/pricing', (req, res) => {
+  // One consistent answer about support after authorisation (config/offer.js → afterAuthorisation).
   const faqs = [
-    {question:'Does the authorisation offer cover every service?',answer:`No. After authorisation, routine FCA reporting assistance, including CCR007 and CCR009, is included in your continuing £${offer.reportingMonthly} monthly subscription. No additional subscription is required. Separate charges apply only to standalone services or additional work outside the subscription’s agreed scope.`},
-    {question:'How do you price CCR009 assistance?',answer:`Routine CCR007 and CCR009 reporting assistance is included in your continuing £${offer.reportingMonthly} monthly subscription after authorisation. Standalone services or additional work outside the subscription’s agreed scope are priced separately, with fees agreed before engagement. Your firm remains responsible for its submission.`},
-    {question:'How does ongoing support work?',answer:`After authorisation, your existing £${offer.reportingMonthly} monthly subscription continues and includes routine CCR007 and CCR009 reporting assistance within the agreed scope, on a fair-use basis. No additional subscription is required. Separate charges for standalone services or work outside the subscription’s agreed scope are discussed and agreed before work begins.`},
-    {question:'Can I speak to you before choosing?',answer:'Yes. Book a 15-minute call to talk through your dealership and find out which support could fit.'},
-    ...faqData.pricing().map(faq => {
-      // Keep these email-requested corrections on Pricing; other pages share the FAQ source.
-      if (faq.question === 'What happens after I’m authorised?') return { ...faq,
-        answer: `Following FCA authorisation, your existing £${offer.reportingMonthly} monthly subscription continues and includes routine FCA reporting assistance, including CCR007 and CCR009. No additional subscription is required. Applicable referral discounts continue. Payments continue until you cancel under the agreed cancellation terms. Separate charges apply only to standalone services or additional work outside the subscription’s agreed scope.` };
-      if (faq.question === 'Are CCR009 and wider compliance support included?') return { ...faq,
-        answer: `Routine FCA reporting assistance, including CCR007 and CCR009, is included in your continuing £${offer.reportingMonthly} monthly subscription after authorisation. No additional subscription is required. Separate charges apply only to standalone services or additional work outside the subscription’s agreed scope.` };
-      return faq;
-    })
-  ].filter(faq => res.locals.campaign.showPrice || !/£\s*\d/.test(faq.question + faq.answer));
+    {question:'Does the authorisation offer cover every service?',answer:`No. ${offer.afterAuthorisationSentence}`},
+    {question:'How do you price CCR009 assistance?',answer:'We quote for CCR009 return assistance before work starts, and confirm scope and pricing before engagement. Your firm remains responsible for its submission.'},
+    {question:'Can I speak to you before choosing?',answer:'Yes. Call us on ' + contactDetails.phoneDisplay + ' to talk through your dealership and find out which support could fit.'},
+    ...faqData.pricing()
+  ];
   res.render('pricing', {
     salesPage: true,
     inPageMeeting: true,
     pageTitle: 'Service Pricing | FCA Authorisation, CCR009 & Ongoing Support | 009 Compliance',
-    pageDescription: `Clear pricing for motor dealers. FCA authorisation assistance: ${priceSentence()} CCR009 Return Assistance and Ongoing Compliance Support are priced separately.`,
+    pageDescription: `Clear pricing for motor dealers. ${priceSentence()} CCR009 Return Assistance and Ongoing Compliance Support are priced separately.`,
     canonicalUrl: 'https://009compliance.com/pricing',
     faqs,
     pageSchema: [faqData.toSchema(faqs)]

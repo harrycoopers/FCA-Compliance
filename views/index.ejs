@@ -2,9 +2,6 @@
 <link rel="stylesheet" href="<%= assetPath('/css/home-service-cards.css') %>">
 <script defer src="<%= assetPath('/js/home-service-cards.js') %>"></script>
 <script defer src="<%= assetPath('/js/home-experience.js') %>"></script>
-<script defer src="<%= assetPath('/js/home-offer.js') %>"></script>
-<link rel="stylesheet" href="<%= assetPath('/css/home-offer.css') %>">
-<link rel="stylesheet" href="<%= assetPath('/css/home-christmas-van.css') %>">
 <%
   const tick = '<svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 6.2 5 8.5l4.5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   const c = campaign;
@@ -40,7 +37,7 @@
     };
   };
 %>
-<div class="home v9<%= c.active && c.showPrice ? ' has-festive-offer' : '' %>">
+<div class="home v9<%= c.showPrice ? ' has-sale-offer' : '' %>">
 
   <!-- Homepage: introduce the full service offering. -->
   <section class="hero9 home-overview" aria-labelledby="hero-title">
@@ -52,7 +49,7 @@
         <p class="lede">Practical help with FCA authorisation, CCR009 returns, ongoing compliance administration and motor-finance broker support.</p>
         <p class="page-siblings">If you need to compare services, see <a href="/services">all our services</a>. If you need a free explanation, see the <a href="/fca-compliance-motor-dealers-guide">FCA compliance guides for motor dealers</a>.</p>
         <div class="actions">
-          <a class="btn btn--primary btn--sheen btn--lg" href="#book-meeting">Book a 15-minute call <span class="arrow" aria-hidden="true">→</span></a>
+          <%- include('partials/call_button', { classes: 'btn--lg' }) %>
           <a class="text-link" href="#services">Explore our services</a>
         </div>
         <p class="hero9__note">Support from people who understand the motor trade, tailored to where your dealership is today.</p>
@@ -66,12 +63,12 @@
           <figcaption><span class="home-hero-review__avatar" aria-hidden="true">I</span><span><%= reviews[14].attribution %></span></figcaption>
         </figure>
       </div>
-      <%- include('partials/home_gift_offer', {c}) %><nav data-home-offer-fallback <%= c.showPrice ? 'hidden' : '' %> class="home-service-guide" aria-label="Find the right compliance service">
+      <%- include('partials/home_sale_offer', {c}) %><nav data-home-offer-fallback <%= c.showPrice ? 'hidden' : '' %> class="home-service-guide" aria-label="Find the right compliance service">
         
         <a href="/fca-authorisation-motor-dealers"><span class="home-service-guide__number">01</span><span><strong>I need FCA authorisation</strong></span><span aria-hidden="true">↗</span></a>
         <a href="/ccr009-return-assistance-motor-dealers"><span class="home-service-guide__number">02</span><span><strong>I need help with my CCR009 return</strong></span><span aria-hidden="true">↗</span></a>
         <a href="/motor-dealer-compliance"><span class="home-service-guide__number">03</span><span><strong>I need ongoing compliance support</strong></span><span aria-hidden="true">↗</span></a>
-        <p>Not sure which service fits? <a href="#book-meeting">Speak to us.</a></p>
+        <p>Not sure which service fits? <a href="<%= contact.phoneHref %>">Call us on <%= contact.phoneDisplay %>.</a></p>
       </nav>
     </div>
   </section>
@@ -145,7 +142,7 @@
   <section class="sec simple-process" aria-labelledby="how-title"><div class="wrap">
     <div class="sec-head"><h2 class="display-l" id="how-title">Getting started <span class="serif">is simple.</span></h2></div>
     <ol class="simple-process__steps" data-simple-process>
-<li style="--step:0"><div class="simple-process__track" aria-hidden="true"><span class="simple-process__fill"></span></div><div class="simple-process__top"><span class="simple-process__number">01</span><span class="simple-process__check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4 10-10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><div class="process-symbol" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12h30v20H22l-9 7v-7H9Z"/><path d="M17 20h14m-14 5h9"/></svg></div><h3>Let’s have a quick chat</h3><p>Book a 15-minute call or email us about your dealership.</p></li><li style="--step:1"><div class="simple-process__track" aria-hidden="true"><span class="simple-process__fill"></span></div><div class="simple-process__top"><span class="simple-process__number">02</span><span class="simple-process__check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4 10-10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><div class="process-symbol" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="30" height="30" rx="7"/><path d="m17 24 5 5 11-12"/></svg></div><h3>Choose your support</h3><p>We’ll explain the right service, what’s included and the cost.</p></li><li style="--step:2"><div class="simple-process__track" aria-hidden="true"><span class="simple-process__fill"></span></div><div class="simple-process__top"><span class="simple-process__number">03</span><span class="simple-process__check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4 10-10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><div class="process-symbol" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 17h13l4 5h14v18H9Z"/><path d="M15 17V8h18v14m-13-8h8"/></svg></div><h3>Share your information</h3><p>We’ll guide you through the details and documents we need.</p></li><li style="--step:3"><div class="simple-process__track" aria-hidden="true"><span class="simple-process__fill"></span></div><div class="simple-process__top"><span class="simple-process__number">04</span><span class="simple-process__check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4 10-10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><div class="process-symbol" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="11" y="9" width="27" height="32" rx="5"/><path d="m17 19 2 2 4-4m-6 12 2 2 4-4m5-8h4m-4 10h4"/></svg></div><h3>We get to work</h3><p>We help move things forward and keep you clear on what happens next.</p></li></ol><div class="simple-process__footer"><a class="btn btn--primary btn--sheen" href="#book-meeting">Book a 15-minute call <span aria-hidden="true">→</span></a></div>
+<li style="--step:0"><div class="simple-process__track" aria-hidden="true"><span class="simple-process__fill"></span></div><div class="simple-process__top"><span class="simple-process__number">01</span><span class="simple-process__check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4 10-10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><div class="process-symbol" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12h30v20H22l-9 7v-7H9Z"/><path d="M17 20h14m-14 5h9"/></svg></div><h3>Let’s have a quick chat</h3><p>Call us or email us about your dealership.</p></li><li style="--step:1"><div class="simple-process__track" aria-hidden="true"><span class="simple-process__fill"></span></div><div class="simple-process__top"><span class="simple-process__number">02</span><span class="simple-process__check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4 10-10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><div class="process-symbol" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="30" height="30" rx="7"/><path d="m17 24 5 5 11-12"/></svg></div><h3>Choose your support</h3><p>We’ll explain the right service, what’s included and the cost.</p></li><li style="--step:2"><div class="simple-process__track" aria-hidden="true"><span class="simple-process__fill"></span></div><div class="simple-process__top"><span class="simple-process__number">03</span><span class="simple-process__check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4 10-10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><div class="process-symbol" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 17h13l4 5h14v18H9Z"/><path d="M15 17V8h18v14m-13-8h8"/></svg></div><h3>Share your information</h3><p>We’ll guide you through the details and documents we need.</p></li><li style="--step:3"><div class="simple-process__track" aria-hidden="true"><span class="simple-process__fill"></span></div><div class="simple-process__top"><span class="simple-process__number">04</span><span class="simple-process__check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4 10-10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><div class="process-symbol" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="11" y="9" width="27" height="32" rx="5"/><path d="m17 19 2 2 4-4m-6 12 2 2 4-4m5-8h4m-4 10h4"/></svg></div><h3>We get to work</h3><p>We help move things forward and keep you clear on what happens next.</p></li></ol><div class="simple-process__footer"><%- include('partials/call_button') %></div>
     
   </div></section>
 
@@ -175,7 +172,7 @@
   </section>
 
   <!-- 9. Closing call request -->
-  <%- include('partials/meeting_section', { defaultTopic: 'unsure' }) %>
+  <%- include('partials/call_section') %>
 </div>
 <script defer src="<%= assetPath('/js/testimonials.js') %>"></script>
 
