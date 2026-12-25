@@ -75,7 +75,8 @@ offer.fcaTimescaleSentence = `The FCA says it will usually assess a complete app
 offer.fcaTimescaleNote = 'This is the FCA’s decision time, not how long our work takes. Approval is not guaranteed.';
 
 offer.unconfirmed = Object.entries({
-  'Whether £1,000 was the genuine usual selling price (config/offer.js → showReferencePrice)': null,
+  // Confirmed by the owner on 25 December 2026: £1,000 was the genuine usual selling price.
+  'Whether £1,000 was the genuine usual selling price (config/offer.js → showReferencePrice)': true,
   'When the fixed fee is paid (config/offer.js → paymentTiming)': offer.paymentTiming,
   'Who submits in FCA Connect (config/offer.js → whoDoesWhat, whoDoesWhatConfirmed)': offer.whoDoesWhatConfirmed ? true : null,
   'Cost and scope of support after authorisation (config/offer.js → afterAuthorisation)': offer.afterAuthorisation

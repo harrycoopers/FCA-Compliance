@@ -8,7 +8,7 @@
  * development server (scripts/dev-server.cjs): local database, no emails, no
  * Sheets sync and no real bookings. Nothing is published.
  */
-const moments = { sale: '2027-01-15T12:00:00Z', after: '2027-02-15T12:00:00Z', before: '2026-12-28T12:00:00Z' };
+const moments = { sale: '2027-01-15T12:00:00Z', after: '2027-02-15T12:00:00Z', before: '2026-12-20T12:00:00Z' };
 const phase = process.argv[2] || 'sale';
 const at = moments[phase] || phase;
 if (Number.isNaN(new Date(at).getTime())) {

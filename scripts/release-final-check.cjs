@@ -205,7 +205,7 @@ const compactGuides = experience.offerGuides.filter(p => (experience.guides[p] |
 
     // 6. Campaign phases: before the sale (no price), after the sale (standard price, no sale copy).
     const fallback = [];
-    for (const [phase, now] of [['before', '2026-12-28T12:00:00Z'], ['after', '2027-02-01T00:00:01Z']]) {
+    for (const [phase, now] of [['before', '2026-12-20T12:00:00Z'], ['after', '2027-02-01T00:00:01Z']]) {
       process.env.CAMPAIGN_NOW = now;
       for (const url of compactGuides) {
         const t = (await get(url)).text, aside = (t.match(/<aside class="guide-offer-banner[\s\S]*?<\/aside>/) || [''])[0];
@@ -215,7 +215,7 @@ const compactGuides = experience.offerGuides.filter(p => (experience.guides[p] |
       }
     }
     process.env.CAMPAIGN_NOW = '2027-01-15T12:00:00Z';
-    check('Offer banner follows the campaign phases (no price before 1 January 2027, standard price from 1 February 2027)', fallback.length === 0, fallback.join('; ') || compactGuides.length * 2 + ' renders');
+    check('Offer banner follows the campaign phases (no price before the sale starts, standard price from 1 February 2027)', fallback.length === 0, fallback.join('; ') || compactGuides.length * 2 + ' renders');
 
     // 7. Browser: reduced motion and no layout shift from the banner.
     let chromium;

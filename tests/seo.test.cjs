@@ -44,7 +44,7 @@ test('analytics stays disabled with no consent interface or tracking hooks', asy
 
 // The three campaign phases every price-bearing test walks through.
 const PHASES = [
-  { name: 'before', now: '2026-12-28T12:00:00Z', show: false },
+  { name: 'before', now: '2026-12-20T12:00:00Z', show: false },
   { name: 'sale', now: '2027-01-15T12:00:00Z', show: true, price: '£500', sale: true },
   { name: 'last minute', now: '2027-01-31T23:59:59Z', show: true, price: '£500', sale: true },
   { name: 'after', now: '2027-02-01T00:00:01Z', show: true, price: '£1,000', sale: false }
@@ -130,7 +130,7 @@ test('offer metadata follows the configured amounts, fee year and price visibili
   try {
     Object.assign(offer, { salePrice: 450, standardPrice: 900 });
     Object.assign(offer.fcaFees, { application: 580, minimumAnnual: 1200, feeYear: '2027/28' });
-    for (const [now, price] of [['2026-12-28T12:00:00Z', null], ['2027-01-15T12:00:00Z', '£450'], ['2027-02-15T12:00:00Z', '£900']]) {
+    for (const [now, price] of [['2026-12-20T12:00:00Z', null], ['2027-01-15T12:00:00Z', '£450'], ['2027-02-15T12:00:00Z', '£900']]) {
       process.env.CAMPAIGN_NOW = now;
       const visible = Boolean(price);
       const service = await read('/fca-authorisation-motor-dealers');
@@ -469,7 +469,7 @@ test('contextual links preserve every paragraph and render escaped, crawlable an
 
 test('guides keep the no-price fallback before the sale and omit competing finance promotions', async () => {
   const previous = process.env.CAMPAIGN_NOW;
-  process.env.CAMPAIGN_NOW = '2026-12-28T12:00:00Z';
+  process.env.CAMPAIGN_NOW = '2026-12-20T12:00:00Z';
   try {
     const html = await (await get('/credit-broking-permission-motor-dealers')).text();
     assert(html.includes('Talk through your FCA application'));

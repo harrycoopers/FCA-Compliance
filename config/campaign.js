@@ -1,7 +1,7 @@
 /*
  * January Sale — one configurable campaign window.
  *
- * The sale runs from the START of 1 January 2027 to the END of 31 January 2027,
+ * The sale runs from the START of 25 December 2026 (opened early on the owner's instruction) to the END of 31 January 2027,
  * Europe/London time. In January the UK is on GMT (UTC+0), so the window is
  * 2027-01-01T00:00:00Z up to (not including) 2027-02-01T00:00:00Z. Change the
  * dates here and every page, label, /ai-info, /llms.txt and the structured
@@ -22,9 +22,9 @@
 const offer = require('./offer');
 
 const SALE_NAME = 'January Sale';
-const START_ISO = '2027-01-01T00:00:00Z';      // start of Fri 1 Jan 2027, Europe/London
+const START_ISO = '2026-12-25T00:00:00Z';      // start of Fri 25 Dec 2026, Europe/London (sale opened early)
 const END_ISO = '2027-02-01T00:00:00Z';        // end of Sun 31 Jan 2027, Europe/London
-const STARTS_LABEL = '1 January 2027';
+const STARTS_LABEL = '25 December 2026';
 const CLOSING_LABEL = '31 January 2027';       // shown to visitors (also without JavaScript)
 const CLOSING_DATE_ISO = '2027-01-31';         // machine-readable closing date for <time>
 const AFTER_FROM_LABEL = '1 February 2027';    // first day of the standard price
