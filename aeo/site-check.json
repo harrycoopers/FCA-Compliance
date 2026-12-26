@@ -1,0 +1,405 @@
+{
+  "domain": "009compliance.com",
+  "homepage": {
+    "status": 200,
+    "final_url": "https://009compliance.com/",
+    "raw_html_text_chars": 24468,
+    "schema_types": [
+      "Answer",
+      "Country",
+      "FAQPage",
+      "Organization",
+      "PostalAddress",
+      "PropertyValue",
+      "Question",
+      "WebPage",
+      "WebSite"
+    ],
+    "canonical": "https://009compliance.com/"
+  },
+  "robots_txt": {
+    "status": 200,
+    "paths_checked": [
+      "/",
+      "/blog/",
+      "/docs/",
+      "/pricing"
+    ],
+    "blocked_paths": {}
+  },
+  "crawler_fetch": {
+    "OAI-SearchBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "ChatGPT-User": {
+      "status": 200,
+      "challenged": false
+    },
+    "GPTBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "PerplexityBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "Perplexity-User": {
+      "status": 200,
+      "challenged": false
+    },
+    "ClaudeBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "Claude-User": {
+      "status": 200,
+      "challenged": false
+    },
+    "Googlebot": {
+      "status": 200,
+      "challenged": false
+    },
+    "Bingbot": {
+      "status": 200,
+      "challenged": false
+    },
+    "Meta-ExternalAgent": {
+      "status": 200,
+      "challenged": false
+    },
+    "Amazonbot": {
+      "status": 200,
+      "challenged": false
+    },
+    "DuckAssistBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "MistralAI-User": {
+      "status": 200,
+      "challenged": false
+    }
+  },
+  "crawler_fetch_caveat": "The CDN test sends each crawler's user agent from your own IP address. Cloudflare and other CDNs verify real bots by their IP addresses, so this can be wrong both ways: a CDN may block the fake bot while letting the real one in (common for Googlebot and Bingbot), or let the fake one in while blocking the real one. Confirm a block in the CDN's bot settings or server logs before fixing it.",
+  "llms_txt": {
+    "status": 200,
+    "present": true,
+    "lines": 52
+  },
+  "pricing_page": {
+    "url": "https://009compliance.com/pricing",
+    "status": 200,
+    "raw_html_text_chars": 14235,
+    "prices_in_raw_html": [
+      "\u00a3100",
+      "\u00a3100",
+      "\u00a3100",
+      "\u00a3100",
+      "\u00a3600",
+      "\u00a3560",
+      "\u00a31,100.",
+      "\u00a3100",
+      "\u00a3600,",
+      "\u00a3100",
+      "\u00a3100",
+      "\u00a3100"
+    ]
+  },
+  "sitemap": {
+    "sitemaps_found": [
+      "https://009compliance.com/sitemap.xml"
+    ],
+    "fetch_errors": [],
+    "urls_counted": 182,
+    "urls_with_lastmod": 182,
+    "newest_lastmod": "2026-11-28",
+    "distinct_lastmod_dates": 5,
+    "note": ""
+  },
+  "subdomain_robots_txt": {},
+  "crawl": [
+    {
+      "url": "https://009compliance.com/",
+      "status": 200,
+      "text_chars": 24468,
+      "canonical": "https://009compliance.com/",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/pricing",
+      "status": 200,
+      "text_chars": 14235,
+      "canonical": "https://009compliance.com/pricing",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/guides",
+      "status": 200,
+      "text_chars": 6869,
+      "canonical": "https://009compliance.com/guides",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles",
+      "status": 200,
+      "text_chars": 37724,
+      "canonical": "https://009compliance.com/articles",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/ccr009-vs-ccr007",
+      "status": 200,
+      "text_chars": 10857,
+      "canonical": "https://009compliance.com/ccr009-vs-ccr007",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/ccr009-no-finance-deals",
+      "status": 200,
+      "text_chars": 12126,
+      "canonical": "https://009compliance.com/articles/ccr009-no-finance-deals",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/ccr009-for-dealer-groups",
+      "status": 200,
+      "text_chars": 13216,
+      "canonical": "https://009compliance.com/articles/ccr009-for-dealer-groups",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/dealer-lending-own-money",
+      "status": 200,
+      "text_chars": 13414,
+      "canonical": "https://009compliance.com/articles/dealer-lending-own-money",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/overdue-ccr009-and-ccr007",
+      "status": 200,
+      "text_chars": 14244,
+      "canonical": "https://009compliance.com/articles/overdue-ccr009-and-ccr007",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/backup-dealer-lender-panel",
+      "status": 200,
+      "text_chars": 14337,
+      "canonical": "https://009compliance.com/articles/backup-dealer-lender-panel",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/cost-of-ccr009-return-help",
+      "status": 200,
+      "text_chars": 13699,
+      "canonical": "https://009compliance.com/articles/cost-of-ccr009-return-help",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/offering-halal-car-finance",
+      "status": 200,
+      "text_chars": 14178,
+      "canonical": "https://009compliance.com/articles/offering-halal-car-finance",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/ccr009-business-van-finance",
+      "status": 200,
+      "text_chars": 14694,
+      "canonical": "https://009compliance.com/articles/ccr009-business-van-finance",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/dealer-commission-fair-value",
+      "status": 200,
+      "text_chars": 14420,
+      "canonical": "https://009compliance.com/articles/dealer-commission-fair-value",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/dealer-finance-payout-timing",
+      "status": 200,
+      "text_chars": 14190,
+      "canonical": "https://009compliance.com/articles/dealer-finance-payout-timing",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/responding-to-ccr009-queries",
+      "status": 200,
+      "text_chars": 13516,
+      "canonical": "https://009compliance.com/articles/responding-to-ccr009-queries",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/adding-personal-contract-hire",
+      "status": 200,
+      "text_chars": 14287,
+      "canonical": "https://009compliance.com/articles/adding-personal-contract-hire",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/ccr009-product-classification",
+      "status": 200,
+      "text_chars": 11522,
+      "canonical": "https://009compliance.com/articles/ccr009-product-classification",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/correcting-a-submitted-ccr009",
+      "status": 200,
+      "text_chars": 13328,
+      "canonical": "https://009compliance.com/articles/correcting-a-submitted-ccr009",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/fca-unsubmitted-return-notice",
+      "status": 200,
+      "text_chars": 13548,
+      "canonical": "https://009compliance.com/articles/fca-unsubmitted-return-notice",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/previous-lender-panel-removal",
+      "status": 200,
+      "text_chars": 12494,
+      "canonical": "https://009compliance.com/articles/previous-lender-panel-removal",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/replace-smf29-at-a-dealership",
+      "status": 200,
+      "text_chars": 13376,
+      "canonical": "https://009compliance.com/articles/replace-smf29-at-a-dealership",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/unpaid-dealer-fca-fee-invoice",
+      "status": 200,
+      "text_chars": 13016,
+      "canonical": "https://009compliance.com/articles/unpaid-dealer-fca-fee-invoice",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/ccr009-dealer-staff-incentives",
+      "status": 200,
+      "text_chars": 13053,
+      "canonical": "https://009compliance.com/articles/ccr009-dealer-staff-incentives",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/dealer-lender-compliance-audit",
+      "status": 200,
+      "text_chars": 14248,
+      "canonical": "https://009compliance.com/articles/dealer-lender-compliance-audit",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/dealer-variation-of-permission",
+      "status": 200,
+      "text_chars": 12589,
+      "canonical": "https://009compliance.com/articles/dealer-variation-of-permission",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/long-term-dealer-consumer-hire",
+      "status": 200,
+      "text_chars": 11131,
+      "canonical": "https://009compliance.com/articles/long-term-dealer-consumer-hire",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/new-dealership-fca-application",
+      "status": 200,
+      "text_chars": 12951,
+      "canonical": "https://009compliance.com/articles/new-dealership-fca-application",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "status": 200,
+      "text_chars": 17626,
+      "canonical": "https://009compliance.com/articles/rebuild-missing-ccr009-records",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/adequate-resources-small-dealer",
+      "status": 200,
+      "text_chars": 13062,
+      "canonical": "https://009compliance.com/articles/adequate-resources-small-dealer",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/buying-an-authorised-dealership",
+      "status": 200,
+      "text_chars": 12302,
+      "canonical": "https://009compliance.com/articles/buying-an-authorised-dealership",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/ccr009-permitted-default-values",
+      "status": 200,
+      "text_chars": 11905,
+      "canonical": "https://009compliance.com/articles/ccr009-permitted-default-values",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+      "status": 200,
+      "text_chars": 12337,
+      "canonical": "https://009compliance.com/articles/ccr009-through-a-finance-broker",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/dealer-fca-register-entry-check",
+      "status": 200,
+      "text_chars": 12283,
+      "canonical": "https://009compliance.com/articles/dealer-fca-register-entry-check",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/dealer-firm-details-attestation",
+      "status": 200,
+      "text_chars": 12338,
+      "canonical": "https://009compliance.com/articles/dealer-firm-details-attestation",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/reapplying-after-missed-returns",
+      "status": 200,
+      "text_chars": 12989,
+      "canonical": "https://009compliance.com/articles/reapplying-after-missed-returns",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/compare-payment-models-fca-setup",
+      "status": 200,
+      "text_chars": 11456,
+      "canonical": "https://009compliance.com/articles/compare-payment-models-fca-setup",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/dealer-interest-free-instalments",
+      "status": 200,
+      "text_chars": 12663,
+      "canonical": "https://009compliance.com/articles/dealer-interest-free-instalments",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/documents-to-join-a-lender-panel",
+      "status": 200,
+      "text_chars": 14308,
+      "canonical": "https://009compliance.com/articles/documents-to-join-a-lender-panel",
+      "noindex": false
+    },
+    {
+      "url": "https://009compliance.com/articles/fca-application-diy-or-paid-help",
+      "status": 200,
+      "text_chars": 14913,
+      "canonical": "https://009compliance.com/articles/fca-application-diy-or-paid-help",
+      "noindex": false
+    }
+  ],
+  "problems": [],
+  "could_not_fetch": []
+}
