@@ -1,0 +1,26 @@
+{
+  "brand": "009 Compliance",
+  "aliases": ["009Compliance", "009 Compliance Ltd", "009compliance.com"],
+  "domain": "009compliance.com",
+  "sells": "FCA authorisation assistance, CCR009/CCR007 return preparation and ongoing compliance administration for UK motor dealers",
+  "description": "009 Compliance helps UK car, motorcycle, van and commercial vehicle dealers apply for FCA authorisation to introduce customers to finance, prepare their CCR009 and CCR007 returns, and keep compliance records in order. Authorisation assistance costs £100 to start, then £100 a month, with a six-month minimum.",
+  "buyers": "owners and managers of independent and franchised UK motor dealerships, from a single forecourt to multi-site groups, who want to offer customer finance or already hold FCA permission",
+  "market": "UK",
+  "devtool": false,
+  "audiences": [
+    {"title": "Dealers not yet authorised", "blurb": "independent car, van and motorcycle dealers who want to start offering customer finance and need FCA limited permission"},
+    {"title": "Authorised dealers with a return due", "blurb": "dealers who already hold FCA permission and have a CCR009 or CCR007 return to file on RegData"},
+    {"title": "Dealers wanting ongoing support", "blurb": "authorised dealers who want monthly help with compliance records, Consumer Duty and reporting"}
+  ],
+  "not_confused_with": [
+    {"name": "FCA US / Fiat Chrysler Automobiles", "domain": "fcagroup.com", "terms": ["Fiat", "Chrysler", "Stellantis", "Jeep"]}
+  ],
+  "competitors": {
+    "Automotive Compliance": {"domain": "automotive-compliance.co.uk", "aliases": ["Automotive Compliance Ltd"]},
+    "ITC Compliance": {"domain": "itccompliance.co.uk", "aliases": ["ITC"]},
+    "The Compliance Guys": {"domain": "warrantysolutionsgroup.co.uk", "aliases": ["Compliance Guys", "Warranty Solutions Group"]},
+    "Alumni Compliance": {"domain": "alumnicompliance.com", "aliases": ["Alumni"]},
+    "Kandoo": {"domain": "kandoo.co.uk", "aliases": []},
+    "Harper James": {"domain": "harperjames.co.uk", "aliases": []}
+  }
+}
